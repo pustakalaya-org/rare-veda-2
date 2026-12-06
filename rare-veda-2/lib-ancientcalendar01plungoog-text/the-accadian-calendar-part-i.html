@@ -1,0 +1,640 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ancientcalendar01plungoog-text/the-accadian-calendar-part-i.html">
+<link rel="prev" href="ancient-calendars-and-constellations-2.html">
+<link rel="next" href="the-median-calendar-and-the-constellation-taurus.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=d51875de55"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. THE ACCADIAN CALENDAR [PART I. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-the-accadian-calendar-part-i" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. THE ACCADIAN CALENDAR [PART I.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ancient Calendars and Constellations (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-like.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS-LIKE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancient-calendars-and-constellations-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANCIENT CALENDARS AND CONSTELLATIONS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. THE ACCADIAN CALENDAR [PART I.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-accadian-calendar-part-i.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. THE ACCADIAN CALENDAR [PART I.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-accadian-calendar-part-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE ACCADIAN CALENDAR [PART I.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-median-calendar-and-the-constellation-taurus.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE MEDIAN CALENDAR AND THE CONSTELLATION TAURUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="astronomy-in-the-rig-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ASTRONOMY IN THE RIG VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-ahura-mazda-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES.—AHURA MAZDA, ETC.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancient-indian-astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ANCIENT INDIAN ASTRONOMY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-chinese-calendar-with-some.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE CHINESE CALENDAR, WITH SOME
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="antiquity-of-constellations.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ANTIQUITY OF CONSTELLATIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-accadian-calendar-part-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE ACCADIAN CALENDAR [PART I.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-the-accadian-calendar-part-i">Chapter 1: THE ACCADIAN CALENDAR [PART I.<a class="headerlink" href="#chapter-1-the-accadian-calendar-part-i" title="Permanent link">&para;</a></h1>
+<h2 id="11-the-accadian-calendar-part-i">1.1 THE ACCADIAN CALENDAR [PART I.<a class="headerlink" href="#11-the-accadian-calendar-part-i" title="Permanent link">&para;</a></h2>
+<p>than to say that it enabled the Babylonian astronomers to draw up almanacs for the ensuing year; almanacs in which the eclipses of the sun and moon, and the times of the new and full moon, were accurately noted, as also the positions of the planets throughout the year. These positions were indicated by the nearness of the planet in question to some star in the vicinity of the ecliptic, and the ecliptic was portioned off into twelve groups, coinciding very closely in position and extent with the twelve divisions of the Zodiac as we now know them.</p>
+<p>As to the calendar or mode of reckoning the year, we find that the order and names of the twelve months were as follows: Nisannu (or Nisan), Airu, Simannu, Dizu, Abu, Uldilu, Tischritu, Arah-samna, Kislimu, Tebitu, Sabatu, Adaru.</p>
+<p>Of these months Ulilu and Adaru could be doubled as Ululu Sami (the second Elul), and Adaru Arki (the last Adar). The Babylonian years were soli-lunar: that is to say, the year of twelve lunar months, containing three hundred and fifty-four days, was bound to the solar year of three hundred and _ sixty-five days by PART I.] CALENDAR 200 B.C. 3 intercalating, as occasion required, a thirteenth month.</p>
+<p>Out of every eleven years there were seven with twelve months, and four with thirteen months. The first day of the year being, like some of our church festivals, dependent on the time of the new moon, was ‘‘moveable” (schwankenade). The year, according to the tablets before Epping and Strassmaier, “began with Nisan, hence in the spring.” }</p>
+<p>This is a sketch of the Babylonian calendar in the second century B.c., as drawn from the work of the two learned Germans above-named.</p>
+<p>Now we find in the British Museum a great number of trade documents which, according to the Catalogue, ‘‘cover a period of over two thousand years.” There are ‘tablets of the time of Rim-sin, Hammurabi, and Samsuv-iluna; tablets of the time of the Assyrian supremacy, of the time of the native kings, and of the time<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">1</a></sup></p>
+<p>Sara (or Bar) zig-gar (“the sacrifice of 1. Ni'sannu, . . righteousness ”). 2. Airu,. . . . . . ) Ahar-sidi (“the propitious bull ”). 3. 'Sivanu, or Tsivan, . {Sarge Ae of bricks”), and Av‘ws (“the twins”). gy Dus... 6. Se kul-na (“seizer of seed”). 5. Abu. 6 2 ww. Ab beg (“ fire that makes fire”). 6. Ululuy 2 2. 2. AY Gingtr-na (“the errand of Istar”). &gt;. Tasritu, . » 6) Tul-cu (the holy altar”). 8 Arahk-samna (the oy sip cane or (the bull-like founder”).</p>
+<p>sth month”), . JS g. Cistlivu, er Cuzallu,. Git ganna “the very cloudy”. to. Dharbitu, 2. 6. PAS atta “ the father of light”). tr. Sabahuy. 2. 6. dy rec (“abundance of rain”). 12. Addaru, 2 Node (“sowing of seed”). 13. Arakh-makru (‘they incidental month”), J dir (© dark [month] of sowing ”)</p>
+<p>—RKecords of the Past, vol. 1. p. 166. PART 1.) CALENDAR 2000 B.C. 5 find in the almanacs translated by Epping and Strassmaier, and we meet in them, and in other historical inscriptions, with the intercalary months, the second Elul, and the second Adar. It would seem, then, that it was the same calendar, worked in the same way, that held its place through these two thousand years.’<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">2</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">3</a></sup></p>
+<p>But, further, there are astrological works copied for the library of Assurbanipal from ancient Babylonian originals. The compilation of many of these<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">4</a></sup> PART 1.) CALENDAR 3800 B.C. 7</p>
+<p>In these ancient astrological works, the same calendar referred to in the trade documents, and in the late Babylonian almanacs, appears to obtain. We find in them the same year of twelve lunar months, reinforced at intervals by a thirteenth intercalated month, and, which is very important, the order of the months is always the same. Nisan (Accadian Barzig-gar), everywhere appears as “the first month,” and is distinctly stated to be “the beginning of the year.”?</p>
+<p>As early as the year 1874, Professor Sayce pointed out that there was good reason for supposing that the twelve Babylonian months corresponded to the twelve divisions of the Zodiac. At<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">5</a></sup> Astrology of the Babylonians, we read: ‘“ Now a slight inspection of the calendar will show that the Accadian months derived their names from the signs of the Zodiac.”</p>
+<p>He then proceeds to discuss and compare the meanings of the Accadian and Semitic month names, and to point out those in which a reference to the Zodiac might most clearly be traced.</p>
+<p>That the constellations of the Zodiac were from a remote age recognized by the dwellers in Mesopotamia is scarcely to be doubted. We find on the boundary stones in the British Museum vepresentations of several of their figures. The Bull, the Tortoise (in lieu of the Crab), a female figure with wings, the Scorpion, the Archer, and the Goat-fish, are all portrayed, not only on boundary stones, but also on cylinder seals and gems.</p>
+<p>Again, in the old astrological works, we find mention of the Scorpion ‘Gir-tab,” and of the Goat-fish ‘‘ Muna-xa,” and as planets are said to ‘approach to,” and ‘‘linger in,” the stars of Gir-tab and of Muna-xa, it may well be supposed that they were the Zodiacal constellations still represented under the forms of Scorpion and Goat-fish. past.) ANCIENT CALENDAR SIDEREAL 9</p>
+<p>Out of the many star-groups mentioned in the old tablets, only a few have as yet been certainly identified with their modern equivalents. As to the identity of others, we may guess. For instance, when it is said ‘‘ Mercury’ lingered in the constellation Gula,” we may guess that Gula represents Aquarius, which sign in the Epping and Strassmaier tablets figures as “ Gu.”</p>
+<p>From all these sources of information, we gather that the twelve divisions of the ecliptic had been mapped out at the time the astrological works were drawn up, and that some (at least) of these divisions corresponded exactly to those now represented on celestial globes.</p>
+<p>The suggestion, therefore, put forward by Professor Sayce and other scholars, that the twelve Accadian months corresponded to the twelve constellations of the Zodiac, and that we may trace a resemblance in some instances between the name of’ the month in the old Accadian language and the constellation into which the sun at that time of the year entered, is not in itself improbable.</p>
+<p>) Infra, p. 47, note. century, B.c., correspond with each other in order and sequence as above suggested, and if further research should establish the fact that they so corresponded in Sargon’s time, then as we find Nisan (Bar zig-gar) throughout all these ages holding the place of ‘first month,” and marking “the beginning of the year,” it will necessarily follow that the Accadian, Babylonian, and Assyrian calendars dealt with a sedercal and not a tropical year.</p>
+<p>Ours is a tropical year, that is to say, according pant 1.) MODERN CALENDAR TROPICAL II to the Julian calendar (afterwards amended by Pope Gregory) it is bound to the seasons, and its months maintain a constant relation to the four great divisions of the ecliptic, ze. the solstices and the equinoxes. The winter solstice always falls about the 22nd of December, the spring equinox about the 21st of March, the summer solstice about the 21st of June, and the autumnal equinox about the 23rd of September.</p>
+<p>But (as has been suggested) the Accadian year was a sidereal year, and its months maintained a constant relation to the twelve star-marked divisions of the ecliptic, or, as they are called, the constellations of the Zodiac. Nisan always corresponded (as closely as a lunar month might) to the time during which the sun traversed the constellation Aries; Airu to the time during which it traversed the constellation Taurus; and so on through the twelve months of the year.</p>
+<p>The equinoctial points are, however, always, though slowly, changing their position amongst the twelve constellations of the ecliptic. The months, therefore, which in 3,800 8.c., and still in the second century B.C., corresponded to the same star-groups, as above noted, must have held in different ages very different positions in regard to the four great divisions or seasons of the year.</p>
+<p>We find in the tablets translated by Epping and Strassmaier the year “ deginning with Nisan, hence in the spring,’ and this seems a more or less natural season from which to count the year; but when, taking the precession of the equinoxes into account, we find that the year in Hammurabi’s time (2,200 B.c.) must have commenced one month, and in Sargon’s time (3,800 B.c.) two months before the spring equinox, we feel surprised and perplexed to find that the year must then have begun without any reference to the seasons—the four great and most easily observed divisions of the ecliptic.</p>
+<p>It is difficult to imagine that the astronomers who so skilfully divided the ecliptic into its twelve parts, and who originated the wonderful Accadian calendar—a calendar so well thought out that, as we have seen reason to believe, it resisted all the shocks of time for nearly four thousand years—it is difficult to imagine that such astronomers should have taken no note of the four prominent divi-<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">6</a></sup> PART 1.) SOLSTICE IN ARIES 6000 B.C. 13 sions of the year and of the ecliptic, ze. the solstices and the equinoxes.</p>
+<p>There is, however, a way to account for this anomaly, or, rather, there is a supposition which, if adopted, will allow these astronomers of old to have taken note, not only of the months, but also of the seasons of the year, when first they drew up their mighty scheme.</p>
+<p>Let us suppose that the calendar which, as we may learn from the astrological tablets, was already in Sargon’s time a well known and venerated institution, had been originally drawn up at a date much earlier than Sargon’s, when the first month (Bar zig-gar), was not the first sprzag month, but when it was the first wénter month of the year. This date (see Plate I., fig. 1) would have been about 6,000 8.c.; for then the sun entered the constellation Aries at the winter solsttece—a season equally well, if not better suited than the spring equinox to hold the first place in the calendar.’ Under this<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">7</a></sup> supposition, it would no longer be difficult to imagine why the ancient Accadian astronomers should have chosen Aries as the first constellation of the Zodiac, and Nisan (Bar zig-gar) as the first month, and the “ beginning of the year.”</p>
+<p>Nor need we throw discredit on the early part.) STARS RECEDE FROM SEASONS 15 calendar makers 6,000 B.c., if we take for granted that they were not acquainted with the fact that slowly but inevitably the seasons must change their position amongst the stars, and that, not knowing this, they believed that in making the degznning of the year dependent on the sun’s entry into the constellation Aries, they were also binding it to the season of the winter solstice.</p>
+<p>As centuries rolled by, however, and slowly the stars of Aries receded from the winter solstice, Bar zig-gar was no longer the first month in the sense of being the first winter month. Still, the authority of the originators of the calendar held sway ; provision had been only made for counting the year as a sidereal year; and Bar zig-gar, or the month in which the sun entered Aries, was still called the first month, and looked on as the beginning of the year.</p>
+<p>To carry out the reformation of any long established calendar is, we know, not a trifling undertaking. Even on secular grounds, any proposed reform encounters strong opposition. But the calendar in Babylonia was not only a civil, it was also a religious, institution. Its origin was attributed to the Creator, and as the work of the Creator, it is described in one of the old Babylonian tablets.’</p>
+<p>“ For each of the twelve months He fixed three stars” (or groups of stars). ‘From the day when the year issues forth to the close.”?</p>
+<p>The astronomical and astrological texts drawn up for Sargon of Accad are entitled “ The Illumination of Bel,”* and still as late as the second century B.c., all Babylonian almanacs bore the heading “At the command of my Lord Bel and my Lady Beltis, a decree.”* Thus it was, we may suppose, that under the protection of the gods the Accadian calendar continued unchanged throughout all the changing ages.<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">8</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">9</a></sup><sup id="fnref:p45-3"><a class="footnote-ref" href="#fn:p45-3">10</a></sup><sup id="fnref:p45-4"><a class="footnote-ref" href="#fn:p45-4">11</a></sup> PART 1.] EQUINOX IN ARIES 200 B.C. 17</p>
+<p>But during all the ages the winter solstice moved on steadily through almost a quarter of the great circle of the ecliptic,’ and in the second century B.c., the spring equinox was not far from the same point of the star-marked ecliptic where<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">12</a></sup><sup id="fnref:p46-2"><a class="footnote-ref" href="#fn:p46-2">13</a></sup> the winter solstice had been when first the calendar-makers had ‘‘fixed” the constellations “for the twelve months from the day when the year issues forth to the close,” and we who now read the almanacs drawn up at that late period of Babylonian history are not (as has been said above) surprised to find the year “ degtnning with Nisan, hence in the spring.” (See Plate L., fig. 2.)</p>
+<p>The propositions contained in this Paper are these ;—</p>
+<p>I. The Accadian year was counted as a sidereal year.</p>
+<p>I]. The Accadian calendar was first thought out and originated at a date not later than 6,000 B.c.</p>
+<p>The first proposition is founded on the opinion, renouvellé aprés le d¢luge lorsque le soleil étoit au 1° du bélier, régulus étant dans le colure des solstices. D’Herbelot ne parle point de régulus; mais il dit que selon Albumassar les sept planetes ¢toient en conjonction au premier point du bélier lors de la création du monde. Cette tradition, sans doute fabuleuse, qui venoit des memes préjugés que celle de Bérose, étoit asiatique. Elle a pu suffire, ou telle autre du méme genre, pour fonder la préférence que les brames, ou les anciens en général, ont donnée ala constellation du bélier, en I’établissant la premitre de leur zodiaque. Ils ont cru que ce point du zodiaque étoit une source de renouvellement, et ils ont dit que le zodiaque et l'année se renouvelloient au méme point ot le monde s’¢toit régénéré.” (Bailly, “/istotre de [Astronomie Ancienne, pp. 482, pati.) ARIES, LEADER OF THE SIGNS 19 long ago expressed by many Oriental scholars, that the Accadian months corresponded in very early ages with the constellations of the Zodiac, Nisan —the month during which the sun was in conjunction with the constellation Aries—holding the first place then, as also in the latest times of Babylonian history, and, presumably, through the intervening period.</p>
+<p>But even if the first proposition is granted, the second, it must be confessed, is only an opinion based on the unlikelihood that the old Accadian and sidereal year, otherwise so skilfully dealt with in the calendar, should have begun, in what would appear to be a haphazard manner, at no definite season of the year.</p>
+<p>It may seem that too much weight has been attached in this Paper to what can only be called a guess; but where there is so much that we desire to know, and so little as yet absolutely known of the early history of astronomy, the temptation to make such guesses is great.</p>
+<p>It is to their earliest heroes and to their gods that the ancient heathen nations attributed the invention of astronomy, and amongst the Jews also, according to Josephus, the children of Seth were looked upon as being the first teachers of the science,"</p>
+<p>Modern astronomers often speak in general terms of their science as having existed in a “hoar antiquity,” and in “prehistoric times.” But questions as to when, and where it took its rise, are still unanswered. During the last hundred years these questions have been keenly discussed. Babylon, Egypt, Greece, India, and China, have each been claimed as ‘‘the cradle” of the science. Some few writers (and prominent amongst them Jean Silvain Bailly, a brilliant scholar and an eminent astronomer) have contended for the view that not by any one nation were the chief advances in astronomy made, but that before the great races of mankind separated from the parent stock, and spread themselves over the globe, the phenomena of astronomy had been closely observed, and scientific methods for measuring time had been adopted. Bailly speaks of “une astronomic perfectionnée,” of which only “les débris” are to be met with in possession of the civilized races of PART 1.) ANTEDILUVIAN ASTRONOMY 2t antiquity. He claims an antediluvian race as the originators of astronomic science.</p>
+<p>It may seem a bold suggestion to place the formation of the calendar at a date so high as 6,000 B.c., a date exceeding as it does by 2,000 years that given to us in the margin of our Bibles for the story of the fall of man and his expulsion from Eden. It was in following Archbishop Usher’s calculations that the date of 4,004 was adopted and placed, where it still remains, in our English Bibles. But the difficulty of determining the early dates of Bible history has always been felt to be very great, and “it is quite possible to believe that Genesis gives us no certain data for pronouncing on the time of man’s existence on the earth.” Scholars, in basing their calculations on the authority of Scripture, have arrived at very different conclusions. Some only demand 3,616, others 6,984 years, as required from Scriptural sources for ‘the years of the world to the birth of Christ.”*<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">14</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">15</a></sup></p>
+<p>It will be seen that the earlier of these dates leads us back to an even more remote age than that in which, if the theory here proposed is a true one, the marvellous achievement of the formation of a scientific sidereal calendar was accomplished.</p>
+<p>To attribute to the dwellers in Eden or to their immediate descendants intellectual gifts that should enable them to perfect so grand a scheme, does certainly not contradict the story of the fall, but parti.) “KNOWING GOOD AND EVIL,” 23 rather may open up for us fresh lines of thought, when we read of that transgression in which the pride of intellect played so important a part. hath arisen amongst modern Chronologers as appears by the various computations .. . which we here give as collected by Strauchius, Chevreau, and others. It would Be endless as well as unnecessary here to examine into the particular causes of this great difference amongst authors, every one still pretending to ground his system on the authority of the Scripture. A Table of the years of the world to the birth of Christ, according to the computations of several chronologers. Alphonsus, King of Castile, in Muller’s Tables - 6,984 The same, in Strauchius . - 6,484 9 months Onuphrius Panvinius. = © ws we 6,310 Suidas . ee . «6,000 Lactantius, Philastrius . . . . - 5,801 Nicephorus . . . . . + §,700 Clemens Alexandrinus| . . . . . 5,624 The author of the Fasti Siculi . . . ~~. 5,6089 months Isaac Vossius, and the Greeks . . . - &#36;598 [Reprinted from the Proceedings of the Society of Biblical</p>
+<p>Archeology, March 1893] In the January number of the Proceedings of the Society of Biblical Archeology for last year, under the title Zhe Accadian Calendar, two propositions were advanced :—</p>
+<p>I. The Accadian year was counted as a sidereal year.</p>
+<p>II. The Accadian calendar was first thought out and originated at a date not later than 6,000</p>
+<p>The fact that the sun’s entry into the constellation Aries appears to have marked through many millenniums the beginning of the Accadian year, was cited in support of the first proposition, and the fact that the sun's entry into Aries coincided about 6,000 B.c. with the winter solstice, was relied on to support the probability of the PART 1.) ARIES NOT CONSPICUOUS 25 second proposition, namely, that at the above date the calendar, which so honoured the inconspicuous constellation Aries, was first drawn up.</p>
+<p>If we now find this inconspicuous part of the heavens equally honoured by several nations in very ancient times, we shall be led to think either that these nations, independently of each other, happened to observe and mark out the sun’s annual course through the heavens at exactly the same date, and therefore chose the same point as marking the winter solstice; or we must suppose that they derived their calendar and knowledge of the Zodiac from observations originally made by some one civilized race.</p>
+<p>The Brahmins of India claim a high antiquity for the science of astronomy in their country, and their observations and calculations profess to date back to the fourth millennium B.c. The names of the Indian constellations are preserved to us in the Sanscrit language, and these names are, so to speak, identical with those that we use at the present day when we speak of the figures of the Zodiac. Many scholars of to-day believe that only after Alexander’s conquests in India did the knowledge of the twelve-fold division of the Zodiac penetrate into that country. Some, on the other hand, maintain the opposite opinion, namely, “that the names of the signs can be proved to have existed in India at as early a period as in any other country.” *</p>
+<p>Jean Silvain Bailly, whose opinions as to the antiquity of the science of astronomy have been already quoted in the foregoing Paper, in his work on the history of ancient astronomy, speaking of the Brahmins of India, the initial point of whose Zodiac is at the first star in the constellation Aries, writes as follows :°— lV. p. go.<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">16</a></sup><sup id="fnref:p55-2"><a class="footnote-ref" href="#fn:p55-2">17</a></sup> PART 1.) ARIES WIDELY HONOURED 27</p>
+<p>“Mais pourquoi ont-ils choisi cette constellation pour la premiére? I] est évident que c'est une affaire de préjugé et de superstition; le choix du premier point dans un cercle est arbitraire. Ils auront été décidés par quelque ancienne tradition.”</p>
+<p>Dupuis, writing at nearly the same date as Bailly, about a hundred years ago, and in conflict with him on many points relating to the Zodiac, was also struck by the choice of this same inconspicuous point in the great circle of the ecliptic, not only by the Brahmins of India, but also by other ancient nations. He further explains that the difference in the choice of initial point by the Chinese, and by the other nations, is only an apparent, and not a real difference. On the wonderful agreement shown by so many nations, in their choice of the stars by which they marked the beginning of their Zodiacs, Dupuis relied to support his views concerning the unity of the astronomical and religious myths of all nations.</p>
+<p>At the end of his work, Mémoire Explicatiy du Zodiague, Dupuis gives in a diagram several Zodiacs in concentric circles; some divided into twelve, some into twenty-seven or twenty - eight parts. He represents the colures by a cross which quarters these concentric Zodiacs, and speaking of the twenty-seven- and twenty-eight-fold divisions, he observes as follows:</p>
+<p>“On remarque d’abord, que ces divers systémes lunaires, tirés de |'Astronomie de différens peuples, s'accordent tous 4 placer dans les cases correspondantes a-peu-prés les mémes étoiles. I] suffit, pour s’en assurer, de comparer les étoiles designées dans la méme case de la division de chaque peuple. On remarque aussi quiils ont pris tous, excepteé les Chinois, les mémes étoiles, pour point initial de la division, savoir, celles de la téte du Bélier. Les Chinois, au contraire, ont fixé le point initial dans la partie du ciel diamétralement opposée, vers les pieds de la Vierge et pres I’Epi” (p. 4).</p>
+<p>Dupuis’ arguments, drawn from the choice by several nations of the first division of Aries as the initial point of the Zodiac and year, are of PART 1.) ARIES MARKED A SEASON 29 equal cogency in support of a calendar such as he suggests, drawn up more than 12,000 B.c., for a year beginning at the autumn equinox; or for a calendar, as suggested in this Paper, drawn up about 6,000 B.c., and dealing with a year beginning at the winter solstice; and it may be claimed that the facts brought to light by the study of the ancient Accadian calendar, while greatly strengthening the ground for Dupuis’ opinion concerning the early acceptance by many nations of the stars of Aries as a mark for the beginning of the year in prehistoric times, seem more in favour of the first month of that year having been counted from the winter solstice than from the autumn equinox.</p>
+<p>Quotations from authors like Bailly and Dupuis may seem nowadays somewhat out of date; for though they were amongst the foremost scholars of their time, they were necessarily ignorant of all the archzological discoveries that have succeeded each other with such rapidity during the last century. Unless, therefore, the brilliant guesses and astronomical speculations of these writers can find confirmation in the results of modern researches, their theories may well be disregarded, But it seems to me that many of their theories are meeting with such confirmation.</p>
+<p>Turning first to some of the facts which archeology has taught us regarding the ancient Egyptians, it will be interesting to see if there are any indications in their astronomy or mythology of honour paid to the constellation Aries in connexion with the progress of the sun and moon through the figures of the Zodiac.</p>
+<p>It is true that the acquaintance of the ancient Egyptians with these figures is a matter still in dispute, and the various methods of counting the year followed by them also present great difficulties to scholars. It is, however, admitted that they were a people much given to the observation and worship of the heavenly bodies, and that their astronomy and mythology were very closely interwoven with each other.</p>
+<p>In the time of the Middle Empire, it seems, the months in the civil year were not counted as lunar months, but as months of thirty days each. The year was not counted as a sidereal year, but as one of three hundred and sixty days —twelve months of thirty days—with five days PART 1.) TWO CALENDARS IN EGYPT 31 added at the end of each year to bring up the number to three hundred and sixty-five days. No attention was paid to the odd hours and minutes over and above the three hundred and sixty-five days, which are occupied by the sun in completing his annual course.</p>
+<p>Mr Griffiths has remarked in the number of the Proceedings of the Society of Biblical Archaeology for March 1892, that the hieroglyph for month points to an originally lunar month, and I would suggest that the star under the first crescent seems to point also to a month originally counted sidereally, z.e., dependent upon the conjunction of the sun and moon in some particular star-group of the ecliptic. As a matter of fact, the Egyptians made use not only of a civil year such as has been above described, but also of a sidereal year, counted from the heliacal rising of Sirius, and it is perhaps possible that the months in this sidereal year were counted as lunar months, and the year treated as soli-lunar and sidereal.</p>
+<p>In these two Egyptian ca/endars—so far as they are at present understood—no reference to the constellation Aries seems to be discernible. The agricultural importance of the season of the summer solstice in Egypt, coinciding as it does with the rising of the Nile, may have induced calendar-makers at some very early date to re-arrange the order of the year, so as to make it begin at the summer rather than the winter solstice—the season, as it is contended in these Papers, originally chosen 6,000 B.c. by astronomers in a more northern latitude than that of Egypt as the starting-point of a year sidereally marked by the conjunction of the sun with the constellation Aries.</p>
+<p>But if we turn to the Egyptian mythology, the importance of the Ram, or rather of the head of the Ram, as it is revealed in the monuments, and in the pictorial art of the ancient Egyptians, must continually strike the student of Egyptian symbolism.</p>
+<p>Amen, the great god of the Theban triad (Amen, Maut, and Chons), is sometimes represented as ram-headed—his boat and his sceptre are always adorned with a ram’s head, and the great temple to him, in conjunction with the sun, ze. to Amen-Ra, is approached through an avenue of gigantic ram-headed sphinxes, and this is also the case as regards the temple of Chons—the rant 1.) AMEN’S RAM-HEADED SYMBOLS 33 moon-god—at right angles, and in close proximity, to the great temple of Amen-Ra.</p>
+<p>Scholars tell us that Horus, Isis, and Osiris, —the Memphian triad—symbolized the diurnal motion of the sun and other heavenly bodies, and it need not appear improbable that the great Theban triad, Amen, Maut, and Chons, should have originally symbolized the annual course of those same bodies through the constellations of the Zodiac. This would account for the prominence of the Ram in connexion with the worship of this triad—the Ram, which, as I have argued, in many countries, and possibly in Egypt also, marked the first division of the Zodiac and year.</p>
+<p>A prayer to Amen is translated by G. Maspero in the April number for 1891 of the Proceedings of the Society of Biblical Archeology; from this translation it would appear that Amen is implored to bring the calendar into touch with the real seasons of the year. If Amen represented a<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">18</a></sup> sidereally marked point in the yearly course of the sun, such a prayer might suitably have been addressed to him by the Egyptians.</p>
+<p>The great temple to Amen-Ra at Thebes, approached, as has been stated above, through an avenue of ram-headed sphinxes, is oriented to the setting sun of the season so important to Egyptians, that of the summer solstice, and this fact strengthens the opinion that Amen was considered to be a god in some way presiding over the course of the year and its right measurement. It is true that this orientation of his temple precluded the possibility of the light from any star of the constellation Aries ever shining into the shrine of the god; but it is perhaps possible that the ceremony of “the great feast-day of Amon Father,” described by Ebers, may have been devised by the votaries of Amen as a means whereby they could honour the god, as one presiding over the most propitious season of the year, and also recall the sidereal connexion of the god of the year with the, from times immemorial highly reverenced, constellation Aries.</p>
+<p>At pp. 277 and 278 of Epypt, Descriptive, Historical, and Picturesque, vol. ii., Ebers, having referred to some figures represented on the walls of a Memnonium in the Nekropolis erected by Rameses II., exactly opposite to the Great Temple of Karnak, observes :—</p>
+<p>“Of these figures the inscription says :—‘ As they approach the king their arms are filled with choice produce and stores, and all the good things that the earth brings forth are gathered by them to add to the joy on the great feast-day of Amon, the father.’”</p>
+<p>‘These words refer to the great ‘feast of the Valley’ (4e5 ex-ant), when, on the 29th day of the second month of the inundation, the statue of Amon was brought forth from the sanctuary with much magnificence and solemnity, and conveyed across the Nile to the Nekropolis, that the god might there offer sacrifices to his ancestors in the other world. The priests of the house of Seti received the procession with the splendid bark Sam, the most sacred of all the vessels that were preserved in the temple of Karnak : in this the statue of the god was placed, and borne first to the Memnonium of Seti, and then round about the Nekropolis, preceded by a crowd of temple servants, who strewed the way with sand. The solemnities ended with a grand nocturnal spectacle, on the great sacred lake of which traces may still be seen to the extreme south of the Nekropolis.</p>
+<p>“The Egyptian religion prescribed to all its followers that they should visit the tombs of their dead and bring offerings, in grateful remembrance of their parents and forefathers; and as, day after day, millions of suns had gone to rest—as men do —behind the realm of tombs in the Libyan hills, the god himself was brought to do honour to his departed ancestry, and to sacrifice to them.”</p>
+<p>The rising of the Nile in Egypt coincides very closely with the season of the summer solstice. At the date of Rameses II.—a date not yet unanimously agreed on by scholars, but which may be safely placed between 1,400 and 1,100 B.C. —the sun at the season of the summer solstice was in the constellation Cancer (see Plate II.), and WONSIOS</p>
+<p>8901 ett! iv nas</p>
+<p>‘HLOML O3K14 ONY</p>
+<p>HF Vofer</p>
+<p>2ezt 2921 Ret a en)</p>
+<p>&#36;21 282i 2081</p>
+<p>‘sreak parpany om) u! 93139p au0 ynoqe Aq pouea WI, Pexy Jo s1y UO UNS Jo UONISOg</p>
+<p>INOVA 40 JINIGIINIOD isul4 NO NNS</p>
+<p>‘28 008! INDSY HLOHL 3X14</p>
+<p>1 -22€1 «= 2be1 «~MLOHL 3NOVA</p>
+<p>1 Zeer 298t wns</p>
+<p>«ToPVA wp ‘uoury jo Aep-yseaz ay,, 03 Sunepy yo 8640 © ©.40. 1SHId NO ‘ll ALWId</p>
+<p>- ‘98 B90! fet</p>
+<p>“tes 39118108 HLOHL 03X12</p>
+<p>SHLINOW OML wauiv isu Wliv OL 3LSOddO LNIOd AN10d = IVILINI PART 1.) AMEN AND ARIES 37 two months later its place in the ecliptic was a few degrees to the west of a point exactly opposed to the first stars of Aries and to the initial point of the Indian Zodiac. On the evening, therefore, of the 29th day of the second month of the inundation, when the sun had now sunk behind the Libyan hills, and daylight had faded sufficiently to allow them to show their light, the first stars of Aries rose above the eastern horizon, and at midnight attained to the southern meridian.</p>
+<p>Thus at the season of all the year, when Aries specially dominated the ecliptic, the statue of the god Amen was, as we learn, brought out of his dark temple shrine and carried in procession to the Nekropolis, from whence the constellation Aries—not hidden by obstructing walls and columns—was fully visible; and there honour was done and sacrifice offered to ‘Amon Father.”</p>
+<p>But it may be said that we should understand ‘the second month of the inundation”<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">19</a></sup> to refer to the second month of the Egyptian sidereal year counted from the 1st Thoth (fixed) and marked by the heliacal rising of Sirius. At the date of Rameses the beginning of this sidereal year fell, as may be proved, a fortnight after the summer solstice (see Plate 11.), and still on the 29th of the second month of this sidereal year the stars of Aries might be seen rising in the east—no longer only its first stars, but nearly the whole constellation then becoming visible—and at about midnight its brightest stars, 2 and # Arietis, culminated on the meridian. Whether, therefore, the “ Feast of the Valley” was held at the end of the second month of the actual inundation, or of the second month of the sidereal year, the stars of Aries presided over its ‘‘ nocturnal” solemnities.</p>
+<p>Some scholars claim, however, that all Egyptian festivals were swept round through the seasons, and the stars that marked those seasons, in the course of fourteen or fifteen hundred years, inasmuch as they were firmly bound to the vague calendrical year of 365 days. If this was indeed PART 1.) FIXED AND VAGUE YEARS 39 so, it would be difficult to imagine that Seti I. or Rameses II. could have established the festival in question as in any way connected with honour to be paid to the constellation Aries ; for though during the reign of Seti, and perhaps during the early part of that of Rameses, the vague and fixed years coincided more or less closely (see Plate II.), yet before the death of Rameses they were already so far apart that the 1st Thoth (vague) fell, not a fortnight later than the summer solstice, but about a fortnight earlier; and therefore on the 29th day of the second month of the vague year the stars of Aries would not have risen until long after sunset, nor would any one of them have culminated on the meridian at midnight.</p>
+<p>If now we turn our attention to the temple to Amen-Ra at Aboo Simbel, we may observe that, unlike that to the same god at Karnak, it is not oriented to any definite season of the year. The rising sun shines into it now, and must always have shone into the Holy of Holies of that rock-hewn temple on the morning of a day somewhat more than two months distant from the winter solstice, and somewhat less than a month before the season of the spring equinox, namely, on the morning of the 26th February (Gregorian).'</p>
+<p>The sun now (1893 A.D.) is, at the season named, in the constellation Aquarius; but if we calculate back to a date anywhere between 1,400 and 1,100 B.c., we shall find (see Plate III.) that when Rameses II. dedicated this temple to<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">20</a></sup> fa'v 26a! LNIOd SIHL iv</p>
+<p>LdsIIZ NO</p>
+<p>‘oF ¥ x00/0) SY-vomy 0} aduray e jo woNeIUG IW 0) ZoNETOr \: DLLaMoa NO i ; j : “ye ss01*t S, ces ‘INT SLW1d Dv100z n= ero</p>
+<p>OLN) JNOWS NNS SLNIGd 3S3H1 Lv</p>
+<p>Wd wIL part1.) TEMPLE ORIENTED TO ARIES 41 Amen-Ra, the sun when it penetrated into the shrine of the temple at Aboo Simbel was in conjunction with the first stars of the constellation Aries, and this fact must, it would seem, encourage us to adopt the opinion put forward above concerning the desire of Rameses II. to honour that constellation in connexion with the . god Amen.</p>
+<p>It would seem then that there are indications in the mythology and in the history of the Egyptians, of honour paid to the constellation Aries, and as we further study the records of antiquity, now within our reach, it will, I believe, become evident that not only the Egyptians, but also all the great civilized nations of the East, had traditions of a year beginning when the sun and moon entered the constellation Aries—such a year as that in use amongst the Babylonians during their long existence as a nation, and such as that which is used by the Hindus in India to this present day.</p>
+<p>If we allow weight to these considerations, it will be difficult to think that such a method of reckoning the year—involving, as it did, the recognition of the ecliptic star-groups under the fanciful figures of the Zodiac—should have been arrived at by each of these nations independently. Whether one nation borrowed these ideas from another, or whether some “earlier race of men” bequeathed this knowledge to their many descendants, is still an open question. Scholars have not unanimously awarded the palm of seniority in civilization to any one nation, and we are not at variance with proved facts, if we elect to adopt the theory of a common stock, from which the divergent races sprang. If, then, it should appear that these races possessed and incorporated into their mythologies a knowledge of the Zodiac, and of the first degree of Aries as its initial point, their separation from the parent stock must have been subsequent to the formation of the scheme that dealt with a calendar based on an observation of the colure of the winter solstice at that point, and under this supposition the date of 6,000 B.c. becomes a foothold for the chronology of ancient history. We should also be led to think of the common ancestors of the civilized races not as ignorant barbarians, but rather as men graced with high intellectual gifts—men whose teachings have Part J ZODIAC PREHISTORIC 43 been handed down through all the ages to this present day, and of whose imaginings the Zodiac remains as the most ancient monument of the work of intelligent man. 10. Ad (enzu) = caper. 11. JES (yu) = amphora [aquarius]. 12. € (216) = pisces.<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">21</a></sup></p>
+<p>Also in Epping and Strassmaier’s work, Astronomisches aus Babylon, under the heading Die Zeichen des Thierkretses, pp. 170, 171, and Namen der Sterne, pp. 174, 175, the twelve abbreviations met with in the tablets are discussed at some length.</p>
+<p>From a study of the list here given and of the passages referred to, we learn that it has been found possible to suggest for some of the abbreviations suitable terminations, and in the completed words thus obtained, the familiar constellations of the Zodiac, as we know them, are easily to be recognized.</p>
+<p>As regards other of the abbreviations, and amongst them that of ~ (Gu) for the eleventh sign (Amphora or Aquarius), no termination has been suggested ; and of it Strassmaier thus writes :’ p. 171:—‘‘Gu ist sonst fast ausschliesslich nur als Silbenzeichen gu bekannt”; and Jensen, discussing Epping and Strassmaier’s constellation list, writes thus of the abbreviation Gu for the eleventh constellation:? “Ob Gu einen ‘Was-<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">22</a></sup><sup id="fnref:p78-2"><a class="footnote-ref" href="#fn:p78-2">23</a></sup> 46 ELEVENTH CONSTELLATION [PART I. sereimer,’ ‘ Schépfeimer,’ bezeichnen kann, weiss ich nicht. Die bisher veréffentlichten Texte geben keinen Aufschluss dariiber.”</p>
+<p>As a probable completion for the abbreviation Gu, the following suggestion is here put forward :-—</p>
+<p>In the ancient astrological tablets translated by Professor Sayce in his Paper, Zhe Astronomy and Astrology of the Babylonians,’ pp. 189, 190, “the star of Gula” is mentioned. The first syllable of this word is composed of the same cuneiform group as that used in the abbreviation for the eleventh constellation of the Zodiac in the astronomical tablets of the first and second centuries B.c. above referred to. But this fact, if it stood alone, would not be enough to do more than point to a possible identification of Gu in the late tablets with Gula in the ancient astrological works. Amongst the many constellations in the heavens the name of more than one might have begun with the syllable Gu.</p>
+<p>We find, however, at a later page (206) of Professor Sayce’s Paper, this sentence translated from W.A.I., TIT. 57, 1:—<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">24</a></sup> PART 1.] GU=GULA=BAU 47 “ Jupiter’ in the star of Gula lingers.” None of the five planets known to the Babylonians could ever with truth have been described as appearing or “lingering” in any part of the heavens outside the band of the Zodiac stars. ‘ The star (or constellation) of Gula,” we must therefore assume, was a Zodiacal star or constellation. This restriction of the position of the “star of Gula” renders it scarcely a rash conclusion to arrive at, that the Zodtacal Gu of the later tablets is an abbreviation for the Zodiacal Gula of the ancient astrological works.</p>
+<p>As to a mythological reason for the choice of the goddess Gula to preside over the constellation known to us as Aquarius, we find it in the fact that Gula appears as another name for the goddess Bau’ and Bau (or Bahu) was a personification of the dark water, or chaos.</p>
+<p>If we adopt this identification of the star or constellation Gula with the constellation, or some star in the constellation, Aquarius, it will throw light<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">25</a></sup><sup id="fnref:p80-2"><a class="footnote-ref" href="#fn:p80-2">26</a></sup> 48 ELEVENTH CONSTELLATION [Parr 1, on many of the inscriptions found on statues and other monuments at Telloh (the modern name of the mound which covers the ruins of the ancient city of Lagash).</p>
+<p>We find from these inscriptions that the deities especially worshipped at Lagash were not the same as those who held the foremost places contemporaneously in the Accadian, and at a later time in the Babylonian Pantheon. Ningirsu and “his beloved consort,” the goddess Bau, received in Lagash the highest honours. On one of the statues of Gudea, “the priestly governor of Lagash,” this inscription occurs :'—</p>
+<p>“To Ningirsu, the powerful warrior of Ellilla [this is dedicated] by Gudea, priestly governor of Lagash, who has constructed the temple of Eninnu, consecrated to Ningirsu.</p>
+<p>“ For Ningirsu, his lord, he has built the temple of Ekhud, the tower in stages, from the summit of which Ningirsu grants him a happy lot.</p>
+<p>“Besides the offerings which Gudea made of his free will to Ningirsu and to the goddess Bau, daughter of Anna, his beloved consort, he has made others to his god Ningiszida.<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">27</a></sup> PART 1.) NINIB AND BAU 49</p>
+<p>“ That year he had a block of rare stone brought from the country of Magan; he had it carved into a statue of himself.</p>
+<p>“On the day of the beginning of the year, the day of the festival of Bau, on which offerings were made: one calf, one fat sheep, three lambs, six full grown sheep, two rams, seven fat of dates, seven sab of cream, seven palm buds.</p>
+<p>“Such were the offerings made to the goddess Bau in the ancient temple on that day.”</p>
+<p>Ningirsu, the god—so highly exalted in this and in other inscriptions found in the mounds of Telloh—has been identified with the god. Ninib? of the Babylonians. Much difference of opinion prevails as to what astronomical ideas were connected by the ancient inhabitants of Mesopotamia with the god Ninib.</p>
+<p>Jensen admits that the ‘generally received opinion as to Ninib is that he represents the ‘southern sun.”* He, however, contends, with great eagerness, that this is a mistaken opinion, and that Ninib is really the eastern or rising sun. Many of Jensen’s arguments against the possibility of Ninib<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">28</a></sup><sup id="fnref:p82-2"><a class="footnote-ref" href="#fn:p82-2">29</a></sup> 50 ELEVENTH CONSTELLATION (PART 1. representing the southern sun are based on the assumption that the epithet ‘‘southern,” applied to the sun, denotes the power of the mid-day sun; whereas, in other descriptions of Ninib, he appears as struggling with, though in the end triumphant over, storm, and cloud, and darkness.</p>
+<p>The sun in his daz/y course attains the southern meridian at noon, and that may well be described by Jensen as the ‘‘alles verzehrenden und versengenden Siid-oder Mittagssonne,” but if we think of the sun in his axxua/ course, the words “southern sun” may more fitly in an astronomical sense mean the struggling and finally triumphant sun of the winter solstice. And if we so understand the expression, the apparently contradictory references to Ninib are easily explained.</p>
+<p>At mid-winter the sun rises and sets more to the south than at any other time of the year; at noon on the day of the winter solstice the sun is forty-seven degrees nearer to the south pole of the heavens than it is at the summer solstice.</p>
+<p>If, instead of adopting Jensen's contention, and looking upon Ninib as the eastern rising sun, we revert to the generally held opinion that Ninib was pati.) WINTER SOLSTICE IN AQUARIUS 51 the god of the southern sun, and if we understand the southern sun in its astronomical sense as the winter, or more strictly speaking the mid-winter sun, it will naturally lead us to the conclusion that “the day of the beginning of the year,” the day of the festival of Bau, Ningirsu’s (= Ninib’s) “ beloved consort,” was held at the time of the winter solstice.</p>
+<p>Speaking in round numbers, from 4,000 to 2,000 B.c., the winter solstice took place when the sun was in conjunction with the constellation Aquarius, which constellation, or some one of its stars, was, as has been suggested, called by the Babylonian astronomers, Gula, Gula being another name for Bau.</p>
+<p>It is not therefore surprising to find that those rulers of Lagash, whose dates fell between 4,000 and 2,000 B.c., should have so often associated together Ningirsu and Bau; and further, that Gudea, whose rule is placed at about 2,900 B.c., should on ‘‘the day of the beginning of the year” have kept high festival in honour of Bau, as the beneficent deity presiding in conjunction with Ningirsu over the revolving years.</p>
+<p>The precession of the equinoxes must neces- 52 ELEVENTH CONSTELLATION [PART 1. sarily in the course of ages introduce confusion into all Zodiacal calendars, and into all ritual and mythological symbolism founded on such calendars. From 2,000 B.c. down to the beginning of our era, the winter solstice took place when the sun was in conjunction with Capricornus, not with Aquarius. In those later days, if the inhabitants of Lagash still celebrated their new year’s festival at the winter solstice, Bau (=Gula=Aquarius) could only have laid a traditional claim to preside over it.</p>
+<p>In accordance with these astronomical facts, we learn from the teachings of the tablets that the especial reverence paid to Bau=Gula, in the Lagash inscriptions was not extended to her in later times.</p>
+<p>As to Ninib, we know that even at Gudea’s date in the neighbouring state of Accad, and in later times in Babylon, he did not hold the pre-eminent position accorded to him by the early rulers of Lagash.</p>
+<p>This difference in the religious observances of Accad and Lagash regarding Ninib—if we suppose him to be the god of the winter solstice—may also receive an astronomical explanation. PART 1.) ARIES AND AQUARIUS 53</p>
+<p>According to the evidence of Zhe Standard Astrological Work, the compilation of which is generally attributed to the date 3,800 B.c., and according to the evidence of many other tablets, the year in Accad and afterwards in Babylon began not at the winter solstice, but on the 1st day of Nisan, and Nisan (Acc. Bar zig-gar), the month of ‘‘ the sacrifice of righteousness,” was, as its name suggests, the month during which the sun was in conjunction with the constellation Aries.</p>
+<p>At Gudea’s date, about 2,900 B.c., the 1st of Nisan, if it was dependent on the sun's entry into Aries, must have fallen about midway between the winter solstice and the spring equinox, and as century succeeded century, the rst of Nisan must slowly but surely have receded further from the solstice and have approached more and more to the equinoctial point.</p>
+<p>In Accad, therefore, neither at Gudea’s nor at any later date, did the year begin at the winter solstice, and hence we can understand why in that State, and afterwards in Babylon, Ninib was not as highly honoured as in Lagash, and why he and his consort Bau (=Gula) were not referred to as reform the sidereal calendar in use in Accad, and it may be elsewhere.</p>
+<p>In Accad the calendar makers clung to the originally instituted séar-mark for the year, and made it begin with the sun's entry into Aries; therefore by degrees the beginning of their year moved away from the winter solstice, and in the first century b.c. coincided very closely with the spring equinox.</p>
+<p>In Lagash, on the contrary, the calendar makers PART 1.) RIVAL CALENDARS 55 clung to the originally established season of the year, and made it begin at the winter solstice; therefore by degrees the beginning of their year moved away from the constellation Aries, and in Gudea’s time the new year’s festival was held in honour of the goddess Bau=Gula = Aquarius.</p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p30-1">
+<p>“Was den Anfang des Jahres betrifft, so haben wir schon gezeigt, das die seleucidische Aera, wie sie in unseren drei Tafeln vorliegt, ihre Jahre mit dem Nisan, also im Friibjahr begann.” (Epping and Strassmaier, Astronomisches aus Babylon, p. 181).&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>As evidence of the antiquity of a fixed calendrical method of counting the year, and of a method closely resembling, if not identical with, that used in the latest periods of Babylonian history, the importance and trustworthiness of these documents can scarcely be over-rated. They were inscribed on soft clay (which was afterwards baked either by sun or fire), many of them four thousand years ago. No correction or erasure can have been made in them since that date. A translation of one of these tablets as given at p. 75 in the Guide to the Nimroud Central Saloon, is here given as an example of the style of many others.</p>
+<p>“No. 3. Tablet and outer case inscribed with a deed of partnership or brotherhood between Sini-Innanna and Iriba™-Sin.</p>
+<p>“Tablet. Sini-Innanna and Iriba™-Sin made brotherhood; they took a judge for the ratification, and went down to the temple of the sun-god, and he answered the people thus in the temple of the sun-god: ‘They must give Arda-luxtamar-Samas and Antu-lislimam, the property of Iraba™-3in, and Ardu-ib&amp;man and Antu-am-anna-lamazi, the property of Sini-Innanna.’ He proclaimed [also] in the temple of the sun-god and the moon-god: ‘Brother shall be kind to brother ; brother shall not be evil towards, shall not injure, brother; and brother shall not harbour any angry thought as to anything about which a brother has isputed ?&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>They have invoked the name of Innannaki, Utu, Marduk, originals is placed by scholars in the reign of Sargon of Accad,’ at the remote date of 3,800 B.c. Lugal-ki-uSuna, and the name of Hammurabi [Kimta-rapastu] the king.” Here follow the names of eight witnesses. The translation of the inscription on the outer case is much to the same purpose, and need not here be quoted; the names of nine witnesses are appended to it. The Guide continues, after some other explanations, as follows “The whole of the first paragraph (except a few eae Semitic Babylonian. The invocation is in Akkadian. of ‘witnesses,’ again, is in Semitic Babylonian, and the date in Akkadian. . The tablet is dated in the same way as the other documents of this class: ‘Month Adar of the year when Hammurabi the king made (images of) Innanna and Nana.’”&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>Sargon I. of Accad was of Semitic race. He was established as ruler in the city of Accad, and there reigned over a great non-Semitic race, in ancient cuneiform inscriptions styled the Accadat (Accadians). ‘This word, as scholars tell us, carried the meaning of ‘“highlanders,” or “ mountaineers.” From this fact it is inferred they were not indigenous to the low plain surrounding the city of Accad, to which they gave their name. Their language contains few words for the productions of the almost tropical climate of Babylonia, but it shows familiarity with those of higher latitudes. At the time when Sargon, either by peaceful or warlike arts, was established as ruler over the Accadians, they were already a very highly civilized people. They possessed a literature of their own, which embraced a wide variety of subjects. The learning of the Accadians was highly esteemed, page 161 of his Paper, Zhe Astronomy and and translations into the Semitic language were made of important religious and scientific Accadian works. These works, down to the latest days of Babylonian power, were preserved and venerated, and many copies of them were made and preserved in public libraries in Babylonia and Assyria. The Accadian after Sargon’s date gradually dropped out of general use, and became a “learned” language, holding amongst Babylonians and Assyrians much the same position as Latin and Greek amongst Europeans.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>See Zransactions of the Society of Biblical Archeology, 1874. Paper entitled, Zhe Astronomy and Astrology of the Baby- Jonians, Prof. Sayce, p. 258, W.A.I. iii. 60,&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>The first and last months of the Accadian, sidereal, year, compared with the</p>
+<p>months of the Gregorian, tropical, year : at 6,000 B.C. and at 600 A.D.</p>
+<p>(le face p. 13.&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>After this paper had appeared in the Proceedings of the Society of Biblical Archeology, a corroboration of this opinion occurred to the writer’s mind, suggested by a further study of the month names in the Accadian calendar. It is as follows :—</p>
+<p>The twelfth month is named “ sowing of seed.” Seed may be and is, sown in many latitudes in sfring, and also in twinter time. “Sowing of seed” might therefore describe a month at the ending of an equinoctial or of a solstitial year; but the thirteenth [Skt.] the occasionally intercalated) month is named that of “dark sowing.” This epithet dark, added to the “sowing” of the twelfth month, very plainly points to a solstitial or midwinter ending of the year. The thirteenth month in a luni-solar year, whose beginning should be bound to the vernal equinox, must always cover some of the concluding days of March and some of the first days of April; and those days are certainly much dghk/er, not darker than those of the preceding month, covering parts of February and March, whereas, the thirteenth intercalary month in a luni-solar year, whose beginning should be bound to the winter solstice, must always cover the concluding days of December and those at the beginning of January ; and might well be distinguished by the epithet dark, not only from the days of the preceding month, but indeed from those of any other month of the year (see Plate I, figs. 1, 2.) It is of interest here to note that this insistence in Accadian month nomenclature on the darkness of the thirteenth month, tends to confirm the already formed opinion of scholars, that the Accadians were not indigenous to Babylonia, but had descended into it from more northern latitudes, where darkness is a more marked concomitant of winter than in the nearly tropical latitude of Babylonia.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>Records of the Past. New series. Vol. i. p. 145.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>In modern works we find the terms “useless,” “ fanciful,” and “inconvenient,” applied to the Zodiac and its constellations; and for regulating a tropical year the constellations ave “useless ” and “inconvenient,” but the theory that the reckoning of the year and all its religious festivals depended on the observance of the Zodiacal star-groups, would help to account for the widely spread veneration in which they were held throughout so many ages and by so many nations.&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-3">
+<p>Transactions of the Soctety of Biblical Archeology, 1874, pp. 150, 151.&#160;<a class="footnote-backref" href="#fnref:p45-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-4">
+<p>Epping and Strassmaier, sfstronomisches aus Babylon, p. 161. (Auf Geheiss von Bel und Beltis meiner Herrin, cine Entschetdung.)&#160;<a class="footnote-backref" href="#fnref:p45-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>This moving of the equinoctial point through a quarter of the great circle may perhaps explain the tradition to which Syncellus twice alludes, once when he states that Eusebius was aware of the Greek opinion that many ages, or rather myriads of years had passed since the creation of the world, during the mythical retrograde movement of the Zodiac, from the beginning of Aries, and its return again to the same point (Chronographia, p. 17.)</p>
+<p>And again at p. 52, he refers to “the return of the Zodiac to its original position, according to the stories of the Greeks and Egyptians, that is to say, the revolution from one point back again to the same point, which is the first minute of the first division of the equinoctial sign of the Zodiac, which is called xpids (Aries) by them, as has been stated in the Genica of Hermes and in the Cyrannid books.”</p>
+<p>He goes on to say that this is the ground of the chronological division of Claudius Ptolemy.</p>
+<p>Jean Silvain Bailly, speaking of the Indian Zodiac, the beginning of which is placed by the Brahmins at the first point of Aries, suggests that a similar tradition may have prevailed amongst the Indians and other ancient nations to account for the pre-eminence so generally accorded to Aries. He says:&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-2">
+<p>Mais pourquoi ont-ils choisi cette constellation pour la premiére? Il est [Skt.] que c’est une affaire de préjugé et de superstition ; le choix du premier point dans un cercle est arbitraire. IIs auront été décidés par quelque ancienne tradition, telle par example que celle que Muradi rapporte d’aprés Albumassar et deux anciens livres égyptiens, ob on lisoit que le monde avoit été&#160;<a class="footnote-backref" href="#fnref:p46-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>Introduction to the Pentateuch, by E. Harold Browne, D.D., Bishop of Ely. Holy Bible, with Commentary, edited by F. C. Cook, M.A., Canon of Exeter.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>The following extracts are taken from the Preface to An Universal History from the Earliest Account of Time to the Present Compiled from Original Authors [Etc]. Dublin: Printed by Edward Bate for the Editors : M,pcc,XLiv. They are interesting as showing that even before archeological research had extended the limits of ancient history, as it has done during the last fifty years, many biblical scholars assigned a far higher date than Archbishop Usher’s 4,004 years for the history of Adam’s race on earth., P. Ixv. [Skt.] seg.: “So that on a strict view and due examination of the antiquities of nations, and the records that have been left us, those of the Jews, exclusive of their divine authority, will evidently appear to be the most certain and authentick. . . . However it must be confessed that there is no certain uniformity in the Jewish computation, and that the several copies of their records, ztz., the Hebrew, Samaritan Pentateuch, and Septuagint differ very much from one another... . This varicty of computations hath left room for Chronologers to enlarge or contract the space of time betwixt the flood and the birth of Christ, by adhering to one copy rather than another; or by rejecting or retaining the whole numbers, or the particulars, just as it: suited their humour of making the Sacred History agree with the Prophane ; or otherwise of reducing the Prophane to the Sacred, and as the disagreement among the heathen writers is great also, and every author hath followed the historian he liked best, hence a wide difference&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>? The initial point of the Hindu Zodiac (see Plate II.) is about&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-2">
+<p>degrees to the west of the boundary line of the constellation Aries, as it is drawn on our celestial globes. One foot of «Aries, however, extends beyond the boundary line, and touches a line drawn through the initial point of the Hindu Zodiac and the poles of the ecliptic. At page 132, the question of the date of the fixation of this initial point is discussed, and a high antiquity for it is claimed. There are many considerations which may lead us to the opinion that not only in India, but amongst the ancients generally, the first degree of the constellation coincided with the Hindu initial point, and not with the boundary line of the constellation, as itis now drawn. Greek and Latin authors, writing in the first century B.c., speak of the solstitial and equinoctial colures, as being ‘fat the eighth degree of the Zodiac,” and these statements, which have caused modern commentators much perplexity (see Handbuch der Klassischen Alterthumswissensthaft; eitrechnung der Griechen und Romer, Unger), may be easily explained, if we realize that they, in all likelihood, counted the degrees of the Zodiac from the same initial point as that in use amongst Hindu astronomers, which in the first century B.c. was eight degrees to the west of the equinoctial point.&#160;<a class="footnote-backref" href="#fnref:p55-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>“Tl ne me reste plus qu’A donner la traduction suivie du texte (Papyrus Anastasi, iv., p. 10. L_ 1-5), dont je viens d’expliquer le sens et le développement littéraire.</p>
+<p>“Viens &amp;4 moi, Amon, me délivrer de l’année facheuse, od le dieu Shou (Shou était, &amp; l’époque des Ramessides et plus tard, le dieu du soleil solstitial, du soleil d’été, comme Brugsch I’a montré fort ingénieusement) ne se léve plus, ott vient l’hiver ot était l’été, ob les mois s’en vont hors Icur place, ot les heures se brouillent, ot les grands t’appellent, 6 Amon, ot les petits te cherchent, ot: ceux méme qui sont encore dans les bras de leur nourrice, ceux-la (crient): ‘Donne les souffles!’—Amon trouve Amon écoute, Amon est le sain devant qui marchent les souffles agréables ; il me donne d’étre comme I’aile du vautour, comme la palette chargée des discours des Esprits pour les bergers dans les champs, pour les laveurs sur la berge, pour les garde-chasse qui sortent au territoire des gazelles afin de lacer (le gibier).” M. Maspero states that the latter lines of the text are injured and difficult to decipher or to understand.&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>When the sun is about 7° below the western horizon, stars in the opposite quarter of the heavens begin to be visible.&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>“T was fortunate in seeing another wonderful thing during my visit to Aboo Simbel. The great temple is dedicated to Amen-Ra, the sun-god, and on two days in the year the sun is said to rise at such a point that it sends a beam of light through both halls till it falls on the shrine itself in the very Holy of Holies. Many theories are based on the orientation of the temples, and Captain Johnston wished to find on which day in the spring of the year the phenomenon took place; so he took his instruments, and we all went up to the temple before dawn. It was the 26th February. The great hall, with its eight Osiride pillars, was wrapped in semi-darkness. Still darker were the inner hall and shrine. Behind the altar sat the four gods, Amen, Horus, Ptah, and Rameses himself, now deified. All the East was a deep rosy flush; then that paled, and a hard white light filled the sky. Clearer and whiter it grew, till, with a sudden joyous rush, the sun swung up over the low ridge of hill, and in an instant, like an arrow from the bow of Phrebus Apollo, one level shaft of light pierced the great hall and fell in living glory straight upon the shrine itself."—A. F. (Extract from the Pall Mall Gasette, 20th April, 1892.]&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>Zeitschrift fur Assyrivlogre, vy Band, 4 Heft, Oct. 1890, p. 351.</p>
+<p>uf P. 35&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>Astronomisches aus Babylon.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-2">
+<p>Kosmologie der Babylonier, p. 314.&#160;<a class="footnote-backref" href="#fnref:p78-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>Transactions, Biblical Archeology, vol. iii., February 1874.&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>Or, rather, “Mercury.” See Epping and Strassmaier, Astronomisches aus Babylon, p. 112 et seq.&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-2">
+<p>Maspero, Dawn of Civilisation, p. 672, notes 1, 2.&#160;<a class="footnote-backref" href="#fnref:p80-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>Evetts, Mew Light on the Bible, p. 162.&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>Maspero, Dawn of Civilisation, pp. 637, 545.&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-2">
+<p>Jensen, Die Kosmologie der Babylonier, p. 460.&#160;<a class="footnote-backref" href="#fnref:p82-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="ancient-calendars-and-constellations-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: ANCIENT CALENDARS AND CONSTELLATIONS (2)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+ANCIENT CALENDARS AND CONSTELLATIONS (2)
+</div>
+</div>
+</a>
+<a href="the-median-calendar-and-the-constellation-taurus.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. THE MEDIAN CALENDAR AND THE CONSTELLATION TAURUS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. THE MEDIAN CALENDAR AND THE CONSTELLATION TAURUS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
