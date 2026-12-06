@@ -1,0 +1,577 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-239922-text/introduction.html">
+<link rel="prev" href="note.html">
+<link rel="next" href="part-i-preliminary-essays.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=48da8e47c0"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Vedic Philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedic-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+VEDIC PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-i-preliminary-essays.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I, PRELIMINARY ESSAYS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-re-incarnation-of-the-conscious-soul-jivatma.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. II. RE-INCARNATION OF THE CONSCIOUS SOUL (JIVATMA)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-teachings-of-the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. IV. TEACHINGS OF THE VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-removal-of-sin-or-impurity.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. V. REMOVAL OF SIN OR IMPURITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-removal-of-unsteadiness-of-mind.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. VI. REMOVAL OF UNSTEADINESS OF MIND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii-the-monosyllable-om-aum.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VII. THE MONOSYLLABLE OM, (AUM)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-the-universe-analyzed-into-consciousness-the-cause-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VIII. THE UNIVERSE ANALYZED INTO CONSCIOUSNESS, THE CAUSE OF THE PHENOMINAL UNIVERSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xi-evidence-of-sublimity-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. XI. EVIDENCE OF SUBLIMITY OF THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x-mohammadan-view-of-the-letters.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. X. MOHAMMADAN VIEW OF THE LETTERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiii-reconciliation-of-the-letters-a-l-m.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. XIII. RECONCILIATION OF THE ‘LETTERS A. L. M,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiv-religious-evidence-as-to-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. XIV. RELIGIOUS EVIDENCE AS TO THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-extracts-from-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. II. EXTRACTS FROM UPANISHADS.*
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>If the ultimate truths of Philosophy, which ordinary Vedantie methoa COmMmonsense will neither admit nor of teaching Philoso. comprehend, be at once told to a beginner, phy: he will most assuredly be confused, and will probably give up their study with disgust. But if a wise teacher, after gauging the acquirements and capabilities of his pupil, steadily and slowly instructs him and removes his errors by leading him on to higher traths, the pupil at last comes to believe in truths which-he would strongly have opposed, had they been told to him all at once, ~The Vedanta Philosophy always recommends a slow and sure method of instruction, and it is, therefore, no wonder that those who have not carefally and patiently studied it, quite erroneously believe it to be self-contradictory and misleading. Thesystem of Vedantie Philosophy assumes, as a-matter of fact, at the outset, things as they are, and then exposes the illusions which external appearances create in the mind of a beginner. Pursuing the method mentioned. above, let us begin to Evolution andIn- ink with an enquirer, whether the world volution of the existed as it is from eternity. A little World, reflection and careful observation will show that every thing around us, including our own body and mind, is undergoing a change—that in the course of time that which was unmanifest becomes manifest, and that which at first sight appeared new becomes old ; and then once more becomes<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">1</a></sup> unmanifest. This changeableness excites within us a desire for enquiry as to what undergoes the change. By an analysis of the things of this world, as tanght in the Ved&amp;ntie Philosophy, we find that all objects are included in the five ‘primary elements cdlled (1) Prithvi (Solids), (2) Apas (Liquids), (3) Tejas (Heat), (4) Vayu (Gases), and (5) Akdsha (Ether). Enquiry pushed a little further shows that we do not find any of these elements in their simple and pure state. Whatsoever wesee, we find it a mixture of all the five elements; for instance, the Prithvi (Solids) contains one half of the element of Prithvi (Solidity), and the other half consists of a proportionate part of the rest of the elements. Likewise with the liquids and the other elements.* We can only think of'a simple element, but we cannot actually perceive it. Whatsoever, therefore, we see, is only a compound. Further, we find that all visible and tangible objects are reducible to ‘such a fine state that physical division of them at length becomes impracticable ; and that, when these invisible, fine particles unite again with one another, they can again form visible and tangible objects. Consequently, the first conclusion at which we arrive from the above method is the same as that of the Naiyayakas:(Indian Sehool of Logic), who think that the matter, of which theworld is formed, consists of atoms or extremely small particles which are incapable of farther division and which are besides indestructible in their nature. Holding this theory for the present, we must conclude that whatever exists in the world, being but a compound of atoms, there must have been a time when the components of the compound, namely the atoms themselves, existed separately. In other words, there must have been a time when the world did not exist in its present visible condition, and we must expect a time when this compound will resolve again into its original components. When atoms unite together, and form compounds, the process<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">2</a></sup></p>
+<p>iii is styled the Evolution of the World, and when they disintegrate, it is called Dissolution, or, more properly, Involution. The final result, based on this atomic theory, is that a series of Evolutions and Involntions take place ad-infinitum. But on farther consideration, it will be found that the result arrived at is not free from objections. Toa student of atomic theory, doubts will arise as to the correctness of the doctrine of the indivisibility of atoms. He will think that a thing, in order to be indivisible, must be without dimensions. He will go on to argue that an atom cannot be conceived as indivisible, for a combination of atoms produces an object having dimensions, and is, therefore, divisible. He will thus come to the conclusion, and rightly so, that so long as it can be asserted that a combination of atoms-can-form an object with dimensions, it might be safely argued that.an atom can be divided ad-infinitum mentally, though not physically. It will appear to him that an atom cannot, in fact, be the ultimate anit of matter as the Atomists believe: he thus detectsthe error in the atomic theory, and finds it baseless. After this, the conclusions arrived at by the Sinkhya system will commend themselves better to-him. The author of this system considers with the Atomist the visible matter to be a real entity ; but he does not hold that the material world is composed of atoms; he rather;believes that the cause of the visible objects is an indiscernable principle, which he calls by the name of Prakriti. This, according to him, was originally an aggregate of three qualities, viz., Satwaguna* (Lightness or Goodness), Rajaguna (Activity), and Tamacuna (Inertia) in an equipoise state. He thinks that this Prakriti, the primordial matter, when modified, became manifest in the form of the visible world, which he calls Vikriti—namely, the world as it now exists. According to his views there was a time when the world did not exist in its present visible state, and consequently there will come a time when it will cease to exist in its present form. According’ &gt; him when the Prakriti<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">3</a></sup> undergoes a change, and consequent manifestations take place, it is called Evolution, and when the manifestations revert to the original condition, it is called Involution ; he thinks, moreover, that these Evolutions and Involutions go on ad-- infinitum. We need not here discuss the arguments by which the Vedantic system of Philosophy refutes the Sankhya theory, and proves that the phenomenal world isbut a great illusion. The theory that Evolutions and Involutions take place ad-infinitum, is supported by the Vedas and Simritis. The views of Mr. Herbert Spencer, the great thinker of England of the present day, in regard to the theory of Evolation and Involution, correspond with those of the author of the Sankhya system of Philosophy. At the end of his Chapter on Dissolution (First Principles) he says :— Para. 183, “Thus we are led to the conclusion that the entire process of things, as displayed in the aggregate of the visible universe, is analogous to the entire process of things as displayed in the smallest aggregates.” “ Motion as well as matter being fixed in quantity, it would seem that the change in the distribution of matter which motion effects, coming toa limit in whichever direction it is carried, the indestructible motion thereupon necessitates a reverse distribution. Apparently, the universally co-existent forces of attraction and repulsion, which, as we have seen, necessitate rhythm in all minor changes throughout the Universe, also necessitate rhythm in the totality of its changes—produce now an immeasurable period daring which the attractive forces predominating, cause universal concentration, and then an immeasurable period during which the repulsive forces predominating, cause universal diffusionalternate eras of Evolution and Dissolution. And thus there<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">4</a></sup> is suggested the conception of a past during which there have been successive Evolutions analogous to that which is now going on; and a future during which successive other such Evolutions may go on ever the same in principle but never the same in concrete result.” Christians and Mohammedans also believe that the present universe was created at one time, and will ultimately dissolve. We have tried to demonstrate, in Chapter I, Part I, of this work, that the theory of Evolution and Involotion, as understood by us, is the only one which can stand the test of reason and science. It will not be out of place here to reinforce our argument Re-incarnation of regarding thé theory of re-incarnation, Guar Sonl as propounded in Chapter IL of this work. Tfall human beings were equally endowed with physical and mental gifts, and equally placed in social life, or, in other words, if there were no inequality amongst them, which is likewise present in everything around us, no question could arise as to any previous existence or past actions of individual souls. But when, on the contrary, we find that no two things are exactly alike, and that whichever side we glance we find diversity, there naturally arises the question—how and why all this difference. The followers of Christ and Mohammad believe that the present embodied existence of the individual souls is their first incarnation, and that, for the acts of this short life, where God has so pleased to place them in unequal circumstances, they will be eternally punished or rewarded at the day of Judgment; and thus they are at a loss to reconcile God’s justice with His mercy. While both these religions preach the principle “As ave SOW, SO we reap,” it is difficult to understand why the same rule is not applied by them to the circumstances of our present life, as the result of our acts in our past life or lives. T have tried to prove this doctrine in Part I, Chapter II, on scientific grounds, with examples of every-day occurrence. T find that the doctrine of crucifixion of Christ and his resurrection from the grave is, in other words, the doctrine of Re-incarnation of Souls. Accordingly, Paul, the Apostle, who is a commentator on Christ’s preachings, clearly explains this doctrine in Chapter XV of his First Epistle to the Corinthians. He says :— 12. “Now if Christ be preached that he rose from the dead, how say some among you that there is no. resurrection. of the dead?” 13. “But if there be no resurrection of the dead, then is Christ not risen.” 14. “And if Christ be not risen, then és our preaching vain, and your faith 7s also vain.” 15, “Yea, and we are found false witnesses of God; because we have testified of God that he raised up Christ : whom. he raised not up, if so be that the dead rise not.” 16. “For if the dead rise not, then is not Christ raised :” 32. “Lf after the manner of men I have fought with beasts at Ephesus, what advantageth it me, if the dead rise not? Let us eat and drink ; for to-morrow we die.”</p>
+<p>33. “Be not deceived: evil communications corrupt good manners.”</p>
+<p>34. “Awake to righteouness, and sin not; for some have not the knowledge of God: I speak this to your shame.”</p>
+<p>35. “But some man will say, How are the dead raised up? and with what body do they come?”</p>
+<p>36. “Thou fool, that which thou sowest is not. quickened, except it die:”</p>
+<p>37. “And that which thou sowest, thou sowest not that bedy that shall be, but bare grain, it may chance of wheat or of some other grain :”</p>
+<p>vii 88. “But God giveth it a body as it hath pleased him, and to-every seed his own body.” 39. “All flesh zs not the same flesh: but there 7s one hind of flesh of men, another flesh of beasts, another of fishes, and another of birds.” 40. ‘ There are also celestial bodies, and bodies terrestrial but the glory of the celestial 7s one and the glory of the terrestrial 7s another.” 41. “There zs one. glory of the sun, and another glory of the moon, and another glory of the stars: for one star differeth from another star in glory.” 42. ‘So also zs the resurrection of the dead. It is sown in corruption ; it is raised in incorruption:” 43, “It is sown in dishononr ; itis raised in glory: it is sown in weakness ; it is raised in power :” 44. “Itissowna natural body; it is raised a spiritual body.” 51. “Behold, I shew you a mystery; we shall not at all sleep, but we shall all be changed.” The reader will notice here that Paul makes no distinction between the rising of the Lord Jesus and that of other persons after death ; and he shows in the example of the seed, that the dead do not rise with the same body they had when they were buried, but with another body as it may please God. Mr. Herbert Spencer, speaking of conduct as the cause of good and bad consequences, says*:— 32. “During every phase of civilization, the actions of the Unseen Reality, as well as the resulting rewards and punishments, being conceivable only in such form as experience farnishes, to supplant them by higher ones before wider experiences have made higher ones conceivable, is to set<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">5</a></sup></p>
+<p>Vill up vague and uninfluential motives for definite and influential ones. Even now, for the great mass of men, unable through lack of culture to trace out with due clearness those good and bad consequences which conduct brings round through the established order of the Unknowable, it is needful that there should be vividly depicted future torments and future joyspains and pleasures of a definite kind, produced in a manner direct and simple enough to be clearly imagined. Nay still more must be conceded. Few if any are as yet fitted wholly to dispense with such conceptions as are current. The highest abstractions take so great a mental power to realize with any vividness, and are so inoperative upon conduct unless they are vividly realized, that their regulative effects must for a long period to come be appreciable on but a small minority. To see clearly how a right orswrong act generates consequences, internal and external, that go on branching ont more widely as years progress, requires a rare power of analysis. To mentally represent even a single series of those consequences, as it stretches out into the remote future, requires an equally rare power of imagination. And to estimate these consequences in their totality, ever multiplying in number while diminishing in intensity, requires.a grasp of thought possessed by none. Yet it is only by such analysis, such imagination, and such grasp, that conduct can be rightly guided in the absence of all other control: only.so.can ultimate rewards and penalties be made to ontweigh proximate pains and pleasures. Indeed, were it not that throughout the progress of the race, man’s experiences of the effects of conduct have been slowly generalized into principles—were it not that these principles have been from generation to generation insisted on by parents, upheld by public opinion, sanctified by religion, and enforced by threats of eternal damnation for disobedience—were it not that under these potent influences, habits have been modified, and the feelings proper to them made innate—were it not, in short, that we have been rendered in a considerable degree organically moral; it is certain that disastrous results would ensue from the removal of those strong and distinct motives which the current belief supplies. Even as it is, those who relinquish the faith in which they have been brought up, for this most abstract faith in which science and religion untte,* may not uncommonly fail to act up to their convictions. Left to their organic morality, enforced only by general reasonings imperfectly wrought out and difficult to keep before the mind, their defects of nature will often come out more strongly than they would have done under their previous creed. The substituted creed can become adequately operative only when it becomes, like the present one, an element in early education, and has the support of a strong social sanction. Nor will men be quite ready for it until, through the continuance of a discipline which has already partially moulded them to the conditions of social existence, they are completely moulded to those conditions,” The belief in the immortality of the soul, and its re-incarnation, as a consequence of the good or bad actions (Karma) performed by men in their former lives, constitutes the grand and vast platform, on which men of all creeds and races may meet if they rightly understand the esoteric meaning of their exoteric church religion. All persons should know that every one of them will be judged by his own acts, and no mediator will be allowed to intervene between him and the effects of his deeds. Jesus Christ has expressed this principle of Divine Justice in a very clear and concise manner in Mathew, Chapter VII, Verses 21 to 23. 21. “Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of Heaven ; but he that doth the will of my Father which is in Heaven.” 22. “Many will say to me in that day, Lord, Lord, have we not prophesied in thy name? and in thy name have cast out devils ? and in thy name done many wonderfal works ?” 23. “And then will I profess unto them, I never knew you: depart from me, ye that work iniquity.” As already noted, I have explained in Chapter IT, Part I, of this work, how the human soul is considered responsible<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">6</a></sup> for its actions and has to experience their result by undergoing re-incarnation, and how the actions. of the present, life become the seed for the next incarnation, which may raise us-to the status of gods inhabiting the sun, moon and, the stars, or degrade us to the level of the lower animals or of insects, herbs or stones. As it is with the individual man so itis with the universe. The aggregate result of all the different actions of the previous Kalpa has become the cause of the present cycle (Kalpa), and the actions of the present cycle will, in their turn, become the seed of the next fature Evolution, and so: on ad infinitum. Our Vedic theory of Evolution and Involution differs from Human origin and the untenable theory of Naturalists. They the Vedic Revela- believe in “the survival of the fittest.” tion, But if_this, belief be accepted, there would really be no dissolution of the universe, because then a continual improvement and consequently a change for the better will go on for ever ; and thus there will never bea dissolution oran end of the present manifestation. When they admit that an Evolution is going on, or in other words, that there is a beginning of the manifestation of the phenomenal world, it is strange that, having believed in one end of the thread, they do not believe in Involution, which is the other end of the manifestation. According tothe Vedic theory the best days of the world are the earlier ones. In course of time development is completed, the energies are weakened, till at length nature is exhausted and no longer possesses any productive power; and consequently requires rest to recoup its lost strength (vide Chapter I, Part I). The Vedic theory is also supported by tradition and ancient books, which tell us that the people of previous ages were more robust and strong, and enjoyed longer leases of life than the people of the present day.. The theory of natural selection is indicative of natare’s imperfections. According to it Natare is still improving, This theory points ont the absence in Nature at present of the best forms that it will produce in the fature. We, on the other hand, believe in the: pre-existence of all things in Natare, and in their later manifestation, not as an originality, bat. as a manifestation of a pre-existing substance, lying latent in its bosom. Onur doctrine is, that ont of nothing, nothing can come. Therefore, whatever comes into. existence, must have had a pre-existencein Nature. We have thus little respect. for a theory such as that of Darwin which propounds that human species are a development of an inferior animal nature. For, if we were to accept this, we would be at a loss to trace the origin of human language and the possession of Divine knowledge, which are peculiar to mankind only,.and which (wide Chapter III, Part I) are not self-acquired, but. can only be learnt from others. Such theories may perhaps find supporters among those races which were originally savage, and which had improved within the memory of man. For, such races are apt to think that as their present development from a savage to a civilized state is a well-known fact, it may be possible that man himself is a development of the ape-like species. But the hypothesis which makes this theory possible is not reasonable in itself. No savage nation has ever become self-civilized ; and we can always trace the civilization of one nation to another which is already civilized, The thoughts of learned men which pass as original, can be traced to the authors whom they have studied, or to the society in which they have lived and moved. With us, the Aryans. of India, it is quite different. Wehave the very word of him (Mann), who was the founder of the human race, telling us that mankind is from the beginning a separate species of the. animal kingdom, and that the highest thoughts within the reach of mankind were revealed to him ; and he, in his turn, revealed the same to his descendents. The knowledge of Self or Divine Essence, is the highest truth worth realizing, and this truth was explained by Brahma (the first Mann), in the beginning of the world. to his eldest son Atharva. The word of this Brahmé is the Holy Veda, and the latter is, therefore, in itself an authority as to its being divine and superhuman.</p>
+<p>xii The Veda does not repeat the historical facts which.</p>
+<p>men with common intelligence can write, Chapter IV. Teachbut it explains the higher traths which “ings of the Veda.</p>
+<p>man, with his common sense and inte- Hlect, is not able to do. It treats of the immortality of the soul, its re-incarnation as a result of the actions performed by it in ignorance of Self, the way that leads to the knowledge of Self, and finally the mode of acquiring that knowledge which removes ignorance and secures emancipation from individuality, when the soul finds itself as the one All-pervading Entity. Such knowledge cannot be self-acquired, but becomes comprehensible only by revelation from the proper source : So says Manu in Chapter XIT, S‘lokas 95 to 97. 95. “Such codes of law as are not- grounded on the Veda; and the various heterodox theories of men, produce no good fruit after death; for they all are declared to have their origin in darkness.” 96. “ All systems which are repngnant to the Veda, must have been composed by mortals, and shall soon perish : their modern date proves them vain and false.” 97. ‘The three worlds, the four classes of men, and their four distinet orders, with al] that-has been, all that is, and all that will be, are made known by the Veda.” Chapter V, which treats of the Removal of Sin, is clear enough, and does not require any explanation here. Chapter VI, deals with the subjectof Upasna or meditation, R .. as a step towards the attainment of Divine emoval of Vik- .. shepa (Unsteadiness knowledge. In it I have explained the of Mind). philosophy of symbolic worship or Pratika Upasna, which is now often termed by the contemptuous name of ‘Idol Worship,” All philosophers agree on the point that whatever is an object of conception or perception is finite, and hence liable to change. But the common belief is, that God is Absolute,</p>
+<p>Xili Infinite and Unchangeable. God is not, therefore, an object of conception or perception, and He cannot really be worshipped mentally or physically. The natural result of this would be the abandonment of all worship; and, in course of time, total ignorance about the Divine Principle will pervade the. whole world. It is probably for reasons like this that the Vedas teach symbolic worship of the Deity, which can neither be sufficiently comprehended by the mind nor cognised at all by the senses. The word meditation, as defined by Mr. Coleridge,* is equivalent to the Sanskrit word Dhiyana, which is really a function of the memory, namely, to bring to mind what has been already known. The Sanskrit word Adhiydsa means to attribute the nature of one thing to another. ‘This is of two kinds. One is called Sambddi or beneficial, and the other is called Bisambéddi or injurious. The formeris a wilful act of the mind, and the latter is, as it were, forced'on the mind. It is a Bisambadi Adhiydsa, when a rope appears to be a serpent, or asin a mirage when a sandy desert appears asa lake with fertile surroundings, without any will on our part; and this is injurious. It is a Sambadi Adhiyasa when we, by an act of our mind, contemplate a thing to be what it really is not. For instance, we draw certain features on a piece of paper, and we call it a picture of a friend. We look at it, and feel a satisfaction init. This satisfaction, being the result of a wilful act of the mind, is beneficial. The picture, in this instance, is a symbol representing our friend. So photos, busts, remembrances and. so forth, are symbols of the objects they bring to memory. The realization of God’s existence is His knowledge or Jnana, and His contemplation by symbols is the symbolic worship or Pratika Upasna. The latter is always performed in ignorance<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">7</a></sup></p>
+<p>xiv by meditating on a symbol acquires the habit of concentrating his mind on one object; and (2) that a keen desire arises in the mind of the meditator to know the Reality whose symbol is the subject of his meditation and worship. This theory of symbolic worship appears to be at the bottom of animal sacrifice and different modes of worship. Evidently the Jews believed in the efficacy of animal and human sacrifice in purifying a man from sinfalness and securing divine pleasure. It appears that, following the above principle of symbolic worship, the God of Abraham permitted him (Abraham) to kill a ram in place of his son Isac. Jesus Christ also tanght this principle of symbolic worship to his disciples, as shown in the Gospel of Mathew, Chapter XXVI, in the following words :— 26. “Andasthey were eating, Jesus took bread, and blessed it, and brake 7¢, and gave zt to the disciples, and said, Take, eat ; this is my body.” 27. “And he took the cup, and gave thanks, and gave 7 to them, saying, Drink ye all of it; ” 28. “For this is my blood of the New Testament, which is shed for many for the remission of sins.” It is clear from the above that Jesus Christ meant to teach his disciples a method of worship by symbols, and it is by virtue of this worship, that the Christians, in celebrating the Communion, still believe that the bread they eat is symbolic of the body and the wine they drink symbolic of the blood of Christ. When the reverend missionaries themselves thus believe in symbolic worship, they’ought not to view the Hindus with disdain, who also merely worship by symbols, and do not believe the images they set up to be more than symbols. Mohammedans are not also free from symbolic worship. They say that God is LéMakan (having no particular place of residence), yet they worship Kaaba, believing it to be Beit Allah (Honse of God). It is on account of this belief, thata Mnussalman dares not sleep with his feet towards the Kaaba ,; and in order that his prayers be of any benefit to him, he must recite them with his face towards the house of God in Mecea. Thus it appears that the founders of those religions which professed to teach that all forms of symbol worship should be severely reprobated, have, in spite of their teachings, found themselves unable to avoid symbol worship under all circumstances. Really speaking all worship, other than symbolic, is done to some ideal object that has an existence in the mind of the worshipper. Does not a Mohammedan think it a religions act to repeat the name of God? I would ask what the ‘Name’ itself is. Is it nota symbol of the Unknown? Are not the names of persons and things the symbols to denote those persons and things ? The worshipper of an idol which he sets up as the symbol of God, hes the satisfaction of worshipping a visible something which is within his comprehension and has apparently substantial existence ; while he who worships God as a creation of his mind, without the help of an internal or external symbol, is the worshipper of his idea, which changes, and, as compared with an external symbol, has not a durable existence. The above remarks apply also to those newly-founded religious sects, who have cortracted the contagion of hatred for symbolic worship from their Christian and Mohammedan neighbours. It would be a blasphemy on their part to call God Father (Pitd) or Mother (Mat) unless the words Father and Mother are used in symbolical sense, and their otherwise Unknowable God is thus symbolized ; whereas, if these words represent no ideals, then their pathetic addresses are useless. If their. God is a God with qualities, He is then certainly liable to change and is finite; and, therefore, cannot be Absolute. Bat if He is, as they believe Him to be, an Absolute, Infinite, Unchangeable God, He can neither be imagined nor described, and, therefore, He is in fact one that cannot be directly worshipped. It may, therefore, be said that unless these people will learn the philosophy of symbolic worship, all their prayers and</p>
+<p>Xvi worship will end in nothing, because He, to whom they pray in qualifying terms, is not such as they think Him to be. This being so, it becomes necessary to make symbols for Chapter VII. that which cannot be represented by words Aum as theSym- or by ideas, and which is Indescribable bol of God. and Undefinable. As given in Dr. Webster’s dictionary, Mr. Coleridge defines the word ‘Symbol’ as follows :— “A symbol is a sign included in the idea which it represents, ¢. g. an actual part chosen to represent the whole or a lower form or species used as the representative of a higher in the same kind.” In selecting symbols, it is always the rule that one lower is designed to signify one higher, for it is elevating to do so. The Vedas, therefore, lay down that the sacred monosyllable ‘ Aum’ (s?f#) ig a Symbol of the Absolute Deity. Chapters VIII, IX and X of Part I, and the whole of Part II, treat fally of the points in. which the symbol and the original are analogous and similar. In Chapter XI, we have shown that the sounds produced by certain animals have a resemblance to the Evidence from pronunciation of the syllable ‘Aum’ or fhe eyanbo Aun. of Aung,’ and though some may at first sight laugh atthe examples given there, they wills. when they begin to appreciate the philosophy propounded, be better able to judge and value them. The philosophy on which this theory is founded, has been fully explained in Chapter VII, by showing that it is the vowels only that have a sound of their own, and that all the elementary vowels are contained in the monosyllable Aum, which may, therefore, be properly called the whole speech or the compendium of speech. This being a fact, articulations and sounds must either be the enunciation of the full syllable or a part of it, whether in a correct form or otherwise. At the endof Chapter XI, I have given illustrations, showing that the triliteral monosylable Aum and The Doctrine of the Atma of which it is a symbol, have Christian Trinit . : wee ° explained. Y manifested themselves into trinities, in the:</p>
+<p>xvii ‘formation of Speech and the Universe respectively. To avoid misapprehension as to the origin of the Doctrine of Trinity, it appears necessary here to say a few words. The Vedas treat of the Doctrine of Trinity and it is still believed by the professors of the Vedic religion. This doctrine appears to have travelled on from India to Egypt, Greece and other places. Jesus Christ, though born in Bethlehem in Judea, was nourished and brought upin Egypt.* He, therefore, apparently received his spiritual education in Egypt. Saint Paul calls him a High Priest after the order of Melchisedec.t Having re-turned from Egypt, Jesus Christ preached to his disciples and the people of Judea, the Doctrine-of Unity in Trinity and Trinity in Unity. This doctrine appears to have been understood, to some extent, by his followerst; but from time immemorial it has apparently remained a mystery. The Christians of the present day are really at a loss to account for their strange doctrine of ‘Threein One and One in Three ; and this doctrine, it may be said, will ever remain unintelligible to them, wntil they will kneel at the feet of the Vedic philosophers and learn from them the mystery about ‘The Fourth,’ which is the real Eutity and of which the others are mere manifestations. If we keep in view ‘ The Fourth,’ the Doctrine of Trinity is easily comprehended. The three personages of the Christian Trinity are the manifestations of the One (Real Entity), and the One (Hutity) is manifested in the Three. If, on the other hand, we believe that. the three personages of the Trinity viz., the Father, Son, and the Holy Ghost, are three separate Entities, then Three cannot be One and One cannot be Three. If any one would say that the Three Entities unite together to form One, then this<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">8</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">9</a></sup></p>
+<p>xvili One, a compound of the Three, will be a Fourth, different from each of the other Three. The very thought of Three in One and One in Three is impossible without the existence of a Fourth, and if there be no Fourth, the only combination that can be formed out of Three, will be Two in One and One in Two. The Vedic followers believe in the three-fold manifestations of One God, respectively known as Brahma the Creator, Vishnu the Protector, and Shiva the Destroyer. In other words, he is described as Virdta or Vaishvanara (Gross Manifestation of the Universe), Hiranyagarbha (Subtle Manifestation of the Universe) and T’shwara ( Unmanifested Universe). The ‘Fourth, of which allthe Three are manifestations, is called in’ Sanskrit-Atm4 (the All pervading). This Atma is also called Padsha, as it is only known by its three conditions, literally speaking feet. As Atma always appears to us in Three Manifestations, the ancients regarded the numeral three as a sacred number. In order to worship this Atma together with its three conditions, the Vedic followers made a symbol of it, This symbol, they represented by the figure rt! or more briefly + and gave it the name of Ganesh or the Lord of all Deities. On all sacred and ceremonial occasions, this figure was invariably drawn out, and worshipped as the foremost deity, being always assigned the first place among the Gods in the order oftheir worship. This is done by the Vedic followers even up to the present day. This mark represents four parts, three of them resting on the Fourth and the Fourth supporting the other three. This symbol also appears to have been adopted by the Christians as signifying the Cross on which Jesus Christ was crucified. It isnot really a mark of the Cross, but a symbol ofthe Three Manifestations of the Divine Entity. The figure itself is a solution of the difficult problem of ‘Trinity, and although every Christian recognises this symbol, he is ignorant of the Fourth, and therefore unable to understand the doctrine which he believes through faith alone.</p>
+<p>xix Chapters XIIT and XIV are clear enough and need no Tracesof‘Aum’in comment here. It is likely that the the Koran and the orthodox Mohammedans will not approve old Testament. of the explanation of the letters Alif, Lam, and Mim as given by me, though they have not as yet given any satisfactory explanation themselves. To say that they are merely meaningless letters, would evidently call into question the genuineness of the divine source of Al-Koran. I would, therefore, like to draw the attention of the unprejudiced Mohammedan reader to the first verse of the Second Chapter of the Koran, which begins with the words “ Alif, Lam, Mim ; this is the book, there is no doubt in it” .. Now the word ‘this’ refers to the letters preceding it, and means that these three letters are the whole book. The word ‘this’ cannot, as some would interpret, mean the whole volume of the Koran as. it is extant now-a-days ; because, when the above-noted verse was repeated by the Prophet, the Koran was not received in fall: it was received in parts over the course of several years. The majority ofthe Mohammedans would feel contented with the explanation that these letters are a mystery, and with, them all efforts to find a solution are useless. A truth is after all a truth. We have shown how Alzf, Lém and Mim (A, L &amp; M) of the Koran are the same letters at (A), = (U) and &amp;(M) of sq (Aum). I have also tried in Chapter XIV to trace these letters in the Old Testament. In Chapter XV, with which the first part ends, are given some extracts from Hindu religious books to show the sanctity of these letters. Part IT consists of the text of the Sanskrit Mandukya The Mandukya Upanishad of the Atharva Veda, with an Upanishad of the English translation of it, and a fall Atharva Veda, :.</p>
+<p>commentary on the same, following in the lines of S’ri Gaurapada Acharya and S'ri S’ankara Acharya. The first S’ruti states that the word ‘Aum’ is a symbol as</p>
+<p>XxX well as the name of the Universal soul, and that all that is Manifest and Unmanifest is one and the same Divine Entity: The second S’ruti says that this Aunkara is also called Brahma and AtmA, and is known as having four feet, or, more properly speaking, conditions. The third, fourth and fifth S’rutis show that the first, second and third conditions of this Atma, are the wakefal, dreamy and dreamless (slumbering) states. respectively. The sixth S’ruti sings the praise of the third condition, and explains the powers which are displayed by Atma while it appears in this condition. The seventh S’ruti states that the Fourth is not a condition like the preceding three, but that it is the Entity itself, which appears to us in three separate aspects, that in itself it is free of all conditions, and that this Atma which is ‘the self of all,’ should be known. It is to be inferred from this S’ruti that Atma is knowable. The eighth S’ruti explains that, as the full syllable Aum is a symbol of Atma, each of its letters is a symbol of each of the three conditions of Atma in their respective order. S'rutis nine, ten and eleven respectively show that the letter ‘A’ of the syllable Aum, isa symbol of the Virata phase ( Gross. Manifestation), ‘U’ of the Hirannyagarbha (Subtle Mani. festation) and ‘M’ of the I’shwara phase (Unmanifested state ) of Atma. These S'rutis also give the analogies between symbols and their originals, as well as the benefits which the meditator reaps by meditating on each phase. S/ruti twelve, with which the Upanishad ends, tells us what is meant by ‘The Fourth’ and the way how one who knows ‘The Fourth’ attains emancipation. S‘rutis 7 and 12 indicate by mere allusion what AtmA is; the former enjoins that it (Atm) should be known; and the latter says that he that knows this Atma, is emancipated, Here arises a seeming conflict. How can that which is not an object of conception or perception, become an object of knowledge (conception)? Though Mr. Herbert Spencer has. arrived ata correct and sound conclusion* that there is only<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">10</a></sup></p>
+<p>xxi one Absolute Non-Relative Entity ; yet, being ignorant of the method by which the knowledge of this Entity is acquired, he was unable to realize it ; and it is a matter of great regret that he dogmatized this Entity as “ Unknowable.” Consequently, the Agnostics think it a waste of energy to make any effort to seek for a solution. The following quotations from Mr. Herbert Spencer's First Principles will show the views held by him regarding the relative world and the Non- Relative Absolute Entity :— 1. “Here, then, is an ultimate religious trath of the highest possible certainty—a trath in Ultimate Religious which religions in general are at one with Ideas. Chapter IT, . page 46, last para, ach other, and with a philosophy antagonistic to. their. special dogmas. And this truth, respecting which there is a latent agreement among all mankind from the fetish-worshipper to the most stoical critic of human creeds, must be the one we seek. If Religion and Science are to be reconciled, the basis of reconciliation must be this deepest, widest, and most certain of all facts—that the Power which the Universe manifests to us is utterly inscrutable.” 2. “It results therefore that Space and Time are wholly incomprehensible. The immediate knowone ant, ane ledge which we seem to have of them, 50. proves, when examined, to be total ignorance. While our belief in their objective reality is insurmountable, we are unable to give any rational account of it. And to posit the alternative belief (possible to state but impossible to realize) is merely to multiply irrationalities.”. 3. “ Matter then, in its ultimate nature, is as absolutely incomprehensible as Space and Time. Matter, page 54.</p>
+<p>Frame what suppositions we may, we find on tracing out their implications that they leave us nothing but a choice between opposite absurdities.</p>
+<p>xxii 4. “Thus neither when considered in connextion with</p>
+<p>- Space, nor when considered in connextion Motion, page 58, with Matter, nor when considered in con~ nextion with Rest, do we find that Motion is truly cognizable. All efforts to understand its essential nature do but bring us to alternative impossibilities of thought.” 5. “While, then, itis impossible to form any idea of Force in itself, it is equally impossible to com- Force, page 61 prehend its mode of exercise.”</p>
+<p>age 61, . 6. “As we found it was impossible really to conceive Rest becoming Motion or Motion becoming Rest; page 3, fousness, go here we find it is impossible really to conceive either the beginning or the ending of those changes which constitute Consciousness.” “Hence, while we are unable either to believe or to conceive that the duration of Consciousness is infinite, we are eqaally unable either to know it as finite, or to conceive it as finite.” 7. “Passing over this, however, it may readily be shown</p>
+<p>7 that .a cognition of self, properly so pageees al or self, called, is absolutely negatived by the law of thought. The fundamental condition to all conciousness, emphatically insisted upon by Mr. Mansel in common with Sir William Hamilton and others, is the antethesis of subject and object. And on this “ primitive dualism of consciousness,” “ from which the explanations of philosophy must take their start,” Mr. Mansel founds his refutation of the German Absolutists. But now, what is the corollary from this doctrine, as bearing on the consciousness of self? The mental act in which self is known, implies, like every other mental act, a perceiving subject and a perceived object. If, then, the object perceived is self, what is the subject that perceives? or if it is the true self which thinks, what other self can it be that is thought of? Clearly, a true cognition of self implies a state in which the knowing and the known are one—in which subject and object are</p>
+<p>XXili identified ; and this Mr. Mansel rightly holds to be the annihilation of both.” “So that the personality of which each is conscious, and of which the existence is to each a fact beyond all others the most certain, is yet a thing which cannot truly be known at all; knowledge of it is forbidden by the very nature of thought.” 8. “Objective and subjective things he thus ascertains to be alike inscrutable in their substance and ideas pe Gena oT genesis. In all directions his investigations eventually bring him face to face with an insoluble enigma; and he ever more clearly perceives it to be an insoluble enigma. He learns at once the greatness and the littleness of the human intellect—its power in dealing with all that comes within.the range of experience; its impotence in dealing with all that transcends experience. He realizes with a special vividness the utter incomprehensibleness of the simplest fact, considered in itself. He, more than any other, truly £xows that in its ultimate essence nothing can be known.” 9. “Thus, from the very nature of thought, the relativity of Unthinkableness OU knowledge is inferable in three several ofthe Unconditioned, ways. As we find by analysing it, and as page 82. . arte :</p>
+<p>we see, it objectively displayed in every proposition, a thought involves relation, difference, likeness. Whatever does not present each of these does not admit of cognition. And hence we may say that the unconditioned, as presenting none of them, is trebly Unthinkable.” 10. “Observe in the first place, that every one of the argu- ‘An indefinite con. Ments by which the relativity of our sciousness of the Ab- knowledge is demonstrated, distinctly solute, pp. 88 and 89, sys.</p>
+<p>postulates the positive existence of something beyond the relative. To say that we cannot know the Absolute, is, by implication, to affirm that there zs an Absolute In the very denial of our power to learn what the Absolute is, there lies hidden the assumption that it is; and the making</p>
+<p>XXIV of this assumption proves that the Absolute has been present to the mind, notas a nothing, but as a something. Similarly with every step in the reasoning by which this doctrine is upheld. The Noumenon, everywhere named as the antithesis of the phenomenon, is throughout necessarily thought of as an actuality. It is rigorously impossible to conceive that our knowledge is a knowledge of Appearances only, without at the same time conceiving a Reality of which they are appearances;* for appearance with reality is unthinkable. Strike out from the argument the terms Unconditioned, Infinite, Absolute, with their equivalents, and in place of them write, “Negation ofconceivability,” or “absence of the conditions under which consciousness is possible,” and you find that the argament becomes nonsense. ‘Truly to.tealize in thought any one of the propositions of which the argument consists, the Unconditioned must be represented as positive and not negative. How then can it be a legitimate conclusion from the argument, that our consciousness of it is negative ? An argument, the very construction of which assigns to a certain term a certain meaning, but which ends in showing that this term has no such meaning, is simply an elaborate suicide. Clearly, then, the very demonstration that a definite consciousness of the Absolute is impossible to us, unavoidably presupposes an indefinite consciousness of it.” 1l. “The distinction we feel between special and general oo existence, is the distinction between that woe tinction bets which is changeable in us and that which Non-Relative, pages ig unchangeable. The contrast between \~ , the Absolute and the Relative in our minds, is really the constrast between that mental element which exists Absolutely, and those which exist relatively.” “To sum up this somewhat too elaborate argument :—We have seen how in the very assertion that all our knowledge, properly so called, is Relative, there is involved the assertion<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">11</a></sup></p>
+<p>XXV that there exists.a Non-relative. We have seen how, in each step of the argument by which this doctrine is established, the same assumption is made. We have seen how, from the very necessity of thinking in relations, it follows that the Relative is itself inconceivable, except as related to a real Non-relative. We have seen that unless a real Non-relative or Absolute be postulated, the Relative itself becomes Absolute ; and so brings the Argument to a contradiction. And on contemplating the process of thought, we have equally seen how impossible it is to get rid of the consciousness of an actuality lying behind appearances; and how, from this impossibility, results our indestructible belief in that actuality.” (12) “In all imaginable ways we find thrust upon us the. Inabili truth, that we are not permitted to knownability to know r .. the Absolute Real- nay are not even permitted to conceive-— ity, page 110, that Reality which is behind the veil of Appearance ; and yet it is said to be our duty to believe (and in so far to conceive) that this Reality exists in a certain defined manner. Shall we call this reverence ? or shall -we call it the reverse?” “Volumes might be written upon the impiety of the pious.” (13) “By continnally seeking to know and being conwi tinually thrown back with a deepened con- Inability to know a . ie ~ the Unconditioned, viction of the impossibility of knowing, page 113. we may keep alive the consciousness that it is alike our highest wisdom and our highest duty to regard that through which all things exist as the Unknowable.” (144) “In brief. our postulates are:—an Unknowable</p>
+<p>Power ; the existence of Knowable like- Postulates, page,157. nesses and differences among the manifestations of that Power ; and a resulting segregation of the manifestations into those of subject and’ object.”</p>
+<p>xxvi (15) “Hence there may be drawn these conclusions :—~</p>
+<p>First, that we have an indefinite conscious~ ee acasionss P9ge ness of an Absolute Reality transcending relations, which is produced by the absolute persistence in us of something which survives all changes of relation. Second, that we have a definite consciousness of Relative Reality, which unceasingly presists inus under one or other of its forms, and under each form so - long as the conditions of presentation are fulfilled ; and that the Relative Reality, being thus continuously presistent in us, is as real to us as would be the Absolute Reality could it be immediately known. Third, that thought being possible only under relation, the Relative Reality can be conceived as such only in connexion with an Absolute Reality ; and the connexion between the two being absolutely persistent in our consciousness, is real in the same sense as the terms it unites are real.” From these quotations, the reader will find, that Mr. Herbert Comparision of Spencer agrees with the Vedantists in hold- ‘Mr. Spencer's Views ing that there is only one Reality underwith the Vedanta ying all phenomena; and that all the Philosophy, i;</p>
+<p>phenomena being only Appearances of the Real Entity are true only in their relative nature; but he differs in thinking that the Real Entity is Unknowable in its Ultimate Non-relative nature. The Reality underlying all phenomena, i is called in Sanskrit Atma (the all-pervading self-same Spirit), and the Phenomena, which though relatively true, have no absolute real existence of their own, and depend for their very appearance on the Real Entity, are known as Nama and Rupa ( Nima means ‘name,’ and Rupa literally meaning ‘form’ is indicative of all the five perceptions), and are stated to be illusive in their nture. The reason why this phenomenal world is called Ili ‘sive, and sometimes Anirvachni (one about which nothing cen be said definitely), is, that it appears relatively true, but when searched in its ultimate nature, no signs of its substance can be traced. It can, therefore, be neither</p>
+<p>‘xxvii stated to be true nor untrue. It is different both from Existence and N. on-existence. It has thus a mere relative existence but no existence in its ultimate nature. Mr. Herbert Spencer agrees with this statement when he says*—‘ It is rigorously. impossible to conceive that our knowledge is a knowledge of appearances only, without at the same time conceiving a Reality of which they are appearances ; for appearances without reality are unthinkable.” By this he evidently means that the Relative World is only a manifestation of the Real Power and not a Reality in itself. As regards Atm&amp; (the Reality), which according. to My. Herbert Spencer is Unknowable, the Vedantists affirm that Zt can know itselfin the act of comprehending the different ideas arising in the mind. Before criticizing the views of Mr. Herbert Spencer relating to the unknowableness of Atma, proof. modes of we would first describe the different modes and methods by which knowledge of things both objective and subjective is acquired. When Atmé manifests itself as the mind and the senses, this mode of its manifestation is called Pramana Chaitanya or Instrument of Cognition, The Atma, in conjunction with the mind and the senses, is called Pramaté Chaitanya, or the Cognizor. And when the phenomenal world is the mode of its (Atma ’s) manifestation, itisknown as Prameya Chaitanya, or the Object Cognized. That which knows is called Pramété; that which produces knowledge of an object is Pramdna; and an object or thing knowable is called Prameya. 1n other words the Atma is the<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">12</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">13</a></sup></p>
+<p>Xxviil According to Mimansiks and VedAntists, there are six kinds of Praménas (proofs or means of arriving at correct knowledge), viz. :— 1. Pratyaksha Pramfina (eq qarr) Perception ; what is cognizable by any of our senses. %. Anumiti ( stafafa: ), Inference from given premises, 3. Shabda (aeg) Right affirmation, or verbal authority. 4, Upmiti (zqfn#:), Comparison; a knowledge of things derived from Analogy. 5. Arthdpatti (staff) Presumption or supposition of a truth without positive proof. It is, in fact, the supposition of a thing although the thing itself is not perceived, but necessarily implied by another which is seen, heard, or proved ; it is an inference used to account for an apparent contradiction; for instance, when we say that one is fat but does not. eat during the day, the apparent contradiction cuntained in this statement can only be accounted for by presuming that he ‘eats’ at night. 6. Anupalabdhi (srgqatsq: ) Non-realization of the fact; for instance, the knowledge of the absence of a pot is possible as the counter-fact does not exist with the negative state or Abhava (str). The Sankhya system recognizes only the first three kinds of proof, and the Niydya system, the first four kinds only. The former thinks that the last three, and the latter thinks that the last two, are included in the first three or the first four respectively. The knowledge acquired by the above Pramdns (proofs) is called Pramd Jndna or true knowledge, acquired by proper means. Knowledge acquired otherwise (for instance, imagination), is not Pram&amp; Jnana, and is, therefore, not true knowledge.</p>
+<p>XX1X Pratyaksha, which means express or direct, is of three kinds :— 1. Knowledge of self or self-consciousness, 2. Knowledge of ideas present in the mind, and 3. Knowledge of outward objects through the mind and senses. In every cognition three things are always present, namely, the knower, the act of knowing, and the object known. The above might as well be expressed by saying that it denotes :— 1. Knower’s knowledge of self; 2. Knower’s knowledge of the act of knowing ; and 3. Knower’s knowledge of the object known. We also find by experience (1) that the knower’s knowledge of self is always persistent; (2) that the knower becomes conscious of his mental ideas direcly, without any means or help; and (8) that the knower knows the outward objects through the instrumentality of the mind and the senses. The Avidy&amp; (Ne-Science or Ignorance) is the cause on account of which the subjective and objecranviaye or igno- five phenomena appear to us in different forms. This Avidya is of two kinds ; one is called Mila-Ajnana, and the other Tala-Ajnana. The Mdala- Ajnina envelopes the Atma, and keeps it back from the knowledge of its own real self; and the Tala-Ajnina is that which envelopes the Prameya-Chaitanya (knowable objects), and hides it from Praméta-Chaitanya (the knower). The Pramata-Chaitanya (knower) knows the different phenomena by removing the Tala-Ajnana of the different objects with the help of the different Pramans (proofs); and by removing the Mali-Ajnina with the help of Shabda Pramana (Right 4 “rmation) comes to know its own self.</p>
+<p>XXX Now we will first describe the way by which Til&amp;-Ajnina is removed, and the Pramdtd-Chaitanya How different obbecomes able to know the external objects. jects are known,</p>
+<p>The mind within us is like the vast surface of an ocean, When the surface of an ocean isin motion, we call the phenomena thus produced, bubbles, ripples, waves, and so forth. Likewise, when a motion takes place in the surface of the mind, different ideas and thoughts arise, and we say we are thinking. As the bubbles, ripples, and waves are only a modification of the water, in the same way, the ideas and thoughts are only a modification of the mind. - It isthe mind only, in its modified state, which passes through the five senses and perceives the outward objects. This modification of the mind is called in Sanskrit its Vritti. But it has already been stated that Atma, the real entity, underlies all phenomena, both objective and subjective; and, therefore, whenever the mind and its modifications are spoken of, these terms always imply the existence of Atma, or Real Entity, underlying the mind and its modifications. Now let. us suppose there is a table before us; the earth being a dark planet sheds forth dark rays ; and it is for this reason that everything on earth is enveloped in darkness. Now in order that I may be conscious of the existence of the table, it is required, in the first place, that the darkness enshrouding the table be removed with the help of light ; be it of the gun, or moon, or electricity, or fire. In the next place, the eyes, which are the organs of visual perception, must be in a sound condition, then the mind which has the capacity of expansion, passes towards the object (in this instance the table) through the eyes and encircles it, and thus moulds itself into the shape of the table. Asthe light has the effect of removing the darkness, so the mind, in its modified state, called its Vrittis, has the effect of removing the ignorance (Tola-Ajnina) of the object, and its perception by Pramata- Chaitanya is the consequence. But as already stated, we find by experience that the ideas of the mind, that is, its modifications, are known directly by Pramata-Chaitanys;</p>
+<p>XXXI and, therefore, in the example just given, the mind moulded itself into the form of the table, and the Pramat&amp;-Chaitanya&gt; having the capacity of directly knowing the modifications of he mind, became conscious of the form of the table. This ; how an outward object is cognized. In the above process, which results in our becoming conscious of an outward object, two things are How self is known, always present :—namely (1) the modification of the mind (Vritti) that removes the veil of ignorance and makes the object knowable to Pramata-Chaitanya, and (2) that particular state of the object which, when its ignorance is removed, becomes known. But in possessing a knowledge of the mental ideas, the presence-of.the second alone is experienced and not that of the first. We have seen that in the cognition of an outward object, the presence of Vritti is necessary, but to know a Vritti (an idea) itself, another Vritti is not required, because here the Vritti itself is the object to be known, which is self-luminous, and is knowledge itself. We cannot, even for the sake of argument, suppose that one Vritti is required to enable us to know another Vritti, asthe supposition is impossible—because, the first Vritti disappears as soon as another Vritti takes its rise. The presence of two conflicting ideas at one and the sametime is impossible. Therefore a Vritti is not required to know another Vritti, jast as a lighted candle is not required to see another lighted candle, which is self-luminous, and is necessary only when we desire to see an outward object which is in darkness, In the same way, the presence of a Vritti is required to know outward objects, but not to know another Vritti, which is itself knowledge, and knowable directly to Pramaté-Chaitanya. The Pramata-Chaitanya is the real Power underlying the mind, and being the self of the mind, it is itself the witnesser of all phenomena, both objective and subjective. When ideas arise, the Pramata-Chaitanya appears as the knower, and when no ideas arise, the Pramaétd-Chaitanya, although having the power of knowing, does notappear as such; for there is nothing present before it then which itmay know. Therefore to know one’s own self, the presence of a Vritti is required. The Vritti acts to remove the Mala-Ajnana, which enveloped the Chaitanya, and kept it ignorant of its own self. As soon as the ignorance of self is removed, the knowledge of self takes its place. To repeat the same, as a lighted candle is not required to see another lighted candle, so no other Pramata- Chaitanya is required to know a Pramatd-Chaitanya. The Pramaté-Chaitanya, as we have already stated, is the wit- Hesser and not a witnessed object. How can any one know the knower ? When a Vritti arises in the mind, we find that un act of knowing takes place and a trinity isformed. There is « knower, there is a Vritti (idea) the object known, and there is the act of knowing. In the act of knowing the mental phenomena, the existence of the knower is signified by every modification of the mind, of which the knower becomes consolous; the knower, in real existence, iscalled in Sauskrit Atma or Brahma. Having understood that there is only one Real Entity underlying all phenomena, one stands in need of a preceptor to know what that Entity is. The preceptor then initiates him into the mysterious science, by announcing the formula that “ Thou art that (Reality);” and in consequence of this teaching, there arises a particular idea in the mind of the pupil, which he expresses by saying “I am that (Reality).” This idea temoves the ignorance of the Pramata-Chaitanya, which then knows itself as the Reality, the knower of all—the self of all. In knowing this, the Pramaté-Chaitanya recognizes itself as the knower and not as a known object; the object known being the idea that “I am that (Reality).” It would be better to elucidate here the above truth by an Elucidation of illustration of a mirror. According to the above truth by Vedic Philosophy, the eye, on asmall scale, au illustration, is similar in its construction to the sun. Bo the functions of the former are similar on a microcosmic ‘defle, to those of the latter. Such being the case, the Visual</p>
+<p>XXXili rays proceed from the eye as the rays of light proceed from the sun. The sun being the fountain-head of all light, the laws which govern its rays are exactly applicable to the rays of light of every description. In seeing an. image in a mirror, the visual rays passing from the pupil fall on the surface. These rays are reflected, making an angle of reflection equal to the angle of incidence. The transparency of the surface, and the back of the glass being silvered, cause the rays to revert and fall on the objects that go to form the angle of reflection. But, as already stated, itis the mind only that passes through the eye, and assumes the form of the object it comes into contact with ; and it is this mental form of which the “ Atma” becomes conscious.. Likewise, when we look at a mirror, the visual rays passing through the pupil fall on its surface, and, reverting, reflect'on the face and other objects that form the angle of reflection, thus moulding themselves into the form of the face and other objects. But really speaking, it is the mind that passes with the visual rays through the pupil, and all the forms which it accepts and assumes the Atma becomes canscious of; in the case in point, for instance, it becomes conscious of the face and other objects that form the angle of reflection. The theory of Science that by reflection ofthe rays of light -a picture of outward objects is printed on the retina, and that the mind then in some mysterious manner becomes conscious of this, does not’ appear to be sound: because the retina on which the picture is supposed to be printed being itself go small an object, the picture must necessarily be but a miniature of the original, just as in the case of (portraits or views taken by the process of) photography. Scientific men are unable to explain how the mind becomes conscious by mere perception through so small an organ as the eye of the size of huge mountains and vast space, of which no real impression has actually been produced on the retina. The Vedic saying is therefore true, which informs us that the mind, passing with the visual rays, encompasses the objects with which it comes into contact, and causes the soul to become conscious of the form</p>
+<p>XXX1v into which the mind moulds itself. This is amply proved in the example of the mirror, for we find that objects forming an angle of reflection are seen in their full size. The eye, cannot see itself. To see itself it stands in need of a mirror; the subject thus becoming the object of its own action. Similarly, to know itself, the Atma requires a Vritt?, as the mirror is necessary for an eye to see itself. The above explanation will clearly have shown that the “Refutation of the Objection raised by Mr, Mansel and adopt- Chie ction ot esas ed by Mr. Herbert Spencer (vide quotaregardingtheknow- tion No.7) does not hold good, as the knower ledge of self, and the known do not become one, in which subject and object are identified; for here the knower knows itself as the knower of the idea present before it, and not asa known object. Thus, there is no annihilation of the knower ‘and the known. The difficulty under which Messrs. Mansel and Herbert Spencer appear to have laboured is, that they apparently tried to know ‘ Seé/’ like other objects. If ‘ Se/f’ be regarded like other objects, the objection. of Mr. Herbert Spencer may hold good; but if, as we hold, ‘ Se//” becomes conscious of itself, as the knower and not as the known, the objection falls to the ground. Thus, it will appear that there is a difference be~ tween the knowing of ‘Self’?*and of things that are not. ‘Self.’ The Kena Upanishad of the Sama Veda very’ clearly shows this distinction in the form of a dialogue between a disciple and a teacher, from which we give the following extract :—</p>
+<p>KeEwa UPANISHAD, FIRST SECTION :— 1. “(The diciple asks) By whom willed and. (by whom) appointed, does the mind speed (to its work)? “By whom ordained does the first (Prana) life breath pro-ceed? By whom willed is the speech pronounced ? Which God assigns their functions to the eye and ear ?” 2. “(The teacher answers) He who is the ear of the ear, —</p>
+<p>XXXV the mind of the mind, the speech of the speech, is verily the life (breath) of the life (breath), the eye of the eye. The wise abandoning (the thought that the ear, the mind, the speech, the life breath and the eye have each an independent existence oftheir own) and, giving up the desires of this world, become immortal.” 3. “Him (the Supreme Brahma) the eye does not approach, nor speech, nor mind. We do not recognize Him (as anything perceptible), therefore, we do not know how to teach his nature (to a disciple). Itis even different from what is known (the Manifested Universe; if you then say, it must be the Unmanifested Universe, no), it is also beyond what is not known (to the senses, it is beyond the Unmanifested Universe). Thus we heard from the teachers of old who explained this to us.” 4, “Consider that which isnot manifested by speech, but by which speech is manifested, to be Brahma, and not what is worshipped as ‘this’ or ‘that’ ve any individual thing which is perceived) . . . we be ke o ry « e ea . e . . e e e . e a . s cy e . e</p>
+<p>Sreconp Section. i, “Tf thou thinkest,* I know (Brahma) well, (I say), what thou knowest of the nature of that Brahma, (with reference to the Adhydtama or Individual Self) is, indeed, little : it is, indeed, little, what thou knowest of his nature with reference to ‘the Adhidaiva or deities; therefore, is Brahma to be further considered by thee.”<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">14</a></sup></p>
+<p>XXXVi - 2 “The pupil says) I do not think I knuw Him; by this I mean to say that I do not know Him well (as a perceptible object) ; and yet I do know Him (as taught by spiritual teachers by the tradition of the school), Whosoever amongst us understsnds my words :—*“I do not know Him, yet Id know Him,” knows Him (Brahma).” 3. “By Him (the knower of Brahma), who ithinks that Brahma is not comprehended (as an object of the sense or mind), Brahma is comprehended; he, who (not knowing Brahma) thinks that Brahma is comprehended (as an object of the sense or mind), does not know Him. ‘ Brahma is unknown to those who (think they) know Him (as a perceptible object), and (is yet) known to those who do not (think they) ‘know Him (as a perceptible object).” 4, “Tf He is known as the knower of every thought, He is comprehended (as the knower). Hence (from this knowledge) a person gains immortality. A person gains power by one’s self, and by the knowledge of self, immortality.” . ... Again; in Brihad Aranyaka Upanishad, we find that, in reply toa question from his wife Maitreyi, in reference to the knowledge of Atm&amp;; the Rishi Yajnavalkya said (Fourth Chapter, Fifth Brahmana, S’ruti 14) :—“ Behold, I verily do not create. bewilderment ;/behold/this soul is indestructible;</p>
+<p>XXXVil its nature is without variance. For where there is, as it were, duality, there one sees another thing, smells another thing, tastes another thing, speaks another thing, minds another thing, touches another thing, knows another thing ; but how ‘does one, to whom all’has become ‘ One’ (Atma), see any thing, how smell anything, how taste anything, how hear any thing, how mind anything, how touch anything, how know anything? How should he know Him by whom he knows this all? This soul (Atma) is not this, nor aught else; it is unseizable, for it cannot be seized; it is not scattered, for it cannot be scattered ; it is without contact, for it comes not into contact; it is without colour ; it is not subject to pain or destruction. How should one know the knower? In this manner art thou instructed. So far, O beloved Maitreye, extends in truth immortality.” It was in this way that otr Rishis of old realized the Atma, (self), and following in their footsteps, the Vedantists realize it even now. Mr. Herbert Spencer would here object and say that I am speaking of the. Non-relative, Absolute tu ot Ata Galt, Reality in relative terms, and an Absolute</p>
+<p>. spoken of in relative terms is no Absolute at all. This objection would hold if we were to admit that the existence of the knower is destroyed with the absence of the objects known. In other words, this objection would amount to asserting that a tailor loses his existence when he is not working at his sewing machine. But this is not so. In the absence of an object the relation between the subject. and the object is lost, but the existence of the subject is net destroyed. All thinkers would testify to the fact that there are moments when there is a cessation of all ideas. But apart from their evidence, it is in itself an apparent fact that the mind is blank when a change of ideas takes place, though this blank may be of very short duration, the éonception of which is even difficult. I mean to say that when one thought subsides and another rises, then an absolute, though temporary blankness of mind must intervene. It is almost needless to say that there is no consciousness of any phenomena during sound sleep. When a cessation of ideas takes place, the Atma is not conscious, at the time, of anything; and there exists no relativity. Atma (self): éxists as Non-relative, and therefore Absolute. Will any one say that Atma is annihilated at the time ? If he does, it is not correct; for at the very next moment when fresh ideas arise it becomes conscious of them. The result is, that Atm4, really exists in its Absolute, Non-relative nature, even while there is a cessation of ideas. It appears to us in its Relative nature as the knower, when there exist objects to be known. This change of the aspect does not affect, in the least, the real nature of Atmé. The Upanishads allude to the Absolute, Non-relative Atma in the folowing words :— 21. This is his (true).nature (ag. found in sound sleep), which is free from desire, sin, and fear. As in the embrace of &amp; beloved wife one is unconscious of aught else, so, embraced by sound sleep, this Purusha is unconscious of all, without or within. This is his (true) nature, when all desires are sutisfied, when the only desire is for self, where there is no desire, where there is no grief.” 22. “Then, the father is no father, the mother is no mother, the worlds no worlds, the gods no gods, the Vedas no Vedas. Then the thief is no thief,/the murderer of a Brahmana no murderer of a Brahmana, the Chandéla no Chan-. dala, the Paulkasa no Paulkasa, the religious mendicant no religious mendicant, the ascetic no ascetic ; he is unconnected with aught that is holy; he is unconnected with sin; for he: is then beyond every grief of the heart.” 23. “ He sees not being thus (in profonnd sleep), (it is.not (literally) true, for he does see), but while seeing, he sees not; for (actually) there is no loss of sight to the see-er, since it has not been destroyed ; but there isnosecond, no object separated. from himself which he may see.”</p>
+<p>XXxix Strutis 24 to 30 repeat the words of S‘ruti 23 in regard to the act of smelling, tasting, speaking hearing, minding, touching and knowing. 31. ‘ Wherever some other thing (seemingly) appears to: exist, there one may see another thing, smell another thing, taste another thing, speak (to or with ) another thing, hear another thing, mind or touch something else, and know another thing.” 32. “Like (pure) water, the one see-er exists, without duality. This (profound sleep) is the Brahma world, O King of Kings ;” thus Yajnavalkya instructed him.* “This is his highest aim, his highest wealth, his highest world, his highest. bliss. Of this bliss all other beings enjoy only a part.”</p>
+<p>Rerihad Aranyaka Upanishad, Chapter, IV, Third Bradhmana.</p>
+<p>Srotion XAIII “ That which is Immensity is felicity, there is no felicity in Exiguity ; ; Immensity alone is felicity ; Immensity, therefore, is worthy of enquiry.’ “That Immensity, O Lord” {said Narada to Sanat Kuméara),“ is sought by me.”</p>
+<p>Srorion XXIV. 1. “Immensity is that of which none can see, of which none can hear, and of which none can know. Exiguity is that of which another can see, of which another can hear, and of which another can know. Verily, that which is Immensity is immortal and that which is Exiguity is mortal.”</p>
+<p>Chhandogya Upanishad, Chapter VIZ. An agnostic might perhaps question at this stage the Benefit arising benefit likely to accrue from acquiring the from the Knowledge knowledge of self; because he would say of Self, that the real self, whether one knows I¢ or not, remains all along the same and unchanged, and that it. would make no difference whether one knows Zé or femains ignorant of It, for, in both. cases, Atma ‘is not in the least.<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">15</a></sup> affected. This objection does not apply to the case of u knower of self who having realized the Real Entity, finds himself immortal. While the case of an agnostic stands ona different footing. His standpoint is, that the Real Power is unknowable and thus, so far as thé knowledge of self is concerned, an ignorant person and an agnostic, however learned, stand on the same footing. Both of them acknowledge without hesitation that they are unable to discern the Real Power underlying all the phenomena, as well as the phenomena in their ultimate nature. Ido not understand what satisfaction Mr. Herbert Spencer obtains from all his philosophy when he is ignorant of his own real self; does not know what his end will be, and is not quite sure as to the ultimate nature of the relative realitles. It is altogether otherwise in the case of a knower of Brahma. His Atm4 certainly remains as it ever was, but his ignorance of self has been removed. I was only the ignorance of one’s own real nature which caused him to believe that he was liable to pleasure and pain and life and death. But on acquiring the knowledge of Atma (self) one comes to know that the Reality underlying all phenomena is his own self which is Indivisible, Finer than the Fine, Absolute, Infinite, Unchangeable, Self-conscious, and from which all the relative phenomenal world derives its existence. Is not, therefore, ignorance, the lot of an agnostic, a@ misery; and knowledge, the lot of a knower of self,.a bliss ? The knower of self is highly praised by the Upanishads, They, in fact, say “that the knower of Brahma is Brahma Itself.” I might give here several quotations from the Upanishads bearing on the point, bat I refrain from so doing as. they will fill much space ; and I would avoid, as far as possible, tiring the reader, who, however, if interested in the subject, will find little difficulty in referring to them in the original works, or to translations from which I have already made copious extracts.</p>
+<p>xLi Much praise is due to Swimi Daydnanda Saraswati, whose teachings have, during the present age of Swami Day&amp;nanda</p>
+<p>Atheism and Materialism, roused once Saraswati.</p>
+<p>more the sleeping sons of Arya-Varta to explore their Vedic mines of true knowledge. It was, indeed, the Grand SwAimi who stopped the torrent which was hurling down the youths of Modern India to Atheistic views or to religions Samajas which do not acknowledge the revelation of the holy Veda ; and it is due to his efforts that even those of our countrymen who are only conversant with languages other than Sanskrit and like manners foreign to us, have begun to look with reverence on the Vedas and Shastras. It may, however, be said that Swami Daydnanda Saraswati himself was not a Brahma Jnani or an Atamvit (knower of self). His philosophical thoughts did not even go so far as those of Mr. Herbert Spencer haye done. He believed in the Ultimate Absolute Existence of Matter (Prakriti), of Individual Soul (Jivatma), and of God (I'shvara). It is not understood how the Swami believed in the Omnipresence of God (I'shvara), when he at the same time believed in the Absolute and Independent Existence of the two other entities, v¢z., Matter (Prakriti) and the Individnal Soul (J’iva). How do the Arya SamAjists meet the objection, that Matter and Individual Souls, having respective independent existences of their own, cannot allow the God to remain omnipresent ‘and all-pervading ; they are bound to cripple Him logically and render Him a finite and conditioned I'shvara. This objection does not apply to us who believe the Atm&amp; *to be the only material, instrnmental, and final cause of all the phenomena. Their (the Arya SamAajists) statement of the Omni- ‘presence of Hther (Akasha) in all the other elements, to prove the omnipresence of God, does not stand ; because, the fact that it was froma Ether that all the other elements evolved (as effects do from cause) is not denied by the Swimi, and, therefore, as effects can never exist independently of their cause, the other elements exist in their cause, viz., Ether, and hence the ‘omnipresence of the latter in the former. But the Swémi does not believe, in this sense, that the Matter and the Individual Souls are effects of I'shvara (God) (its cause). If he were to believe that God is the cause, and the Universe Its effects only, then his doctrine of the independent nature of Matter and Soul falls to the ground ; because the cause in its own nature and as seen in its effects is really never changed. No difference takes place in the ndture of gold if it is turned into ornaments, or if water is turned into ice, and so on. The Existence of the Trinity which the Swami preached is a relative and not an ultimate’truth ; and I would, therefore, exhort my brethren of Arya-Sam4j to try and find out the ultimate truth which the founder of their SamAajic religion failed to teach them. Greater praise is due to Madam H. P. Blavatsky, who, Madam Blavatcky though of a foreign nation, did so much for andthe Theosophi- the revival of Ancient Sanskrit Literature eal Society. and Brahma-Vidy4.. Praise is also due to those members of the Theosophical Society, whose energies are inexhaustible in the search for the-invaluable truths of the Ancient Aryan Literature, at present lying shadowed in darkness—lost however only to be regained, let ns hope, by steadfastly continued research. A great impetus has been given by the Theosophical Society to the movement started by Swami Daydnanda Saraswati in the interests of the study of she Ancient Sanskrit Literature. When so much has been done within the last twenty-five years by Swimi Dayananda Saraswati, othe nae Advice’ Madam Blavatsky, and the Theosophical</p>
+<p>Society, with the view of creating an interest in the study of Vedic Literature, I venture to advise my readets to try and fit themselves for the study of Brahma- Vidya. I trustfully venture to say that they will thus finally attain liberation from re-incernation, by the’ realization of Self, which is the only Reality, the substratum of all appearances. I venture to express the hope that the reader will earnestly take the subject to heart, and studiously examine it for himself; and not lose the opportunity afforded him of removing the ignorance of Self, under which his Soul is labouring. Thus too, says the Upanishad :—</p>
+<p>Karua Upanispap—Sixra Vai. 4. “Tf here (in this life) one is able to comprehend Him Brahma) before the death of the body, he will be liberated from the bondage: of the world; if one is not able to comprehend him he is destined to assume another body (in this world).”</p>
+<p>Kena Upanisaap—Szconp Sxotron. 5. “Ifin the present incarnation a person knows the soul, then the true end (of all human aspiration) is gained, if a person in this present incarnation does not know the soul, there will befal him great calamity. The wise who discern in all beings oneness (the nature of Brahma), become immortal abandoning all desires of this world.”</p>
+<p>HAR NARAYANA.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0054.jpg" alt="Page 54 of the scan: a picture, a plate or a page with little text." loading="lazy" width="660" height="990">
+<figcaption><strong>Scan page 54.</strong> Page 54 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 11–54 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Vedic_Philosophy_or_an_Exposition_of_the_Sa.../nid=239922">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p11-1">
+<p>The reader is recommended to go through this work before reading the “Introduction.” Strange as this may seem the suggestion is made for the ‘yeason that there isso much of explanation in the I&gt;troduction that it is better the reader should meet subscquentiy than beforchand with an explanation of matter which has not yet met his eye.&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-1">
+<p>For a fuller account of the process of the composition of the elements and their product—the material universe—, one must study S’ri S‘ankarAcharyé’s Panchi Karana.&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>It is also translated as “ Pagsivity.”&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>Vide the Rig-Veda Mantra quoted in the beginning of Chapter I, and Mann Smriti, Chapter I, S‘loka 80, quoted at the end of Chapter I, Part I, of this book,&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>First Principles, Part I, 4th Edition.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>The italics are mine,&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>of the real nature of the object of worship, and this mode of worship proves beneficial in two ways, véz., (1) that the worshipper *For meditation is, I presume, that act of the mind by which it seeks within, either the law of the phenomena which it has contemplated without, or semblances, symbols, and analogies corresponsive to the same,</p>
+<p>Webster,&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>[Skt.] Mathew’s Gospel, Chapter II, Verses 13 to 15 and 19 to 21,&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>Paul’s Epistle to the Hebrews, Chapter VI, Verse 20, and Chapter [Skt.] Verses 17 and 21. { Paul's First Epistle to the Corinthians, Chapter XIL1, Verses 9-13.&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Hirst Principles Part I, 4th Edition.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>The italics.in this sentence are mine,&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>knower i in one state, knowledge i in the other, and @ thing known in the third.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>Vide quotation No 10,&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>Dr, E, Réer, from whose translation I take the above extracts from Kena Upanishad (with certain modifications), gives in the form of'a foot-note the ‘following remarks of S'ri S‘ankarAcharya on this passage :—-“ A pupil who has -.attentively followed the exposition which has been given on the nature of Brahma in the first section, is compelled to think that he knows Brahma perfectly. It is the well-defined meaning of all writings on the Ved4nta, that _ the Self or Soul of every one who knows, is Brahma, Further, the idea of - Brahma is in this Upanishad introduced by the passage: “He who is the ear of the ear;”—‘ and firmly established by the passage: “That which is not manifested by speech, kc.” Lastly the decision of the school of the Vedanta is given in the words:—“He is even different from what is known, &amp;c.” Notwithstanding these apparent reasons, the pupil is wrong in supposing that he has obtained a perfect (perceptible) knowledge of Brahma. Of everything which may become an object of knowledge, a perfect or definite (perceptible) knowledge is possible; but not soofathing which cannot become-such an object. This is Brahma; for he is the knower, and the knower may well know other things, but not make himself the object of his knowledge (or if we should render this. in modern phraseology: The subject of knowledge, “I who know,” can never become its object; for Having become object, it ceases to have the nature of subject), in the same way as fire can burn other things but not itself, (What s contrast to the system of Fichte!) Nor can it besuid, that Brahma may be made the object of the knowledge of another; for beside him, none that knows exists.”&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>Janaka, the king of Videhas.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="note.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: NOTE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+NOTE
+</div>
+</div>
+</a>
+<a href="part-i-preliminary-essays.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. PART I, PRELIMINARY ESSAYS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. PART I, PRELIMINARY ESSAYS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

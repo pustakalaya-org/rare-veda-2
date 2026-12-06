@@ -1,0 +1,576 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-240110-text/xi.html">
+<link rel="prev" href="x.html">
+<link rel="next" href="part-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=48da8e47c0"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. XI - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-xi" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. XI
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Religious Quest of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-religious-quest-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE RELIGIOUS QUEST OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-abbreviations.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF ABBREVIATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I. HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-theism-of-the-vedanta-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE THEISM OF THE VEDANTA SUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. X
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. XI
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="xi.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. XI
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-xi" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 XI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. PART II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. PART III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX C
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-d.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX D
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-e.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX E
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-xi" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 XI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-xi">Chapter 10: XI<a class="headerlink" href="#chapter-10-xi" title="Permanent link">&para;</a></h1>
+<h2 id="101-xi">10.1 XI<a class="headerlink" href="#101-xi" title="Permanent link">&para;</a></h2>
+<p>WE have already seen that in the most erotic types of Vaisnavism the relation of the worshipper to the god is represented as that of a mistress to her lover. The worshippers are to be Radhas to the sole male Krisna. Similar in its use of the sexual emotions for religious ends is the Sakti worship which may be described as a parallel morbid growth on the side of Saivism to the madhurya of erotic Vaisnavism. The intrusion of such emotions within the sphere of religion is no uncommon phenomenon, but nowhere, perhaps, has it been carried to such an extreme or systematized with such elaboration as in India and in the literature of the Tantras. The worship of the earth as a mother, and the grouping into pairs of gods viewed specially in the aspect of Creators, or the combination within the person of one such deity of the functions of both the sexes, are religious phenomena that were, no doubt, very widely spread in early times and that suggest themselves naturally enough to primitive thought: The combination Dyavaprithivi, for example, is one which can be paralleled in many réligious contexts besides that of India. It is of interest to note that-inya Brahmana of the Yajur Veda Prajapati is androgynous,! while a dual form of Siva and his consort called Ardhanarigvara? belongs to the same circle of ideas. Such sexual dualisms, however, and the view of things which suggests them, do not appear to have been prominent in the more aristocratic Aryan tradition. No more than the Olympian deities of Greece do the Vedic sky gods seem to suggest<sup id="fnref:p195-1"><a class="footnote-ref" href="#fn:p195-1">1</a></sup><sup id="fnref:p195-2"><a class="footnote-ref" href="#fn:p195-2">2</a></sup> to their worshippers the grosser aspects of these relationships. As in the case of Greece, so also here, we must suppose the invasion of that lordlier culture by aboriginal races ‘ with their polygamy and polyandry, their agricultural rites, their sex emblems and fertility goddesses’! When we turn from the Vedic gods to such a deity as the wife of Siva, presenting herself in many forms and under many names, it scarcely needs the testimony of the /Yarivamsa to assure us that she was really a deity worshipped by the savage tribes of ‘ Sabaras, Barbaras, and Pulindas’.? To such peoples the simplicities of life, birth especially and death, bulk larger and press more urgently upon them than more.complex problems, and the god who is greatest in their/eyes is“~he or she who represents and controls these very real facts. Such a deity or such a group of deities is represented under the various aspects and titles which have been combined’ in India into one goddess who is par excellence Mahadevi, the great goddess, Reflection when it first arises and expresses itself under the forms of the imagination is able to adopt such a, deity and make use in that context of the mythological conception that the original creative principle is female. At the same time the fact that the earth is not only the ‘common mother’,</p>
+<p>Whose womb immeasurable and infinite breast</p>
+<p>Teems and feeds all, but also the receiver of the bodies of the dead, made possible the union in her person of many aspects both of graciousness and of terror. There can be little doubt that Devi or Durga is a combination of many deities, as her husband probably is also. The many non-Sanskrit names which she bears—such as, for example, Vasguli and Thakurani—indicate some of the ‘earth mothers’ whose worship she has absorbed. She represents undoubtedly a syncretistic combination of various aspects of the secret of life and of reproduction.» The worship of the male and female powers in a joint sovereignty usually<sup id="fnref:p196-1"><a class="footnote-ref" href="#fn:p196-1">3</a></sup><sup id="fnref:p196-2"><a class="footnote-ref" href="#fn:p196-2">4</a></sup> gives place presently to a recognition of the female principle as the more ultimate.” Just as this deity is the ‘mother’, Ambika, so she is Kumari, the maiden» She corresponds both to the Greek earth-goddess, who is ‘ Kourotrophos ’, ‘ rearer of the young’, and to Koré, the earth maiden, represented crudely in one image as covered with innumerable breasts.1 At the same time she is Parvati, the mountain goddess, she ‘who delights in spirituous liquor, flesh, and sacrificial victims’,? dwelling in sepulchres,? true spouse of Siva. The place that the worship of this goddess has in ordinary polytheistic Hinduism does not concern us here. What interests us is to see how this deep-seated and primitive faith in the mother-principle, as the ultimate secret of the universe, again and again asserts ‘itself in-alien surroundings with a strength that raises this female deity to a place approaching that of sole god. Buddhism would seem to be little likely to harbour such a worship ; and yet, just as these goddesses made their way among the higher deities of the Aryan pantheon, so they found a place also within this atheistic system. It is indeed maintained by some that it was’by the way of Buddhism that the Tantric doctrine in its later form, as Sakti-worship, was able to climb upwards from its lowly origin and obtain recognition within the pale of. Brahmanism.* It need not surprise us that this type of worship should have been able to assert itself among the Tibetan and Nepalese Buddhists, The austere Hinayana system had already given place in these regions to a theistic Mahayana which was more able to satisfy religious longings. There was not at the same time in that form of the religion strength to resist the invasion of instincts scarcely less deep but far less worthy. From being a worship followed by aborigines and outcastes Tantrism passed by the help of Buddhist prestige to take its place, in the twelfth or thirteenth century,among the higher classes. We are told that<sup id="fnref:p197-1"><a class="footnote-ref" href="#fn:p197-1">5</a></sup><sup id="fnref:p197-2"><a class="footnote-ref" href="#fn:p197-2">6</a></sup><sup id="fnref:p197-3"><a class="footnote-ref" href="#fn:p197-3">7</a></sup> ‘even now the Tantric deities prefer to be worshipped by the lower classes (rather) than by Brahmans. In many localities Durga is worshipped first by the untouchable classes and then by Brahmans. Brahmans have to wait in some villages till the piyaé has commenced at some Hadi’s house in the neighbourhood. The /ayadratha Yamila says the Devi likes to be worshipped by, oil-pressers’.) So also in the worship of Sitala Devi and in the Dharma-worship—both of them cults that, as they are found in Bengal, include many Buddhist and Tantric elements—the priests are called ‘Dom Pandits’, an evident indication of their outcaste origin.” Whether or not it was the patronage of Buddhism that secured for a worship of origineso humble admission within higher circles, it is at all events the case that Tantrism with its regiment of female deities was early a luxuriant growth among the Mahayana Buddhists of Nepal and Tibet and the adjoining provinces of India. It is believed that in Udyana (the modern Suwat) it had its birth, but it may well have sprung up in more than one environment. |Wejsee it already full blown in what is called Vajrayana, a form of Mahayana doctrine which ‘conceives the existence of Niratma Devi at the top of the formless (avi#pa) heaven’, in whose embrace ‘the mind bent on bodhi’ ‘enjoys something like» the pleasures of the senses ’.* This word, Vajra, thunderbolt or diamond, which at the same time signifies the pxal/us, ‘sums up in itself all the cosmic mysteries and ritual observances of Buddhist Sivaism ’.* ‘Vajrasattva ... is the supreme Buddha, who manifests the primordial reality, at once creative and immanent.’® It is evident that Buddhism had developed many aspects that invited the appearance within it of this morbid growth. Dharma was sometimes worshipped as a female divinity. She was Adimata and Buddhamata, the mother of all the Tathagatas. Again we find Tantric Buddhism pursuing the<sup id="fnref:p198-1"><a class="footnote-ref" href="#fn:p198-1">8</a></sup><sup id="fnref:p198-2"><a class="footnote-ref" href="#fn:p198-2">9</a></sup><sup id="fnref:p198-3"><a class="footnote-ref" href="#fn:p198-3">10</a></sup> Pravritti marga and aiming at ‘the realization of the unity of the Adi-Buddha and the Adi-Prajita (Purusa and Prakrit2) through the love and enjoyment of the world’! Just as the wife of Siva bears among her thousand names that of Mataiigi, of Candalika, and others equally suggestive of the impure and despised castes, so within the Tantric Buddhism of Nepal we find female deities bearing these and similar names, virgins (kumdari), mothers and ‘terrible sisters’® These are the Taras, wives of the Bodhisattvas, who correspond to the Sakti of Hinduism, just as alongside of them Avalokita and Vajrapani assume titles of Siva, the Lokegvara or the ‘ black-throated one’. That is evidence sufficient of the manner in which Buddhism from the tenth century onwards waS permeated with Tantric ideas, so that Acyutananda in the sixteenth century could say, ‘I tell you, take refuge in Buddha, in mother Adi Sakti or the primordial! energy (i.e. Dharma)’.’ It is not difficult to understand how into the central shrine of Buddhism, left ‘empty, swept and garnished ’, there should enter and possess it this power, crude and gross enough, but at the same time very real and potent. It was the same with Sivaism. The great God Himself had come to represent the Unknown, the Impersonal, the Inert. He had.come to be recognizes as the deity of philosophy, the wérguna, the unknowable. This goddess—Kali, Candi, or Sakti, or whatever her name might be—is the creator of the world seen and near, a personal divinity upon whom faith can rest. Similarly Candi is Mahamaya of the Vedanta, a merciful goddess, who can ‘assuage the pain of troubled hearts’, more real and dear than the remote Unmanifested. It is the same story as we found writ so large upon the history of the Vaisnavite cults: ‘The worship of the Unmanifested laid no hold on my heart.’ It may seem strange that this deity should lay any other grasp than that of horror and repulsion upon any heart. Who</p>
+<p>1 Modern Buddhism, p. 8. 2 Poussin, Opindons, p. 386,<sup id="fnref:p199-1"><a class="footnote-ref" href="#fn:p199-1">11</a></sup> would expect that when men turned away from Siva, ‘lying’, as the Puranas represent him, ‘like a corpse’, it would be to turn from him to the figure of Sakti or Kali, represented in the same connexion as dancing upon that corpse ‘in destructive ecstacy’? But we have by this time ceased to marvel at any transformation that the desiring heart can accomplish. It is well to remember, too, that there was a domestic and genial side to the character of Siva and his consort, Uma, and upon that the popular heart in Bengal at least laid hold. Perhaps that helps to explain the claim that one reason for the spread of Sakti worship was ‘its great tenderness’, which made it ‘religiously extremely attractive’.! Under such influences as these—with Buddhism on the one hand bequeathing to it its waning prestige, and on the other strengthened in its appeal by the natural reaction from the Sunya Vada, the ‘way of nothingness —Sakti-worship spread steadily in Eastern India. It was undoubtedly also helped at the same time by the fact that, as its whole history and the names of the goddess it adores suggest, it answers to many fears and passions that are deep in the human soul and seem to be part of the secret of the universe. In the union within it of the forces of lust and death seemed to lie the key to the ‘inmost, ancient mysteries’ These mystic suggestions, in combination with the gross and savage instincts which this worship pretended to sanctify, gave the Sakti sect its widespread and sinister influence.“ Human sacrifices have generally been recognized as peculiarly acceptable in the worship of this goddess, and in the Mdlatt Madhava of Bhavabhiti such a sacrifice of a chaste virgin to Camunda is described.” But it is another kind of sacrifice that is more often demanded in this worship in which lust lies so hard by hate. In the Sahajiya cult, which owed its origin to the Vamiacari Buddhists,? and is celebrated by the Bengali poets, Kanu Bhatta in the tenth century, and Candidas in the fourteenth, we have this aspect of Tantrism frankly presented. ‘The</p>
+<p>1 D.C. Sen, p. 251. 2 Ibid., p. 38. woman’, says Candidas, ‘ will sacrifice herself entirely to love.... She must plunge herself headlong in the sea of abuse, but at the same time scrupulously avoid touching the forbidden stream.’! ‘Hear me, friends, he says again, ‘how salvation may be attained through love for a woman... . He that pervades the universe, unseen by all, is approachable only by him who knows the secret of pure love’? The prescription for this way of salvation is thus described in one of the Tantras: ‘A dancing girl, a girl of the Kapali caste, a prostitute, a washerwoman, a barber’s daughter, a Brahman girl, a Siidra girl,a milkmaid, a girl of the Malakar caste—these nine are recognized as the legitimate subjects for Tantric practices. Those that are most clever among these should be held as pre-eminently fit; maidens. endowed with beauty, good luck, youth, and amiable disposition are to be worshipped with care, and a man’s salvation is attained thereby.’ ? ‘Tantrism rests on the principle that of all the illusionsand everything is illusion—the illusion called woman is the most sublime, the most necessary to salvation.’ ‘No infamy, not excluding incest, is omitted from. the worship of woman (strz piija), the supreme divinity.’ As the dyer effaces stains on a garment by means of his dye, so the thought can be purified by impurity and desire can cast desire out.’ This Tantric religion—as its own books declare, and as its character certainly indicates—is a religion for the Kad Yuga. Its theory is that man is accepted as a creature of passions, and that by the very means of these he is to ‘cross the region of darkness’. Those things that have most of all caused man’s ruin—the five Wakaras, as they are called—madya, wine; mantsa, flesh; matsya, fish; mudrd, mystic gesticulations ;° and maithuna, sexual indulgence—are to be made the very<sup id="fnref:p201-1"><a class="footnote-ref" href="#fn:p201-1">12</a></sup><sup id="fnref:p201-2"><a class="footnote-ref" href="#fn:p201-2">13</a></sup><sup id="fnref:p201-3"><a class="footnote-ref" href="#fn:p201-3">14</a></sup><sup id="fnref:p201-4"><a class="footnote-ref" href="#fn:p201-4">15</a></sup> means of his salvation. ‘Siva desires to employ those very poisons in order to eradicate the poison in the human system. Poison is the antidote of poison.... The physician, however, must be an experienced one. If there be a mistake as to the application, the patient is like to die. Siva has said that the way of kulacaéra, is as difficult as it is to walk on the edge of a sword or to hold a wild tiger”! Limitations have to be prescribed in this dangerous remedy ‘when the Kali Yuga is in full strength’. The ‘three sweets’ should be used instead of wine, and the maithuna should be with sviyd Sakti. ‘He who worships the great Adya Kali with the five makaras, and repeats her four hundred names, becomes suffused with the presence of the Devi, and. for him there remains nothing in the three worlds that is beyond his powers.’ ? These last words suggest how close is the relation of this strange cultus to the Yoga with its desire for magic powers. It has been said of the Yoga that ‘two currents of thought meet in it. One is Sankhyan rationalism; the other is barbarous superstition’. That description applies equally to the Saka system. Its metaphysics is the metaphysics of the Sazkhya, but it is the Sazkhya linked to a mythology that has its roots in the darkest fears and the grossest passions of the human soul. The combination seems a strange one, but the fact that the thought of the Sa#khya is still to a considerable extent primitive thought, and that its forms are as yet largely governed by imagination, makes such a combination possible. It has been maintained that all the goddesses of mythology were abstract nouns, That is certainly far from being the case, but perhaps it may be accepted as true that female deities are more capable than others of being identified with ideas, when early speculation is struggling to find some medium of expression. ‘And, further, the Sazkhya has no ethical content such as would make it incongruous ? The commentator Jaganmohana Tarkalamkara, quoted by Avalon, p. cxvi.<sup id="fnref:p202-1"><a class="footnote-ref" href="#fn:p202-1">16</a></sup> with the grossest conceptions of popular superstition. On the contrary, there is much in its purely unmoral and intellectual categories that leaves room within it for magic and sorcery and a belief in demonic powers. It is easy to see that the Prakriti and the Purusa of the Sa#khya and its doctrine of the creation of the world by the exercise upon slumbering Prakritt of a ‘magnetic influence’ are capable enough of being directly identified with such deities and such conceptions as those of the Sakti cult. ‘This universe,’ says Siva, in the Mahanirvana Tantra, addressing Devi, ‘ from the great principle of mahat (mahat-tatva, intelligence) down to the gross elements, has been created by thee, since Brahman, cause of all causes, is but the instrumental cause. ... Thou, the supreme Yogini, dost, moved by his’ mere desire, create, protect and destroy this world.’! What is called ‘Great Brahma’ in the Bhagavadgita,? mila-prakriti, the womb into which the seed is cast from which the universe is born, is Sakti. From the dual principles of Siva and Sakti is evolved the universe, which is ruled by Mahesvara and Maheégvari.2 But, as a matter of fact, this is not a reign of equals, for at the dissolution of the universe, while Siva, as Kala, devours all, his consort devours Mahakala himself, and is, therefore, ‘the supreme, primordial Kalika’.* * Because thou devourest Kala, thou art Kali, the original form of all things, and because thou art the origin of, and devourest, all things, thou art called the Adya Kali. Resuming after dissolution thine own form, dark and formless, thou alone remainest as one, ineffable and inconceivable.’® Again, Siva says, ‘Listen to the reasons why thou (Sri Devi) shouldst be worshipped, and how thereby the individual becomes united with the Brahman. Thou art the only Para Prakriti of the Supreme Soul, Brahman, and<sup id="fnref:p203-1"><a class="footnote-ref" href="#fn:p203-1">17</a></sup><sup id="fnref:p203-2"><a class="footnote-ref" href="#fn:p203-2">18</a></sup><sup id="fnref:p203-3"><a class="footnote-ref" href="#fn:p203-3">19</a></sup><sup id="fnref:p203-4"><a class="footnote-ref" href="#fn:p203-4">20</a></sup> from thee has sprung the whole universe, O Siva, its mother... Thou art the birthplace of even us (Brahma, Visnu, and Siva); thou knowest the whole world, yet none know thee,’ The process of manifestation is one in which throughout, in agreement with the whole bias of Sakti conceptions, sexual ideas predominate. ‘The dual principles of Siva and Sakti. pervade the whole universe, and are present in man in the Svayambhi-linga of the miladhara and the Devi Kundalini, who, in the serpent form, encircles it. 1 There are Bindu, Bya, and Nada at various stages in the evolution, these being explained as Siva, Sakti, and theis relation to each other. Each manifestation has its Sakti, ‘ without which it avails nothing’? Throughout its symbolism and pseudo-philosophizings there lies at the basis of the whole system, if it can be called a system, the conception of the sexual relationship as the ultimate explanation of the universe. There are male and female forms of all the manifestations of the Para-brakman, but the female aspect is the more fundamental, and ‘there is no neuter form of God’.<sup id="fnref:p204-1"><a class="footnote-ref" href="#fn:p204-1">21</a></sup></p>
+<p><em>Scan pages 195–204 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Religious_Quest_of_India:_Indian_Theism_fro.../nid=240110">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p195-1">
+<p>Barth, 2. [Skt.] p. 200.&#160;<a class="footnote-backref" href="#fnref:p195-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-2">
+<p>D.C. Sen, p. 231. Cf. Barth, 7. Z, p. 200, note.&#160;<a class="footnote-backref" href="#fnref:p195-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p196-1">
+<p>Murray’s Four Stages of Greek Religion, p. 78.&#160;<a class="footnote-backref" href="#fnref:p196-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p196-2">
+<p>ERE, V, p. 118, article Durga.&#160;<a class="footnote-backref" href="#fnref:p196-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p197-1">
+<p>Murray’s Four Stages of Greek Religion, p. 78.&#160;<a class="footnote-backref" href="#fnref:p197-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p197-2">
+<p>Moh. IV. 6. 8 Moh, VI. 23.&#160;<a class="footnote-backref" href="#fnref:p197-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p197-3">
+<p>Mahamahopadhyaya Haraprasad Sastri in AZodern Buddhism, p. 27.&#160;<a class="footnote-backref" href="#fnref:p197-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-1">
+<p>Modern Buddhism, p. 12. 2 D.C. Sen, p. 31.&#160;<a class="footnote-backref" href="#fnref:p198-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-2">
+<p>Mahamahopadhyaya Haraprasad Sastri in Modern Buddhism, p. 6.&#160;<a class="footnote-backref" href="#fnref:p198-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-3">
+<p>Poussin, Opinions, p. 379. [Skt.] Ibid., p. 379.&#160;<a class="footnote-backref" href="#fnref:p198-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-1">
+<p>Sunya Samhita, Modern Buddhism, p. 127.&#160;<a class="footnote-backref" href="#fnref:p199-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-1">
+<p>D.C. Sen, p. 40. 2 Thid., p. 44.&#160;<a class="footnote-backref" href="#fnref:p201-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-2">
+<p>Ibid, p. 42, quoted from the Gupta Sudana Tantra.&#160;<a class="footnote-backref" href="#fnref:p201-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-3">
+<p>Poussin’s Opzzions, pp. 403, 405, 406.&#160;<a class="footnote-backref" href="#fnref:p201-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-4">
+<p>Mudré is also explained as parched grain, and as the young woman associated with the ritual and previously initiated and consecrated. (Poussin's Oftnions, p. 403, note.)&#160;<a class="footnote-backref" href="#fnref:p201-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-1">
+<p>Mahdnirvana Tantra, [Skt.] (Avalon),&#160;<a class="footnote-backref" href="#fnref:p202-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-1">
+<p>Mahdnirvana Tantra, 1V (Avalon, p. 49), ‘Under the influence of the gaze of Purusa Prakriti commences the world-dance’, Avalon, loc. cit., foot-note.&#160;<a class="footnote-backref" href="#fnref:p203-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-2">
+<p>XIV. 3. [Skt.] Avalon, p. xxvi.&#160;<a class="footnote-backref" href="#fnref:p203-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-3">
+<p>Mahénirvana Tantra, V (Avalon, p. 49).&#160;<a class="footnote-backref" href="#fnref:p203-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-4">
+<p>Op. cit., IV (Avalon, p. 50). ? Avalon, p. xxvi.&#160;<a class="footnote-backref" href="#fnref:p203-4" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-1">
+<p>Ibid., p. xxiv, ‘not Brahma, Visnu, Rudra create, maintain, or destroy ; "but Brahmi, Vaisnavi, Rudrani. Their husbands are but as dead bodies’ Kudjiki Tantra, chap. i, quoted in Avalon, note to P 2 eGstananda-taraigini, chap. iii (Avalon, p. xxviii).&#160;<a class="footnote-backref" href="#fnref:p204-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="x.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. X">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. X
+</div>
+</div>
+</a>
+<a href="part-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. PART II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. PART II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

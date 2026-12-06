@@ -1,0 +1,1083 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-239920-text/the-rigveda.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="notes.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=48da8e47c0"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. THE RIGVEDA. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-the-rigveda" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. THE RIGVEDA.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Rigveda (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rigveda-the-oldest-literature-of-the-indians.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE RIGVEDA: / THE OLDEST LITERATURE OF THE INDIANS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. THE RIGVEDA.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-rigveda.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. THE RIGVEDA.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-rigveda" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE RIGVEDA.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-matters-names-and-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF MATTERS, NAMES, AND WORDS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-bible-passages.html" class="md-nav__link">
+<span class="md-ellipsis">
+II. / BIBLE PASSAGES.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-rigveda" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE RIGVEDA.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-the-rigveda">Chapter 1: THE RIGVEDA.<a class="headerlink" href="#chapter-1-the-rigveda" title="Permanent link">&para;</a></h1>
+<h2 id="11-the-rigveda">1.1 THE RIGVEDA.<a class="headerlink" href="#11-the-rigveda" title="Permanent link">&para;</a></h2>
+<p>these show only portions, each assigned by tradition to a single family,’”? in which they were long preserved as a family inheritance. These are in order the hymns of Grtsamada, Vigvaimitra, Vamadeya, Atri, Bharadvaja, Vasistha and their descendants. The internal arrangement of these Mandalas bears distinct traces of the work of asingle school; the hymns in each are arranged in groups according to the gods addressed ; and these groups always follow the same order, —first the hymns to Agni, then those to Indra, etc. Inside the groups the position of the hymns is determined by the number of verses in diminishing order; where this principle seems violated, the hymns are either to be separated into shorter ones or they found a place in the collection only ata later date. The eighth book contains chiefly hymns of the Kanva gens, but shows no prevailing principle in their arrangement. Book 9 seems to betray a different origin, all its hymns being addressed to one divinity, the inspiring Soma, honored as a god, and being arranged with reference to the metres. The youngest portion is Books 1 and 10, which, with beautiful examples of Vedic lyrical poetry, also show productions of the latest period of Vedic time, and even of the time of compilation. The fourteen groups of-the first book, each hymns of one family, show the same principle in their arrangement as the family books; the tenth shows smaller collections (¢.g., liturgical) ; the whole Manilala gives the impression of a subsequent compilation of religious and secular pieces not collected before, Since the time at which our collection was closed, about the year 1500 sc. the text has been handed down, though for centuries orally,” with the most painstaking care, so that since that time, nearly 3000 years ago, it has suffered no changes whatever ; — with a care such that the history of other literatures has nothing similar to compare with it. The Indians were not, satisfied with one form of the text, but made several: grammatical treatises were written upon the mutual relations of the various forms? and other like precautions taken. But it is true that at the period of compilation much had become unintelligible; a method of exposition had gained currency which to a certain extent replaced the text, and it is probable that only few hymns then preserved exactly the same form in which they were composed. For example, it is easy to show that in many hymns the order of the verses is changed and that in others verses not belonging to the hymn have been interpolated. Many such erratic portions were collected by the scholiasts in places where from the occurrence of the same or similar words they inferred a similar sense (cf. p. 10*); others show themselves to be modern, and in part very senseless, variations of old hymns or additions made by the priests for the support of their doctrine.”</p>
+<p>Little need be said of the external form of the hymns; this language is an exceedingly ancient popular dialect,® which differs, in all grammatical points (accentuation, phonetics, word-formation, declension, conjugation, syntax) and in its vocabulary, from the later artificial Indian language, the Sanskrit * of the law-books, epics, dramas, etc.,<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">1</a></sup> in a much greater degree than, eg., the language of Homer from the Attic. Here the wonderful imagery of the language shines out in transparent clearness and exuberance of sparkling brilliancy ; its forms of expression are poured forth as from an inexhaustible spring ; we meet everywhere originality, richness of diction, pushing growth and buoyant life, which, not yet fettered as in later Sanskrit by the iron-bound canons of a learned grammar, give us glimpses of the development and history of the language, in the laboratory of that immense intellectual product, through which the languages of our family have become the most cultivated of all tongues.*! In a certain sense this dialect too is artistic; it is, like the language of Homer, though to a smaller degree, a poplar artisticior poetic speech developed in the guilds of singers, and the many conventional turns of expression in it plainly prove that the art of song had long been fostered and practised among .the people.® Here, as in Homer, we often find fixed epithets, formulaic expressions confined to certain connections, rhetorical adornments, idioms and whole passages which repeatedly re-occur unchanged or with slight variations. Assonance, Homoioteleuta, Parachesis and other rhetorical figures, and especially the most varied play upon words, are of frequent application ; the refrain, repeating some principal thought, is used with great freedom.</p>
+<p>The syntactical relations are usually clear; in the use of case and mode much more of the original fullness of the language is preserved than in Sanskrit or the classical tongues. But since pure Syntax, the developed structure of periods, was not yet matured, it is sometimes impossible to fix upon one or another translation and explanation of a verse as the sole possible and only correct one, The metrical laws are simple; the stanzas consist throughout of three or more, generally of three or four verses ; the latter contain eight, eleven, or twelve syllables, seldom five, more seldom four or more than twelve, and are therefore usually dimeter, trimeter, or trimeter catalectic; the cesura occurs after the fourth or fifth syllable. The first syllables of the verse are not fixed in regard to quantity (aneipites), while the last four are in general strictly measured, iambic in verses of twelve syllables (U— vu), trochaic in those of eleven (_U 7); only a few older hymns with verses of eight syllables show a trochaic cadence.® In many hymns two or-three stanzas are more closely connected, and thus form a strophe; in othersa kind of chain-structure is noticeable, in which the beginning of a stanza or strophe takes up the closing thought of the last stanza or strophe. There are, even at this early date, isolated instances of lyrical dialogue; of which there are also forms which picture the progress of the action and describe past events, and which therefore correspond in nature to the ballad.® As to the contents, it has already been pointed out above (page 8), that the far greater proportion of hymns belongs to the religious lyric; a small number only of secular songs is preserved in the tenth book. The great majority of the hymns are invocations and adoration of the gods respectively addressed ; their keynote is a simple outpouring of the heart, a prayer to the eternals, an invitation to them to accept favorably the gift reverently consecrated. Of the later theory of inspiration the hymns recognize nothing. The singer’s wish is to give eloquent expression to the sentiments which a god has placed in his soul, — to give vent to the crowding emotions of his heart. “As a skilled workman builds the wagon, like well-adorned and fitted garments he forms his song as best he can according to his knowledge and ability.” ® Therefore the hymns vary greatly in value; by the side of the splendid productions of divinely inspired poets we find a large number of unimportant, tiresome, and overburdened compositions. But this does not appear strange, when we remember that the Rigveda furnishes us the works of the most various poets of a whole people, some of whom are separated by a period of at least 1000 years; that individual genius is confined neither to locality nor age, and that these productions at the time of compilation, even then partially unintelligible, were looked upon as ancient, divinely inspired wisdom, and therefore protected against all human criticism. Even the flower of the Vedic lyric suffers from monotony and endless repetition, since almost all the hymns are variations of the same theme ; but through them all we feel the fresh breath of a vigorous poetry of Nature. If one will only take the trouble to project himself into the life and thought, the poetry and action of a people and age, which best display the first development of intellectual activity In our own Yace,* he will find himself attracted by these hymns on many sides, now by their childlike simplicity, now by the freshness or delicacy of their imagery, and again by the boldness of their painting and their scope of fancy. And most certainly these truly unique literary remains, which throw the strongest light on the most varied conditions of life, of classical as well as present peoples, will remain sealed for all who do not take that trouble, — who are used to recognize a common humanity and pure beauty only when clothed in the most modern forms. They will be closed for ail who have never experienced the delight of following back to its distant mountain-sources the mighty river of human thought, on whose surface we ourselves are hastening toward the Future, who no longer have any soul for that which has freed the minds of millions of human beings with their noblest hopes, fears, and endeavors; who lack the sense for the History of Humanity.® Turning now to the<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">2</a></sup></p>
+<p>RELIGIOUS POETRY, we shall not, from what has preceded, expect to find any unified views or defined prevailing conceptions. Each one of the poets so far separated in time follows his own imagination, his individual feeling, his momentary perception, which may conform with those of most of his contemporaries, or may be centuries ahead of them. The whole significance of the Rigveda in reference to the general history of religion, as has repeatedly been pointed out in modern times, rests upon this, that it presents to us the develo pment of religious conceptions from the earliest beginnings to the deepest apprehension of the godhead and its relations to man. “Very differently,” says—L. Geiger, “from all others of the oldest literatures known to us, which show new forms rising on the ruins of a past sunk in oblivion or produced by the contact and commingling of the spiritual characteristics of various peoples, we have in these hymns the picture of an original, primitive life of mankind, free from foreign influences, not restored in new forms from the destruction of the past, but springing forth new and young from the bosom of Nature, —a spiritual form still unspoiled in word-and, deed; and that which everywhere else we see only as complete and finished, is here presented in process of formation. Therefore in these hymns lies the key to understanding not only the subsequent development of the Indians, nor alone that of all peoples in part springing from the same root, but also, from the unity of nature recognized in the whole process of development of our race, the key to the productions of all speculative power on earth, or to the whole contents of mind, i.e., its lasting acquisitions, from the period when convictions formed from impressions retained in memory first took shape among men, and manifold opinions, beliefs, or knowledge were at all possible.”</p>
+<p>THE RELIGIOUS THOUGHT is here in greater part filled with the productions of sense. A maze of marvellous stories and myths reveals the mighty influence of the ever-changing phenomena of nature upon the son of earth. The forces of nature impress him now as friends, again as enemies, and he views the wonders of the great creation with the unaccustomed eyes of the child. As a German nursery rhyme asks: “ Tell me how white milk can come from the red cow,” —so an Indian sage is struck with wonder that the rough red cow gives soft white milk, and this miracle is praised again and again as an evidence of divine power.% There is of course no recognition of the laws, of nature, and science does not, as now, spring up at. every step as an obstacle to imagination. Now we caleulate at what moment a certain star will be visible at a'certain spot on the earth, and the rising of the sun causes us no astonishment, —we know that it happens necessarily. Not so the man of that time; when he sees the sun moving freely through the heavens, so evidently producing all life upon the earth, seen and known by all, and yet to-all a mystery from beginning to end, what it is, whence it comes, whither it goes, — then he asks ‘* Unpropped beneath, not fastened firm, how comes it</p>
+<p>That downward turned, he falls not downward ?</p>
+<p>The guide of his ascending path, —who saw it?” —4. 13.5.</p>
+<p>Full of wonder he begins to conjecture “whither the Pleiades, that show themselves in the night, go by day,” and it seems a miracle to him that “the sparkling waters of all rivers flow into one ocean, without ever filling it.”*°! Such expressions of wonder, if we try to place ourselves in sympathy with the childlike mental conditions of that primitive time, we shal] not find childish ; we shall rather wonder at the happy and graphic expressions with which man is able to clothe his thoughts when beginning<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">3</a></sup> for the first time to grope about him, to perceive, to observe, and from repeated observations to draw conclusions. In all the phenomena of nature he observes movement and action similar to his own or those of his immediate surroundings ; but because he never sees movement or action here behind which a moving or acting person does not stand, he logically refers these occurrences in nature to acting persons, who for him coincide with the phenomena. The bright all-containing heaven is him the “ Lightener ” (Dyaus) or the “Surrounder” (Varuna) ; the moon is the “ Measurer ” (Més, Gr. wp, wets); the sun, the “ Iluminator” (Sdrya) or the “Enlivener” (Savitar) or the “Nourisher” (Pésan), etc... This silent “wanderer” through space, — this majestic ruler of the firmament, — this friend, departing in the dark West and returning in the shining East, in its daily and yearly courses first showed men an unbroken rule, a strict, unchanging order (rta).2 And as the “thinking one” (mdnusa, Mensch, man) looks further about him, he observes that, while his own plans are so often crossed and destroyed, while nothing in his daily life has permanency, throughout the whole realm of Nature order, unchangeable and “inimitable,” prevails. “In ever-varying alternation with the day-star, the moon light-giving moves through the night; solitary it wanders through the gathering of many; it waxes and wanes; the breathing being of yesterday dies to-day and returns living to-morrow.” “Every day, in unceasing interchange with night and her dark wonders, comes the dawn with her bright ones, to reanimate the worlds, never failing in her place, never in her time, — both ever entering on their paths with renewed youth.” “ Day and night know their seasons, when the dark sister must give place to the bright; they halt not, nor stand still; unlike in color but of like mind both pursue their endless way,” and unchangingly the hot and cold seasons follow each other.% All these occurrences and the forces behind them, these natural phenomena conceived of as personal, are pictured by man as being similar to himself; human in their thinking, feeling, and acting; but, since their order is never disturbed, their will never bent, and their power never broken, infinitely more powerful and exalted and wise ; to him they are creatures against whose will no one on earth can contend. As light is to him the symbol of all happiness and blessings, he calls these wise powers, these infallible guardians of the eternal order of the worlds the Shining Ones (devds, dtv’), and he adores them as givers of good, as gods. In pressing need there rises in his heart a yearning for a helper; he looks about among his kinsmen and companions for aid, but in vain. ‘“ Who will take pity, who will give us refreshment, who will come nigh with help? The counsels counsel, the»thoughts in the hearts, the wishes wish, they fly out into. the worlds; no other merciful one is found but them: therefore my longing lifts itself to the gods.” %° —Anxiously the hopeful ask:</p>
+<p>** Who is it knows, and who can tell us surely</p>
+<p>Where lies the path that leads to the Eternals?</p>
+<p>Their deepest dwellings only we discover,</p>
+<p>And hidden these in distant secret regions.”-— 3. 54. 5. That path the experieuced singer has seen, “who sees further than others; he, who has learned to mark the Eternals and in the course of nature to perceive their might and wisdom.” He says to mortals that not without effort can gods be gained for friends; the idle and negligent ave not pleasing to them; they desire Soma-pressers, constant in prayer and zealous in sacrifice; when the tribes meet in conflict over their possessions, they come as allies to those who offer sacrifices; the Mighty Ones have no friendship for such as bring no gifts. And so man gladly offers the sacrificial food and freely pours the Soma for their enjoyment, and the “span” of his pious songs, that perchance the god may heed and accomplish the singer’s wish. With the most pleasing hymns he lays hold on the hem of the Exalted’s garments, as a son touches the father’s; with loud rejoicing, as the streams rush from the heights, he sends up his devotion to heaven, that the god implored may take it up as the mother clasps the darling son; that he may bind the long rows of songs about him for adornment like the stars in heaven, and rejoice in them asa bridegroom in his bride? Superficial natures, indeed, naively think to talk the gods over: “If I possessed as as much as you, O God, I would not give the singer over to poverty,and day by day would give my adorer rich possessions, wherever he might be.” “If you were a mortal and I immortal, I would not abandon you to misfortune nor poverty; my singer would not be needy, not in evil case, not lacking his deserts.’4</p>
+<p>Another, oppressed’ by heavy trouble, turns to the lord of the old home, to whom his father called, —to that god who has so often aided before, the support of the sacrificer and the friend of his ancestors, who rejoices in being implored, and who cares for him like a loving father; for he knows from experience: “If Iasked again and again, the ever victorious Indra fulfilled all-my prayers.” 1</p>
+<p>And if unable to offer an ox or cow, he hopes that even small gifts from the heart, a fagot, a libation, ‘a. bundle of grass, offered with reverence, or a specially powerful verse, will be more acceptable to the god than butter or honey. Therefore men honor the gods as frequently as they can; to them, the mighty ones above, they pray at early morning, at midday, and at the setting of the sun, for wealth and happiness, for health and long life, for a hundred autumns without the burdens of old age, which causes the beauty of the form to disappear like mist ;1 for the blessing of offspring and an honorable position among friends and the whole people; for protection against all dangers and adversaries, at home and abroad ; for victory and rich booty from every enemy, Aryan and barbarian.™ “Grant me,” cries Grtsamada to Indra, ~ ‘“‘ Grant me, O God, the highest, best of treasures,</p>
+<p>A judging mind, prosperity abiding,</p>
+<p>Riches abundant, lasting health of body,</p>
+<p>The grace of eloquence, and days propitious.” — 2. 21.6. And others in the people pray to the Highest, to “ the gods, bright and clear asa spring, superior to blemish, deceit, and harm,” that to their former benefactions they may add the protection which frees even the guilt-laden from his guilt, like the captive from his bonds ; “ for every one,” cries a singer, “returning from his sins, you, wisest gods, make live again.”!% They are besought from guilt ineurred or unaccomplished to guide to well-being and to protect from sins great and-sma]]. Man hopes that in the presence of these pure ones he shall again see his father and mother, and be united with his ancestors who have gone before. Beside this purer conception, which regards the gifts of sacrifice as the free-will offerings of a heart filled with thankfulness, though perhaps hoping too for new aid, the calculating spirit, here as elsewhere, shows itself from the very beginning, which regards the god as under obligation for the gifts, and permits the sacrificer to expect, or almost to demand, a gift in return. «I give to thee, — do thou give to me,” is the keynote of many hymns; and many a singer declares that only the songs and sacrifices, and above all the Soma, first gave the gods the courage and power for their saving deeds of might. But when once such results were confidently awaited from such gifts, it was only a step to the further conclusion that these deeds of the gods had been made possible only by the men’s gifts, and that the gods were therefore dependent upon the’ acts and will of men, especially of those men who were familiar with the ancient songs and the conduct of the sacrifice,—-the priests. In their hands remained the knowledge of the hymns and the ritual connected with them, while the mass of the people had in general far too much to do in waging war against the aborigines to be able to occupy themselves with other matters; all their energy was employed in maintaining their position and conquering new homes. In the strange land, where the customs of home are always invested with a sacred charm, the guardians of the old worship came more and more into the foreground. A creation and at the same time a personification of priestly action is seen in Brhaspati or Brahmanaspati, ze. the Lord of Devotion. To him are ascribed by later singers the deeds for which formerly other gods, notably Indra, were celebrated, and in very many old hymns interpolations and additions are plainly recognizable for the purpose of confirming the superiority of the human lords of prayer, the,.priests, over all the other classes, because only they knuewhow to present the effectual song and sacrifice, and therefore alone could secure the aid of the gods. Even in the second period of Vedie literature, in the Brahmana, we read that “there are two kinds of gods, the devas and the brédhmanas (ie., the priests), who are to be held as gods among men.” “ The wise Brahman has the gods in his power,” etc." Such a conception is naturally foreign to the old hymns; on the other hand, even then success and a continuance of prosperity seem to have led to a denial of gods who ordered all things with strong hand. “The sun and moon in turn fulfill their course, that man may look and believe in God,” but the people living in prosperity does not heed this. “ Nowhere, Indra,” cries a singer, “canst thou find a rich man for thy friend; men insolent from drinking hate thee; but when thou thunderest loud, thou bringest them together ; then as a father thou art called upon.” “ When he hurls hither and thither his lightning, then they believe on the gleaming god.”</p>
+<p>THE VEDIO BELIEF.</p>
+<p>The individual gods, corresponding to their origin from the personification of natural phenomena, are depicted as supreme in their own spheres, and in the Rigveda a younger race of gods stands plainly in the foreground. The old Father of Heaven, Dyaus (Zeus, Diespiter, Tyr, Zio), the divine parents, Heaven and Earth (Dy4vaprthivt), Trita and others have almost entirely disappeared}? and have been superseded by new forms, the representatives of those phenomena which in their new homes made arspecially vivid impression on the minds of the Aryans, or exercised a special influence on their manner of life. Thus in one tribe we find one god pre-eminently reverenced, in another, another. And since there are many phenomena, and hence many gods, we are at first impelled to designate the Vedic religion as polytheism; it is not, however, polytheism in the usual sense, butit presents to us throughout a stage of religious thought which, elsewhere hardly observed, in India developed partly into monotheistic, partly into polytheistic conceptions, and which Max Miler has proposed to designate by the name Henotheism or Kathenotheism;—a belief in single gods, each in turn standing out as the highest. And since the gods are thought of as specially ruling in their own spheres, the singers, in their special concerus and desires, call most of all on that god to whom they ascribe the most power in the matter, — in whose department, if I may say so, their wish comes. This god alone is present to the mind of the suppliant; with him for the time being is associated everything that can be said of a divine being;— he is the highest, the only god, before whom all others disappear, there being in this, however, no offense or depreciation of any other god.18</p>
+<p>Since that which was told of one god could so easily be spoken of others, it was natural to combine individual related gods, possessing certain qualities or rights in common, into dual divinities. Thus Indra (the conqueror of every enemy) and Agni (the conqueror of darkness and the dark hostile demons), the two lords, “Indra, the hero, and Varuna, the king,” Indra and Vayu, Rudra and Soma, and others, are praised and reverenced together, Tater on the composers of a large number of hymns sought to win a unified expression for the numerous individual gods by grouping them together under the comprehensive name of vigve devds, ie., all gods. Others distinguish older and newer gods whom they try to systematize, or declare openly that a given god is identical with several others, and show in this an inclination toward a monotheistic conception, which will occupy us later on in the philosophical poetry.u#</p>
+<p>THE GODS. Passing on to the consideration of the individual gods, I remark that I do not propose to give a complete Vedic mythology, examining all the mythological representations contained in the Vedawith respect, to their origin, history, chronology and order;¥° but on the other hand, I have been careful to collect all the essential characteristics given in the hymns into a general view of each divinity. In this I have confined myself as closely as possible to the words of the hymns, so, that the whole work is, so to speak, made up of the words of the poets themselves. The metrical citations are for the greater part taken from Siebenzig Hymnen des Rigveda, ibersetzt von Karl Geldner und Adolf Kaegi. Mit Beitraégen von R. Roth, Tiibingen 1875, which give the reader a general view of the poetry of the Rigveda.™ In the classification of gods I follow a very old division of the universe, contained in the hymns themselves, into the three realms of the Earth, the Air and the bright Heaven.” The basis of this threefold division is the separation of air and light. The realm of light is not in the air-region, but beyond it, in the infinite space of the heaven; it is not confined to the shining mass of the sun, but is an independent, eternal force. Between this world of light and the earth lies the region of the air, which is under the control of gods, in order to keep the path of the light to earth unobstructed, to give passage to its enlivening force, and at the same time to allow the heavenly waters, whose home is also in the light region, to fall on the fields of the earth."® The Earth was given by the gods to men for a dwelling-place. But aside from the fact that all the gods, in heaven and on earth, everywhere reveal their power in the waters, herbs and trees, and have implanted Will in man’s body, they have chosen a representative from their midst to dwell here, among mortals immortal. Like a loving friend they have placed in the dwellings of men Agni, the god of fire4® Born from the floods of heaven (the clouds), he first came down to earth as lightning, and when he had disappeared and remained hidden, Matarigvan, a demi-god, another Prometheus, brought him back again from afar from the gods to’ men, to the tribe of Bhrgus.! From that time the latter have been able to create him anew for themselves; in a multitude of hymns and innumerable images is sung his production from two sticks rubbed together, — his “parents.” He lies concealed in the softer wood, as in a chamber, until, called forth by the rubbing in the early morning hour, he suddenly springs forth in gleaming brightness. ‘The sacrificer takes and lays him on the wood; greedily he stretches out his sharp tongue and melts the weod.,.When the priests pour melted butter upon him, he leaps up crackling and neighing like a horse, — he whom men love to see increasing like their own prosperity.“! They wonder at him, when, decking himself with changing colors like a suitor, equally beautiful on all sides, he presents to all sides his front. ‘* All-searching is his beam, the gleaming of his light, His, the all-beautiful, of beauteous face and glance, The changing shimmer like that floats upon the stream, So Agni’s rays gleam ever bright and never cease.” —1. 143. 3, Although the first of the gods, he is yet, because every morning kindled anew, the youngest; gleaming with brightness he whirls upward the sacred, light-red smoke; growing from his flames, which never age, from himself, he mounts on high, sweeps the heavenly vault with his flowing locks, and mingles himself with the sunbeams. Then they offer to him prayer and song, the devout sacrificial gift, that he may carry it on his gleaming chariot to the Immortals; or he can bring down the gods, ready to give aid, to the pious worship of men, to the drinking of the Soma at the sacred place of sacrifice; for gods and men have chosen him, who rules over heavenly as well as earthly things, for their messenger, the sacrificial carrier.!” Once, it is said, he was weary of the service, so that he refused longer to fulfill the office; from Varuna, who tries to persuade him, he demands remuneration for his labor: ‘* Then give me all the-first and last, libation,</p>
+<p>And give the juciest sacrificial portion, —</p>
+<p>The cream of water and the herbs’ aroma,</p>
+<p>And long, O Gods, shall Agni’s life continue.” —10. 51. 8. As Varuna grants all this, Agni yields and remains thereafter the High Priest of men, who above all knows the sacred institutions wand times. Tf at any time men unknowingly transgress the laws of the knowing (gods), or if in foolishness mortals, weak in discernment, neglect the sacrifice, he, the best sacrificer, makes everything right. And when the light of day, the sun, has departed, Agni is visible through the darkness of night, and by this divine power he proves himself the victorious conqueror of gloom and its evil spirits, the ghosts and goblins, the magicians and witches.“ So the god becomes a visible savior, a strong fortress for the devout. He drives away the noxious tribes from their dwelling-places; he burns them down like dry bushes, and the Immortal, bringing joy to mortals, finds a home in their midst. He orders their hosts and protects their settlements; from fear of him, whom the gods placed as a light to the Aryans, the black tribes fled; scattering, they abandoned their possessions, and the god breaks their strongholds. He overthrows barbarian and Aryan enemies, and sweeps away their wealth from field and mountain. In him, the lord of riches, lies all wealth, as the rays lie hid in the sun; like a king he protects all treasures, whether they are contained in the mountains, in the plants, in the waters, or among men. From him proceed all gifts of fortune, as branches from the tree, and to him are directed the thoughts of the devout as man’s eyes turn to the sun. He may be looked upon as father and relation, dear friend and brother; called upon and reverenced, he brings with bounteous hands rich wealth into the house of the highlyfavored singer. Therefore he is a welcome guest to all men, and in every place a beloved family friend.</p>
+<p>In the middle realm of the: Air, various divinities of the wind and storm are supposed to live, as well as the genii of the seasons, the Rbhus.2? These three skillful men by their dexterity gained divine honors, a share in the sacrifice and immortality. Since they made the chariot of the Acvins, the daily course of these gods, bringing blessing to man, is their deed; by them too were formed Brhaspati’s miraculous cow and Indra’s obedient team, which harness themselves at his command. They cherished and cared for their parents, long since broken down by age, with miraculous powers, until their youthful vigor returned; and many other wonderful deeds they accomplished on their journey, until they were received as guests in Agohya’s * house. Here they spend twelve days in enjoyment; then the course begins anew, and anew the earth brings forth fruit, the streams flow; plants cover the heights, and waters the depths.” Impressed by all these things, the gods wish to try their skill and send Agni as messenger to commission the Rbhus to fashion, from the one cup of the gods, the masterpiece of the gods’ work-<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">4</a></sup> man Tvastar, four others like it. They at once accomplish the work and more, so that Tvastar, overcome by jealousy, hides himself. But the gods rejoice in the work, looking at it with understanding and appreciation; and they search everywhere for the Rbhus and lead them to the company of the gods, where they find the reward of their zeal.181 Vata (Vayu), the wind, first arises in the early morning to drink the Soma and leads in the dawn. Then all the winds follow him like maidens to the feast. His approach is perceived by the waving of the flame; he is recognized hastening along the paths of the air in his swift car, never stopping; but each oneasks: ‘¢ In what place was he born, and from whence comes he?</p>
+<p>The vital breath of gods, the world’s great offspring,</p>
+<p>The God where’er he will moves at bis pleasure</p>
+<p>His rushing sound we hear — what his appearance, no one.” #* — 10, 168. 3, 4.</p>
+<p>Rudra, the god of the destroying storm,! is loudly sung because he, most beautiful of those that were born, strongest of the strong, with the lightning in his hands from his high seat looks, out, upon the inhabitants of the earth and the heavenly race. Where he sees a wrong, there he casts his mighty spear or sends a swift arrow from his strong bow and strikes the evil-doer.%* But he is glad to be called upon by the upright, who look for his coming as the child seeks his father’s embrace. From them he wards off all affliction and hurt; purifying the air from all harmful miasmas, he furnishes to men and cattle the best nourishment; therefore he is called the very best of physicians.1</p>
+<p>‘¢ Let me through thy best medicines, O Rudra,</p>
+<p>My life on earth prolong a hundred winters;<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">5</a></sup></p>
+<p>From us dispel all hatred and oppression,</p>
+<p>On every side calamity drive from us.</p>
+<p>Where then, O Rudra, is thy hand of mercy,</p>
+<p>The hand that healing brings and softens sorrow,</p>
+<p>That takes away the ills even which the gods send?</p>
+<p>Let me, O mighty one, feel thy forgiveness.</p>
+<p>The hero gladdened me amid the tumult</p>
+<p>With greater might when I his aid entreated.</p>
+<p>Like some cool shade from the sun’s heat protected,</p>
+<p>May I attain to Rudra’s grace and refuge.” —2. 33. 2. 7. 6.</p>
+<p>Rudra’s sons and companions are the richly-adorned, well-armed Maruts, the gods of the thunderstorm, “the heavenly»singers.” 8° Loudly thundering, they are visible far off-as the stars of heaven, and deck their forms like a prosperous wooer. On their heads golden helmets gleam, on their shoulders they carry gailycolored skins and spears, on their breasts golden breastplates, about their ankles golden bracelets and clasps, in their hands gleaming, fire-darting. weapons, and in their strong arms rich wealth for the worshiper.’ Now they set out with battle-axe and spear, with bow and arrow, as the active and daring allies of Indra; again, they equip themselves for battle alone, rushing forth in golden chariot borne through the air untiringly by golden-hoofed horses or dappled mares’ When they approach roaring and throw out their lines to measure the sun’s path, when the rivers reverberate with the rumbling of their wheels, — when they raise their song of the storm-clouds and down upon the earth the lightnings smite,—then both men and the mighty, lofty mountains are terrified; the heayenly canopy trembles at their raging, the immovable rocks quake, the earth is moved, and like elephants the heroes destroy the forests; the mountains yield to their coming and the streams to their command. Even in bright daytime they make darkness when they shake down the milk of the clouds,88 or when they summon the rain-god Parjanya. Like as a driver whips and urges his horse, he rouses up his rain-messengers with wild uproar, deep as the distant roar of the lion. Swiftly Parjanya collects his clouds for rain; the winds rush, the lightnings fall stroke on stroke, with which the mighty one smites the blasphemer and terrifies even the pure; the heaven strains and swells; then at once the floods rush down, ** And every creature then receives the quickening draught,</p>
+<p>When o’er the land Parjanya’s grateful stream descends.</p>
+<p>The thirsty fields he covered with the waters</p>
+<p>Of plenteous falling rains ; but ’tis enough now.</p>
+<p>He caused the herbs to.spring for-our refreshment,</p>
+<p>And what his people sought of him has granted.’’ 140</p>
+<p>5.83.4. 10. But the chief figure inthe air-space is Indra,"! the most celebrated god of the Vedic period. During this time he assumes a more, and more dominating position, and becomes the real national god of the Indians.'? In numberless hymns his deeds are celebrated, above all his conquest of the demons, Vitra (“surrounder”’), Ahi (“confiner”), Gusna Cparcher”) and others, who, in the form of mighty serpents or dragons, encompass the waters and shut off their path, as well as that of the light, from the heights of heaven to man’s earth. The ever-recurring celebrations of this victory are often tiresome, but their explanation is found in the climatic conditions of the land. These descriptions and images, as, e.g., John Muir, the accomplished investigator, assures us, are perfectly natural and easy of comprehension, especially for those who have lived in India and witnessed the phenomena of the various seasons there.1® The heavens themselves, the songs say, shrink back at the roaring of the dragons; even the gods, all of them Indra’s friends, at Vrtra’s snorting leave their champion to his fate, and the young hero’s mother is concerned for him. But he, inspired by the songs of his adorers, strengthened by deep draughts of Soma and rich sacrificial gifts, armed with the thunder-bolt, which Tvastar made for him, advances boldly with his companions, the warlike Maruts; he encompasses the Encompasser; him, relying on his wiles, fighting without hands or feet against Indra, he overpowers by his craft, striking him in the face and back with his swift lightning; he finds the vulnerable parts of him who thought himself invulnerable, and with mighty blows smites the lurking encompasser of the waters. Like the branch hewn off by the axe, Ahi lies prone on the earth ; and over his body the mighty waves rush joyfully ; while Indra’s enemy sinks into lasting darkness, the god, the Thunderer, brings.the.sun to believing mortals. At another time the fight goes thus. The gods have all declined on account of old age and put him forward as the only strong one, giving over to him all their power and intelligence; even the Maruts, who on other occasions remain true, stay behind.4° The demon shatters the god’s cheek; but he, though wounded, soon masters the enemy; as soon as Indra becomes really earnest in his wrath, he who believed himself alone unconquerable, who considered himself a little god and immortal, finds a mightier, who does not yield in defiance even to the Defiant, whose might no one has attained, now or formerly. He whets his thunderbolt like a sharp knife on the rock, and the weapon rings loud when man’s friend strikes down man’s enemy, like the oak struck by the lightning, ‘on wide meadow shortening the demon’s days.’4*7 The foaming of the waters rushing forth carries away the demon’s head; then the god first holds the floods together, that they may not (unnecessarily) flow asunder, but afterward lets them run freely in streams and sets the sun in the heavens. The victor, into whose own heart fear has crept at the thought of the avenger of the evil, receives the god’s jubilations; the wives of the gods bring him a song of praise; mortals praise him with music and song and at their feasts loudly celebrate the Mighty’s mighty deeds. In another account the story tells that the Panis (the avaricious ones) have driven off the rainclouds, pictured as herds of cows, and are keeping them iu the caves of the rocks. To them comes Indra’s messenger Sarama, to demand the return of the stolen herds. When they defiantly mocking ask: ‘* Who is he? What does he look like, this Indra,</p>
+<p>Whose herald you have hastened such a distance?</p>
+<p>Let him come here, we'll strike a friendship with bim;</p>
+<p>He can become the herdsman of cur cattle,” Sarama answers warningly ‘Ye cannot injure him; but he can injure,</p>
+<p>Whose herald I have hastened such a distance.</p>
+<p>Deep rivers cannot cover him nor hide him;</p>
+<p>Ye Panis soon shall lie cut down by Indra!”—10. 108. 3. 4. In vain;— trusting in their shayp weapons they remain defiant: “ You have come to no purpose; nothing is to be found here.” But now, united with the Angiras,* the mighty god draws near, at whose breath both worlds tremble. He drives asunder the mountain strongholds and sweeps away the cunningly built walls. Fearing his blow the cavern opens and from_its depths Indra drives forth the herds on pleasant ways; as the trees grieve over their plumage (foliage) stolen by the cold, so Vala (the cave-demon) laments the stolen cattle. And in the mighty strife of the elements he is always victor +s When heaven and earth together join in battle,</p>
+<p>Marshalled by thee, like men that call upon thee, —~</p>
+<p>For surely thou wert born to might and power, —</p>
+<p>Thou active dost destroy the slothful demon.” — 7. 28. 3. The immovable, too, he moves, and shakes everything that is to its deepest foundation; even the mighty mountains from fear of him are moved like atoms:<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">6</a></sup></p>
+<p>Through fear of thee upon the earth is shaken</p>
+<p>E’en the immovable, — the ether, — all things,</p>
+<p>The earth, the heavens, mountains, forests tremble;</p>
+<p>The firm foundation trembles at thy going. — 6. 31. 2. But he calms them all again; he hews down the summits of the mountains; demons stealthily climbing up, seeking to mount up to heaven, he shakes off and thrusts them back. He steadies the trembling earth and brings the staggering mountains to rest; at his command they stand fast; the great heaven bows in reverence to Indra and this earth to his might. Indra is thus a god of battle, the ideal of an ever-fighting, never conquered,hero, and, therefore, the favorite of the race fighting for new homesand rich herds; for, as in the battle with Vrtra all power was yielded to him, so in subduing men, lordship and victory were given him by the gods. The man who trusts him in the decisive hour carries off the spoils of victory: in him the Aryan has found an ally able to contend with the barbarians, who overthrows fifty thousand of the dark race, and casts down their strongholds as the cloak slips from the shoulders of old age.o! Men seek to draw the “sonof.mighty deeds” near with the most pleasing song, the richest sacrifice, and the strongest draughts of Soma. For he is uo friend or companion of the man who provides no Soma, and has no favor for the rich miser who grudges gifts; jut gladly he enters the house where the sacrificial straw is prepared for him, where songs rise to heaven, and the Soma is cheerfully pressed, and where the god is sought with the whole heart. Such a man’s herds he never allows to perish; for the sacrificing hero he secures freedom, and plenteous riches for the singer who praises him.1™</p>
+<p>On him all men must call amid the battle;</p>
+<p>He, high-adored, alone has power to succor.</p>
+<p>The man who offers him his prayers, libations,</p>
+<p>Him Indra’s arm helps forward in his goings.</p>
+<p>They cry aloud to him amid the contest,</p>
+<p>Rushing to deadly combat, to protect them,</p>
+<p>When friend and foe lay down their lives in warfare,</p>
+<p>In strife to conquer peace for child and grandchild.</p>
+<p>They gird themselves, O Mighty, for the conflict,</p>
+<p>Provoking each the other to the quarrel;</p>
+<p>And when the hostile armies stanc! opposing,</p>
+<p>Then each would have great Indra for his ally.</p>
+<p>Then their oblations all they bring to Indra,</p>
+<p>And freely then the meats and cakes are offered;</p>
+<p>Then they who grudged before come rich with Soma, —</p>
+<p>Yea, they resolve to sacrifice a_bullock.</p>
+<p>Yet still the god gives him success who truly</p>
+<p>With willing mind pours. ont the draught he longs for,</p>
+<p>With his whole heart, nor feels regret in giving ; —</p>
+<p>To him great Indra joins himself in battle. —4. 24. 2-6. So he allied himself with the Indian race in their expedition and conquered their enemies; he alone subdued the nations under the Aryans and gave them the land; the barbarians he put aside to) the left, gaining far-spread brightness (great happiness) for the Aryan, and increasing his power, so that he can lead his enemies hither and thither at pleasure. He turned the broad-spreading floods into an easily passable ford for Sud&amp;s, the pious Trtsu king, and, in the battle of the ten kings, rescued him from the onslaughts of innumerable enemies. With Sugravas, who was without allies, he crushed with fatal chariot wheel twice ten chieftains and their 60,099 warriors.</p>
+<p>‘“‘The mighty stream, with flood o’erwhelming all things,</p>
+<p>Thou heldest back for Vayya and Turviti;</p>
+<p>Obedient stood the rapid flood, O Indra,</p>
+<p>And through its bed thou mad’st an easy pathway.”</p>
+<p>4. 19. 6. And Indra restrained the waters also for Yadu and Turvaca when they desired to cross the stream ;* and even all the gods could not withstand Indra when he prolonged day into the night, and the sun unharnessed his chariot in the midst of heaven (day).} 4 From these acts men grew to see in him the creator and sustainer of the world, the leader of the races of men and gods, the mighty, unrestricted lord and master, the harsh punisher of the godless, and the unfailing shield of the righteous. Jle made the heaven, the sun and the dawn and the earth as a likeness of heaven; he placed bounds to the air and pillars to the heavens; like two wheels upon one axle he set heaven and earth apart, and fixed them both. Heeplaced!the toon in the sky, he bids the sun traverse the wide space; and brings it to rest when it has finished its course. He created the matchless lightning of heaven, and the cloudy vault around; on earth, he divided the brooks according to their order, and in the field the plants bearing flowers and those with fruits; relying on him, the farmer puts his hand to the sickle.¥® From him come right thoughts, and every good intention in man; he is the king of the worlds and. peoples, seeing and hearing all; he leads the human and. divine hosts, and none equals him ;—- how should any surpass him ? #6 The poets never tire of praising his greatness and might; one doubts whether before him wise men ever reached the whole of all Indra’s greatness, and another, rescued from great need, declares that he does not know the whole greatness of the god, the might of the mighty one, and that no one comprehends the divine power of his present favor. He overtops both heaven and earth; both together cannot reach his greatness; the air, and the depths of the<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">7</a></sup><sup id="fnref:p53-2"><a class="footnote-ref" href="#fn:p53-2">8</a></sup> sea, the winds and the ends of the earth cannot contain him. Indra rejoices far out beyond stream and land. Both worlds (earth and heaven) form ideas of his sublimity, but they cannot comprehend it; his half equals both of them; when he grasps both these unbounded worlds together, they are but a handful; as a skin his power rolls heaven and earth together; they both roll after him (by the necessity of nature) as the wheel after the horse.8 His days do not pass in human fashion ; * neither years nor moons make him old; the course of days do not cause him to fade, and when he thinks, “I shall not die,’ with him even this remains true. Not the heavens can restrain his, the Mighty’s, might; not days, not years, not moons: ‘the work the hero sets about he accomplishes, and no-one is able to hinder him, To-day he performs one act, to-morrow another; he calls that which does not exist into being, and even through weakness accomplishes wonderful deeds. In his two hands he holds the nations and their possessions; he causes their hosts to war and again: leads them, to peace; he animates the spirit of heroes in battle against their enemies, though unnoticed by the wise and by the hosts, numerous as the stars.61 He gives over the great into the hand of the small; those who think themselves great he entangles in battle, and is the subduer of the haughty. The powerful one hurls aside the proud fool; the Mighty overthrows him who decks his body, who joins himself to the niggardly, and trusts in hisown arm. One he makes homeless, to another he gives a home; as a man puts his feet in turn one before the other, he makes the first last; he breaks friendship with the former, joins himself in turn to the latter, and shakes off those who are not devoted to him.1%</p>
+<p>The hero — listen — overcomes the mighty,</p>
+<p>Now to the front brings one and now another;<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">9</a></sup></p>
+<p>The lord of both the worlds hates all the haughty,</p>
+<p>He cares for those who feel themselves but human. *</p>
+<p>6. 47. 16: All those who are guilty of great crime he strikes with his arrow when they least expect it, and smites down every one who does not keep his promise, who perverts the truth, the scheming, foolish mocker. The rich man, who presses no Soma for him, he drags forth from his concealment, unsummoned he destroys the haters of prayer; he disperses the assemblies of the unsacrificing on all sides; even in unapproachable strongholds those who have enkindled his wrath, all together cannot withstand his strength.® For them there is no help if they turn to the god in the day of need and promise him the richest gifts.</p>
+<p>‘*T never knew a man to speak so to me,</p>
+<p>When all the enemies are safely conquered;</p>
+<p>Yea, when they see how fierce the battle rages,</p>
+<p>They even promise me a pair of bullocks.</p>
+<p>When I am absent far in distant places,</p>
+<p>Then all with open hand their gifts would bring me;</p>
+<p>I'll make the wealthy niggard needy,</p>
+<p>Seize by the foot, and on theyhard rock dash him.” !*</p>
+<p>10. 27. 3. 4, But to the upright man, whose strength rests on Indra, who has never led another aside to godlessness, and has never knowingly neglected the god’s songs; whose hope ever seeks the god anew, calling to him at morning and evening, by day and night; who from love toward him relinquishes his desire, 4 — to him the world’s lord offers tiches with his left hand and is not doubtful with his right; to him he shows himself as his friend and savior and liberator, as his present and future protector by day and night, as the pitying supplier of his needs, who wards<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">10</a></sup> off want and hunger and frees even from great guilt.16 The singer is dear to the god, who loves above all to listen to prayer ; not the deep stream and not the lofty firm rock, no mortal and no god can hinder him when he desires to grant the upright man his desires, to give him protection and bestow rich herds upon him. Sometimes, indeed, he keeps his adorers in suspense, so that they anxiously ask when he will heed their words.</p>
+<p>‘What now shall be with hymns thy fitting service?</p>
+<p>How shall we honor thee aright, O Indra?</p>
+<p>I bring in love to thee all my devotion;</p>
+<p>Hear therefore now, O Indra, this my crying,” *” —7. 29.3, Then the skeptic scoffingly seeks to undermine the faith of the believer when he exerts himself in holy acts, asking him if the god has ever stood by hin,</p>
+<p>‘¢ How then can Indra hear when men entreat him?</p>
+<p>How, if he hears, could he find means of succor?</p>
+<p>And where is all his wondrous consolation ?</p>
+<p>How can men call him generous to the singer?</p>
+<p>How does the man who serves him, even zealous</p>
+<p>And full of piety, obtain his promised bounty?”</p>
+<p>‘¢ The god be witness of my deeds’ devotion,</p>
+<p>My prayer receiving Gnd rejoiving in it.” * 18 — 4, 23.8.4. And when the man, now wavering in his trust, cries out:</p>
+<p>‘¢ Lift up loud songs of praise to gain his favor,</p>
+<p>Real praise to Indra, if there really be one.</p>
+<p>‘There is no Indra,’ many men are saying;</p>
+<p>‘Who ever saw him? Why should we adore him?’ ” — then the god appears to him and speaks:</p>
+<p>“‘T am, O singer, look on me, here am I,</p>
+<p>And I am greater than all living creatures.</p>
+<p>The service of the sacred rite delights me,</p>
+<p>Destroying, I creation hurl to ruin.” + — 8. 89, 3. 4.<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">11</a></sup> So men seek more and more to win Indra for a friend, whether praising him in the dwelling of the singer or in the stillness with a song. Whoever strives to gain anything chooses Indra for an ally:</p>
+<p>The former, middle, latter call upon him,</p>
+<p>On Indra, wanderers and the home-returning,</p>
+<p>On Indra, those in peace and those in warfare,</p>
+<p>On Indra, heroes striving after booty.” —4, 25. 8. The voice of all is:</p>
+<p>‘¢ Praise the great praiseworthy Indra,</p>
+<p>Ruler of the world, with singing,</p>
+<p>Him the richest many-the victor.</p>
+<p>Him let every creature honor,</p>
+<p>Hin in works and hin inv action;</p>
+<p>Indra ’tis who brings us freedom.</p>
+<p>All the mortals, all the peoples,</p>
+<p>Ever in their hymns praise Indra,</p>
+<p>Him in songs and him in measures,</p>
+<p>Who to highest weal conducts us,</p>
+<p>Lends success and fame in battle</p>
+<p>And our foes subdues in conflict.</p>
+<p>Carry us across as boatman,</p>
+<p>Often praised, on ships to fortune,</p>
+<p>Indra over every rival.</p>
+<p>Help us, Indra, with refreshing</p>
+<p>Paths prepare us through thy goodness</p>
+<p>And to happiness conduct us.” —8, 16. 1. 6. 9. 10-12. Among the divinities of the light heaven we have first to mention the two Aevims, the “horse-guiders.” 71 These Aryan Dioskuroi are the earliest light-bearers in the morning sky. As soon as the first beams shine in the east at break of day, the sacrifice is made ready for the two sons of heaven, two eternally young and beautiful heroes of miraculous power and deep wisdom’? With uplifted hands the singer sends up his devout song of praise as a messenger to the twins, who overcome all darkness; he calls to these two helpers as a son to his parents.“8 At their signal the golden sun-like chariot is harnessed, which stretches over all peoples, and with its wheels touches the ends of heaven and earth. The skillful Rbhus fashioned his chariot with three seats and three wheels; without horse and without bridle it glides sure and unwavering, as though on wings, to the house of the upright, bringing prosperity like a stream from the mountain; 4 or, drawn by goldwinged steeds like eagles, it hastens daily with the speed of wind through all the regions of air, through sea and rivers, swift as thought,—swifter even than a mortal’s thought, swifter than-the twinkling of an eye.“ Toward the end of the night, the noble drivers mount the chariot, and with them Sfiry4, the fair daughter of the Sun-god; she yielded herself to the beauteous heroes and chose both youths for husbands, — and all the gods assented from the heart. The journey begins; day and night divide; the limits of darkness gradually become visible; the Helpers approach from night and need, rich in joy and rich in wealth, the two guardians of treasure, with abundant, never-failing aid.“ As divine physicians they drive away sickness, bring medicines from far and near, and heal all that is hurtful; they give sight to the blind and make the lame walk; they help onward the outcast and the slow, even though left far behind. Like rotten cords they snap asunder the net of calamity, and at the feasts their deeds of wonder in the fathers’ times are loudly praised among the people.”</p>
+<p>Upon your chariot ye brought to Vimada</p>
+<p>The daughter fair of Purumitra for his wife.</p>
+<p>The eunuch’s wife sent up her prayer to you, — ye came,</p>
+<p>And made Purardhi happily bring forth a child.”</p>
+<p>Ye gave to Kali, when he had grown old in years,</p>
+<p>To him, the singer, all his youthful strength again;</p>
+<p>And Vandana ye rescued from the deep abyss,”</p>
+<p>And quickly Vigpala the maimed ye made to walk.”</p>
+<p>To Pedu ye, O Acvins, gave the snowy steed,</p>
+<p>The runner strong, whose ninety-nine fold wondrous strength</p>
+<p>Bears on his rider in his flight; they cry to him</p>
+<p>As to the goodness of a rich and kindly lord.”</p>
+<p>10, 39. 7. 8. 10. The wise Atri, through the wiles of a hostile monster, has fallen with all his host into a burning chasm; at his entreaty the Agvins approach with eagle’s speed, bringing a cooling and quickening draught; they protect him from the glowing flames, and finally-lead him and his followers out to the life-giving airin full youthful strength The Helpers took the body of the aged Cyav4na like a cloak, made it young and beautiful again, prolonged the life of the lonely one, and made him the husband of a young maiden.’ Rogues had kept Rebha hidden like a horse in the water, bound, wounded, overwhelmed by the flood; ten nights and nine days he lay there, till the Agvins, with their wonder-working power, brought the dead forth and revived him. To the Pajrid Kaksivant they grant blessings in abundance ; from the.strong horse’s hoof as from a sieve, they poured him forth a hundred jars of wine 38 and to Ghos4, remaining in her father’s house, they gave a husband in her old age. The quail, seized by the wolf, they free from his jaws,’ and bring the sweet honey to the bees.1% But among the many wonders for which they are celebrated, -—and there are very many,—none is sung so loud and so often as the rescue of Bhujyu, whom his father Tugra left behind, in the midst of the swelling waves, as a dead man abandons his possessions. Tossed about in the darkness he calls upon the youthful heroes, and they again are mindful of him, according to their wont, and hasten up with their red, flying steeds, self-harnessed, in their chariot, swift as thought. In the. sea, which is without support, unceasing and unresting, they accomplish their heroic work: the struggling man is drawn into the hundred-oared craft, and the heroes, with miraculous power, bear the exile in the ship floating in mid-air to his home on the other side of the rolling sea, journeying three nights, and thrice by day. What wonder that every oppressed one longs for such helpers, who so often since the fathers’ times, in every need, have stretched forth a saving hand, and that his desires look to them? As the wind drives the clouds, so the singer drives his songs of praise toward the lords of light; he calls upon them at home and on the journey; he seeks to attract them from far and near,.from east and west, with the pleasing draught of milk ;! like buffaloes panting for the water’s gleam, they are besought at milking-time, early in the day, at noon and at sunset, by day and night, to draw near the devout with blessing and support in his necessity. Since their former deeds never flag, they are both, for all time, the helpers of all nen; ever regarding ancient friendships and relations, they ward offevil from their adorers, chase away hate and. envy, lengthen their life, and overthrow their contemners. The man who reverences and praises them they bring to_old age with seeing eye; they reward him with riches and the blessing of children, song for song, so that he enters into old age as into his own house.! After these much-praised lords of light, the Acvins, in the far East, out of the darkness from the boundary of heaven and earth, rises the friendly Usas, Eos, Aurora,* the golden daughter of heaven, with kindly countenance, to show herself to the dwellings of men. The two sisters, Night and Dawn, are unlike in color, but of harmonious mind; in fixed succession they follow each other in daily interchange; as soon as the dark sister descries the light, she willingly gives place to her. Now, the fairest light of lights puts to flight the darkness of the night with<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">12</a></sup> its terrors; the pure goddess drives away haters and evil. doers.* 1% She makes the undesired darkness give way to sight, she opens the gates of heaven for every creature, and begins then to fill the wide spaces..% White steeds, or bullocks, draw the well-adorned chariot of the goddess, self-yoking; in it she clears a goodly road and way first upon the mountains, then everywhere in the paths of men. She awakens all creatures, -— only the miser must sleep on in the midst of darkness, without waking,—she brings renewed life and impels all things that live to motion; the winged flocks of birds fly forth ; two-footed and four-footed creatures arouse themselves at her light; men take their morning meal and all the five peoples,t whom daily she encircles, go forth to their occupations.</p>
+<p>“The goddess radiant bringing every splendor</p>
+<p>Appeared in light, and threw the portals open;</p>
+<p>All life arousing, she has shown us treasures, —</p>
+<p>The Dawn has wakened every living creature.</p>
+<p>The sleeping man the goddess wakes to motion,</p>
+<p>One to enjoyment, one to gathering treasure,</p>
+<p>The dim in sight to gaze afar about them, —</p>
+<p>The Dawn has wakened every living creature.</p>
+<p>To lordship one, to win renown another,</p>
+<p>One to get gain, one to his occupation,</p>
+<p>Through all the various paths of life to journey, —</p>
+<p>The Dawn has wakened every living creature.”</p>
+<p>1. 113. 4-6. Like a dancer the goddess puts on rich adornment; in all her form gleaming with fullness of beauty, like a maiden whom her mother has decked out, the radiant one with gracious smile displays her charms to the adorer, and brings rich treasure into the house of the man of upright mind: much life-sustaining wealth, in which the mortal rejoices, from which his fame grows wide among men.1%% * Job 38.12 f. Hast thou commanded the morning since thy days,<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">13</a></sup> Through two things, especially, this much-sung goddess awakeued the astonishment of the Vedic singers. Knowing precisely the first sign of day, daily she accomplishes faultlessly her long journey, never transgressing the ordinance of the right and of the gods; skillfully she follows straight the path laid down, never failing in the direction, but appears day by day at the place appointed by the gods’ commands.* 7 And when the singer sees these dawns come again and again, ever with the same beauty, old as time, yet eternally young, in appearance to-day alike, and alike to-morrow, following the path of those preceding, at the same time the first of all that shall come after,2“ — then, full of-sadness, he. reflects:</p>
+<p>‘* Vanished and gone long since arevall the mortals</p>
+<p>Who looked of old upon the dawn’s bright radiance;</p>
+<p>To-day she shows herself to us; and others</p>
+<p>Shall come in future time to gaze upon her.</p>
+<p>So oft before has goddess Usas risen,</p>
+<p>And now the rich one clothes the world with glory,</p>
+<p>And still in later days will gleam her brightness,</p>
+<p>As pleases her, unaging, never-dying.” —1. 113. 11. 13.</p>
+<p>‘¢ She comes in radiant colors,.never fading,</p>
+<p>And leads to age the life of every mortal;</p>
+<p>Even as a gambler hides the dice with cunning,</p>
+<p>So she removes the human generations.” °’—1. 92. 10. 11. Then soon Stirya himself follows the shining goddess of the morning, as the youth the maiden’s footsteps; the God-born light visible from afar, the son of heaven with golden hair, the Sun.” Streaming forth in beams from the bosom of the dawn, the arouser of all men rises, saluted by the joyful exultation of the singers; he throws off the black cloak, his beams shake the darkness from him like a skin, and the stars with their gleam slink away like thieves.<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">14</a></sup></p>
+<p>Whom they, whose home is fixed, their aim unwavering,*</p>
+<p>Have made to drive away the hostile darkness,</p>
+<p>The sun-god, all the ends of earth surveying,</p>
+<p>By seven steeds, all light and swift, is carried. —4. 13. 3.</p>
+<p>The light and bright and beauteous steeds of Strya,</p>
+<p>The gleaming steeds, by songs of joy saluted,</p>
+<p>They reverently climb the heights of heaven,</p>
+<p>In one day all the realm of light traversing” —1. 115. 3.</p>
+<p>The golden ornament of heaven far-seeing</p>
+<p>Mounts, pressing to his distant goal, bright gleaming.</p>
+<p>Impelled by Strya’s power, let all the mortals</p>
+<p>Pursue their aims and carry on their labors. — 7%. 63. 4. So Sfirya rises every morning, an all-secing searcher, mounts the high plains, looks down on right and wrong among men, guards the path of the upright, observes at bidding the occupation of each, and when at evening, his journey accomplished, he unharnesses his mares from the chariot, he commands tu lay aside the work assigned in the morning, even though it be uneompleted; then Night spreads her veil over all. _Unceasingly Sfirya’s steeds carry now the bright gleam, now the dark, over the dome of the sky.2% It is evident that the sun, this vital breath of animate and inanimate things, this bright divine countenance, imperishable in the heavens, prospering mankind without distinction, — this eye all-seen and all-seeing, which above all publishes the Immortals’ might and wisdom, since it exalts them high in the heavens,” — that the sun should be honored and sung in a very special manner; and we find its variously displayed activity praised under various names.98</p>
+<p>In Pasan, i.e. the ‘Nourisher,’ the great bringer of sustenance and lord rich in treasure is praised. As be-<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">15</a></sup><sup id="fnref:p63-2"><a class="footnote-ref" href="#fn:p63-2">16</a></sup> stower of riches, making all men prosper, he also brings hidden treasure to light, compels the niggardly to give, and softens the heart of the miserly ; he paves the way to gaining wealth, pierces the niggards’ heart with his spear, and brings what was dear to them to his adorer.° Filling both the broad spaces, the flame-radiating god sits in the midst of heaven, and as shepherd of the world overlooks all creatures, accurately distinguishing them and surveying them all; as guardian of the herd, who governs animate and inanimate life, he weaves the sheep’s dress and smoothes her coat; he follows the cattle and guards the steeds, that none of them may be lost or come to harm, none be dashed to pieces in the ravine, and that all may return unharmed As guardian of every road he clears and makes level the paths, goes before, sends on the skillful man and protects on every journey.2" And since he knows the ways of heaven as well as earth and all the spaces, he goes before the souls of the dead on their journey to the abodes where the upright have gone, where they dwell?</p>
+<p>The far-striding ruler of the heights, Vigsnu, 7. the ‘Worker,’ is ever and anon praised for his great heroic deed, because he measured the whole wide earth in three strides, made supports for the kingdom on high and fastened the earth all about with pegs.3 His footprints are full of sweetness, a never-ceasing source of joy; he gave the vast expanse of earth with rich pastures to man for a sure dwelling-place24* Two steps of the Sun-like we can recognize, though a mortal who would see them must diligently exert himself; but the third highest none dare approach, not even the winged birds in their flight; it is known only to the Savior full of mercy. Toward this highest footprint, placed like an eye in heaven, the wise ever look; there, at the spring of sweetness, the men devoted to the gods dwell in happiness.2%</p>
+<p>Closely connected with Sfirya is Savitar, the ‘Inciter, Inspirer, Enlivener’; the two words are, indeed, employed without distinction? But with Savitar the etymological meaning especially stands out clearly 2"; the difference in the use of the names is usually this, that Sarya signifies more the sun-body, Savitar the divine power behind it; e.g., when we read,</p>
+<p>With golden hands comes hastening Savitar the god,</p>
+<p>Pursuing busily his work twixt heaven and earth;</p>
+<p>He drives away oppression, leads the sun-god forth;</p>
+<p>Through the dark realm of air he hastens up to heaven.</p>
+<p>1. 35. 9. Or, in another passage,</p>
+<p>The sun’s uprising floods the air with brightness;</p>
+<p>God Savitar sends-all men forth tolabor, etc.7"—1. 124. 1. Of Savitar it is described, in even more glowing colors than of Sdrya, how he with-care and ceaselessly conducts day and night, defining their limits. Cunningly enveloped in the brilliancy of every color, Savitar follows the path of Usas; first the beloved god passes through this lower realm of air; enlivening, he stretches aloft his beauteous, slender golden arms, and, as he yesterday laid them to rest, to-day he awakens.all creatures, — whatever has two feet cr four, whatever is mortal and immortal, — to new life; man and beast must ove again. With golden steeds in golden chariot he drives up the heights to the light world of the heavens and rests there, enjoying the brightness of the sun’s beams. Wherever the faithful god appears with his golden radiance he drives away all oppression and brings contentment for man and beast.“° He sends infallible guardians about the house and home; he inspires courage, and with full hands brings rich store and comfort forman. Yet his best gift is that he awakens first immortality for the exalted gods, but for men, as their portion, life that follows life; he frees them from the guilt of sin and guides them to the resting-places of the blessed.742_ So he blesses daily; in the morning he brings life and at evening rest; then he cloaks himself in brownred mantle and hastens down the heights on well-paved, dustless paths; in the dark night, following his settled custom, Savitar guides the great host of stars.22</p>
+<p>The god his mighty hand, his arm outstretches</p>
+<p>In heaven above, and all things here obey him;</p>
+<p>To his commands the waters are attentive,</p>
+<p>And even the rushing wind subsides before him.*</p>
+<p>Driving his steeds, now he removes the harness,</p>
+<p>And bids the wanderer rest him from his journey.</p>
+<p>He checks the serpent-smiter’s eager onset;</p>
+<p>At Savitar’s command the kindly Night comes.</p>
+<p>The weaver rolls her-growing web together,</p>
+<p>And in the midst. the workman leaves his labor;</p>
+<p>The god arises and divides the seasons,</p>
+<p>God Savitar appears, the never resting.</p>
+<p>In every place where mortals have their dwelling,</p>
+<p>The house-fire far and wide sheds forth its radiance.</p>
+<p>The mother gives her son the fairest portion,</p>
+<p>Because the god has given desire of eating.</p>
+<p>Now he returns who had gone forth for profit;</p>
+<p>For home the longing wanderer’s heart is yearning;</p>
+<p>And each, his task half finished, homeward journeys.</p>
+<p>This is the heavenly Inciter’s ordinance.</p>
+<p>The restless, darting fish, at fall of evening,</p>
+<p>Seeks where he may his refuge in the waters,</p>
+<p>His nest the egg-born seeks, their stall the cattle;</p>
+<p>Each in his place, the god divides the creatures.</p>
+<p>2. 38. 2-6. 8.</p>
+<p>THE ADITYAS. The personifications of light already named, the Agvins, Usgas, the Sun-gods, dwell in the highest realm, in the clear space of the heaven, but they are not the highest * St. Matth. 8.27: But the men marvelled, saying, What manner of<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">17</a></sup> gods. Almost always their activity is pictured as bound to special phenomena, therefore confined to a relatively narrow sphere and not at all independent and unlimited. When Usas each day intelligently appears at the right spot, she only follows higher laws, and when Savitar, like a spirited warrior swings high his banner, it is still Varuna and Mitra who, according to their decree, cause the sun to mount high in the heavens.? While the poet praises Sirya in inspired songs, he still knows that the divinity is only an instrument in the hands of higher powers, — that he is only the eye of Varuna and Mitra; like an eagle soaring Sirya follows the path where these immortals laid out the road for him. Therefore.the-libation and songs at sunrise are homage to. Varuna and Mitra and Aryaman, the most celebrated among the Adityas, the sons of Aditi.</p>
+<p>To Aditi, ‘eternity,’ no hymns are directed; but she is often praised as the friend of all men, the glorious, heavenly sustainer of the nations, the rich bestower of blessings, who gave life to Varuna and Mitra, the most mighty lords, as a revelation of the highest divine power. Men entreat her for sure protection and defense, and desire to be freed by her fromthe debt of sin. But her sons, the seven Adityas, are the absolute, the highest.</p>
+<p>‘The gods, all light and clear as flowing fountains</p>
+<p>Uplifted above harm, deceit and biemish.”” — 2. 27. 2, From some of their names, in part of rare occurrence,” one might be inclined to iufer that, excepting Varuna, they had their origin not, as the other gods, in natural phenomena, but in moral ideas; but we have rather to see in them deep spiritual personifications of the heavenly light and its various developments. They, the righteous rulers, created the eternal order in the realm of nature as well as spirit, and they watch over it, that this their ancient ordinance of the world’s government may ever have eternal continuance.” In the hymns to these ‘living spirits of the gods’ the religious feeling finds expression in the greatest depth, fervency and purity. All the gods together chose these pure-minded, wise sons of wise parents for the highest divine power, and gladly gave over the dominion to them, so that they embrace both the wide worlds.”</p>
+<p>The Adityas, through depth and breadth extending,</p>
+<p>Unharmed by any, harming at their pleasure,</p>
+<p>They, many-eyed, discern the straight and crooked;</p>
+<p>For them all things are near, the furthest even.™</p>
+<p>Inanimate and animate sustaining,</p>
+<p>231</p>
+<p>The heavenly guardians of the whole creation</p>
+<p>Watch over their divinity, far-seeing;</p>
+<p>Each evil deed with justice strict they punish.™</p>
+<p>No right or left, no back or front, Adityas,</p>
+<p>By mortal eyes in you can be distinguished.*</p>
+<p>No weariness can dim your eyes, nor slumber;</p>
+<p>Afar your guardianship protects the upright.¢™</p>
+<p>2. 27. (v. Note 229.)</p>
+<p>Ever the pure ones, whose very breath suffices to hold the world in bounds, assert-their-dominion; as the unharmed, infallible heads of the races of men, they guard everywhere their firm decrees which no god dares to disturb, and woe to the mortal who should attempt to violate them. They see into the hearts of men and their thoughts,} the false and those without deceit; to him who, clean from any sin, never practises what the good ones punish, the spotless sons of Aditi bring freedom out of need and oppression.5 They are his providers and his strength;<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">18</a></sup><sup id="fnref:p68-2"><a class="footnote-ref" href="#fn:p68-2">19</a></sup> when he trembles at danger and death, he flees for refuge to their heart; in them he finds protection and defense and comfort, and he entreats the infallible for their alliance. When he turns back from his sin, then they put far away the evil done openly or in secret, and prolong the life of the penitent. Although as man he is subject to death, yet the arrow of the death-god shall not strike him before a ripe old age, shall not hurry him away before his time in the midst of his work.* 74</p>
+<p>I pray for your protection, ye Adityas,</p>
+<p>I seek your strengthening power in hours of danger.</p>
+<p>Led by your hand, Varnna-Mitra, may I</p>
+<p>Escape from need as-from a vawning chasm."</p>
+<p>Your path is casvArvaman and Mitra,</p>
+<p>And thornless, Varutia, itleads straight onward.</p>
+<p>On it, Adityas, lead us with your blessing,</p>
+<p>And cover us with a defence enduring.”</p>
+<p>He dwells in peace in richly watered regions,</p>
+<p>The pure one, rich in-sons and armed with power.f</p>
+<p>No hostile weapons, far or near, can reach him</p>
+<p>Who dwells defended by the great Adityas.™</p>
+<p>Forgive, O Aditi, Varuna, Mitra,</p>
+<p>If we in anything have sinned against you.”</p>
+<p>Let me attain the realms of peace and brightness,</p>
+<p>Led by your hand, in folly or in wisdom. t</p>
+<p>2. 27 (v. Note 229). The might and greatness of these eternal highest beings, their wisdom and justice, their sublimity and kindliness are united in the chief Aditya, Varuna, originally the<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">20</a></sup><sup id="fnref:p69-2"><a class="footnote-ref" href="#fn:p69-2">21</a></sup> personification uf the all-embracing heaven. In the preserved hymns he stands, compared with the national Indian god of battle, Indra, more in the background, and in many places the contrast appears prominently between the governing king of peace Varuna and the warlike martial hero Indra, loved and celebrated by the warlike nation; but the relatively few hymns to Varuna belong to the most exalted portions of the Veda, They recall especially the tone of the Psalms and the language of the Bible in general; to this point more attention will be directed hereafter. They picture the god as the all-wise creator, preserver and regent of the worlds, the omniscient protector of the good and avenger of the evil, holy and just, yet full of pity: Like a cunning artist * the all-wise god called all things, the heaven and the earth here, into existence. Through his might the broad, deep, double realm of air stands fast; he propped the heavens and marked out the spaces of earth ¢; as the butcher stretches a hide, he spread out the earth as a carpet for the sun,{ which itself he created in the heavens, a golden swinging light.§ He fills both worlds with his greatness,|| and bestows on every mortal that which gives him his value and worth.#</p>
+<p>His works bear witness to his might and wisdom,</p>
+<p>Who fashioned firm supports for earth and heaven,</p>
+<p>Who set on high the firmament uplifted,</p>
+<p>And fixed the stars and spread out earth’s expanses.</p>
+<p>7. 86. 1.<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">22</a></sup><sup id="fnref:p70-2"><a class="footnote-ref" href="#fn:p70-2">23</a></sup></p>
+<p>He mingled with the clouds his cooling breezes,</p>
+<p>He gave the cow her milk, the horse his spirit,*</p>
+<p>Put wisdom in the heart, + in clouds the lightning,</p>
+<p>The sun in heaven, on the rock the Soma.§ ** — 5. 85. 2.</p>
+<p>The sun’s sure courses Varuna appointed, ||</p>
+<p>He sent the streaming waters flowing onward,4</p>
+<p>The mighty path of days he first created,</p>
+<p>And rules them as the riders guide their horses.” — 7, 87. 1. Enveloped in golden cloak, in robes of glory,** the lord of all stands in the air; with the cord he measured the ends of heaven and earth and with the sun as with a measuring staff he laid out the spaces of the earth,}}+ on which he places his mountains? And the world which he created the lord of all life supports and carries; his breath blows as wind through the air; his eye, the sun, is the soul of the animate and inanimate; he gives drink to all creatures, as the rain to the fruits of the field.tj7’ Sitting in his house with<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">24</a></sup><sup id="fnref:p71-2"><a class="footnote-ref" href="#fn:p71-2">25</a></sup> a thousand doors, he holds sway over the broad earth and high heaven,* over gods and mortals, as absolute, unrivalled prince; in the foundations of the earth as in the air his dominion extends to the boundaries of the world, and nothing can withdraw itself from his sway.™8 Immovably he protects his ancient, inviolable laws, his infrangible decrees in nature as well as in the life of men; for firmly on him as on arock the ordinances are fixed eternally; for he is the omniscient ruler of all.% He knows where the Pleiades, which show at night, go by day ; he knows the secret hidden names of the dawn, the path of the birds that soar in the spaces of the air, the ships upon the sea,t the.twelve moons rich in children and the moon born after» Even-the path of the wind, the gloriously mighty,§ and those who dwell beyond, — in short, every wonder, complete or to be completed, past and future, is revealed before him.” And among men he looks upon right and wrong; he watches over the thoughts of mortals || as the shepherd over his herds; yea, away from him and without him no one is master even of the winking of his eye.”</p>
+<p>It is admissible to insert here a fragment of the Atharvaveda, which gives expression to the divine omniscience more forcibly than any other hymn of the Vedic literature.<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">26</a></sup><sup id="fnref:p72-2"><a class="footnote-ref" href="#fn:p72-2">27</a></sup> “* As guardian, the Lord of worlds Sees all things as if near at hand. In secret what ’tis thought to do That to the gods is all displayed.* Whoever moves or stands, who glides in secret, Who seeks a hiding-place, or hastens from it, What thing two men may plan in secret council, A third, King Varuna, perceives it also.f And all this earth King Varuna possesses, His the remotest ends of yon broad heaven 3{ And both the seas in Varna lic hidden,§ But yet the smallest water-drop contains him. Although I climbed the farthest,heaven, fleeing, T should not there! escape the imonarch’s power ; || From heaven his spies descending hasten hither, With all their thousand eyes the world surveying.¢ Whate’er exists between the enrth and heaven, Or both beyond, to Varuna lies open.**<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">28</a></sup><sup id="fnref:p73-2"><a class="footnote-ref" href="#fn:p73-2">29</a></sup></p>
+<p>The winkings of each mortal eye he numbers,*</p>
+<p>He wields the universe, as dice a player.” — AV. 4. 16. 1-5. _ Whoever here upon earth honors Varuna and submits willingly to his commands and his eternal ordinances, from him he takes away all anxiety and fear and spreads over him a threefold protecting roof; he is at hand with a hundred, a thousand remedies; he sharpens the courage and the understanding of the truly devoted, — the prayer which he himself inspired in his heart; even deep hidden secrets he imparts to the wise singer.%? With confidence the pious may look for his pity: the kind god gives him a hundred harvests and his desire, joyful and pleasant old age,}—and after death anew and blessed life united with the gods and his own)people injthe highest heaven.”</p>
+<p>But whoever through any error, or any sin,§ even without intention, offends against these eternal ordinances of the All-knowing, he arouses the anger of the Sinless, him * Matth. 10.80. Luke 12.7: But even the very hairs of your head are all numbered. + Ps. 91. 1 ff. v. 14: Because he hath set his love upon me, therefore will I deliver him, I will set him on high because he hath known my name. Ps. 59.16: For thou hast been my defence and refuge in the day of my trouble. Gen. 15.1, Is. 41.10. t Ps. 91.16: With long life! will I satisfy him and show him my salvation. § “We must admit that in no other natural religion, with the single exception of the Iranian, which is only another branch of the same family, were the nature and the guilt of sin fixed more firmly and weighed more gravely. A religion which makes its highest divinity gaze into the deepest secrets of the human heart, — how could a recognition of the nature and guilt of sin escape it? Sin is a consequence of human weakness as well as of human wickedness, but as sin it is not less punishable in one case than in the other; and forgiveness is sought of Varuna even for sins which have been done in ignorance. And more than once we find in these old hymns penitent confessions of sin, united with prayer for forgiveness, expressed in the speech of simple faith. The guilt of sin is felt as a burdensome fetter, and freedom from its servitude is prayed for; here as elsewhere human power can accomplish nothing without divine assistance, for by himself man has not the power even to open or close his eyes.” — Roth. messengers at the command of the Just punish, and bind him with the bonds of the god,— with calamity, with sickness and death.* No deceivers’ deceit, nor the wily plans of man dare to approach the pure one: through reverence and prayer, through libation and sacrificial gifts every mortal seeks to allay the wrath of the Mighty.%8 And the rigorous one is yet a god who pities the sinner and who therefore is the chosen recipient of prayer.” To other gods men turn most for success and riches, for respect among the people and a numerous family, for victory and spoils; from Varuna is sought continually forgiveness of sin of every kind, since He has the power.</p>
+<p>‘‘Tf we to any dear/and loved companion</p>
+<p>Have evil done, to brother or to neighbor,</p>
+<p>To our own countryman or to a stranger,</p>
+<p>That sin do thou, O Varuna, forgive us.” —5. 85. 7.</p>
+<p>‘Forgive the wrongs conmitted by our fathers,f</p>
+<p>What we ourselves have sinned in mercy pardon;</p>
+<p>My own misdeeds do thou, O god, take from me,</p>
+<p>And for another’s sin let. me not suffer.” *°— 7, 86.5 and 2, 28.9.</p>
+<p>‘Tf ever we deceived like cheating players, g 70</p>
+<p>Tf consciously we’ve erred, or all unconsciou</p>
+<p>According to our sin do not thon punish ;{</p>
+<p>Be thou the singer’s guardian in thy wisdom.” §<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">30</a></sup><sup id="fnref:p75-2"><a class="footnote-ref" href="#fn:p75-2">31</a></sup><sup id="fnref:p75-3"><a class="footnote-ref" href="#fn:p75-3">32</a></sup> The singer Vasistha is filled with pious grief, because daily, against his will and without knowledge, just as it often happens to men in their actions, he offends the god and in ignorance violates his decree.*! Full of woe, when the hand of the god lies heavy upon him, he recalls the time when, as his most intimate friend, he held close intercourse with the Lord,* and had free approach to his high stronghold, the house of a thousand doors.?4 Anxiously he searches after the heavy sin for which the just king now visits him, his constant, loving companion, Freed from sin he yearns to be permitted, full of reverence, to approach the merciful one, and he consults the wise men by day and in the night season.t But from others he hears only whathe has already discovered; that Varuna does not refuse his pity to him who in dire need calls upon him.”</p>
+<p>This thing by day, the same by night they tell me,</p>
+<p>And this my own heart’s voice is ever saying:</p>
+<p>He, to whom cried the fettered Cunahcepa,</p>
+<p>Great Varuna the king shall give us freedom.</p>
+<p>For Cunahcepa once, bound to three pillars,</p>
+<p>Called in his chains on Aditya for succor.</p>
+<p>Let Varuna the monarch free me also,</p>
+<p>He can,—and may the true one loose the fetters.</p>
+<p>We turn aside thy anger with our offerings,</p>
+<p>O King, by our libations and devotion.</p>
+<p>Do thou, who hast the power, wise king eternal,</p>
+<p>Release us from the sins we have committed.</p>
+<p>1. 24. 12~14. And so the oppressed man calls and cries to him, the pitiful, in mercy to release him from all the guilt of sin ; 264<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">33</a></sup> upon the heart of the god he presses his song, in which, full of childlike trust, he vows:</p>
+<p>Thee I will follow, jealous god, and serve thee,</p>
+<p>Faithful and true, as slaves a kindly master.</p>
+<p>The god gives light to minds devout though simple,</p>
+<p>The wise a wiser one conducts to blessing. —7. 86. 7. With Varuna is connected also the belief in personal immortality, inthe life of the soul after death, “that real sine qua non of all true religion.” That life is here understood throughout as the free gift of the gods,“8 which they grant to every upright adorer. The dead body was either consigned to the flames or laid away to gentle rest in the mother eartl.*’ The earth-born shell is given back; it takes possession of its home in the broad bosom of the earth; but the soul of the pious man, which springs from above, cannot remain in the grave ;*° another place has been found for it by the righteous forefathers of olden times. Vivasvant’s son, Yama, the first man, has gone to the distant heights; and has searched out a way to the ‘world of the just’ for the multitude after him.”</p>
+<p>He went before and found a dwelling for us,</p>
+<p>A place from which no power-can ever bar us.</p>
+<p>Whither our fathers ‘all long since have journeyed;</p>
+<p>His path leads every earth-born mortal thither.”?</p>
+<p>10. 14. 2. Therefore, whether the flames devour the body or the earth cover it, the spirit, freed from all needs, moves through the air toward new life;?71 led by Pdsan,?”? it crosses the stream 23 and passes by Yama’s watchful dogs “* to the world of spirits from which it came?" “Go forth, go forth,’-—so one hymn cries to the soul of the departed at the funeral ceremony:</p>
+<p>Go forth, go forth upon the path so ancient,</p>
+<p>By which our fathers reached their home in heaven.</p>
+<p>There Varuna shalt thou behold, and Yama,</p>
+<p>The princes both, in blessedness eternal.”*</p>
+<p>The spotted dogs of Sarama, the four-eyed,</p>
+<p>Pass calmly by and hold thy way straight onward;</p>
+<p>Enter the band of the propitious fathers,*</p>
+<p>Dwelling in blest abodes in bliss with Yama.””</p>
+<p>Join thou thyself to Yama and the fathers;</p>
+<p>Meet there with thy reward in highest heaven;</p>
+<p>Return to home, free from all imperfection;</p>
+<p>In radiant power gain union with thy body.”</p>
+<p>10. 14. 7. 10. 8. In the highest heaven, therefore, is the place, in Yama’s bright realm,</p>
+<p>Where men devout.in ‘blessedness are dwelling,</p>
+<p>Where life to life succeeds for righteous spirits,</p>
+<p>And each is fuller than the last in beauty.” —1. 154. 5. There in the mmost midst of the highest heaven beams unfading light, and those, eternal waters spring; there wish and desire and yearning are stilled; there dwell bliss, delight, joy and happiness. This life of bliss is not pictured more clearly in the hymns of the Rig; it is not asked how the new body will be endowed in that spizit-world, and whether new tasks await it there; the man strives only, living according to the commands of Varuna, to be guiltless before him and Aditi, and hopes in childlike confiding trust that he shall at some time live above in eternal light, united with his ancestors, with his father and mother,?? as a divine spirit among the blessed gods ; 73 that, like them in appearance and might, he may be their companion and helper in their works. As to the eternal gods, so also reverence is shown to all who have passed away, the earlier, middle and last. When aman dies, or when the anniversary of a relative’s death is celebrated, then with Yama and Agni all the fathers<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">34</a></sup> who are known and who are not known are summoned to the funeral feast, to the food on the sacrificial straw and to the prized Soma.”4 Aud these who have become immortal look down upon mortals; these spirits of the dead care faithfully for their children here on earth. They move through the circle of the earth’s atmosphere, through all the space of the air, among the races that dwell in beautiful villages, where men prepare the sacrifice and call them, there the holy, true, wise fathers come, full of gifts, with succor rich in blessing, with prosperity and blessing to the mortal adorer. They bring their sons might and wealth and posterity; they hear, help, comfort; they fight boldly like heroes in battle, they-give a thousandfold reward for the offerings and punishment for wrong, if ever in human fashion mortals sin against them; for, themselves just, they rejoice in the right and preserve right*° and the divine ordinances of the Hternals. They lead the dawn across the sky, and with a thousand means and ways guard the sun; they deck the heavens, with stars, as a dark steed with pearls, and lay darkness inthe night, and in the day the light’s radiance.?*</p>
+<p>But to the wicked, lying evil-doers, to perverse, godless men, who violate the firm decrees of Varuna and Mitra, the ever watchful, to lustful, wicked women who hate their husbands, to all these that highest gift of the gods is denied ; they remain shut out from the companionship of the immortals and the spirit-life in eternal light. As their bodies are sunk in the tomb, so their souls are cast into the pit, into deepest, hopeless darkness.2®’ Of the descriptions of the place of torment, as the phantasy of the later Indians and other peoples evolved them, the Rigveda knows as little as of the gloomy doctrine of metempsychosis, which afterwards fettered the spirits of India in chains,</p>
+<p>Two gods yet remain to be mentioned, to each of whom in time the qualities and deeds of the other gods collectively were ascribed. Soma was originally the sap pressed out from the swelling fibres of a plant.* This herb, itself called Soma, was once brought by a fair-winged falcon from afar, from. the highest heaven, or from the mountains, where Varuna had placed it, the world’s governor. Its sap, purified, mixed with milk or a decoction of barley, and left for some time for fermentation, showed intoxicating effects, and was the favorite drink of the Aryans, the soul and adornment of the sacrifice, the joy of men.! It is drunk by the sick man as medicine at sunrise; partaking of it strengthens the limbs, preserves the legs from breaking, wards off all disease and lengthens life. Then need and trouble vanish away, pinching want is driven eff and flees when the inspiring one lays hold of the mortal;, the poor man, in the intoxication of the Soma, feels himself rich; the draught impels the singer to lift his voice and inspires him for song; it gives the poet supernatural power, so that he feels himself immortal.??On account of this inspiring power of the drink, there arose even in the Indo-Iranian period 8 a personification of the sap as the god Soma, and ascription to him of almost all the deeds of other gods, the strength of the gods even being increased by this draught2® Like Agni, Soma causes his radiance to shine cheeringly in the waters; like Vayu, he drives on with his steeds; like the Agvins, he comes in haste with aid when summoned; like Piisan, he excites reverence, watches over the herds, and leads by the shortest roads to success. Like Indra, as the sought-for ally, he overcomes all enemies, near and far,” frees from the evil intentions of the envious, from danger and want, brings goodly riches from heaven, from earth and the air. Soma, too, makes the sun rise in the heavens, restores what has long been lost, has a thousand ways and means of help, heals all, blind and lame,®” chases away the black skin (the aborigines), and gives everything into the possession of the pious Arya! In his, the world-ruler’s, ordinance these lands stand; he, the bearer of heaven and the prop of earth, holds all peoples in his hand. Brightshining as Mitra, awe-compelling as Aryaman, he exults and gleams like Sfirya;*° Varuna’s commands are his commands; he, too, measures the earth’s spaces, and built the vault of the heavens; like him, he, too, full of wisdom, guards the community, watches over men even in hidden places, knows the most secret things®* By Soma’s side also, as by Varuna’s, stand ready, never-sleeping scouts, his binding fetters follow at every step; he, too, is zealous to punish untruth and guilt. Therefore, to him, also, men pray to take away the wrath of the gods, to approach with good will and without anger, and mercifully to forgive every error_of his adorer, as a father pardons his son.2%</p>
+<p>King Soma, be thou gracious, make us prosper;</p>
+<p>We are thy people only; know this surely.</p>
+<p>Now rage and cunning lift their heads, O Soma;</p>
+<p>Give us not over to our foes’ desires.</p>
+<p>Thou, Soma, guardian of our bodies, madest</p>
+<p>Thy dwelling in each member, lord of heroes.</p>
+<p>Though we transgress thy firm decree so often,</p>
+<p>Be merciful to us, and kind and gracious.*” — 8, 48. 8. 9.</p>
+<p>He will lengthen the life of the devout endlessly, and after death make him immortal in the place of the blessed, in the highest heaven.</p>
+<p>It has already been remarked above (p. 32), that Byhaspati or Brahmanaspati, the ‘lord of prayer,’ was ‘a creation, and at the same time a personification of the priestly activity, to which later priestly poets ascribed the deeds of might for which formerly other gods, notably Indra, were praised.’% Thus it is said of Brhaspati, that his prayer upheld the ends of the earth, he embraces the Ali; he split the rocks, took the strongholds, opened the cow-stalls and caused the floods to flow freely.20 All haters of devotion, despisers of the gods and enemies he exterminates, the stern avenger of crime;3" but on the man who believingly trusts in him he bestows victory and freedom, security and plentiful riches, youthful strength and a numerous family. He brings joy to the gods as well as to men; for only through his wisdom have the first obtained a share in the sacrifice®8; for the latter he created all prayers and makes them availing; he is their rightful, skilled priest ®* and the Pontifex, the preparer of the way to the heights of heaven.3% We must finally call attention to the fact that a not inconsiderable number of hymns is directed to “all gods” (p. 34). These are either each one in succession called by name and entreated, or the petitions are presented to them in a body ; the adorer-assures then that he neither secretly is guilty of many errors nor openly provokes their wrath, and entreats of them imperishable prosperity.3® We will here close our survey of the religious songs, and it remains to cast a glance at the not too numerous examples of</p>
+<p>SECULAR POETRY, if we may embrace under this title the songs not specially directed to divinities. We can naturally not look for a sharp division of the two chief groups; the transition from the first to the second is, perhaps, best formed by two hymns, which, belonging half to the religious, half to the secular poetry, are of the greatest interest for the history of civilization. The Wedding-hymn, which, in the existing form is not a unit but a collection of marriage verses,3!” relates first the wedding of the moon and sun, ‘this prototype and ideal of all human weddings and marriages.’ The two Agvins present the suit of Soma to Savitar for the hand of his daughter, Sirya, and he causes the bride heartily agreeing to be led to her husband’s house. This wedding of Soma and Sfrya (Ze., of moon and sun ®"*) is pointed to as the pattern of married union in general to be followed.3¥ “As sun and moon ever support each other and alternate in their office, on the constant fulfillment of which depend not only the prosperity of all inanimate nature, but also the possibility of intercourse between men and the ordering of civil relations, even so man and wife must work together in harmouy and with united powers untiringly fulfil the duties laid upon them in their vocation for the advancement of the family.” °° The folowing quotations throw important light on the rites of marriage, which in the most essential traits agree with those of related peoples.*! When the relatives and acquaintances of the affianced pair are gathered in the house of the bride’s parents (p. 15), the fiveis kindled-on the house-altar and the bride is given over to the-hridecroom by her father or his representative (p. 15). With the formula</p>
+<p>By thy right hand for happiness L take thee, That thou mayst reach old age with me, thy husband. Aryaman, Bhaga, Savitar, Purarhdhi, Gave thee to me to rule'our home together. —10. 85. 36, the bridegroom with his right hand takes the right hand of the bride.22) He murmurs a number of traditional verses, as, e.g., “I am he, thou art she; thou art she, I am he. Come, we two will go forth, we will beget us posterity, many sons will we get for us, they shall reach great age. In love united, strong, cheerful, may we see a hundred years, live a hundred years, hear a hundred years.” Then he leads the bride solemnly three times from left to right around the altar. With this, —by the taking of the right hand and the leading about the altar, — the bride becomes legally a wife, the bridegroom her husband. After the wedding feast is finished, the wife, in her festal adornment, is transported to the new home on a wagon decked with flowers and drawn by two white steers.° Here the newly-married couple are greeted with admonitions and good-wishes: Here now remain, nor ever part; Enjoy the whole expanse of life, With son and grandson joyous sport, Be glad in heart within your house. Children and children’s children grant, Prajapati,* Till hoary age may Aryaman preserve the bond. From evil free enter thy husband’s house and thine, Within the home may man and beast increase and thrive. Be free from evil looks and lack not wedded love, Gentle in mind and face, bring e’en the beasts good luck; Fearing the gods, do thou a race of heroes bear; Within the home may man and beast increase and thrive. In sons, O Indra, make her rich, Give her a life of happiness; Ten children grant, and spare to her As an eleventh her dear spouse. So rule and govern in thy home Over thy husband’s parents both; His brother and his sister, too, Are subject likewise there to thee.°* — 10. 85. 42-46. Another solemn occasion in the life of the Vedic people is presented in a Funeral-hymn.** The relatives and friends of the dead man, about to be buried, are assembled about the corpse which has been brought to the grave. By it the widow sits; the liturgy adjures death to depart, and summons those present to devotion. Depart, O Death, and go thy way far from us, Far from the path which by the gods is trodden. Thou seest and hear’st the words to thee I utter; Harm not our children, harm not thou our heroes. Ye who have come here, blotting out Death’s footprints, And in your yet extended life rejoicing,<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">35</a></sup> In wealth and children’s blessing still increasing, O righteous men, your minds be pure and spotless.</p>
+<p>10. 18. 1. 2. It then gives expression to the feeling of joy that the death-lot has not fallen to any of the assembly and urges all gladly to enjoy life in the future. A stone laid between those present and the dead typifies the separation of the realms of life and death; and in connection with it the wish is expressed that for all there a long life may be decreed. The living from the dead are separated, The sacred rite to-day has prospered for us, And we are here, prepared for mirth and dancing, Prolonging still the span. of our existence. This boundary I place here for the living, That to this goal no one of them may hurry. May they live on through full'a thousand harvests, And through this rock keep death away far from them.</p>
+<p>10. 18. 3. 4. Now women with ointments enter the circle and approach the dead lying on the bier, to deck the widow, in token of her re-entrance into intercourse with the living. The priest summons her to separate herself from the corpse and himself takes the bow out of the hand of the dead man as the symbol of his ability, which they hope will remain in the community. The interment ® proceeds in fitting words and closes with the wish that the departed may find a place in the other world. The women here, still happy wives, not widowed, Shall come and bring rich oil and precious ointment; And tearless, blooming, rich adorned, may they first Approach the resting-place of the departed. Raise to the living world thy mind, O woman; His breath is fled and gone by whom thou sittest; Who took thee by the hand once and espoused thee, With him thy plighted troth is now accomplished. From out his lifeless hand his bow I’ve taken, A pledge to us of power, strength and honor. Thou yonder, and we here below as brave men, Shall overcome the force of every onslaught. Return once more unto the earth, thy mother, Her arms she opens kindly to receive thee. To good men kind and tender as a maiden, May she henceforth preserve thee from destruction. Firm may his spacious earthly home continue, Beneath supported by a thousand pillars, Let it henceforward be his house and riches, A sure protecting refuge for him ever.” I settle firmly now the earth about thee; I cast the clods on thee, —let this not harm me. The Fathers shall uphold these columns for thee, But yonder Yama shall prepare a dwelling. —10. 18. 7-18, If we may not altogether look for historical poems among the ancestors of the Indian race, yet a number of songs of victory and triumph, most of them indeed only fragmentary, have been preserved to us.3! Although the really historical gain is not.very rich and the statements are exccedingly deficient, these fragments still give us a glance into the active, war-disturbed life of the Vedie period. The individual clans, Aryan and non-Aryan, or even Aryans among themselves, oppress and drive each other from the homes just conquered; individual pretenders to a throne seek with armed hand to make their claims good or even dare to offer violence to a whole assembly with their band. Princes and clans form alliances to offer resistance to a too powerful ruler or, in later times, to throw off the yoke of the priest-class, ever becoming more oppressive.3 The victorious princes love to hear their achievements praised in the loud song, and the singers soon know how to make their services indispensable; Indra, the ruler of battles, takes no pleasure in the Soma offered without prayer; he scorns the sacrificial food prepared without a song, and no mean song of praise finds favor with the divine dispensers of riches.8 Therefore the king who cannot himself prepare a proper song of praise is forced to seek the skill of others, and so we find, among the more important princes, singers and families of singers who first through their prayers make great deeds possible for the rulers and afterwards celebrate them. In the foreground of these families of singers stand those of Vigvamitra and Vasistha. The former had caused the rushing stream to stand still for the renowned Trtsu King Suds, made the crogsingypossible for his patron and sent his steed forward to victory and, spoils; but in course of time, pushed forward by the rising influence of his rival Vasistha, Vicvainitra went over to the gens of the Bharatas. With them he sets forth and comes to the junction of the rivers Vipag and Qutudri ("Toacrs and Zadddpys), which stream Justily forth from the bosom of the mountains, racing, like two mares let loose. At the call and loud entreaty of the singer the waves yield, they make the passage easy and do not even moisten the axles with their billows. The-hostproeeeds confidently to battle; then the singer, sprung from Kugika, proudly proclaims: “My prayer, the prayer of Vigvamitra, protects the race of the Bharatas.” But Indra prefers Vasistha; like ox-goads the haughty Bharatas are broken and the territory of the Trtsus is extended.334 And many other exploits Sudés accomplished with Vasistha’s help; the wide-pouring river becomes a passable ford for Sudas, while the (pursuing?) insolent Gimyu becomes the sport of the waves.</p>
+<p>The evil minded fools in other pathways</p>
+<p>Turned from its course the rushing great Parusni.*</p>
+<p>The lord of earth with mighty power seized them,</p>
+<p>And prone upon the earth lay herd and shepherd.<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">36</a></sup></p>
+<p>At once the stream, their aim, was their destruction,</p>
+<p>The swiftest even found rest beneath the waters.</p>
+<p>There Indra into Sudads’ hand gave over</p>
+<p>His flying foes, the boasters to the strong man.”</p>
+<p>7.18. 8. 9. The defiant Bheda is overcome, the Ajas and Qigrus and Yaksus bring the heads of the horses as tribute; Sudas conquers the challenging Piirus in even fight, then takes the possessions of the Anus and from them and the people of the Druhyus sinks in sleep sixty hundred, six times a thousand spoilers, and sixty-six heroes in requital; ten kings had allied themselves and surrounded Sudas on all sides, but the adoring hymn of the guests (te. the royal singers) was effectual; for the sake of the prayers of the Vasisthids Indra rescued the prince. And many other fights are mentioned; Divodasa quarrels with Gambara, and the Vetasu Dacadyu with the Tugras;%? the Bharatas war with the Pirus, and on the Hartyfiptya the rearguard of the Vrcivants was scattered in fear when the van had been overcome: thirty hundred mailed Vreivants, united at the Yavyayati full of ambition, fell by the arrow and sank into destruction,* etc.</p>
+<p>As sources of history may be-mentioned also the so-called Danastutis, ie. ‘praise of gifts. °° These are portions, not of the very highest poetical order, interpolated among or added to the real hymns, in which singers of an earlier period praise the generosity of the princes who bestowed presents on them. From these we not only see that these gifts were often considerable, but also discover the names of tribes and kings, together with indications of their homes; and some light is thrown on the families of singers and their genealogies. An example may be quoted here:</p>
+<p>In this the Rucamas did well, O Agni,</p>
+<p>In that they gave me forty hundred cattle;</p>
+<p>The freely offered gift of Rinamcaya,</p>
+<p>Of heroes most heroic, we have taken.</p>
+<p>The Rucamas let me depart, O Agni,</p>
+<p>Rewarded richly with a thousand cattle.</p>
+<p>The sharp and gladdening juice made Indra merry,</p>
+<p>When darkness lightened at the dawn of morning.</p>
+<p>When darkness lightened at the dawn of morning,</p>
+<p>From Rinameaya, king of the Rugamas,</p>
+<p>Like speedy coursers, harnessed for the races,</p>
+<p>Babhru received four times a thousand cattle.</p>
+<p>Yea, forty hundred from the herds of cattle,</p>
+<p>Did we, O Agni, get from the Rugamas,</p>
+<p>And, ready heated for our use in cooking,</p>
+<p>A brazen pot did we receive, the singers." — §.30,12-15. Among the few humorous. pieces.we find the jest of a poet, who banteringly likens the awakening of the frogs at the beginning of the rainy season, their merry croaking, and their jollity to the songs of priests intoxicated with soma, and to the noise of a school of priests.2#</p>
+<p>The frogs were silent all the year,</p>
+<p>Like Brdbmans fettered by a vow.</p>
+<p>But now Parjanya calls them forth,</p>
+<p>And loud their voices they uplift.</p>
+<p>Soon as the rain from heaven has fallen on them,</p>
+<p>Like shrivelled skins within the dry pool lying,</p>
+<p>From all at once comes up a noisy croaking,</p>
+<p>As when the cow calls to her calf with lowings.</p>
+<p>When the first shower of the rainy season</p>
+<p>Has fallen on them, parched with thirst and longing,</p>
+<p>Then each with merry croak and Joudly calling</p>
+<p>Salutes the other, as a son his father.</p>
+<p>One seizes and congratulates the other,</p>
+<p>Delighted at the falling of the water.</p>
+<p>In glee each wet and dripping frog jumps upward,</p>
+<p>The green one and the speckled join their voices.</p>
+<p>What one calls out, another quickly answers,</p>
+<p>Like boys at school their teacher’s words repeating.</p>
+<p>Ye seem but many members of one body,</p>
+<p>When in the pool ye lift your varied voices.</p>
+<p>Some low like cattle, some like goats are bleating,</p>
+<p>And one is yellow, and another speckled.</p>
+<p>Alike in name, but various in appearance,</p>
+<p>In many tones they modulate their voices.</p>
+<p>Like priests attending at the Soma-offering,</p>
+<p>Who sit around the full bowl, loudly singing,</p>
+<p>Ye frogs around the pond hail the recurring</p>
+<p>Of autumn when the rain=-fall first commences.</p>
+<p>They shout aloud like Brahmans drunk with Soma,</p>
+<p>When they perform their annual devotions.</p>
+<p>Like the Adhvaryu, sweating o’er the kettle,*</p>
+<p>They issue forth, — not one remains in hiding.</p>
+<p>The sacred order of the year observing,</p>
+<p>These creatures never disregard the seasons;</p>
+<p>When autumn comes and brings the time of showers,</p>
+<p>They find release from heat and summev’s scorching.</p>
+<p>The frogs that bleat like goats, and low like cattle,</p>
+<p>The green one and the speckled, give us riches.</p>
+<p>Whole herds of cows may they bestow upon us,</p>
+<p>And grant us length of days through sacrificing. —7. 108. In other places we meet with reflections upon the fact, that different as are the minds of men and various as their callings, yet all run after gain; for example, continues the author, he himself is a poet, papa a physician, and mama [* The priest who offers the prayers and praises (reas) at the sacrifice is the hotar,thespeaking priest; theadhvary u, the acting priest nar’ étoxty, performs the sacrifice.<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">37</a></sup> a miller; so in the most varied ways men chase after money.48) Another song makes us acquainted with a poet, who as poet, physician and apothecary in one person journeys about the country, carrying with him in a wooden box all sorts of healing herbs, and plying his vocation not without humor; especially with a frankness that merits recognition he makes no secret ot the fact that it is not altogether philanthropy which urges him to practice, but that gain is his leading motive. Two short hymns of the tenth book display fine perception and an intelligent interpretation of nature; one, to R&amp;tri, the Goddess of Night, describes how she, looking out from a thousand eyesscomes forth adorned with all the glory of the stars, fills heights.and depths, and puts all, even the greedy bird of prey, to rest.4 The other sings of Aranyani, the mocking genius of the forest, and the solitude of the woods.3¥ As an example of the secular poetry of that ancient time a few strophes of the well-known Dice-song follows, the contents of which are indeed more tragic than humorous.7 A passionate player describes his propensity for the brown nuts; * he cannot free himself from them, though he sees well how.much misery they produce for him and his.</p>
+<p>The nuts that once swayed on the lofty branches</p>
+<p>Intoxicate me, rolling on the dice-board.</p>
+<p>The fruit of the Vibhidaka can charm me,</p>
+<p>As ’twere the Soma of the Majantavas.f</p>
+<p>My wife has never angered me nor striven,</p>
+<p>Was ever kind to me and my companions;</p>
+<p>Though she was faithful to me, I have spurned her,</p>
+<p>For love of dice, the only thing J value.<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">38</a></sup></p>
+<p>My wife rejects me and her mother hates me;</p>
+<p>The gamester finds no pity for his troubles.</p>
+<p>No better use can I see for a gambler,</p>
+<p>Than for a costly horse worn out and aged.</p>
+<p>Upon his wife are laid the hands of others,</p>
+<p>While his possessions by the dice are wasted.</p>
+<p>His father, mother, brothers, — all deny him:</p>
+<p>‘“* We know him not, — away with him in fetters.”</p>
+<p>The gambler’s wife deserted mourns ; his mother</p>
+<p>Laments her son, she knows not where he wanders.</p>
+<p>And he, in debt and trouble, seeking money,</p>
+<p>Remains at night beneath the roof of strangers.</p>
+<p>It grieves the gambler when he sees another</p>
+<p>With wife and happy home untouched by trouble.</p>
+<p>He yokes the brown steeds in the early morning,</p>
+<p>And when the fire goes out he sinks degraded.</p>
+<p>And when I say that I will play no longer,</p>
+<p>My friends abandon.me and all desert me;</p>
+<p>Yet when again I hear the brown dice rattling,</p>
+<p>I hasten, like a wanton to her lover.</p>
+<p>The gambler hurries to thejgaming table,</p>
+<p>“ To-day Pll win,” he thinks in his excitement.</p>
+<p>The dice inflame his greed, his hopes mount higher;</p>
+<p>He leaves his winnings all with his opponent.</p>
+<p>10. 34. 1-6. 10. 11. Of didactic-gnomic poetry we find not a few products in the Rigveda. Experience repeatedly introduced is brought together in verse and lives as a ‘winged word’ in the mouths of all28% It seems only a variation of the proverbs of our day when we read:</p>
+<p>The plough brings plenty when the soil it furrows;</p>
+<p>Who moves his feet accomplishes his journey;</p>
+<p>Speech benefits a Brihman more than silence;</p>
+<p>A friend who gives is better than a niggard.*’—10, 117, 7, The truth of the proposition: Si duo faciunt idem, non est idem, is confirmed in various directions, and it is commended as the “blessing of instruction,” that “the straight path to the goal is found.” To Indra himself is ascribed the saying, ‘ Woman’s mind is hard to direct aright and her judgment too is small”; while another has better words for women, and finds that many a man is better than his reputation.®! “How many a maiden,” reasons a singer, “is wooed only for her rich possessions,” while another testifies “that even an ugly man is found beautiful, if only he is rich.’ “Prudent and stupid, every one tries to extort,” seeks the greatest possible gain, without being fastidious in his methods, — this seems even at that time to have been the result of experience, as well as that)“ many a one brings gifts of sacrifice only through fear of blame.” ®? But in other passages the duty and the blessing of good deeds are loudly proclaimed</p>
+<p>Let him who can give succor, to the needy,</p>
+<p>And well his future path of life consider.</p>
+<p>For fortune like the wheels of chariots rolling,</p>
+<p>Now, shifting, comes to one, now to another.*4— 10, 117, 5.</p>
+<p>By sharing with others one’s own store is never decreased, and through beneficence a man gains to himself good friends for the changeful future.*&gt; The so-called Song of Wisdom among other matters, reflects how many see without perceiving, how many hear without understanding, while for others all difficulties disappear of their own accord.** The saying of Vamadeva, “ Not without pains are the gods made friends” could serve as admonition and encouragement, and on the other hand as recognition that “the rule of the gods is too high for man’s wisdom; we men, all, are companions in death; speedily life runs away,” and each one in death must abandon his wealth and become a solemn memento to some one.®57</p>
+<p>The Formulas of Incantation and Exorcism may also be regarded as a kind of didactic poetry, although their proper department is really the Atharvaveda (above, p- 4); but a number of such formulas are to be found in the Rig, e.g. for healing the most various diseases. Such a ‘mantra’ is repeated, and the healing of the sick person accomplished by the laying on of hands *8 or some other ceremony ; 2 one who is near to death is recalled to life,38 an evil intention, a hostile demon, may be made harmless, a bad omen averted, a fortunate rival in love driven off, a herd gathered together again, etc. As a second branch of didactic composition we must mention the Poetical Riddles. The simplest form is shown in a short hymn of the eighth book ;% from the very short descriptions.the gods-meant can he guessed, thus:</p>
+<p>One in his mighty hand holds fast the thunderbolt,</p>
+<p>With it his enemies he smites.</p>
+<p>And one bears in his mighty hand a weapon sharp,</p>
+<p>Yet kind withal, he seeks to heal,</p>
+<p>Through empty space another made three mighty strides</p>
+<p>Where the gods dwell in blessedness.</p>
+<p>And two, with but one bride, on winged steeds go forth,</p>
+<p>They journey onward far away. — 8. 29. 4. 5. 7. 8. Much more intricate and difficult, however, were the riddles and enigmas (brahmodya), which in later Vedic time came into use at the great sacrifices of the kings, and at contests of various kinds. The priests propounded all sorts of questions from the whole circle of priestly knowledge, not only to the princes offering the sacrifice, but also to their companions in office, with whom they strove for pre-eminence. In these questions “the matters in discussion are usually not called by their ordinary, commonly understood names, but are indicated by symbolical expressions, or even only by mystical references, in which numbers play an important part. They are taken now from nature, now from the spiritual life. Heaven and earth, sun and moon, the atmosphere, the clouds, rain and its production by evaporation of the mists by means of the sun’s rays, the sun’s course, the year, the seasons, months, days and nights, are here favorite subjects of symbolic clothing; their interpretation is regarded as the highest wisdom.” 34</p>
+<p>With this enigmatical poetry the last group of hymns which have still to be mentioned, the Philosophical Poetry, stands in the closest connection. With few exceptions the compositions-of-this class are occupied with questions concerning the beginning-and origin of all things, such queries oecurring also here and there in the enigmatical hymns. &lt;A system of cosmogony is naturally not yet found here; they are throughout only first questions and attempts, the most primitive beginnings of natural philosophy and theories of creation. The poets like infants in their ignorance searely with their intellect for the hidden traces of the invisible, unseen gods, for their origin and deeds. They are no longer satisfied with hearing that this or that god has created heaven and earth and fire and sun and dawn; in all seriousness “in order to know it, not for pastime alone,” one asks, how many fires and how many suns, how many dawns and waters there are; whether day was created before night, or night before day, while another desires to know what tree it was, what kind of wood,* of which heaven and earth once were built, eternally firm, while days, many mornings, vanish; upon what the creator stood, when he upheld the worlds; what then was his standing-ground, what was the order of events, having made the earth out of what he enclosed the heavens with might.%% The question repeatedly appears, how and when from not-being the way was found to being, while others exert themselves to establish the<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">39</a></sup> beginning of all existent things, the original matter. The solution of these problems is naturally, where not evidently from the first shown to lie outside of human wisdom, very varied in result, and even the lines of development, if we may use the term, differ greatly. Sometimes fire, sometimes the all-nourishing water is named as the original matter, as among the Greek philosophers ; 3 in other passages an original germ is spoken of, which, on the other side of heaven and this earth and the living gods, the waters received into themselves, in which the gods all met.</p>
+<p>Far out beyond this earth, beyond the heavens,</p>
+<p>Far, too, beyond the-living gods-and spirits,</p>
+<p>What earliest germ was lidden in the waters,</p>
+<p>In which the gods were all beheld together?</p>
+<p>The waters held that earliest germ within them</p>
+<p>In which the living gods were all united.</p>
+<p>That One lay in the bosom of the unborn,</p>
+<p>And all created beings rested in it.</p>
+<p>Him ye can never know who formed these creatures,</p>
+<p>Between yourselves and him lies-yet another.</p>
+<p>With stammering tongue and all in mist enveloped,</p>
+<p>The singers go about in life rejoicing.** —10. 82. 5-7. Another prominent hymn praises Hiranyagarbha, the ‘gold-germ,’ as the kindly origin of all being, who existed even before the first. breath of the gods, who alone is god among all the gods.</p>
+<p>In the beginning rose Hiranyagarbha,</p>
+<p>Born as the only lord of all existence.</p>
+<p>This earth he settled firm and heaven established</p>
+<p>What god shall we adore with our oblations?</p>
+<p>Who gives us breath, who gives us strength, whose bidding</p>
+<p>All creatures must obey, the bright gods even;</p>
+<p>Whose shade is death, whose shadow life immortal</p>
+<p>What god shall we adore with our oblations?</p>
+<p>Who by his might alone became the monarch</p>
+<p>Of all that breathes, of all that wakes or slumbers,</p>
+<p>Of all, both man and beast, the lord eternal</p>
+<p>What god shall we adore with our oblations?</p>
+<p>Whose might and majesty these snowy mountains,</p>
+<p>The ocean and the distant stream exhibit;</p>
+<p>Whose arms extended are these spreading regions</p>
+<p>What god shall we adore with our oblations?</p>
+<p>Who made the heavens bright, the earth enduring,</p>
+<p>Who fixed the firmament, the heaven of heavens;</p>
+<p>Who measured out, the air’s extended spaces</p>
+<p>What god shall we adore with our oblations ?</p>
+<p>To whom with trembling mind the two great armies</p>
+<p>Look up, by his eternal will supported;</p>
+<p>On whom the sun sheds brightness in its rising</p>
+<p>What god shall we adore with our oblations?</p>
+<p>10. 121. 1-6. The monotheistic conception lying at the foundation of this hymn (above, p. 84) appears more prominently, with the exception of some single verses in two hymns directed to Vigvakarman, ie, the ‘All-creator’ of unrivalled power of mind and body, to him</p>
+<p>Who is our father, our creator, maker,</p>
+<p>Who every place doth know and every creature,</p>
+<p>By whom alone to gods their names were given,</p>
+<p>To him ali other creatures go, to ask him.*4—10. 82. 3. By far the most important composition of this class in the whole Veda is the ‘Song of Creation,’ recognized even by Colebrooke.*® In the beginning, when the contrasts of being and not-being, of death and immortauity, of day and night, did not yet exist, only one thing hovered over the empty waste, and this one came into life through the force of heat; there the first germ of mind showed itself; then the wise ones, the cosmogonic gods, were able to call forth being out of not-being, and to separate and divide the heretofore unordered masses. But in spite of this solution the whole creation and many single things in it remain a riddle to the poet.</p>
+<p>Then there was neither being nor not-being.</p>
+<p>The atmosphere was not, nor sky above it.</p>
+<p>What covered all? and where? by what protected?</p>
+<p>Was there the fathomless abyss of waters ?</p>
+<p>Then neither death nor deathlessness existed;</p>
+<p>Of day and night there was yet no distinction.</p>
+<p>Alone that One breathed calmly, self-supported,</p>
+<p>Other than It was none, nor aught above It.</p>
+<p>Darkness there was at first in darkness hidden;</p>
+<p>This universe was undistinguished water.</p>
+<p>That which in void and emptiness lay hidden</p>
+<p>Alone by power of fervor was developed.</p>
+<p>Then for the first time there arose desire,</p>
+<p>Which was the primal germ of mind, within it.</p>
+<p>And sages, searching in their heart, discovered</p>
+<p>In Nothing the connecting bond of Being.</p>
+<p>And straight across their cord was then extended:</p>
+<p>What then was there above? or what beneath it?</p>
+<p>Life giving principles and powers existed;</p>
+<p>Below the origin, — the striving upward.</p>
+<p>Who is it knows? Who here can tell us surely</p>
+<p>From what and how this universe has risen?</p>
+<p>And whether not till after it the gods lived?</p>
+<p>Who then can know from what it has arisen?</p>
+<p>The source from which this universe has risen</p>
+<p>And whether it was made, or uncreated,</p>
+<p>He only knows, who from the highest heaven</p>
+<p>Rules, the all-seeing lord, —or does not He know?</p>
+<p>10. 129. We stand at the end of our survey. From it we ought to recognize that we have in the Rigveda a literature which well deserves ‘at least in extracts to be known to every student and lover of antiquity,’ to every one who would have the poet’s words, Homo sum; humanum nihil a me alienum puto, applied to himself. The chief importance of the Veda is not indeed for the history of literature, but it lies elsewhere; it lies, as the following commentary seeks to show,-in the very extraordinary fullness of disclosures which this unique book gives to the student of philology and the history of civilization. In this, no other literature is to be compared with it, and though the aesthetic value of this relic of long-vanished times has sometimes been exaggerated, yet its historical importance, its value for the history of mankind, cannot easily be overrated. AfKM.: Abhandlungen fiir die Kunde des Morgenlandes, published by the German Oriental Society. Leipzig 1857 ff, BI.: Bibliotheca Indica, a collection of oriental works, published under the superintendence of the Asiatic Society of Bengal.</p>
+<p>Calcutta 1849 ff. BR.: Sanskrit Worterbuch, by Otto Bohtlingk and Rudolph Roth:</p>
+<p>Note 30. GKR.: Siebenzig Lieder des Rigveda, iibersetzt von K. Geldner und</p>
+<p>A. Kaegi mit Beitragen von R. Roth: see p. 34 and Note 116.</p>
+<p>For the sake of brevity quotations are given in large italics, so that e.g. 4, 33, 4 (121) means 4, 33, 4, translated in GKR. page</p>
+<ol>
+<li>ISt.: Indische Studien, edited by A. Weber. Vol. 1-17. Berlin and</li>
+</ol>
+<p>Leipzig 1849-1885. JAOS.: Journal of the American Oriental Society. JLZ.: Jenaer Literatur-Zeitung you A. Klette. JRAS.: Journal of the Royal Asiatic Society of Great Britain and</p>
+<p>Treland (NS. : New Series). Jbb.: Fleckeisen’s Jahrbiicher fiir classische Philologie. Vol. 121</p>
+<p>(1880). KZ.: Kuhn’s Zeitschrift fur vergleichende Sprachforschung. Vol.</p>
+<p>1-28. OO.: Orient and Occident,iusbesondere in ihren gegenseitigen Beziehungen, Forschungen und Mittheilungen. Quarterly, edited by Theo. Benfey. SBE.: The Sacred Books of the East, Translated by various Oriental</p>
+<p>Scholars and edited by F. Max Miiller. Oxford 1879 ff. Benfey, GdSpr.: Geschichte der Sprachwissenschaft und orientalischen</p>
+<p>Philologie in Deutschland, Miinchen 1869. Lassen, IA.: Indische Alterthumskunde. Vol. 1 and 2 quoted in the second ed. (Leipzig 1867, 1874), vol. 3 and 4 in the first ed. (Bonn 1858, 1861). M. Miller, ASL.: A History of Ancient Sanskrit Literature. London 1859. M. Miiller, LSL.: Lectures on the Science of Language. First and</p>
+<p>Second Series. New York (Scribners) 1872. (Quotations refer to the American edition; the paging of the English edition is given on p. 180.) M. Miller, OGR.: Lectures on the Origin and Growth of Religion as illustrated by the religions of India. London 1882. J. Muir, MTr.: Metrical Translations from Sanskrit writers. London 1879. J. Muir, OST.: Original Sanskrit Texts: see Note 115. Roth, ZLGW.: Zur Litteratur und Geschichte des Weda: see p. 2 and Note 7. A. Weber, HIL.: History of Indian Literature. Translated from the second German edition. Boston 1878. (Reprint of the</p>
+<p>English edition.) A. Weber, IStr.: Indische Streifen. Berlin and Leipzig 1868-1879. W. D. Whitney, OLSt.: Oriental and Linguistic Studies. 2 volumes.</p>
+<p>New York 1873, 1874. ZDMG.: Zeitschrift der Deutschen Morgenlandischen Gesellschaft.</p>
+<p>Leipzig, vols. 1~39, 1847-1885. H. Zimmer, AIL.: Altindisches Leben. Berlin 1879: see p. 11 and</p>
+<p>Note 35. Beside the works already mentioned the following treat of the Veda:</p>
+<p>Miller in the Chips from a German Workshop, especially vol. 1.—</p>
+<p>Whitney in the treatises, The Vedas; The Vedic Doctrine of a</p>
+<p>Future Life; Miiller’s History of Vedic Literature; The Translation of the Veda in vol. 1 of his Oriental and Linguistic Studies, and in his notes to Colebrooke’s Misc. Essays (see Note 5). —</p>
+<p>Westergaard, Ueber den iltesten Zeitraum der indischen Geschichte mit Riicksicht auf die Literatur. Aus dem Diinischen iibersetzt. Breslau 1862.— P. Wurm, Geschichte der Indischen</p>
+<p>Religion. Basel 1874, pp. 21-62.— A. Ludwig, Die Nachrichten des Rig und Atharvaveda tiber Geographie, Geschichte, Verfassang des alten Indien. Prag 1875. Die Philosophischen und</p>
+<p>Religiésen Anschauungen des Veda in ihrer Entwickelung. Prag</p>
+<p>1875. Der Rigveda oder die heiligen Hymnen der Brahmana.</p>
+<p>Vol. 3: Die Mantraliteratur und das alte Indien als Einleitung zur Uebersetzung des Rigveda (cf: Note 116). Prag 1878. —[A.</p>
+<p>Bergaigne, La Religion Védique d’aprés les Hymnes du Rig-Veda.</p>
+<p>Paris 1878.— Barth, The Religions of India. Translated by</p>
+<p>Rev. J. Wood, London 1882.]</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0100.jpg" alt="Page 100 of the scan: a picture, a plate or a page with little text." loading="lazy" width="520" height="867">
+<figcaption><strong>Scan page 100.</strong> Page 100 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 29–102 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Rigveda:_The_Oldest_Literature_of_the_India.../nid=239920">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p30-1">
+<p>Sanskrit is the artificial, adorned speech of the three higher castes and the learned literary language in distinction to the popular dialect, Prékrit. even in passages where every individual word is fully [Skt.] It is used in the Indian drama only by gods and male members of the first two castes, priests and warriors, while all females (including goddesses), children, and people of lower class speak Prakrit.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>“Tn so far as we are Aryans in speech, that is, in thought, so far the Rigveda is our own oldest book.” — Max Miller.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Cf. Eccles. 1.7: All the rivers run into the sea ; yet the sea is not full.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>Agohya is the “unconcealable” sun-god, with whom the Rbhus rest after their year’s course; [Skt.] the year is at an cnd; the three seasons and the sun, which has reached its lowest point, apparently rest twelve days, — the twelve intercalary days of the winter solstice; vid. above, p. 20 and Note 6&amp;.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>The same Zeugma is in the text. St. John 3.8: “The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh, and whither it goeth.” — Cf Note 152.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>Demigods, mediators between gods and men (&amp;yyeAor).&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>Exodus 14. 21. TPs. 78. 13: We divided the sea and caused them to pass through; and he made the waters to stand as a heap. Is, 68. 12,&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-2">
+<p>Joshua 10. 13. Lo, the sun stood still in the midst of heaven and hasted not to go down about a whole day. And there was no day like that, before it or after it.&#160;<a class="footnote-backref" href="#fnref:p53-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>Job 10. 5. Are thy days as the days of man? Are thy years as man’s days?&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>i.e, who acknowledge their weakness in relation to the gods. Dis te minorem quod geris, inperas: ef Note 162.&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>i.e, let my devotion please the god, so that he may not let me come to shame before the mockers. t He helps the devout, but destroys the godless.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>The Dawn; v. Max Miller in Note 193. and caused the dayspring to know his place; that it might take hold of the ends of the earth, that the wicked might be shaken out of it?&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>A frequent designation for “the whole world”; Note 198.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>Hosea 6, 3. His going forth is prepared as the morning. Cf. Joh 38. 12.&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>The highest gods, the Adityas: p. 58 f.&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-2">
+<p>Ps. 104. 22. The sun ariseth....man goeth forth unto his work and to his labor until the evening.&#160;<a class="footnote-backref" href="#fnref:p63-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>man is this, that even the winds and the sea obey him! Ps. 104.7; 107. 29. Is. 50. 2.&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>ie, ye are not visible to human eyes. Cf Note 2383 and Job 9.11: Lo, he goeth by me, and I see him not; he passeth on also, but I perceive him not.&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-2">
+<p>ie, accompanies and protects him everywhere. Ps. 121.4: Behold, he that keepeth Israel shall neither slumber nor sleep.</p>
+<p>&#36;1 Samuel 16.7: Man looketh on the outward appearance but the Lord looketh on the heart. Jer. 17.10: I the Lord search the heart.&#160;<a class="footnote-backref" href="#fnref:p68-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>Psalm 102.24: I said, O my God, take me not away in the midst of my days.&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-2">
+<p>Psalm 1.3: And he shall be like a tree planted by the rivers of water, that bringeth forth his fruit in his season; his leaf also shall not wither; and whatsoever he doeth shall prosper. Jerem. 17. 8. t ie., let me enter the bright world of the blessed, who according to my powers now err, now do right.&#160;<a class="footnote-backref" href="#fnref:p69-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>Eccl. 11.5: God who maketh all.&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-2">
+<p>Jerem. 10.12; 51.15: He hath made the earth by his power, he hath established the world by his wisdom, and hath stretched out the heavens by his discretion. —Is. 44.24. That stretcheth forth the heavens alone; that spreadeth abroad the earth by myself. Job 9.8.— Job 38.4: Where wast thou when J laid the foundations of the earth? Declare if thou hast understanding. Ps. 104.5; 89.12; 102.26. +t Cf. Ps. 104.2: Who stretchest out the heavens like a curtain. Is, 40. 22. [Skt.] Jerem. 31.35: Which giveth the sun for a light by day. Ps. 136.8. } Jerem. 23.24: Do not I fill heaven and earth? saith the Lord. Job 38. 33.&#160;<a class="footnote-backref" href="#fnref:p70-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>Job 39.19: Hast thou given the horse strength ? t Job 38. 36: Who hath put wisdom in the inward parts? or who hath given understanding to the heart ? t ve., the lightning in the clouds; above, p. 35. 64. Jerem. 10.18; 51.16: He causeth the vapors to ascend from the ends of the earth; he maketh lightning with rain. [Skt.] Ps. 147.8: Who maketh grass to grow upon the mountains; cf Ps. 104. 13. 14. Ps. 74,16; 104.19: Thou hast prepared the light and the sun; the sun knoweth his going down.&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-2">
+<p>i.e., since Varu,a showed them the path; Note 245. Ps. 104. 10: He sendeth the springs into the valleys, which run among the hills. Ps. 74. 15, etc. —Job 38.25: Who hath divided a water-course for the overflowing of waters? Job 26. 10, etc. #** Pg, 104.2: Who coverest thyself with light as with a garment; Note 246. tt Job 38.5: Who hath laid the measures of the earth, if thou knowest ? or who hath stretched the line upon it? Verse 18: Hast thou perceived the breadth of the earth ? tt Job 6.10: Who giveth rain upon the earth and sendeth water upon the fields. — Ps. 72.6: He shall come down like rain upon the mown grass; as showers that water the earth. Hosea 6.3.&#160;<a class="footnote-backref" href="#fnref:p71-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>Ps.89.11: The heavens are thine, the world also is thine, the world and the fullness thereof, etc.&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-2">
+<p>Job 9.7: Which sealeth up the stars. — Ps.147.4: He telleth the number of the stars; he calleth them all by their numes. { Ps. 50.11: I know all the fowls of the mountains, and the wild beasts of the field are mine. — Prov. 30.18: There be three things that are too wonderful for me: the way of an eagle in the air; the way of a serpent upon a rock; the way of a ship in the midst of the sea. [Skt.] Cf p. 38* with John 3. 8.— Ps. 104.3: Who walketh upon the wings of the wind. Ps. 135.7 =Jerem. 10. 13. [Skt.] I. Kings 8.39: Thou only knowest the hearts of all the children of men, Proy. 21.2. Jerem. 17.10.&#160;<a class="footnote-backref" href="#fnref:p72-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>Ps, 33.13: The Lord looketh = from heaven; he beholdeth all the children of men. — Ps. 113.5... Jerem. 23.23: Am I a God at hand, saith the Lord, and not a God afaroff? Can any hide himself in secret places that I shall not see him?—Ps. 139.2: Thou understandest my thoughts afar off. 188. 6, etc. t Ps. 189, 8: Thoucompassest my path and my lying down, and art acquainted with all my ways. For there is not a word in my tongue but lo, O Lord, thou knowest it altogether. Jerem. 32.19, Job 34.21; 31.4: Doth not he see all my ways and count all my steps ? — Matth, 18. 20: For where two or three are gathered together (in ny name) there am I in the midst of them. { Deut. 10.14: Behold, the heaven and the heaven of heavens is the Lord’s thy God, the varth also with all that therein is. Job 28. 24: For he looketh to the ends of the earth and seeth under the whole heaven. Ps. 24.1; 89.12. [Skt.] The “two seas” are the sea in the air and that on earth; [Skt.] Gen. 1.7: And God made the firmament and divided the waters which were under the firmament from the waters which were above the firmament. Gf the highly poetic description of Ps. 139. 7-12. { For the sentries of Mitra-Varuna, Note 230; for the messengers of Varuna, p. 67.&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-2">
+<p>Of. eg., Amos 9.1-3. Hebrews 4. 18.&#160;<a class="footnote-backref" href="#fnref:p73-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>5. 85. 8 and 7. 88. 6.&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-2">
+<p>«It is nowhere clearly and distinctly expressed as the teaching of this religion, that the wages of sin is death in the sense that men die only in consequence of their guilt, and that without it they would live eternally; but the thought is often very nearly touched. Immortality is the free gift of divine mercy to men.” — Roth. t Ps. 79.8: Remember not against us former iniquities. Exodus 20.5, Ps. 109. 15. Jerem. 32. 18: cf. Ezek. 18. 20.&#160;<a class="footnote-backref" href="#fnref:p75-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-3">
+<p>Ps. 19.18: Who can tell how oft he offendeth? Cleanse thou me from my secret faults. Job 13.23, — Ps. 103.10: He hath not dealt with us after our sins, nor rewarded us according to our iniquities. Ezra 9. 13. Ps. 51.3. [Skt.] Ps. 31.2: 71.2: Deliver me in thy righteousness and cause me to escape. Ps. 143.1. 11.&#160;<a class="footnote-backref" href="#fnref:p75-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>Cf. Ps. 77, 6-10, and Note 262.</p>
+<p>t Ps. 22.2: O my God, I cry in the daytime, but thou hearest not; and in the night season, and am not silent. Ps. 8&amp;8. 2, etc.&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>“Pathers” is here the standing epithet for the ‘blessed’; the souls of the departed pious ones; cf Note 270 and the following.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>Prajapati, ‘lord of descendants, a genius presiding over birth, then in general protector of the living, and afterward ‘lord of creatures, creator,’ as highest god over the mentioned gods of the Vedic period.&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>Name of a river: v. p. 12* and Note 39.&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>{ This verse appears to have been added in order to give the hymn the appearance of a prayer. — GKR.}&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>For dice the brown nuts of the Terminalia bellerica were used, the taste of which intoxicates, just as their use as dice enthrals the gambler’s senses.</p>
+<p>t A tribe living on the mountain M@javant in the western Himalayas.&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>ie, the Say, the material, the original matter.&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION.
+</div>
+</div>
+</a>
+<a href="notes.html" class="md-footer__link md-footer__link--next" aria-label="Next: NOTES.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+NOTES.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

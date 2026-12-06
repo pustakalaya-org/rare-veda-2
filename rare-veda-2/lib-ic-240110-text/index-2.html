@@ -1,0 +1,903 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-240110-text/index-2.html">
+<link rel="prev" href="appendix-e.html">
+<link rel="next" href="../lib-ic-241324-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=48da8e47c0"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INDEX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#index_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INDEX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Religious Quest of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-religious-quest-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE RELIGIOUS QUEST OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-abbreviations.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF ABBREVIATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I. HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-theism-of-the-vedanta-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE THEISM OF THE VEDANTA SUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. PART II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. PART III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX C
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-d.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX D
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-e.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX E
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INDEX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="index-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="index">INDEX<a class="headerlink" href="#index" title="Permanent link">&para;</a></h1>
+<h2 id="index_1">INDEX<a class="headerlink" href="#index_1" title="Permanent link">&para;</a></h2>
+<p>Abhang, 122.</p>
+<p>Antaryamin, 79. Abhinavagupta, 167, 169.</p>
+<p>Anthropomorphism, 16, 18. Abstraction, way of, 243, 244.</p>
+<p>Apara muktas, 169. Acarya, 99, 128, 142.</p>
+<p>Apara vidya, 99. Acaryabhimana, 110f., 209.</p>
+<p>Apurusartha, 105. Acyutananda, 184.</p>
+<p>Arahat, 74. Adi Buddha, 184.</p>
+<p>Ardhanarisvara, 180. Adi Granth, 145, 152, 154, 155.</p>
+<p>Aristotle, 255. Adimata, 18 3.</p>
+<p>Arjun, 155. Adi Prajna, 184.</p>
+<p>Arminius, 110. Adi Sakti, 184.</p>
+<p>Arunandi, 168. Aditi, 21.</p>
+<p>Agramas, 114, 137. Adityas, 14, 32.</p>
+<p>Asuras, 31, 35, 162. Adonis, 37.</p>
+<p>Atharva Veda, 27f., 46. Adrista, 224.</p>
+<p>Atman, 55, 50, 149, 163. Advaita, 75, 102, 127, 162, 163,</p>
+<p>Attis, 32. 164, 167, 168, 213, 215.</p>
+<p>Augustine, St, 60, 264. Adya Kah, 187, 188,</p>
+<p>Avalokita, 72, 184. Agamapramanya, I0o,</p>
+<p>Avatara,.39f, 71, Agamas, 168,</p>
+<p>140, 151, 200f. Agni, 15, 21, 23.</p>
+<p>Avict, 74.</p>
+<p>Avidya, 100, 211, 244. Agnosticism, 23. Ahimsa, 37.</p>
+<p>Awakening of Faith in the Maha- Ahmedabad, 136, 155.</p>
+<p>yana, 83 ff. Ai Panth, 153. Aitareya Aranyaka, 48, 51, 55, 202.</p>
+<p>Baba Lal, 136, 156f. Ajivikas, 63, 65.</p>
+<p>Baba Lalis, 156 f. Akilis, 136, 154.</p>
+<p>Badarayana, 213. Akho, 129.</p>
+<p>Balarama, 38. Alakhgirs, 164.</p>
+<p>Bal Gopal, 211. Alakhnamis, 164.</p>
+<p>Bal Krisna, 256. Alandi, 120.</p>
+<p>Balya, 56, 245. Allah, 139.</p>
+<p>Bani, 155. Alvars, 99, 171.</p>
+<p>Barbaras, 181. Alwar, 136, 157.</p>
+<p>Barley ewe, 37, 113. Amar, 69.</p>
+<p>Barnett, L. D., 167, 177. Amar Mal, 141.</p>
+<p>Basava, 167, 177. Ambika, 182.</p>
+<p>Bergson, 231. Amitabha, 72, 85.</p>
+<p>Bhaga, 32. Anandatirtha, 112.</p>
+<p>Bhagavadbhakta, 200, 209. Anavam, 169.</p>
+<p>Bhagavadgita, 45, 86, 93, 97, 107, Anava malam, 215.</p>
+<p>112, 121, 128, 148, 158, 162, 176, Aniruddha, 110.</p>
+<p>188, 239, 243, 244, 254; Theism 286 of the, Part I, chap. v, 75 ff;</p>
+<p>Brindaban, 134. its importance in Indian Theism,,</p>
+<p>Buddha, 32, 39, 67, 69, 70, 71, 72, 75; its date and composition,</p>
+<p>75, 85, 87, 98f,, 199. 76; two streams united in it,</p>
+<p>Buddhamata, 183. 77{., 201; not systematic, 79,</p>
+<p>Buddhism, 161, 163, 165, 171, 176, 201; karma in, 81ff, 202 ff,;</p>
+<p>185, 223, 225; Theism within 229f.; an irenicon, 203 f.; RAma-</p>
+<p>Buddhism, Part I, chap. iv, 62 ff.; nuja’s commentary on, 209.</p>
+<p>a humanism, 67; its strongly Bhagavan, 32, 86, 163, 208.</p>
+<p>ethical character, 68f.; not really Bhagavata Purdna, 127, 158.</p>
+<p>atheistic, 70; notes of Theism in, Bhagavata Religion, 36, 37, 42,</p>
+<p>70f.; Mahayana, 71, 77, 182 ff. 43£., 65, 96, 100, 134. Bhairava, 161.</p>
+<p>Caitanya, 114, 129 ff, 136, 145, 211, Bhajan, 137.</p>
+<p>249, 251, 264. Bhakta-kalpadruma, 218.</p>
+<p>. Calvinists, 110. Bhakta Mala, 137.</p>
+<p>Camar, 158. Bhakti, 30, 32, 35f, 40, 43, 57370, i Camunda, 185. 71, 73; 81, 82, 94, 106, 107, 110,"</p>
+<p>Candalika, 184. 113, 116, 121, 122, 132, 1377944,</p>
+<p>; Candi, 184. 163, 171, 174, 176, 178,202, 207,</p>
+<p>Candidas, 129f., 131, 185f., 251. 209, 211, 213, 216, 217 f.,-226)</p>
+<p>Cangdev, 121.</p>
+<p>Caran D4s, 136, 157 f. 231, 234, 242, 243, 248, 250, 252, 254, 264, 266, 267; meaning of</p>
+<p>Caran DAsis, 157. the word, 206f,<sup id="fnref:p302-1"><a class="footnote-ref" href="#fn:p302-1">1</a></sup><sup id="fnref:p302-2"><a class="footnote-ref" href="#fn:p302-2">2</a></sup> Dehra, 154.</p>
+<p>Govind, 37. Dehu, 122.</p>
+<p>Grace, 197f, 199 f., 204, 234f., 249, Deliverance from re-birth, ways of,</p>
+<p>257 ff.; in Buddhism, 71, 74, 84; 64; the chief problem in Indian in Bhagavadgita, 80 ff.; in Mahareligion, 66, 237 f.; in Buddhism,.</p>
+<p>bharata, 93; and freewill, rio; 73 4., 85.</p>
+<p>in Madhva’s system, 113, 2103 Demeter, 32.</p>
+<p>\: of Siva, 170f,, 175, 214<sup id="fnref:p303-1"><a class="footnote-ref" href="#fn:p303-1">3</a></sup><sup id="fnref:p303-2"><a class="footnote-ref" href="#fn:p303-2">4</a></sup><sup id="fnref:p303-3"><a class="footnote-ref" href="#fn:p303-3">5</a></sup><sup id="fnref:p303-4"><a class="footnote-ref" href="#fn:p303-4">6</a></sup><sup id="fnref:p303-5"><a class="footnote-ref" href="#fn:p303-5">7</a></sup></p>
+<p>85, 86, 9o0f., 96, 115, 121, 124, Jats, 145, 155.</p>
+<p>127, 128, 129, 131, 132, 133, 134, Jatilas, 64.</p>
+<p>138, 157, 160, 162, 165, 180, 201, Jayadratha Yamala, 183.</p>
+<p>208, 209, 211, 212, 213, 247, 250, Jehovah, 20, 32.</p>
+<p>254, 255, 259, 261, 262; origin Jewish and Indian religion, r1f,, of the cult, 37 f.</p>
+<p>Krisnaite sects, 145. Jivan muktas, 169.<sup id="fnref:p304-1"><a class="footnote-ref" href="#fn:p304-1">8</a></sup><sup id="fnref:p304-2"><a class="footnote-ref" href="#fn:p304-2">9</a></sup> Maitreyi, 47, 53, 59, 60.</p>
+<p>. Muwahid, 137. Makaras, 186, 187.</p>
+<p>' Mysticism, 241, 246, 253, 259; in Malam, 215.</p>
+<p>Upanisads, 59 ff., 194 ff. Malati Madhava, 185. Malwa, 136, 156.</p>
+<p>Nabhaji, 137. Mamsa, 186.</p>
+<p>Nada, 189.</p>
+<p>Namdey, 121 f., 124, 146, 152, 218, Mana, 143. Manikka-vaSagar, 171 ff., 178, 251,</p>
+<ol>
+<li>256.</li>
+</ol>
+<p>\: ‘Name and form,’ 52, 58. Mantra, 89, 121.</p>
+<p>Name, power of the, 119f. 14o0f., Mara, 33.</p>
+<p>143, 150, 157, 216, 265. Maratha saints, 120 ff.</p>
+<p>Nanak, 124, 136, 144ff., 156, 1573 Marjara-nyaya, Ilo.</p>
+<p>Kabir and, Part I, chap. ix, Markata-nyaya, 110.</p>
+<p>135 ff. Martineau, 255.</p>
+<p>Narad, 150. Matangi, 184.</p>
+<p>Narada Siitras, 213. MAatarisvan, 21.</p>
+<p>, Narayana, 64, 65, 113. Mathura, 127, 128.<sup id="fnref:p305-1"><a class="footnote-ref" href="#fn:p305-1">10</a></sup><sup id="fnref:p305-2"><a class="footnote-ref" href="#fn:p305-2">11</a></sup><sup id="fnref:p305-3"><a class="footnote-ref" href="#fn:p305-3">12</a></sup><sup id="fnref:p305-4"><a class="footnote-ref" href="#fn:p305-4">13</a></sup><sup id="fnref:p305-5"><a class="footnote-ref" href="#fn:p305-5">14</a></sup><sup id="fnref:p305-6"><a class="footnote-ref" href="#fn:p305-6">15</a></sup> Parakiya Rasa, 129.</p>
+<p>RaAmanandis, 212. Parallelisms between Christianity</p>
+<p>Ramanuja, 92, 98, 112, 191, 200,</p>
+<p>210, 216, 241, 243; Theism of and Indian Theism, 222, Appendix D,</p>
+<p>Vedanta Sitras and of R., Part</p>
+<p>I, chap. vii, 96 ff; his influence, Paramatma, 139, 176.</p>
+<p>107, 114; his predecessors, 100; Para muktas, 169.</p>
+<p>his period, 1oof.; characteristics Para prakriti, 188.</p>
+<p>of his Vaisnavism, 1orf.; the Paragurama, 39. Parvati, 182.</p>
+<p>Supreme Person in his teaching,</p>
+<p>105f.; the released soul in his Pasa, 168f., 213.</p>
+<p>teaching, 105; his theology, Passivity of Indian ideal, 246. Pagu, 168 f., 213.</p>
+<p>207 ff.; moral warmth of his Pagupati, 168, doctrine, 109. Pati, 168, 213, 228.</p>
+<p>Ramayana, 116. Paul, St., and Jewish legalism, 231.</p>
+<p>Ramayya, 177. Personal ideal in Theism, 251 ff.</p>
+<p>i Ramdas, 124.</p>
+<p>agi</p>
+<p>Srikantha, 168, Sakyamuni, 65, 71, 72. Samadhi, 73, 84, 122, 126.</p>
+<p>Sri-sampradaya, 216. Samarpana, 211.</p>
+<p>Sri Vaisnava. Samsara, 83, 110, 113, 205, 210,</p>
+<p>Sronaparantakas, 74. 211, 223, 224, 225, 229, 236, 238,</p>
+<p>Stotra Ratna, Ico. 242, 265.</p>
+<p>Stri piija, 186. Samvega, 69, 223.</p>
+<p>Suddhadvaita, 75, 127, 211. Sanaka, 127,</p>
+<p>Safi, 137, Sanakadi-sampradaya, 127.</p>
+<p>Sukhtankar, Dr., §8, 104, 105. Sandilya Sitras, 213.</p>
+<p>Sunya Vada, 185. Sandilya Vidya, 47, 56.</p>
+<p>Surya, 21. Sahkara, 49f., 54, 79, 92, 98f., Loz,</p>
+<p>Suso, 254. 104, 1¢8, 113, 162, 168, 197, 199.</p>
+<p>Suthre, 155. Sankarsana, I10.</p>
+<p>Sutrakara, 108. Sankhya, 94, 187f., 194, 225; in</p>
+<p>Sitras, 97 f., 100, 102, Bhagavadgita, 80.</p>
+<p>Svabhava, 108, Sannyasi, 120, 131.</p>
+<p>Svayambhii linga, 189,</p>
+<p>Svetaketu, 52. Saririka Mimamsa, 103. Satapatha Brahmana, 29, 33, 200.</p>
+<p>Svetasvatara Upanisad, 50, 77, 79, Satnam, Satndmis, 136, 140.</p>
+<p>162, 164, 166, 171, 198, Sat’sai, 217, 219,</p>
+<p>Sviya Sakti, 187. Sattra, 30.</p>
+<p>Swami Narayan, 213. Satvika soul, 210. Satyakamatva, 105.</p>
+<p>Talwandi, 145. Savitri, 19, 21.</p>
+<p>Tamas, 210. Secret names, 19.</p>
+<p>Tantra, 119, 180. Semitic influence, 17, 191.</p>
+<p>Tantrism, 70, 73, 130, 131, 133, Shah Jehan, 156,</p>
+<p>182 ff. Shaik Mohammad, 136.</p>
+<p>Tapas, 46, 68. Siddhi-traya, 1oo.</p>
+<p>Taras, 184. Sikhs, 136, 145, £52, 154, 155, 1°56,</p>
+<p>Tathagathas, 183, . 157:</p>
+<p>'-Tatwa, 158. Singh, 152.</p>
+<p>Tauler, 159 f. Sirhind, 156,</p>
+<p>Telingana, 127, Sisya, 145.</p>
+<p>Tengalai, 110, 111, 128, 209 f. Sitala Devi, 183.</p>
+<p>Teresa, 254. Siva, 86ff, 119, 128, 160ff., 201,</p>
+<p>Thakurani, 181. 215, 250, 251, 255, 256, 262, 264;</p>
+<p>\: ‘Theism, Indian, indigenous to Innot Aryan but aboriginal, 161;</p>
+<p>dia, I; its root in piety, 2, 20, the deity of agnosticism, 163,</p>
+<p>27; obscurity of its history, 2 f.; 164, 170, 184; in the Mahaand Pantheism, 3,16; and foreign bharata, 164; his grace, 170f., influences, 4; Theism of the Rig , 175, 228.</p>
+<p>Veda, Part I, chap. i, 7 ff.; ele- Siva Bhakti, Part I, chap. x, 160 ff.</p>
+<p>ments in a real Theism, 26; Siva-nana-bodham, 168, 172.</p>
+<p>early failure of, 192; Theism of Siva Narayan, 136, 158.</p>
+<p>the Upanisads, Part I, chap. iii, Siva-vakyam, 176,<sup id="fnref:p307-1"><a class="footnote-ref" href="#fn:p307-1">16</a></sup><sup id="fnref:p307-2"><a class="footnote-ref" href="#fn:p307-2">17</a></sup><sup id="fnref:p307-3"><a class="footnote-ref" href="#fn:p307-3">18</a></sup> 292</p>
+<p>Mazda, 11, 18; Hebraic flavour Sitras and of Ramanuja, Part I, in, 11 f.; his ethical character, chap. vii, 96ff.; Theism and</p>
+<p>143 decline of his worship, 15. ethics, 233. Theistic elements in the period of</p>
+<p>Vasudeva, 36, 38, 39, 79, 80, 195, the Brahmanas and Upanisads,</p>
+<p>205 f.</p>
+<p>Vasugupta, 167. Part I, chap. it, 25 ff. Theology, the, of Indian Theism,</p>
+<p>Vasuli, 181. Part II, 190 ff.</p>
+<p>Vayu, 113, 210,</p>
+<p>Vedanta, 42, 48, 153, 175, 179, 184. Theriomorphic deities, 200 f.</p>
+<p>Vedanta Desika, L10, 209. Thibaut, 57.</p>
+<p>Vedanta Sittras, 101, 207; and Tiruvagagam, 171, 172 ff. Transmigration, 223.</p>
+<p>Ramanuja, Theism of, Part I, Tukaram, 120, 121, 122 ff, 217 ff, chap. vii, 96 ff.</p>
+<p>Vegetation deities, 32, 38. 264. Tulst Das, 116 ff, 121, 135, 174,</p>
+<p>Vibhavas, 200,</p>
+<p>Vidya, 106, 205, 212, 216f, 219. Tvastri, 23.</p>
+<p>Vidyapati, 131.</p>
+<p>Vira Saivite, 177 f. Udasis, 153f., 155.</p>
+<p>Virya, 73.. Uddalaka Aruni, 52.</p>
+<p>Visistadvaita, 75, 102, 104, 213.</p>
+<p>Visnu, 21, 72, 86ff., 114, 115, 117, Udyana, 183. Uma, 185.</p>
+<p>121, 131, 160, 162, 164, 174, 20f, Umapati, 168, 170.</p>
+<p>255; in the Brahmanas, 30ff,,</p>
+<p>32, 39, 40; asa sun-god, 33; as Unity, quest for, 195. Unknowableness of God, 140, 149.</p>
+<p>a deliverer, 34 f. Upanisads, 75, 77, 78, 79, 80, 86,</p>
+<p>Visnuite elements in Buddhism, 65. 93, 97, 102, 103, 149, 162, 170,</p>
+<p>Visnusvami, 127, 191, 194 ff., 248; Theism of the,</p>
+<p>Visvambhara Misra, 131. Part I, chap. iii, 42 ff.; not neces-</p>
+<p>Vithoba, 20, 121, 124, 125. sarily anti-Brahmanical, 43;</p>
+<p>Vitthal, 121, 218. order of, 48; mystical character</p>
+<p>Vivekananda, 114. of, 196.</p>
+<p>Vrindavana, 257. Uttara Mimamsa, 97.</p>
+<p>Vytiha, 109, 200, 204. Vacana Bhisana, III.</p>
+<p>Yajfiavalkya, 47, 48, 53, 58, 60, 67, Vadagalai, 110, 209f. Vaisnavite cults, later,</p>
+<p>Part IT,</p>
+<p>Yajur Veda, 180. chap. viii, 112 ff.</p>
+<p>Yama, 21. Vajra, 183.</p>
+<p>Yamunacarya, 100. Vajrapani, 184.</p>
+<p>Yati, 64. Vajrasattva, 183.</p>
+<p>Yoga, 89, 94f., 121, 187, 204. Vajrayana, 130, 183.</p>
+<p>Yoga Maya, 206. Vallabhacarya, 127 f., 211.</p>
+<p>Yogegvara, 204. Vallabhas, 145.</p>
+<p>Yogi, 46, 64. Vamiacari Buddhists, 185. Varnas, 114. Varuna, toff., 17, 18, 21, 24, 75,</p>
+<p>Zarathustra, 39. gi, 102, 169, 1923; and Ahura</p>
+<p>Zeus, 228.</p>
+<p>Printed in England at the Oxford University Press</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0309.jpg" alt="Page 309 of the scan: a picture, a plate or a page with little text." loading="lazy" width="550" height="880">
+<figcaption><strong>Scan page 309.</strong> Page 309 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0310.jpg" alt="Page 310 of the scan: a picture, a plate or a page with little text." loading="lazy" width="550" height="880">
+<figcaption><strong>Scan page 310.</strong> Page 310 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 301–310 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Religious_Quest_of_India:_Indian_Theism_fro.../nid=240110">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p302-1">
+<p>Caran mitra, 143. Bhava, 251.</p>
+<p>Caste, 243, 263; in Jainism and Bhavabhiti, 185.</p>
+<p>Buddhism, 63. Bhusundi, 116,</p>
+<p>Chandogya Upanisad, 51, 55 f. Bhitatathata, 84.</p>
+<p>Christianity as the standard Theism, Bija, 189.</p>
+<p>221; resemblances between Biak, 138, 140, 141.</p>
+<p>Christianity and Indian Theism, Bijala, 167, 177.</p>
+<p>110, 141, 144, 222f., Appendix C,</p>
+<p>Climate and Indian religion, 45, Bindu, 189. Bodhi, 68, 183.</p>
+<p>192f. Bodhisattva, 72, 73f., 184. i</p>
+<p>Cokhamela, 125. Boehme, Jacob, 195.</p>
+<p>\: Cola dynasty, 165. Brahma, 87f., 91 f., 119, 138, 214.</p>
+<p>Communion, 143, 144, 260 ff. Brahma Mimamsi, 103.</p>
+<p>Confucius, 67. Brahman, 23, 49f, 52ff, 60, 78,</p>
+<p>Contemplation, 196, 205. 79, 83, 87, 95, 103, 104, 123, 161,</p>
+<p>_ Creator, the, and karma, 108. 188, 198, 204, 205; union with,</p>
+<p>Criterion of Theism, need of a,&#160;<a class="footnote-backref" href="#fnref:p302-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-2">
+<p>ff.</p>
+<ol>
+<li>Brahmanas, 25, 194; contrast of</li>
+</ol>
+<p>Criticism and Appreciation, Part their religion with that of Vedic</p>
+<p>III, 220 ff. Hymns, 25; aristocratic and</p>
+<p>Cumont, 18 2., 254. sacerdotal, 29; Theistic elements in the period of the,</p>
+<p>Dabistan, 137.</p>
+<p>Dadi, 136, 155 f. Part I, chap. ii, 25 ff. Brahma Sakti, 215, 216.</p>
+<p>Dadi Panthis, 136, 155. Brahma Sitras, 168.</p>
+<p>Dahara, 157. Bribhan, 136.</p>
+<p>Damodar, 38. Brihadaranyaka Upanisad, 48, 55f.,</p>
+<p>Dara Shukoh, 156. 58, 59.</p>
+<p>DaéSarath, 139. Brihaspati, 23.</p>
+<p>Dattatreya, 124. Devaki, 139. Granth, 138, 140, 152. Devi, 181, 183, 187, 188.&#160;<a class="footnote-backref" href="#fnref:p302-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-1">
+<p>Granth Sahib, 151 f. Devi Kundalini, 189.</p>
+<p>Greek and Indian religion, 17, 18, Dharma, 184, 209.</p>
+<p>22, 271., 34, 36. Dhobis, 158.</p>
+<p>Growse, 128. Dionysus, 32, 37.</p>
+<p>\: Gujarati poets, 129. Divane Sadh, 155.</p>
+<p>Guru, 118, 119, 121, 128, 129, 140, Dom Pandits, 183.</p>
+<p>142, 150ff, 157, 163, 170, 172, Doms, 158.</p>
+<p>174, 214, 265. Dosadh, 158.</p>
+<p>Guru Angad, 154. Dravidian worship, 165.</p>
+<p>Guru Arjun, 152. Durga, 136, 181, 183.</p>
+<p>Gurudev, 151. Dvaita, 75, 102, 112, 210.</p>
+<p>Gurudwara, 154. Dyavaprithivi, 180.&#160;<a class="footnote-backref" href="#fnref:p303-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-2">
+<p>Guru’Govind Singh, 136, 145, 152,</p>
+<p>&gt; 153: Eckhart, 195 f., 206,&#160;<a class="footnote-backref" href="#fnref:p303-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-3">
+<p>Guru Granth, 158. Eka-bhaktih, 209.</p>
+<p>Gurumata, 154. Ekanath on bhakti, Appendix B,</p>
+<p>Guru Ram Das, 155. 270f.</p>
+<p>. Halahala, 175. Ekantada Ramayya, 177. Eleusinian initiate, 143.</p>
+<p>Handal, Handalis, 155. Emanation, 198, 204, 214.</p>
+<p>_ Hari, 132, 151, 157, 210. Emotional religion, 249 ff.</p>
+<p>'. Haridas, 136. Epicureanism of Vallabhacarya,</p>
+<p>Harivamsa, 181.</p>
+<p>Henotheism, 19 f. 211. Erotic Theism, 247 ff.</p>
+<p>- Heracles, 165.</p>
+<p>Historical element in Theism, 257f. Faith and bhakti, 217.</p>
+<p>Hiuen Tsang, 165. Forgiveness, 239f.</p>
+<p>\: Howison, Professor, 248. Freedom as a note of Theism, 235 f.</p>
+<p>Immanence of God, 197. ‘Friends of God,’ 196.</p>
+<p>Incarnation, 141, 197, 204, 222.</p>
+<p>Individualism of the karma doc- Ganesa, 200.</p>
+<p>trine, 237 ff. Ganpati, 124.</p>
+<p>Indra, 15, 21, gf. Gargi, 67.</p>
+<p>Initiation, 143. Gauranga, Lord, 132.</p>
+<p>Intellectualism in Upanisads, 54 f.; Gautama Sakyamuni, 65, 66.</p>
+<p>influence of, 194, 242 ff. Gaya, 131.. Ghazipur, 136, 158.&#160;<a class="footnote-backref" href="#fnref:p303-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-4">
+<p>Jagjivan Das, 136. Gita Govind, 127, 133.</p>
+<p>; Jainism, 161, 165f., 167, 171, 176, Gnosticism, 197, 243.</p>
+<p>177, 225; Theism within, 62f.: Gods, Vedic, not fully personified,</p>
+<p>caste in, 63; missionary spirit 17; imperfectly moralized, 18 f.</p>
+<p>of, 63. Gokul Candrama, 128.&#160;<a class="footnote-backref" href="#fnref:p303-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-5">
+<p>James, William, 233, 240. Gorakhpur, 137.</p>
+<p>i Japji, 147, 148.&#160;<a class="footnote-backref" href="#fnref:p303-5" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-1">
+<p>Ksatriyas as religious founders, 36. Jnana, 97, 117.</p>
+<p>\: Kukas, 154 f. Jidnegvar, 120f.</p>
+<p>Kulacara, 187. Jhanesvari, 121.&#160;<a class="footnote-backref" href="#fnref:p304-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-2">
+<p>Kumari, 182, 184. Jhaini, 208. Jot Prasad, 143.</p>
+<p>Laksman, 217.</p>
+<p>- Laksmi, 109, 210, 216. Ka’bah, 147.</p>
+<p>Lang, Andrew, 252. Kabir, 118, 110, 135 ff, 146, 152,</p>
+<p>Law, natural, and Theism, 226. 153, 155, 156, 157, 158; Kabir</p>
+<p>Legalism of karma doctrine, 230f.; and Nanak, Part I, chap. ix,,</p>
+<p>moral and natural, 227. 135 ff.</p>
+<p>_ Linga, 118, 124, 164, 178. Kabir Panth, 141, 143, 158.</p>
+<p>Lingayats, 165, 167, 177 ff. Kabir Panthis, 128, 136, 142,143,</p>
+<p>Lodi dynasty, 145. 144.</p>
+<p>Logos, 141. Kala, 188.</p>
+<p>Lokegvara, 184. Kalacuri king, 167.</p>
+<p>Lomas, 116. Kali, 184, 188.</p>
+<p>/-Love feast, 144. Kalika, 188.</p>
+<p>. Loyalty, bhakti as, 252. Kali Yuga, 186, 187. Kalpa, 208.</p>
+<p>Macauliffe, M. A., 148, 151, [Skt.] Kalyanpura, 167, 177.</p>
+<p>Madhura Rasa, 129. Kamsa, 38.</p>
+<p>Madhurya, 132, 134, 180. Kanai Lal, 134.</p>
+<p>- Madhva, 112 ff., 131, 210f. Kanara, 167, 177.</p>
+<p>- Madya, 186. Kanu Bhatta, 185. Karma, 68, 69, 81 ff., 89, 104, 105,</p>
+<p>Maghar, 137.</p>
+<p>Mahabharata, 29, 36, 37, 82, 96, 106, 107f., 117, 148, 169, 202, 5 208, 211, 214, 219, 223, 258, 266;</p>
+<p>108, 163f., 202, 206, 217, 224;</p>
+<p>Theism during the Mahabharata karma doctrine and Theism,</p>
+<p>period, Part I, chap. vi, 86ff.; 224f.3 its relation to God, 225 ff., [Skt.]</p>
+<p>period of the, 87; Visnu and 232; its relation to moral free-</p>
+<p>Siva in, 88f.; its compromises, dom, 229 ff.; individualistic in its character, 237 ff.</p>
+<p>Mahadevi, 181. Karma malam, 215.</p>
+<p>Mahamaya, 184. Kagmir, 167, 168, 170, 176.</p>
+<p>Mahanirvana Tantra, 188. Katha Upanisad, 47, 56, 79, 93)</p>
+<p>Mahaprasada, 144. 149, 202.</p>
+<p>\: Mahar, 125. Kegava Kasmiri, 131.</p>
+<p>- Maharastra, 124. Khalis, 152.</p>
+<p>Mahat (mahat-tatva), 188. Khalsa, 152, 153, 154.</p>
+<p>. Mahavira, 39, 63. Khartarpur, 147.</p>
+<p>Mahayana, 71, 73, 77; 84) 130f, Kingdom of God, 233f., 259f., 263. Kirtan, 132, 149.</p>
+<p>102,</p>
+<p>Maheévara, 188. Knowledge, 57, 249.</p>
+<p>_ MaheSsvari, 188. Kore, 182,</p>
+<p>Maithuna, 186, 187. Krisna, 32,37 ff, 40, 41, 78, 80, 83,&#160;<a class="footnote-backref" href="#fnref:p304-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-1">
+<p>Navadwipa, 131. Matsya, 186.</p>
+<p>Nemesis, 228. Mauna, 56.</p>
+<p>Neo-platonism, 255. Maya, 127, 147, 148, 162, 169,197,</p>
+<p>Nimai, 131.</p>
+<p>Nimavats, 127. 199, 208, 214, 244. Maya malam, 215.</p>
+<p>Nimbarka, 127, 212. Maya, mother of Buddha, 71.</p>
+<p>\: Nirakara, 145, 150. Mayavada doctrine, 49 ff., 216,</p>
+<p>[Skt.] Niranjanie, 155. Mean, teachers of the, in Buddhism,</p>
+<p>Niratma Devi, 183.</p>
+<p>Nirguna, 184, 212, 213, 217. Mecca, 147.</p>
+<p>Nirmalas, 154. Mediator, 110, 113, 140, 142.&#160;<a class="footnote-backref" href="#fnref:p305-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-2">
+<p>Nirvana, 67, 70, 73. Megasthenes, 165.</p>
+<p>- Niskala, 213. Mehtars, 158.</p>
+<p>\: Nitya samsarin, 113. Meykander, 168. Minapur, 131,</p>
+<p>Olympians, 180. Minas, 155.&#160;<a class="footnote-backref" href="#fnref:p305-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-3">
+<p>Order and government, lack of, in Mira Bai, 133f.</p>
+<p>India, 193. Missionary spirit of Jainism, 63.&#160;<a class="footnote-backref" href="#fnref:p305-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-4">
+<p>Orphism, 241. Mithraism, 222, 254, 255.</p>
+<p>\: Osiris, 32, 37. Mitra, 21.</p>
+<p>\: Oude, 136. Moksa, 113, 123, 169. Monism, 50.</p>
+<p>Pahul, 152. Monotheism, 20.</p>
+<p>Paiicaratra system, 36, 96. Moral ideal in Christian Theism,</p>
+<p>Pandharpiir, 121, 122, 125f., 137. 238f.&#160;<a class="footnote-backref" href="#fnref:p305-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-5">
+<p>Pandits, 142. Motherhood of God, 218.</p>
+<p>\: Panditya, 56. Motive as the fetter, 230.</p>
+<p>Pandyan dynasty, 165, 172. Mudra, 186.&#160;<a class="footnote-backref" href="#fnref:p305-5" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-6">
+<p>Pantheism, 22, 26, 50, 94, 123, 146, Muhammadan influence, 135f., 138,</p>
+<p>192, 194,196; in Rig Veda, 19, 146, 147f., 152f.</p>
+<p>23; polytheistic, 21; in Upani- Mukti, 113, 179.</p>
+<p>sads, 59f.; in Bhagavadgita, 79. Mukunda, 209.</p>
+<p>Pantheistic tendency of Indian Miladhara, 189.</p>
+<p>thought, 45. Mila-prakriti, 188.</p>
+<p>Para form of God, 109. Mundaka Upanisad, 56,</p>
+<p>Para-brahman, 189. ? Ranade, Mr. Justice, 120, 124, 126, Pessimism, 247. Pillai Lokacarya, 107, 1lo, 111. 138. Pistayajiia, 37. Ranjit Singh, 154. Rauragama, 168. Plotinus, 60, 197, 215, 241- Ravana, 117. Poona, 120, 122. Righteousness in Christian Theism, Pope, Dr., 172, 176. Poussin, 225. 238f. Rig Veda, 162,191; Theism of the, Pradyumna, I1o. Part I, chap. i, 7 ff.; how far its Prajapati, 23, 110, 180, 200, religion is theistic, 8; date, 9; Prajfia, 54f., 73. obscurity of its environment, 9f., Prakara, 104. Prakriti, 208, 210, 23i. Prapatti, 110, 209. Rita, 14, 18, 192. Rudra, 162, 165, 168. Prarabdha karma, 107. Prasdda, 93, 206. Rudra Sampradaya, 127. Rukmini, 121, 127. Prasthana traya, 102, 112. Pravritti Marga, 184. Ruskin, 49. Proclus, 241. Sabaras, 181, Pulindas, 181. Sabda, 137, 140 ff, 151, 157. Parna, 74. Pirvacarya, 102. Sabda Marga, 157. Sabda Sant, 158. Quietism, 246. Sach khand, 153. Sacramental meal, 144, 222, 260 ff. Qur'an, 139, 140, 149. Sacrifice, 19, 29, 30. Sadhu, 136, 142. Radha, 121, 127, 129, 131, 132, 133, Sad Vaisnava, 114. 157, 180, 211, 212, 251. Rajasa soul, 210, Saguna, 212. Rajputana, 155, 156. Sahajia cult, 129f., 185. Saiva Siddhanta, 166 ff, 170, 171, Rama, 39, 92, 115, 116, 117, 118, 172, 179, 213 ff., 228, 229, 234f. 119, 121, 124, 127, 138, 140, 157, Sakala, 213. 174, 212, 213, 217, 219, 247, 254, 255, 259, 261, 262, 264. Sakhi, 137. Ramacarit-Manas, 116, 120. Saktas, 133. Ramaini, 137. Sakta Sect, the, Part I, chap. xi, , 180 ff. Ramananda, 114f., 135, 136, 146, Sakti, 130, 169, 170, 184 ff., 214, 235. 152, 155, 166.&#160;<a class="footnote-backref" href="#fnref:p305-6" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-1">
+<p>ff.; Theism within Buddhism, Smriti (mindfulness), 73. Part I, chap. iv, 62 ff.; Theism Sraddha, 46, 70, 73, 84. within Jainism, 62 f.; Theism of Sramanas, 64. the Bhagavadgita, Part I, chap. v, Sri, 109.&#160;<a class="footnote-backref" href="#fnref:p307-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-2">
+<p>ff.; Theism during the Maha- Sri Bhasya, 101, 102, 209. bharata period, Part [, chap. vi, Sri Cand, 154.&#160;<a class="footnote-backref" href="#fnref:p307-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-3">
+<p>ff.; Theism of the Vedanta&#160;<a class="footnote-backref" href="#fnref:p307-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-e.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX E">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX E
+</div>
+</div>
+</a>
+<a href="../lib-ic-241324-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

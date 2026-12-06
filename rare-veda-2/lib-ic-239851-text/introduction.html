@@ -1,0 +1,524 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-239851-text/introduction.html">
+<link rel="prev" href="a-note-on-this-edition.html">
+<link rel="next" href="first-ashtakafirst-adhyaya.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=48da8e47c0"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#rig-veda-sanhita" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rig-Veda-Sanhita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#rig-veda-sanhita" class="md-nav__link">
+<span class="md-ellipsis">
+RIG- VEDA SANHITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="first-ashtakafirst-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST ASHTAKA—FIRST ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-ashtakasecond-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. FIRST ASHTAKA—SECOND ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-ashtakathird-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. FIRST ASHTAKA—THIRD ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-ashtakafourth-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FIRST ASHTAKA—FOURTH ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-ashtakafifth-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. FIRST ASHTAKA—FIFTH ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-ashtakasixth-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. FIRST ASHTAKA—SIXTH ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-ashtakaseventh-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. FIRST ASHTAKA—SEVENTH ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-ashtakaeighth-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. FIRST ASHTAKA—EIGHTH ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-the-suktas.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF THE SUKTAS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#rig-veda-sanhita" class="md-nav__link">
+<span class="md-ellipsis">
+RIG- VEDA SANHITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="rig-veda-sanhita">RIG- VEDA SANHITA<a class="headerlink" href="#rig-veda-sanhita" title="Permanent link">&para;</a></h2>
+<p>RIG- VEDA SANHITA</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0001.jpg" alt="Page 1 of the scan: a picture, a plate or a page with little text." loading="lazy" width="585" height="845">
+<figcaption><strong>Scan page 1.</strong> Page 1 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 1–1 of the <a href="https://www.indianculture.gov.in/rare-books/title=Rig-Veda-Sanhita/nid=239851">original scan</a>.</em></p>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>it supplies of the most ancient Hindu system of religious worship and social organization ; and unless its language be preserved as far as may be consistent with intelligibility, erroneous impressions of the facts and opinions of primitive Hinduism may be produced. It is also to be observed, that M. Langlois has made his translation from manuscript copies of the Veda and its commentary, which, whilst it has greatly enhanced the’ difficulty and labour of the task, and so far adds to the credit of the translator, suggests less confidence in the genuineness of the original, as the manuscripts are all more or-less defective, than if the version had been made from a carefully-collated ediion. The present translation possesses at least the advantage over its predecessors of an accurate text, and it will be the fault of the translator if he does not benefit by it. In converting the original into English, it has been his aim to adhere as strictly to the original Sanskrit as the necessity of being intelligible would allow.</p>
+<p>It may be almost superfluous to apprize the reader, that the oldest, and nominally the most weighty, authorities of the Brahmans for their religion and institutions are the Vedas, of which works, four are usually enumerated: the Jtich, or Rig-leda; the Yajush, or Yajur-Veda ; the Sdman, or Sdima-Veda; and the Atharraiia, or Atharva-Veda. Many passages are to be found in Sanskrit writings, some in the Vedas themselves, which limit the number to three,"<sup id="fnref:p2-1"><a class="footnote-ref" href="#fn:p2-1">1</a></sup> and there is no doubt that the fourth, or Atharva- Veda, although it borrows frecly from the ich, has little in common with the others in its general character or in its style; the language clearly indicates a different and later era. It may therefore be allowably regarded rather as a supplement to three, than as one of the four Vedas. Of the other three Vedas, each has its peculiar characteristics, although they have much in common, and they are apparently of different dates, although not separated, perhaps, by auy very protracted interval. The Rig-Veda consists of metrical prayers, or hymns, termed Siiktas, addressed to different divinities, each of which is ascribed to a Wishi, a holy, or inspire author. These hymns are put together with little attempt at methodical arrangement, although such as are dedicated to the same deity sometimes follow in a consecutive series. There is not much connection in the stanzas of which they are composed, and the same hymn is sometimes addressed to different divinities. There are, in the Veda itself, no directions for the use and application of the Siiktas, no notices of the occasions on which they are to be employed, or of the ceremonies at which they are to be recited: these are pointed out by subsequent writers in Sitras, or precepts relating to the ritual; and even for the reputed authors of the hymns, and for the deities in whose honour they are composed, we are for the most part indebted to independent authorities, especially to an Anukramarikd, or index, accompanying each Veda. The Yajur-Veda differs from the Fick, in being more particularly a ritual, or a collection of liturgical formule. The prayers or invocations, when not borrowed from the fich, are mostly brief and in prose, and are applicable to the consecration of the utensils and materials of ceremonial worship, as well as to the praise and worship of the gods. The Sdma- Veda is little else than a recast of the Rich, being made up, with very few exceptions, of the very same hymns, broken into parts and arranged anew, for the purposé of being chanted on different ceremonial occasions. As far, also, as_the Atharva- Veda is to be considered as a Veda, it. will be found to comprise many of the hymns of the Ach." From the extensive manner, then, in which the hymns of the Rig-Veda enter into the composition of the other three, we must naturally infer its priority to them, and its greater importance to the history of the Hindu religion. In truth, it is to the Jtig- Veda that we must have recourse principally, if not exclusively, for correct notions of the oldest and most genuine forms of the institutions, religious or civil, of the Hindus. These remarks apply to what are termed the Sanhitds of the Vedas, the aggregate assemblage, in a single collection, of the prayers, hymns, and liturgic formule of which they are composed. Beside the Sanhitds, the designation Veda includes an extensive class of compositions, entitled, collectively, Brahmara, Roof</p>
+<p>By the followers of the Atharvada, the Richas, or stanzas of the Rig-Veda, are numerously included in their own Sanhitd (or collection)”.—Sdyada Acharya, Introduction, Miiller’s edition, p. 2. which all Brahmanical writers term am integral portion of the Veda. According to them, the Veda consists of two component parts, termed severally Mantra and Brdhmaa;" the first being the. hymns and formule aggregated in the Sanhitd, the second, a collection of rules for the application of the Afantras, directions for the performance of particular rites, citations of the hymns, or detached stanzas, to be repeated on such occasions, and illustrative remarks or narratives, explanatory of the origin and object of the rite. * Of the Brdhmaia portions of theWig-Veda, the most interesting and important is the Actareya Brdhmafia, in which a number of remarkable legends are detailed, highly illustrative of the condition of Brahmanism af the time at which it was composed. The Aztareya A'rattyaka, another Brdhmana of this Veda, is more mystical and speculative than practical or legendary; of a third, the Kausitaki, little isknown. The Brdhmana of the Yajur Veda, the S'atapatha, partakes more of the character of the Aitareya Brdhmazia ; it is of considerable extent, consisting of fourteen books, and contains much curious matter. The Brdéhmaras of the Sdma and Atharva Vedas are few and little known, and the supplementary portions of these two Vedas are more especially the metaphysical and mystical treatises<sup id="fnref:p5-1"><a class="footnote-ref" href="#fn:p5-1">2</a></sup> termed Upanishads, belonging to an entirely different state of the Hindu mind from that which the text of the Vedas sprang from and encouraged. Connected with, and dependent upon, the Vedas, generally, also are the treatises on grammar, astronomy, intonation, prosody, ritual, and the meaning of obsolete words, called the Veddngas; but these are not portions of the Veda itself, but supplementary to it, and, in the form in which we have them, are not, perhaps, altogether genuine and, with a few exceptions, are not of much importance. Besides these works, there are the Prdtisdikhyas, or treatises on the grammar of the Veda, and the Sétras, or aphorisms, inculcating and describing its practices, the whole constituting a body of Vaidik literature, the study of which would furnish occupation for a long and laborious life. A small part only is yet in print. None of the Brahmazias are published ; neither are the Sdras or Priati- Sdkhyas.* The Upanishads have been more fortunate in finding editors.” The texts of the Sanhitds of the Veda are in progress, as, besides the present edition of the Rich, an edition of the Vdjasaneyi portion of the<sup id="fnref:p6-1"><a class="footnote-ref" href="#fn:p6-1">3</a></sup> Yajur-Veda has been commenced, by Dr. Weber, at Berlin, the publication of which has been also liberally aided by the Court of Directors. The text of the Sanhitd of the Sdma-Veda, and a translation by the Rev. Mr. Stevenson, were published some years since by the Oriental Translation Fund, and a more carefully elaborated edition of the same, with a translation in German, and a copious glossary and index, has been recently published by Professor Benfey, of Gottingen. In time, therefore, we shall be well supplied with the A/antra portion of the Veda; but there is yet but a partial and distant prospect of our having the Brdhmara printed, and being thus enabled, from adequate materials, to determine how far the whole may be legitimately considered as a constituent part of the Veda. From a careful examination of the Aitareya Brahmana, with an excellent commentary by Sdyara Acharya, it is sufficiently evident that this work, at least, is of a totally distinct description from the collection of the Mantras or the Sanhité of the Rig- Veda. Although, no doubt, of considerable antiquity, it is manifestly of a date long subsequent to the original Siiktas, or hymns, from the manner in which they are quoted, not systematically, or continuously, or completely, but separately, unconnectedly, and partially, a few phrases only being given, forming the beginning, not even of an entire hymn, but of an isolated stanza, occurring in any part of the hymn, or in any part of the Sanhitd ; consequently proving that the Sanhité must have been compiled, and widely circulated, and generally studied, before such mutilated citations could be recognized or verified by those to whom the Brdhmana was presented. It is evident, also, that the great body of the Brabmanical ritual must have been sanctioned by established practice, before the Brdéhmara could have been compiled, as its main object is the application of the detached texts of the Sanhitd to the performance of the principal ceremonies and sacrifices of the Brahmans, enforcing their necessity and efficacy by texts and arguments, and illustrating their origin and consequences.by traditional narratives and popular legends, the invention and currency of which must have been the work of time, of a very long interval between the Sanhitd, in which little or nothing of the kind appears, and the Brdhmazia, in which such particulars abound. Again, we find in the Brahmaria the whole system of social organization developed, the distinction of caste fully established, and the Brahman, Kshatriya, Vaisya, and Sidra repeatedly named by their proper appellations, and discriminated by their peculiar offices and relative stations, as in the code of Manu. A cursory inspection of the Satapatha Bréhmaiia, as far as published, and of some of its sections in manuscript, shows it to be of a character similar to the Aitareya, or it may be even, perhaps, of a later era; and we may venture to affirm, in opposition to the consentient assertions of Brahmanical scholars and critics, that neither of these works has the slightest claim to be regarded as the counterpart and contemporary of the Sanhitd, or as an integral part of the Veda, understanding, by that expression, the primitive record of the religious belief and observances, and of the archaic institutions of Hindu society,</p>
+<p>Whilst acknowledging, with occasional exceptions, the early date of the Brdahmarias, and accepting them as valuable illustrations of the application of the primitive hymns and texts of the Sanhité, we must look to the latter alone as a safe guide in our inquiries into the most ancient condition of the Hindus, and we must endeavour to convey a more precise notiow of what is meant by the designation, as it is exemplified in the Veda which has been taken ag the text of the follow- ‘ing translation, and which, as has been shown, may be regarded as the source and model of the other works similarly named.</p>
+<p>According to the credible traditions of the Hindus,. the Svktas, the prayers and hymns, now collected as — a Sanhitd, had existed-in a separate and individual form long before tlicy were assembled and arranged. in the order and connection in which they are now met with. In the /ig-Veda, the number of Suktas is something above a thousand, containing rather morg than ten thousand stanzas: they are arranged in two methods; one divides them amongst eight Ahardas (portions) ; or Ashfakas (eighths); each of which is again subdivided into eight sldhydyas, or lectures. The other plan classes the Sistas under ten Mavidalas, or cireles, subdivided into rather more than a hundred Anuvikas, or sub-sections. A further subdivision of the Siktas into Vargas, or paragraphs of about five stanzas each, is common to both classifications. The hymns are of various extent: in one or two instances, a Sdkée consists of a single stanza; in some, of a number of stanzas; but the average number, as follows from the above totals of one thousand hymns and ten thousand stanzas, is, of course, about ten. The hymns are composed in a great variety of metres, several of which are peculiar to the Vedas, and the variety and richness of which evince an extraordinary cultivation of rhythmical contrivance. In general, a hymn is addressed toa single deity, but sometimes to two, and occasionally the verses are distributed among a greater number. The divinities are various, but the far larger number of the hymns in this first book of the ich, and, as far as has been yet ascertained, in the other books also, are dedicated to AGNi1 and INpRa, the deities, or personifications, of Fire and the Firmament. Of the one hundred and twenty-one hymns contained in the first Ashtaka, for instance, thirty-seven are addressed to AGNI alone, or associated with others, and forty-five to Inpra; of the rest, twelvé are addressed to the Maruts, or Winds, the friends and followers of Inpra, and eleven to the Agwins, the sons of the Sun; four to the personified dawn, four to the Viswa- DEVAS, or collective deities, and the rest to inferior divinities, an appropriation which unequivocally shows the elemental character of the religion. In subsequent portions of the Veda, a few hymns occur which seem to be of a poetical, or fanciful, rather than of a religious tendency, as one, in which there is a description of the revival of the frogs on the setting in of the rainy season, and another, in which a gamester complains of his ill success; but we shall better appreciate the character of such seeming exceptions when we come to them. Each Sikta has for its reputed author a Rishi, or inspired teacher, by whom, in Brahmanical phraseology, it has been originally seen, that is, to whom it was revealed; the Vedas being, according to later mythological fictions, the uncreated dictation of Brahmd. For the names of the Rishis, except when incidentally mentioned in the hymn, we are indebted, as above remarked, to an index of the contents of the Veda, which also specifies the metre and the number of stanzas of each hymn, and the deity worshipped; it ig an old book, and of high authority, but inasmuch as it is of later composition than the text, it may not always be regarded as of unquestionable correctness. Most of the Rishis are familiar to the legends of the Purafas, as Gotama, Kaziwa, Bharadwiaja, Vasishtha, Viswamitra, and others. To some of these, a number of hymns are attributed; to others of less note, and perhaps only of imaginary existence, one or two only are ascribed. The arrangement of the Siktas by Ashtakas does not seem to depend upon any fixed principle: of that by Maridalas, six out of the ten “circles” comprise hymns by the same individual, or by members of the same family; thus the hymns of the second Mavidala are ascribed to GurItsaMaDA, the son of SuNanHoTRA, of the family of Anatras; those of the third, to ViSwAMITRA and his sons, or kinsmen; of the fourth, to VAMADEVA; of the fifth, to Atr1 and his sons, who are of rather equivocal nomenclature; of the sixth, to BHARADwAsa; and of the seventh, to Vasisnftaa and his descendants. The Rishis of the first and the three last Mardalas are more miscellaneous ; the hymns of the ninth Circle are all addressed to Soma, the Moonplant, or its deified impersonation. This arrangement has been considered as the older and more original of the two; the distribution into Ashtakas being intended for the convenience of instruction, forming, through their subdivisions Adhydyas and Vargas, so many lectures, or lessons, to be learned by the scholar. The inference-is.not improbable, but we are scarcely yet qualified to come to any positive conclusion. The more usual division of the manuscripts is that into Ashfakas, and in neither case is the principle of classification so unequivocally manifested as to suggest reasonable grounds for a departure from the established practice.</p>
+<p>The absence of any. obvious dependency of the Stiktas wpon one another is sufficiently indicative of their separate and unsystematic origin. That they are the compositions of the patriarchal sages to whom they are ascribed, is sometimes apparent, from allusions which they make to the name of the author or of his family ; but these indications are of unfrequent recurrence, and we must trust in general to tradition, as preserved by the Anukramarikd, for the accuracy of the appropriation. Their being addressed to the same divinity is a less equivocal test of community, and they probably were composed in many instances by the heads of families, or of schools following a similar form of worship, and adoring in preference particular deifications. Besides the-internal evidence afforded by difference of style, the hymns not unfrequently avow a difference of date; and we find some ascribed to ancient fishis, while others admit their being of new or newest composition. . The great variety of metres employed shows also a progressive development of the powers of the language, which could have been the effect only of Jong and diligent cultivation. There can be little doubt, therefore, that they range through a considerable interval, although, as far as respects their general purport, they belong to the same condition of belief, and. to a period during which no change of any importance took place in the national creed. The same divinities are worshipped in a similar strain, and, with one or two doubtful exceptions, which. are possibly interpolations, or, which may admit of explanation, offer nothing that is contradictory or incongruous. This is the more remarkable, as there can be little doubt that the hymns were taught originally orally, and that the knowledge of them was perpetuated by the same mode of tuition. This is sufficiently apparent from their construction: they abound with elliptical phrases; with general epithets, of which the application is far from obyious yatil explained; with brief comparisons, which cannot be appreciated without such additional details as a living teacher might be expected to supply; and with all those blanks and deficiencies which render the written text of the Vedas still unintelligible in many passages without the assistance of the Scholiast, and which he is alone enabled to fill up by the greater or less fidelity with which the traditional explanations of the first vied voce interpreters, or, perhaps, of the authors of the hymns themselves, have come down to his time. The explanation of a living teacher, or of a commentator, must have been indispensable to a right understanding of the meaning of the Siktas, in many passages, from the moment of their first communication; and the probability is in favour of an oral instructor, as most in harmony with the unconnected and unsystematic currency of the hymns; with the restricted use of writing, even if the art were known in those early times (a subject of considerable doubt), and with the character of Sanskrit teaching, even in the present day, in which the study of books is subordinate to™ the personal and traditional expositions of the teacher, handed down to him through an indefinite series of preceding instructors. At last, however, there arrived a period when the antiquity of the hymns, the obscurity of their style, the peculiarities of the language, and the number to which they had multiplied, with the- corresponding difficulties of recollecting and teaching them, and possibly also the perception that some venerable authority, on which their growing claims to superior sanctity might be based, was wanting, suggested to the progressive advancement of the literature of the Brahmans, the expediency of rescuing the dispersed and obsolete Stiktas from the risk of oblivion, and moulding them into some consistent and permanent shape. The accomplishment of this object is traditionally ascribed to the son of ParAgara Rust, KrisuXa DwarrAyana, thence surnamed VyAsa, the Arranger, a person of rather questionable chronology and existence, who is supposed to have flourished at the time of the great war between the rival families of Kuru and PAnpu, to the latter of which he was attached. The account that is usually given of his proceedings shows that his especial province was that of superintendence, possibly under the patronage of the Réjé Yuputsututra, after his triumph over the Kurus, and that various other learned persons; already familiar with the hymns of the respective Vedas, were employed to. prepare each several Sanhitd, or collection; thus PatLa was appointed to collect the Sviktas of the Mich, VaisampAYANa the texts of the Yajush, Jammini the hymns of the Sdman, and Sumantu those of the Atharvaiia. Each of these became the teacher of his own collection, and had a succession of disciples, by whom the original collection was repeatedly subdivided and rearranged, until the Sanhitds of the Rig-Veda amounted to sixteen or twenty; those of the Yayur-Veda, distinguished as twofold, termed the Black and the White Yayush, amounted to forty-two, and those of the Sama- Veda to twenty-four. There were also various Sanhitds of the Atharva-Veda, and besides these, there were numerous Sékhés, or branches, of each Sanhitd, studied in as many separate schools.* The precise nature of these distinctions is not very satisfactorily known at<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">4</a></sup> present, as they have almost wholly disappeared, but they consisted apparently of varieties of form, not of substance, containing the same hymns and formule arranged in a different order, according to the conceptions of the teacher respecting their historical succession or liturgical value, or according to differences in the mode of their recitation, some being recited audibly, some repeated inaudibly, and some being chanted or sung. Various readings also seem to have been followed by different schools, although not to such an extent as materially to affect the identity between the original and its descendant. Of the Sanhitds of the Rig-Veda, the only one now in use is that ascribed to a teacher named VEDAMITRA, or SAKatya. Whether the authorities which profess to detail the multiplicity of these compilations be entitled to entire confidence, may be matter of question, but the traditions are concurrent and consistent, and there can be little doubt that there was a time at which the collection, and classification, and study of the religious poems, which even then bore the stamp of antiquity, did form an important and popular branch of the literature of the Brahmans, and must have been pursued, with extraordinary diligence, zeal, and ability, through a protracted interval, anterior to the rise of philosophical speculation, mythological fable, poetical<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">5</a></sup></p>
+<p>The interest evinced in the collection and preservation of their ancient hymns and formuls is the more remarkable from their having, as far as we can yét judge, afforded little countenance to the religious ‘and social institutions, which no doubt were fully matured at the date of their compilation. It is yet, perhaps, scarcely safe to hazard any positive assertion respecting the system of religious belief and practice taught in the Rig-Veda, or the state of society which prevailed when its hymns were composed, and it were still more indiscreet to risk a negative, and deny its sanctioning the leading features of the Bralimanical institutes, until we shall have examined — it throughout, and ascertained beyond dispute that no such sanetion is to be found in it. In offering any opinion on these points, therefore, it must be understood that they are derived solely from what is actually before us,—the First book of the t7g-Veda, now translated,—and that they are subject to confirmation or to contradiction, according to the further evidence that may be produced. It is true that we have a somewhat wider field for speculation in the other thrée books, translated by M. Langlois, and in detached portions from other books, which have been translated and published by other Sanskrit scholars, especially by Mr. Colebrooke, Professor Burnouf, and Dr. Roth; the latter, however, from their partial and isolated state, are necessarily imperfect authorities; and, of the former, it may be observed, that they do not seem to offer anything materially at variance with the tenor of the first Ashtaka. It will be sufficient, therefore, for the present to confine ourselves to the evidence at hand, and deduce from it a few of the most important conclusions to which it appears to lead, regarding the religious and mythological belief of the people of India, whose sentiments and_ notions the Sviktas enunciate, and the circumstances of their social condition, to which jit occasionally, though briefly, adverts.</p>
+<p>The worship which the Stas describe comprehends offerings, prayer, and praise; the former are chiefly oblations and libations,—clarified butter poured on fire, and the expressed and fermented juice of the Soma plant, presented in ladles to the deities invoked, in what manner, does not exactly appear, although it seems to have been sometimes sprinkled on the fire, sometimes on the ground, or rather on the Auéa, or sacred grass, strewed on the floor, and in all cases the residue was drunk by the assistants. The ceremony takes place in the dwelling of the worshipper, ina chamber appropriated to the purpose and probably to the maintenance of a perpetual fire, although the frequent allusions to the occasional kindling of the sacred flame are rather at variance with this practice." There<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">6</a></sup> is no mention of any temple, or any reference to 4 public place of worship, and it is clear that the worship was entirely domestic. The worshipper, or Yajamdna, does not appear to have taken of necessity any part personally in the ceremony, and there is a goodly array of officiating priests,—in some instances seven, in some sixteen,—by whom the different ceremonial rites are performed, and by whom the Mantras, or prayers or hymns, are recited. That animal victims were offered on particular occasions, may be inferred from brief and obscure allusions in the hymns of the first book," and it is inferrible from some passages, that human sacrifices were not unknown, although infrequent, and sometimes typical; but these are the exceptions, and the habitual offerings may be regarded as consisting of clarified butter and the juice of the Soma plant.</p>
+<p>The Sdkta almost invariably combines the attributes of prayer and praise; the power, the vastness, the generosity, the goodness, and even the personal beauty of the deity addressed, are described in highly laudatory strains, and his past bounties or exploits rehearsed and glorified; in requital of which commendations, and of the libations or oblations which he is solicited to accept, and in approval of the rite in his honour, at which his presence is invoked, he is implored to bestow blessings on the person who has instituted the<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">7</a></sup> ceremony, and sometimes, but not so commonly, also on the author or reciter of the prayer. The blessingsprayed for are, for the most part, of a temporal] and personal description,— wealth, food, life, posterity, cattle, cows, and horses; protection against enemies, victory over them, and sometimes their destruction, particularly when they are represented as inimical to the celebration of religious rites, or, in other words, people not professing the same religious faith. There are a few indications of a hope of immortality and of future happiness, but theyvare neither frequent nor, in general, distinctly announced, although the immortality of the gods is recognized, and the possibility of its attainment by human beings exemplified in the case of the demigods termed Jtibhus, elevated, for their piety, to the rank of divinities. Protection against evil spirits (Aakshasas) is also requested, and in one or two passages Yama and his office as ruler of the dead are obscurely alluded to. There is little demand for moral benefactions, although in some few instances hatred of untruth and abhorrence of sin are expressed, a hope is uttered that the latter may be repented of or expiated, and the gods are in one hymn solicited to extricate the worshipper from sin of every kind. The main objects of the prayers, however, are benefits of amore worldly and physical character: the tone in which these are requested indicates a quiet confidence in their being granted, as a return for the benefits which the gods are supposed to derive from<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">8</a></sup> the offerings made to them, in gratifying their bqdily wants, and from the praises which impart to them enhanced energy and augmented power ; there is nothing, however, which denotes any particular potency in the prayer or hymn, so as to compel the gods to comply with the desires of the worshipper; nothing of that enforced necessity, which makes so conspicuous and. characteristic a figure in the Hindu mythology of a later date, by which the performance of austerities for a continued period constrains the gods to grant the desired boon, although fraught with peril and even destruction to themselves. _ The next question is, who are the gods to whom the praises and prayers are addressed? and here we find also a striking difference between the mythology of the Rig-Veda and that of the heroic poems and Purdias. The divinities worshipped are not unknown to later systems, but they there perform very subordinate parts, whilst those deities who are the great gods—the Dit majores—of the subsequent period, are either wholly unnamed in the Veda, or are noticed in an inferior and different capacity. The names of Siva, of ManAveva, of Dura@d, of KAui, of Rama, of KaisufXa, never occur, as far as we are yet aware: we have a Rupra, who, in after-times, is identified with Siva, but who, even in the Purdrias, is of very doubtful origin and identification, whilst in the -Veda he is described as the father of the winds, and is evidently a form of either AGNI or INDRA; the epithet Kaparp- DIN, which is applied to him, appears, indeed, to have some relation to a characteristic attribute of Siva,— the wearing of his hair in a peculiar braid; but the term has probably in the Veda a different signification —oue now forgotteny—although it may have suggested in after-time the appearance of Siva in such a headdress, as identified with Aan1; for instance, KAPARD- DIN -may intimate his head being surrounded by radiating flame, or the word may be an interpolation; at any rate, no other epithet applicable to Siva occurs, and there is not the slightest allusion to the form in which, for the last ten centuries at least, he seems to have been almost exclusively worshipped in India, —that of the Linga or Phallus: neither is there the slightest hint of another important feature of later Hinduism, the Trimdrtti, or Tri-une combination of Braud, VisuNu, and Siva, as typified by the mystical syllable Om, although, according to high authority on the religions of antiquity, the Zyimdrtt? was the first element in the faith of the Hindus, and the second was the Lingam.* ' The chief deities of the “Veda are, as: has been noticed above, AGNI and Inpra. The former comprises the element of Fire under three aspects: Ist, as it exists on earth, not only as culinary or religious fire, but as the heat of digestion and of life, and the vivifying principle of vegetation ; 2nd, as it exists in the atmosphere, or mid-heaven, in the form of lightning; and, 3rd, as it is manifested in the heavens, as light, the sun, the dawn, and the planetary bodies. The Sun, it is true, is acknowledged and hymned as a divinity,<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">9</a></sup> the soul of all moveable and immoveable beings. and his manifestations are already known as Adityas, including several of the names preserved in the Purdfas ; as VisuNu, Mitra, VaruNa, ARYAMAN, PUsHAN, Buaga, and TwasHTRI, who are nothing more than the Sun diversified, as presiding over each month of the solar year. Still, however, the sun does not hold that prominent place in the Vaidik liturgy which he seems to have done in that of the ancient Persians, and he is chiefly venerated as the celestial representative of Fire. If we advert more particularly to the attributes of Aani, we find that confusion in them which might be expected from the various characters he fills. As the fire of sacrifice, he is the servant of both men and gods, conveying the invocations and the offerings of the former to the latter; he is the Hofr?, or priest, who summons the gods to the ceremony; the Purohita, or family priest; who performs the rite on behalf of the master of the house. Personified as a divinity, he is immortal, enjoying perpetual youth, endowed with infinite power and splendour, the granter of victory, of wealth, of cattle, of food, of health, of life; he travels in a car drawn by red horses; he is the source and diffuser of light, the destroyer and reviver of all things. He is known under many and various appellations, and many inferior deities are considered to be merely his manifestations. The acts and attributes of other deities are not unfrequently ascribed to him (p. 179); he may assume the form or nature of any other divinity (p. 184) who is invoked te a ceremonial rite. He is identified with Yama, VaruNa, Mirra; with the Sun, and with the eternal Vepuas (p. 190). A curious series of allusions, evidently of a remote antiquity, identifies him with ANaiRAs, who, in the Veda, as well as in the Purdias, ig a patriarch and Rishi, and the founder of a celebrated holy family, to members of which many of the hymns of the Veda are attributed. Anarras is in one place (p. 3) used instead of the repetition of the name AGNI, and in another Aen is expressly called.the first and chiefest Anairas (p. 79). The meaning of this myth is apparently explained in another passage, in which it is said that the Anorrasas first made sure of Aani, whence subsequent votaries preserved his fires and practised his rites (p. 187); which clearly intimates that this priestly family, or school, either introduced worship with fire, or extended and organized it in the various forms in which it came ultimately to be observed. The tenor of the legend, as it was afterwards expanded in the Brdédhmarias and heroic poems, equally intimates the latter, and refers the multiplication, or universality, of the occasions on which fire constituted an essential element of the worship of the Hindus, to Anairas and his descendants." Of the attributes of Acni, in general, the meaning is sufficiently obvious; those of a physical character speak for themselves, and the allegory conveyed by others is either palpable enough, as when</p>
+<p>.” See the passage of the MahdbAdrata, cited in note d, p. 3. AGNI is said to be the son of the Wind, or springs naturally from Hindu notions, as when he is said to be both the father and the son of the gods, nourishing them like a father by the oblations he bears to them, while the act of offering those oblations is the duty of a son. The legend of his hiding in the waters, through fear of the enemies of the gods, although alluded to in more than one place (pp. 58, 177), is not very explicitly narrated, and its more circumstantial detail is probably the work of the Brahmaiias; the allusions of the Swkias.may be a figurative intimation of the latent heat existing in water, or a misapprehension of a natural phenomenon which seems to have made a great impression in later times,—the emission of flame from the surface of water either in the shape of inflammable air, or as the result of submarine volcanic action. The deification of INDRA is more consistent, as he has no incongruous functions to discharge: he is a personification of the phenomena of the firmament, particularly in the capacity of sending down rain. This property is metaphorically described as a conflict with the clouds, which are reluctant to part with their watery stores until assailed and penetrated by the thunderbolt of Inpra. As in all allegories, the language of fact and fiction is apt to be blended and confounded in the description of this encounter, and the cloud, personified as a demon named AHI, or VRITRA, is represented as combating INpRa with all the attri-<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">10</a></sup> butes of a personal enemy, and as suffering in the battle mutilation, wounds, and death. In the versions of the conflict found in later works, and in the heroic poems and Purdias, the original allegory is lost sight of altogether, and Vrirra becomes a real personage, an Asura, or king of Asuras, who wages a doubtful war with the king of the gods. This contest with the clouds seems to have suggested to the authors of the Siiktas the martial character of INDRA on other occasions, and he is especially described as the god of battles, the giver of victory,to his worshippers, the destroyer of the enemies of religious rites, and the subverter of the cities of the Asuras. A popular myth represents him also as the discoverer and rescuer of the cows, either of the priests or of the gods, which had been stolen by an Asura named Past, or Vaua. Like Agent, he is the possessor and bestower of riches, and the granter of all. temporal blessings, when devoutly worshipped, and when propitiated by the Soma juice, which seems to be more especially appropriated to him, and which has the effect of inspiring him with animation and courage. Some of his attributes are obviously allegorical references to the locality of the firmament, as when he is said to have elevated the sun and fixed the constellations in the sky,—to be more vast than heaven and earth, and to have sundered them when originally united (p. 169); of another, which refers to him in the guise of a ram, no very satisfactory explanation is given, although, as remarked by M. Neve, the metamorphosis suggests some analogy between him and Jupiter Ammon. His taking part in the wars of tribes and princes, and insuring the triumph of those he befriends, belongs to the poetical part of the personification, and arises, no doubt, from that character for personal valour derived from his metaphorical defeat of Vrirra, and the real instrumentality of the electricity of the atmosphere in the descent of fertilizing showers. The Sun, Surya, or SaviTRI, occupies a much less conspicuous place in Hindu worship than we should have anticipated from the visible magnificence of that luminary, and his adoration by neighbouring nations. We have, in the first book, only three Siiktas addressed to him individually, and they convey no very strikingly expressive acknowledgment of his supremacy. Like Aan and Inpra, he is the giver of temporal blessings — to his worshippers ; he ig the source of light, moving with exceeding swiftness between heaven and earth, in a chariot drawn by two white-footed horses, or, as it is sometimes said, by seven, meaning the seven days of the week. He is said to be the healer of leprosy, which may have given rise to the more modern legend of his having cured SAMBa, the son of KrisaNa, of that disease, if it be not an unauthorized graft upon the original stem. He is represented as golden-eyed and golden-handed, mere figures of speech, although a legend is devised to account for the latter.</p>
+<p>The text of the Veda, in one remarkable passage in the first book, recognizes a difference of degree in the relative dignity of the gods, and even in their age, enunciating veneration to the great gods, to the lesser, to the young, and to the old (p.71). Among the lesser gods, an important share of adoration is enjoyed by a group avowedly subordinate to INpRa, involving an obvious allegory,—the Maruts, or Winds, who are naturally associated with the firmament; we have, indeed, a god of the wind in Vayu, but little is said of him, and that chiefly in association with InpRa, with whom he is identified by Scholiasts on the Veda; the Maruts, on the contrary, are frequently addressed as the attendants and allies of InpRa, confederated with him if the battle with Vairra, and aiding and encouraging his exertions ; they are called-the sons of PriSn1, or the earth, and also Rupras, or sons of sRuDRA; the meaning of which affiliations is not very clear, although no doubt it is allegorical; they are also associated, on some occasions, with AGNI, an obvious metaphor, expressing the action of wind upon fire. It is also intimated that they were originally mortal, and became immortal in consequence of worshipping AGNI, which is also easy of explanation. Their share in the production of rain, and their fierce and impetuous nature, are figurative representations of physical phenomena? The Scholiast endeavours to connect the history of their origin with that narrated in the Purdédas, but without success; and the latter, absurd as it is, seems to have no better foundation than one proposed etymology of the name,—* Do not (md) weep (rodih),” which is merely fanciful, although it is not much worse than other explanations of the name which commentators have suggested (p. 225, note a). The Adityas, or lesser Suns, are especially the sons of Aprti, who has, in general, the character of mother of the gods, identified in this part of the Veda with Earth, or even with the Universe, in which case she is evidently allegorical. Little is said of the Adityas collectively, but some of them are individually addressed. There is no separate hymn to VisuxXu, but he is mentioned as TrrvikraMa, or he who took three steps or paces, which Mr. Colebrooke thought might have formed the groundwork of the Pauraiik legend of the dwarf Avatdr. It may have been suggestive of the fiction; but no allusion to the notion of Avatars occurs in the Veda, and-there can be little doubt that the three steps here referred to are the three periods of the sun’s course—his rise, culmination, and setting.* Mirra is never addressed alone; he appears amongst the ViSwapeEvas, or gods collectively, or associated with VaruXa and ArYAMAN; he is said by the Scholiast to be a divinity presiding over the day, and, in combination with VaruNa, a dispenser of water. Varufa occupies a rather more conspicuous place in the hymns; he is said to be the divinity presiding over the night, and in that capacity, probably, the constellations are called his holy acts, and the moon, it is said, moves by his command. The title of king or monarch, Rdjé or Samrdt, is very commonly attached to his name: with Mitra, he is called the lord of light, and he supports the light on high and makes wide the path of the sun: he grants wealth, averts<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">11</a></sup> evil, and protects cattle; in all which we have no trace of the station assigned to him in later mythology, of sovereign of the waters. In one rather obscure passage, however, it is said of him that, abiding in the ocean, he knows the course of ships, but he is also said, in the same stanza, to know the flight of birds and the periodical succession of the months. The notions entertained of Varuna, beyond that of his connection with the sun, do not appear to be very precise. ARYAMAN is never named alone, most usually with Mirra and Varuna; ‘we have a text identifying him with the sun, and he is said by the Scholiast to preside over twilight. Pusuan, besides being occasionally named, has, in the first book, a hymn to himself, the main purport of which is to solicit his protection on a journey, particularly against robbers: he is said to be the divinity, or rather, perhaps, the Aditya, or sun, presiding over the earth. The connection of the personified dawn, or Ushas, or, rather, many dawns, or Ushasas, with the sun, forms a natural portion of solar adoration ; several hymns are addressed to her, the language of which involves no mystery, but is dictated by the obvious properties of the morning, not unfrequently picturesquely and poetically described. Demigods, who are much more frequently than any of the preceding, except the Maruts, the objects of laudation, are the two ASwins, the sons of the Sun according to later mythology, but of whose origin we have no such legend in the Veda, as far as we have yet gone. They are said, indeed, in one place, to have the sea (Sindhu) for their mother; but this is explained to intimate their identity, as affirmed by some authorities, with the sun and moon, which rise,- apparently, out of the ocean ; they are called Dasras,— destroyers either of foes or of diseases, for they are the physicians of the gods; they are also called Ndsatyas, —in whom there is no untruth. They are represented as ever young, handsome, travelling in a three-wheeled and triangular car, drawn by asses, and as mixing themselves up with a variety of human transactions, bestowing benefits upon their worshippers, enabling them to foil or overcome their enemies, assisting them in their need, and extricating them from difficulty and danger. Their business seems to lie more on earth than in heaven, and they belong, by their exploits, more to heroic than celestial or solar mythology; they are, however, connected in various passages with the radiance of the sun, and are said to be precursors of the dawn, at which season they ought to be worshipped with libations ‘of Soma juice. The Sabeism of the Hindus, if it may be so termed, differs entirely from that of the Chaldeans, in omitting the worship of the planets; the constellations are never named as objects of veneration or worship, and although the moon appears to be occasionally intended under the name Soma, particularly when spoken of as scattering darkness, yet the name and the adoration are in a much less equivocal manner applied to the Soma plant, the acid asclepias, actual or personified. The great importance attached to the juice of this plant is a Singular part of the ancient Hindu ritual ; it is sufficiently prominent even in this portion of the Rig-Veda, but almost the whole of the Sdama- Veda is devoted to its eulogy, and this is, no doubt, little more than a repetition of the Soma Mavidala of the Rich. The only explanation of which it is susceptible is the delight, as well as astonishment, which the discovery of the exhilarating, if not inebriating, properties of the fermented juice of the plant must have excited in simple minds on first becoming acquainted with its effects. This however is, of course, wholly different from any adoration-of the moon or planets as celestial luminaries, in which they do not appear to have participated with the sun. Inpra and Savitri thus have their respective satellites dependent upon and identifiable with their principals. AGNI does not seem to have any subordinate multiples, except in the rather anomalous deifications called Apris, which, although including certain female divinities and insensible objects, such as the doors of the sacrificial hall, are considered to be impersonations of Aant. BRAHMANASPATI also, as far as we can make out his character from the occasional stanzas addressed to him, seems to be identifiable with Agni, with the additional attribute of presiding over prayer; the characteristic properties of this divinity, however, are not very distinctly developed in this portion of the Veda. Of Rupra, also, the character is equivocal; but it may be doubted if it partakes, in any remarkable degree, of that fierceness and wrath which belong to the Rupra of a later date; he is-termed, it is true, the slayer of heroes, but so is INDRA: the effects of his anger upon men and animals are deprecated ; but he is also appealed to as wise and bountiful, the author of fertility and giver of happiness, and his peculiar characteristics are evidently his presiding over medicinal plants and removal of disease, attributes of a beneficent, not of a malignant and irascible deity. As above remarked, the Maruts, or winds, are termed his sons; and this relationship would assimilate him to Inpra. There is also a class of inferior deities, termed Rupras, who in one passage are worshippers of AGNI, and in another are the followers of INDRA; being the same as the Maruts. So far, therefore, RupRra might be identified with InpRA; but we have the name applied unequivocally to AGNI in a hymn exclusively dedicated to that divinity (p. 70). The term denotes, according to the Scholiast, the ‘terrible Agni ’ but there is no warrant for this in the text, and we may be content, therefore, with the latter, to regard RUDRA as a form or denomination of fire.</p>
+<p>Of the other divine personifications which occur in this first book, the particulars are too few to authorize any unexceptionable generalization; some of them are such as every imaginative religion creates—personifications of earth, ocean, night, and of inanimate things. Female divinities make their appearance, but they are merely named, without anything being related of them, and we have, as yet, no sufficient materials on which to construct any theory of their attributes and character. The only exception is that of ILA, who is called the daughter of Manu, and his instructress in the performance of sacrifice; but what is meant by this requires further elucidation. The ViSwaDEvas or universal gods, do not appear in this part of the Veda as the particular class which is referred to by Manu and in the Purdias, but merely as the aggregation of the’divinities elsewhere separately named, or Inpra, Aant, Mirra, VaruNa, and the rest. We thus find that most, if not all, the deities to whom the hymns of the Rick, as far as those of the first Ashtaka, extend, are resolvable into three,—AGNI, or fire; Inpra, or the firmament; and the Sun; or, indeed, as the sun is only a manifestation of fire, we might resolve all the forms into two,—Aant and InpRa. We may, however, consent to take the assertion of Ydska, that there are in the Veda “ three gods: AGNI on the earth, VAyu or INDRA in the sky, and Strya in heaven; of each of whom there are many appellations expressive of his greatness, and of the variety of his functions.” There is nothing, however, confining our negation to the present portion of the Rich, to warrant the other assertion of Ydska, that “all the gods are but parts of one dimd, or soul, subservient to the diversification of his praises through the immensity and variety of his attributes.”* The Anukramanikd goes further, and affirms that there is but one deity, the Great Soul (Mahan Atma), quoting, however, in support of this doctrine, a passage which, in its proper place, applies only to the Sun, who is there called (p. 304) “the soul of all that moves or is immoveable,” an ex-</p>
+<p>Nirukta, Daivata Kanda, i. 4, 5. pression which is probably to be figuratively, not literally, apprehended. The notion of a soul of the world belongs, no doubt, to a period long subsequent to the composition of the Stktas. Whether their authors entertained any belief in a creator and ruler of the universe, certainly does not appear from any passage hitherto met with; but, at the same time, the objects of the early worship of the Hindus,—fire, the sky, the Soma plant, even the sun,—are addressed in language so evidently dictated by palpable physical attributes, or by the most obvious allegorical personifications, that we can scarcely think they were inspired by any deep feeling of veneration or of faith, or that the adoration of such mere and manifest elements contemplated them in any other light than as types of the power of a creator. However extravagant the expressions, we can scarcely imagine them to have been uttered in earnest, particularly as proceeding from men of evident talent and observation, endowed with more than common intellectual activity and acuteness of perception. Leaving the question of the primary religion of the Hindus for further investigation, we may now consider what degree of light this portion of the Veda reflects upon their social and political condition. It has been a favourite notion with some eminent scholars, that the Hindus, at the period of the composition of the hymns, were a nomadic and pastoral people. This opinion seems to rest solely upon the frequent solicitations for food, and for horses and cattle, which are found in the hymns, and is unsupported by any more positive statements. That the Hindus were not Nomads, is evident from the repeated allusions to fixed dwellings, and villages, and towns; and we can scarcely suppose them to have been in this respect behind their barbarian enemies, the overthrow of whose numerous cities is so often spoken of. A pastoral people they might have been, to some extent; but they were also, and, perhaps, in a still greater degree, an agricultural peuple, as is evidenced by their supplications for abundant rain and for the fertility of the earth, and by the amention of agricultural products, particularly barley (p. 57). They were a manufacturing people; for the art of weaving, the labours of the carpenter, and the fabrication of golden and of iron mail, are alluded to; and, what is more remarkable, they were a maritime and mercantile people.</p>
+<p>Not only are the Svktas familiar with the ocean and its phenomena, but we have merchants described as pressing, earnestly on board ship, for the sake of gain (p. 152); and we have a naval expedition against a foreign island, or continent (dwipa), frustrated by a shipwreck (p. 306). They must also have made some advance in astronomical computation, as the adoption of an intercalary month, for the purpose of adjusting the solar and lunar years to each other, is made mention of (p. 65). Civilization must have therefore made considerable progress; and the Hindus must have spread to the sea-coast, possibly along the Sindhu or Indus, into Cutch and Guzerat, before they could have engaged in navigation and commerce. That they had extended themselves from a more northern site, or that they were a northern race, is rendered probable from the peculiar expression used, on more than one occasion, in soliciting long life,— when the worshipper asks for a hundred winters (himas), a boon not likely to have been desired by the natives of a warm climate (p. 176). They appear, also, to have been a fair-complexioned people, at least, comparatively, and foreign invaders of India, as it is said (p. 259) that InpRa divided the fields among his white-complexioned friends, after destroying the indigenous barbarian races, for such there can be little doubt we are to understand by the expression Dasyu, which so often recurs, and which is often defined to signify ye who not only does not perform religious rites, gut attempts to disturb them, and harass their performers: the latter are the Avzyas, the Arya, or respectable, or Hindu, or Arian race. Dasyu, in later language, signifies a thief, a robber, and Arya, a wealthy or respectable man; but the two terms are constantly used in the text of the Veda as contrasted with each other, and as expressions of religious and political antagonists, requiring, therefore, no violence of conjecture to identify the Dasyus with the indigenous tribes of India, refusing to adopt the ceremonial of the Avryas, a more civilized, but intrusive race, and availing themselves of every opportunity to assail them, to carry off their cattle, disturb their rites, and impede their progress; to little purpose, it should seem, as the A’ryas commanded the aid of Inpra, before whose thunderbolt the numerous cities, or hamlets, of the Dasyus were swept away.</p>
+<p>We have no particular intimation of the political condition of the Hindus, except the specification of a number of names of princes, many of which are peculiar to the Veda, and differ from those of the heroic poems and Purdfas: a few are identical, but the nomenclature evidently belongs to a period anterior to the construction of the dynasties of the Sun and Moon, no allusion to which thus far occurs. The princes named are sometimes described as in hostility with each other, and the) condition of the provinces of India occupied by the Hindus was no doubt the same, which it continued to be until the Mohammedan conquest,—parcelled out amongst insignificant principalities, under petty and contending princes.</p>
+<p>Upon a subject of primary importance in the history of Hindu society,—the distinctions of caste,— the language of the Sviktas, of the first Ashteka at least, is by no means explicit. Whenever collectively alluded to, mankind are said to be distinguished into five sorts, or classes, or, literally, five men, or beings (pancha kshitayah). The commentator explains this term to denote the four castes, Brahman, Kshatriya, Vaigya, and Sidra, and the barbarian, or Nishdda; but S‘ayaria, of course, expresses the received impressions of his own age. We do not meet with the denominations Kshatriya or Sédra in any text of the first book, nor with that of Vaigya; for Vis, which does occur, is there a synonyme of man in general. Brahman is met with, but in what sense is questionable. In the neuter form Brahma, it usually implies prayer or praise, or sacrificial food, or, in one place, preservation (p. 274); in its masculine form Brahmd, it occurs as the praiser or reciter of the hymn (p. 204), or as the particular priest, so denominated, who presides over the ceremonial of a sacrifice (p. 24); and in neither case does it necessarily imply a Brahman by caste; for that the officiating priests might not be Brahmans, appears from the part taken by ViéwA- MITRA at the sacrifice of S'uNAHSEPAS, who, although, according to tradition, by-birth a Kshatriya, exercises the functions of the priesthood. -There is one phrase which is in favour of considering the Brahman as the member of a caste, a8 distinguished from that of the military caste (p. 279): “If you, InpRa and AGNI, have ever delighted ina Brahman or a Rdjd, then come hither ;” but even this can scarcely be regarded as decisive. A hymn that occurs in a subsequent part of thes Veda has, however, been translated by Mr. Colebrooke, in which the four castes are specified by name, and the usual fable of their origin from Brahma alluded to.*. Further research is necessary, therefore, before a final sentence can be pronounced.</p>
+<p>From this survey of the contents of the first book of the Rig-Veda, although some very important ques- "In the Purusha Sikta, in the eighth Ashfaka, we have this verse: “His mouth became a Brahman, his arm was made a Kshatriya, his thigh was transformed into a Vaisya, from his feet sprung the Svdra.—Colebrooke on the Religious Ceremonies of the - Hindus, Asiatic Researches, vol. vii. p. 251. tions remain to be answered, it is indisputably evident that the hymns it comprises represent a form of religious worship, and a state of society, very dissimilar to those we meet with in all the other scriptural authorities of the Hindus, whether Bréhmatas, Upanishads, Itihasas or heroic poems, or Purdfas. Various notions, and personifications, and persons, have, no doubt, been adopted from the Veda, and transmitted to subsequent periods, although not unfrequently with important modifications; but the great mass of the ritual, all the most popular-deities, possibly the principal laws and distinctions of society, and the whole body of the Heroic and Pauranik dramatis persone, have no place, no part, in the Svktas of the Rig-Veda. That the latter preceded the former by a vast interval, is therefore a necessary inference, for the immense and complicated machinery of the whole literature and mythology of the Hindus must have been of gradual and slow development; and as many of the genealogical and historical traditions preserved by the Rdméyata, Mahabharata, the poems, plays, and Purdia» are not likely to be mere inventions, but may have had their foundations in fact, then the course of events, the extension of the Hindus through India, the origin and succession of regal dynasties, and the formation of powerful principalities, all unknown to the Sanhitd, are equally indicative of the lapse of centuries between the composition of the Sdktas and the date of the earliest works that are subsequent to the great religious, social, and political changes which, in the interval, had taken place. If the hymns of the Sanhitd are genuine,—and there is no reason why they should not be so; if there is any shadow of truth in the historical portions of the Ramdyafa and Mahdbhdrata,—and there must be some; a thousand years would not be too long an interval for the altered conditions which are depictured in the older and in the more recent compositions. Considerations deduced from the probable progress of Hindu literature are calculated to confirm this view of the distance that separates the age of the Veda from that of the later writings, and in (this manner to lead to an approximation to the era of the former. The Séktas themselves are confessedly the compositions of various periods, as we might conelude from internal evidence, and were probably falling into forgetfulness, before they were collected into the Sanhitds. We then have a succession of schools engaged in collecting, arranging, and remodelling them, after which. come the Brdéhmadas, citing their contents in a manner which proves that their collective compilation had become extensively current and was readily recognizable.</p>
+<p>After the Brdhmaas, come the Sttras, rules for the application of the passages cited in the Bréhmaras to religious ceremonies; the works of authors, to all of whom a high antiquity is assigned, —Apastamba, Kdtydyana, and others, who quote the Brdéhmaflas as their authorities. Of the philosophical Sitras, the Sdnkhya, which seems to be the oldest system, is, perhaps, independent of the Veda, but the Pérva and Uttara Mimdnsds are declaredly intended to expound and elucidate the philosophy and the practices of the Veda, and are therefore necessarily subsequent to the Sanhitdé and Bréhmara, although attributed to names of ancient celebrity,— Jaimini and Vydsa. These works were possibly contemporary with the liturgical aphorisms, the Vedénta Stitras being also posterior to the Upanishads. Now all these writings are older than Manu, whose cosmogony is evidently a system of eclecticism compiled from the Upanishads, the Sdnkhya, and the Vedanta, and many of whose laws,-I,learn from Dr. Miiller, are found in the liturgical Sdtras; yet Manu notices no Avatdrs, no RAma, no KrisuNa, and is consequently admitted to be long anterior to the growth of their worship, as set forth in the Rdmdyafa and Mahabharata.</p>
+<p>There is in Manu a faint intimation that Buddhistical opinions were beginning to exert an influence over the minds of men, in the admission that the greatest of virtues is abstinence from injury to living beings, which would make his laws posterior to the sixth century B.C.; but, conjecturing the probable dates of the heroic poems to be about the third century B.C., we cannot place Manu lower than the fifth or sixth at least; beyond which, we have the whole body of philosophical and Vaidik literature. This would carry us, for the age of the Bréhmaria, to the seventh or eighth, at the least; and we cannot allow less than four or five centuries for the composition and currency of the hymns, and the occurrence of those important changes, both civil and religious, which the Bréhmaria exhibits. This will bring us to the same era as that which has previously been computed, or about twelve or thirteen centuries B.C. Mr. Colebrooke, from astronomical data, would give the Sikias a higher antiquity, as he places their aggregation, or Sanhitd, fourteen centuries B.C., a date not far from that which is here suggested." All this is, no doubt, to be received with very great reservation, for, in dealing with Hindu chronology, we have no trustworthy landmarks, no fixed eras, no compara~ five history to guide to us. In proposing the above dates, therefore, nothing more than conjecture is intended, and it may be wide of the truth. We can scarcely be far wrong, however, in assigning a very remote date to most, if not to all, the Sdktas of the ftig- Veda, and in considering them to be amongst the oldest extant records of the ancient world. The text which has served for the following translation comprises the Saktas of the Rig-Veda and the commentary of Styaria Acharya, printed by Dr. Miiller from a collation of manuscripts, of which he has given an account in his Introduction.&gt; Sdyara Acharya was the brother of Mddhava Acharya, the prime minister of Vira Bukka Raya, raja of Vijayanagara, in the fourteenth century, a munificent patron of Hindu literature. Both the brothers are celebrated as scholars, and many important works are attributed to them; not only scholia on the Sanhitds and Brah-<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">12</a></sup><sup id="fnref:p43-2"><a class="footnote-ref" href="#fn:p43-2">13</a></sup> mafias of the Vedas, but original works on grammar and law; the fact, no doubt, being, that they availed themselves of those means which their situation and influence secured them, and employed the most learned Brahmans they could attract to Vijayanagara upon the works which bear their name, and to which they also contributed their own labour and learning: their works were therefore compiled under peculiar advantages, and are deservedly held in the highest estimation. The scholia of Sdyaia on the text of the Lig-Veda comprise three distinct portions; the first interprets the original text, or rather translates it into more modern Sanskrit, fills up any ellipse, and if any legend is briefly alluded to, narrates it in detail; the next portion of the commentary is a grammatical analysis of the text, agreeably to the system of Pdnini, whose aphorisms, or Sitvas, are quoted; and the third portion is an explanation of the aeccentuation of the several words: these two last portions are purely technical, and are untranslateable. The first portion constitutes the basis of the English translation ; for although the interpretation of Sdyatia may be occasionally questioned, he undoubtedly had a knowledge of his text far beyond the pretensions of any European scholar, and must have been in possession, either through his own learning or that of his assistants, of all the interpretations which had been perpetuated by traditional teaching from the earliest times. In addition to these divisions of his commentary, Sdyafa prefaces each Stikta by a specification of its author, or Rishi; of the deity or deities to whom it is addressed; of the rhythmical structure of the several Richas, or stanzas; and of the Viniyoga, the application of the hymn, or of portions of it, to the religious rites at which they are to be repeated. I have been unable to make use of this latter part of the description, as the ceremonies are chiefly indicated by their titles alone, and their peculiar details are not to be determined without a more laborious investigation than the importance or interest of the subject appeared to me to demand.</p>
+<p>I have perhaps to offer, if not an excuse, a plea for retaining the original denominations of the divisions of the Veda; as Sanhitd, Mandala, Ashtaka, Adhydya, Anuvaka, Sikta, and, Varga, instead of attempting to express them by English equivalents. It appeared to me, however, that although the terms Collection, circle, book, lecture, chapter, hymn, and section might have been taken as substitutes, and in a general sense were allowable, yet they in no instance exactly expressed the meaning of the originals, and their use might have conveyed erroneous impressions. I have considered it advisable, therefore, to treat the original terms as if they were proper names, and have merely rendered them in Roman characters. I do not apprehend that any great inconvenience will be experienced from the use of these original designations, their conventional purport being readily remembered: I have also specified</p>
+<p>INTRODUCTION. li the metre that is employed in each Svkta, in order to show the variety that prevails, The description of the different kinds will be found in Mr. Colebrooke’s Essay on Sanskrit and Prakrit Prosody, in the tenth volume of the Asiatic Researches.</p>
+<p>H. H. WILSON.</p>
+<p>lst July, 1850.</p>
+<p>RIG-VEDA SANHITA.</p>
+<p>FIRST ASHTAKA.</p>
+<p>FIRST ADHYAYA</p>
+<p>ANUVAKA I.</p>
+<p>Stxta I.</p>
+<p>Masbata T The first Sizkta or Hymn is addressed to Acnr. The Rishi or author is Mapnucnuanpas, the son of ViswAmirra. The metre is Gdyatrt. 1. I glorify Aenr,’ the high priest of the sacri-</p>
+<p>Varga I.<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">14</a></sup> fice," the divine,” the ministrant,° -who presents the oblation (to the gods), and is the possessor of great wealth.! 2. May that Agni who is to be celebrated by both ancient and modern sages® conduct the gods hither. 3. Through Aanr the worshipper obtains that letters being arbitrarily changed to ag, and ai from the root di, being added. See also Ydska’s Nirukta, 7, 14.<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">15</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">16</a></sup><sup id="fnref:p49-3"><a class="footnote-ref" href="#fn:p49-3">17</a></sup><sup id="fnref:p49-4"><a class="footnote-ref" href="#fn:p49-4">18</a></sup><sup id="fnref:p49-5"><a class="footnote-ref" href="#fn:p49-5">19</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0047.jpg" alt="Page 47 of the scan: a picture, a plate or a page with little text." loading="lazy" width="585" height="845">
+<figcaption><strong>Scan page 47.</strong> Page 47 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 2–49 of the <a href="https://www.indianculture.gov.in/rare-books/title=Rig-Veda-Sanhita/nid=239851">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p2-1">
+<p>Colebrooke omthe Medas.— Asiatic Researches, vii. 370.</p>
+<p>hb 2&#160;<a class="footnote-backref" href="#fnref:p2-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p5-1">
+<p>Aa in the Yajna paribhdshd of Apastamba, quoted by Sdyada, “The name Veda is that of both the Mantra and the Brdhmara,;’’ and again, in the Mimdnsd, “The Brdhkmazta and the Mantra are the two parts of the Veda; that part which is not Mantra is Brdhmafa ;"’ this constitutes the definition of the latter.—Jniroduction, p. 4, and p. 22.&#160;<a class="footnote-backref" href="#fnref:p5-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p6-1">
+<p>Part of the first Kdida of the Satapatha Brdhmaia has been printed by Dr. Weber, concurrently with his edition of the text of the Yajur-Veda, and it is his intention to complete it. &gt; Some of the shorter Upanishads were printed, with translations, by Rammokun Roy, and five of those of the Yajush have been published by M. Poley, Berlin, 1844. The Vrihaddéraftyaka has been printed by the Asiatic Society of Calcutta, under the editorship of Dr. Roer, in their Bibliotheca Indica, and, the Chindogya Upanishad has been begun in the same scrics.&#160;<a class="footnote-backref" href="#fnref:p6-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>Colebrooke on the Vedas.—Asiatic Researches, vol. iii. p. 373. Vishdu Purdfa, book iii. chap. iv. p. 275. legends, and traditional history."&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>The foundation of the Veddnta philosophy, and the compilation of the Jtihdsas and Purddas, are also ascribed to Vydsa. It would be out of place to enter into any examination of the question here, beyond the remark, that there seems to be little satisfactory evidence for the tradition, several of the Purd#as being, in fact, ascribed to otlter persons. The tradition may have originated in the {impulse given ‘to the general cultivation of Sanskrit literature by the school, or schools, of Vaidik criticism.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>It is said in one place, however, that men preserved fire corstantly kindled in their dwellings (Hymn uxxtt. v. 4, p. 195).</p>
+<p>ec 2&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>In the second Ashfaka, we have two hymns on the occasion of the Aswamedha, a sacrifice of a horse. (Sec Translation of M. Langlois, Lecture [Skt.] Hymns v. v1.)&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>Note a, p. 138.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>Creuzer, Religions de I’ Antiquit’, book i. chap. i. p. 140.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>See the legend of Avava, Vishiu Purdda, p. 290, note..&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>It is expressly so stated by Durgdchdrya, in his commentary on the Nirukta.—See Burnouf, Introduction to the 8rd vol. of the Bhégavata Purdia, p. xxii.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>Asiatic Researches, vii. 283, and viii, 483.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-2">
+<p>Rig-Veda, Preface, p. vii.&#160;<a class="footnote-backref" href="#fnref:p43-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>A great variety of etymologies are devised to explain the meaning of the term Agzi, the most of which are obviously fanciful, but the import of which expresses the notions entertained of his character and functions. On earth he is invoked (ntyate) the first (Agra) of the gods; in heaven he is the leader (Agraiiz) of the hosts of the gods; he is the first of the gods (prathamo devdndm) ; he was the first-born of the gods (sa vd esho agre devatandm ajdyata). In these derivations Agni is compounded irregularly out of agra, first, and 7, to lead. It is also derived from anga, body, because he offers his own substance in the lighting of the sacrificial fire. The author of a Nirukta or glossary called SthildshtWvin, derives it from the root knu, with the negative prefixed (aknopayati), he who does not spare the fuel. Another compiler of a glossary, Sdkapuii, derives the word from three roots, i, to go, anj, to anoint, and dah, to burn, collectively ; the&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>Agni is termed the Purohita, the priest who superintends family rites, or because he is one of the sacred fires in which oblations are first (puras) offered (hita).&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>Deva, which in common use means a god, is ordinarily explained in the passages in which it occurs in the Veda as ‘the bright, shining, radiant,’ being derived from div, to shine ; or it is also explained, one who abides in the sky or heaven (dyusthdna). It is here also optionally rendered, liberal, donor, the sense of&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-3">
+<p>giving’ being ascribed to the same radical.&#160;<a class="footnote-backref" href="#fnref:p49-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-4">
+<p>Ritwij, a ministering priest, or, according to some, the Ritwij who is also the Hotri,—the term that follows in the textthe priest who actually presents the oblation, or who invokes or summons the deities to the ceremony, accordingly as the word is derived from hu, to sacrifice, or Ave, to call. a The word is ratnadhdtama, lit. holder of jewels; but ratna is explained generally wealth, and figuratively signifies the reward of religious rites.,&#160;<a class="footnote-backref" href="#fnref:p49-4" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-5">
+<p>The terms pirva and mitana, former and recent, applied to Rishis or sages, are worthy of remark, as intimating the existence of earlier teachers and older hymns. The old Rishis are said to be Bhrigu, Angiras, and others; perhaps those who are elsewhere termed Prdjapetis.—Vishiu Purdia, p. 49.&#160;<a class="footnote-backref" href="#fnref:p49-5" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-note-on-this-edition.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: A Note on This Edition">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+A Note on This Edition
+</div>
+</div>
+</a>
+<a href="first-ashtakafirst-adhyaya.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. FIRST ASHTAKA—FIRST ADHYAYA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. FIRST ASHTAKA—FIRST ADHYAYA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,551 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-240110-text/iii.html">
+<link rel="prev" href="part-i-history.html">
+<link rel="next" href="iv.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=48da8e47c0"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. III - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-iii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. III
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Religious Quest of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-religious-quest-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE RELIGIOUS QUEST OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-abbreviations.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF ABBREVIATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I. HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. III
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="iii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. III
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-iii" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-theism-of-the-vedanta-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE THEISM OF THE VEDANTA SUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. PART II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. PART III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX C
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-d.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX D
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-e.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX E
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-iii" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-iii">Chapter 2: III<a class="headerlink" href="#chapter-2-iii" title="Permanent link">&para;</a></h1>
+<h2 id="21-iii">2.1 III<a class="headerlink" href="#21-iii" title="Permanent link">&para;</a></h2>
+<p>In what has been said of the growth, as far as it may be conjectured throughout the period of the Brahmanas, of Theism and specially of the Bhagavata religion in its different forms as worship of Visnu, of Vasudeva, and of Krisna, no account has been taken of a body of literature which is of a significance scarcely less than that of the Aig Veda itself in the long history of Hinduism. It is to this group of treatises, the Upanisads, that the name Vedanta has been given, and though the word may only signify that with them the Vedas come to a conclusion, to many it certainlyyis the case that, in accordance with the other interpretation of the word, the literature of the Veda finds in them its crown and final goal./ Their dates are as doubtful as those of all the other documents. of this period, but we may accept as certain this much at least, that the greater number of the earliest prose group date from before the period of Buddhism, and that they represent a religious movement arising independently of the Brahmanas and largely antagonistic to their sacerdotalism. This antagonism is expressed sometimes with an irony that is worthy of Erasmus, as when a procession of dogs is described, marching like priests, each holding the tail of the dog in front and crying, ‘Om, let us eat! Om, let us drink!’ But because the Upanisads represent a natural revolt from futile and unintelligent formalism, it does not follow that they were anti- Brahmanical. / The period and the region in which they arise were evidently signalized by a remarkable activity and freedom of thought. / Certainly one cannot but be struck by the fact<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">1</a></sup> that so often in the Upanisads non-Brahmans are said to have possession of higher truth than those have attained to who were supposed to be the special guardians of spiritual knowledge, so that not infrequently Brahmans have to sit at their feet and learn of them. It is, however, after all nothing surprising that this should be the case. / Conservatism is usually the note of an established hierarchy which is more likely to lose than gain by activity of speculation. To expect the Brahmans of the priesthood to be foremost in a movement which was iconoclastic in its character is to expect what is contrary to nature, but the deduction from that need not be that the movement was anti-Brahmanical./ There is no sign of such an attitude in the Upanisads themselves, which, if they have been revised to exclude such indications, might just as well have excluded all indications, in connexion with this religious renaissance, of Brahman inferiority. We need as little suppose that the Upanisad thought was hostile to, and outside of, Brahmanism as we suppose, because Keshub Chunder Sen was a Vaisya, that that is the case in regard to the Brahmo-Samaj. What we are rather to remark is the freedom of thought which seems to have prevailed at this time and of which we have many indications. As a result of ita bewildering number ‘of /conjecttires were hazarded as to the solution of the problem of the universe, and that not only by Brahmans but by Ksatriyas, and even by women. 7 On the other hand, it is equally unnecessary for us to suppose that there was any antagonism between the Bhagavata religion and much of the speculation of the Upanisads, or even that they affected entirely different strata of the population. No doubt the Upanisad thought was confined to a limited circle, and to a large extent at least, as the Upanisads themselves indicate, was pursued in secret, while the worship of personal gods was much more widely spread. But there is no necessary Opposition between much of the speculation of those books and the devotion of the Bhagavatas./ We may, indeed, conjecture that in all probability some of these unnamed thinkers were themselves in their religious life worshippers of Visnu and of other gods, such as Krisna-Vasudeva, around whom the popular devotion had gathered. The colder atmosphere of the Upanisads is after all the almost inevitable atmosphere of reflection, and some at least of the attempts of thoughtful men, that are furnished in these books, to construe their religion in terms of reason are in no necessary antagonism to that ‘ passionate Theism’ of a later period which is described by Sir R. G. Bhandarkar as the characteristic note of the 24ak/2 worshipper. Though we cannot suppose that there was as yet anything that can be described as monotheism within even the circle of those who called themselves Bhagavatas, yet we may well believe that there was that which was on the way-there, and that some of those who uttered the private longings of their hearts before the feet of these gods may have been the same who sought in the Upanisad speculations an intellectual solution for the mystery of the being of God and the nature of things. No doubt the philosopher is not often at the same time the saint, but there is no reason why they should not both arise within the same circles of thought. No doubt alsowhen the thinkers of the Upanisads pass over the boundary of metaphysics into the realm of religion and point out the way of deliverance and of union with the Ultimate as it appears to them, their teaching seems often far enough away from the method of deliverance by ‘loving faith’. Ifthe Ultimate is construed as an idea or an energy, then certainly the way to the goal will share in the coldness and the moral emptiness of the goal itself. In the case of some, however, we may be sure that their speculations appeared to themselves at least to leave still something worthy and satisfying in that to which their aspirations were directed and to make it possible for them to seek it with a moral ardour. If there seems little enough fuel in these treatises with which to kindle in any one a ‘passionate Theism’, yet the difference between the more intellectual religion here set forth and the emotional fervour of the worshipper of Vasudeva, may often be only a difference of degree, and not the fundamental antagonism which is implied if the teaching of the Upanisads is set down without discrimination as simply Pantheism. Practically all the religious thought of India, we must remember, is pantheistic in the sense that the immanence of God in the universe became early for it an axiom. The whole drift of its reflection is in that direction and continually it overflows, as it were, into pantheistic monismq As in the religious thought of the West the temptation, we may say, is to rest content with a crude deism, so in the East there is always a tendency in the direction of monistic idealism. This must not be forgotten when we are endeavouring to interpret the meaning of the speculations of.the Upanisads, while at the same time we must. recognize that.in the earlier stages especially of these speculations there are halting-places short of that goal. Sometimes, probably, the logical consequences of his conjecture are not fully present to the thinker, and there is all the while in it a latent antagonism to Theism of which he is largely unaware. On the other hand, there were no doubt always those who, like the author of the Bhagavadgitd, conscious of the practical ineffectiveness of a cold intellectualism, sought to bring its results more into harmony with those beliefs which move and contro! the heart. It is, indeed, somewhat futile to attempt to discriminate among the various currents of religious tendency which, with much audacity of thought and much freedom of expression, were at that period troubling the deep waters of the Indian spirit in the Ganges plain. It may well have been that in that atmosphere, heavy with the burden of its heat, and morbid with its weariness, men’s minds might spend themselves in over-subtlety of speculation, and esteem no attainment more to be desired than final escape from the bondage of an existence that had in it nothing that deserved to be desired. In that environment many fantastic forms of thought and of religious practice flourished with an unhealthy luxuriance. There were, no doubt, at this time, and we cannot tell from how ancient a period, those who, by concentration, by tapas, or the heat that their own inward nature generated, sought to realize their aspirations. A close relationship may be traced between the ascetic practices of those VYogis, by means of which they believed themselves able to bring the powers of nature under their control, and the magic and superstition of which an early glimpse is afforded us in the Atharva Veda. These ascetics seem far enough removed from the theosophist who seeks by knowledge to attain the same goal of escape from this world of change and sorrow. And yet here again it may well be that in the peculiar psychology of the Yogi and the crude speculation of the magic-monger we have one of the sources of a section_of the speculation of the Upanisads. {The Atharvan knows already something of the importance of the ‘breaths’, the vital forces.1 It may be that that stratum of Upanisad theosophy which passes most easily into monistic Pantheism,—that which travels to the Ultimate by the continual refinement of the physical, seeking the “subtle essence’ of all things, and which is therefore least ethical,—derives in great measure from this disreputable source. The claims that are made in certain passages in behalf of knowledge seem closely akin to the superstitious belief in the power of a mantra or magic formula. } ‘ He who knows’ something ‘becomes’ that thing. {The ascent to Brakman by the ladder of progressive zapas is a material progress to an unethical end, but at the same time it is possible to combine with this unmoral discipline faith (sraddhd), an inward emotion that leads the heart by a way less barren and unsatisfying.*/ The bewildering variety of speculations that are accumulated in this literature may indeed be classified roughly under two heads. Many appear to be mainly physical and metaphysical. The problem here is, What is the substrate of the universe? What is the Ultimate? What is that Brahman in which all things inhere? The question of union with that Ultimate and<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">2</a></sup><sup id="fnref:p61-2"><a class="footnote-ref" href="#fn:p61-2">3</a></sup> of emancipation holds a secondary place. Those who are occupied with these thoughts are primarily philosophers. The practical interests of life and of deliverance from its bondage in union with God remain for them in the background. But there are others whose interest is rather in the problem of life, and of the way of escape from its shadows to that which is alone true and alone abiding. For this latter group the question of questions is, How can a man attain to that condition which is beyond reach of change—which is bliss in that abode where there is ‘no sorrow and no snow’?! For the former, the problem is a more impersonal one, and one less engaged with human fears and human fate. In the Sdzdilya Vidya, for example, the discourse seems to move in @ region purely metaphysical and abstract, and when; at its conclusion, for the first time a personal note is struck—‘When I shall have departed hence, I shall obtain that At#wan’—it impresses one as quite perfunctory. On the other hand, the discussion in the Katha Upanisad is vitally engaged with the problem of human loss and human destiny, while when YaAjiiavalkya discloses his deepest conviction to his beloved Maitreyi the atmosphere in which the two discourse together is vivid with reality and quick with living interest. The thought of the goal to which he seems to point=may fill us, as it filled her, with ‘utter bewilderment’, but there is no question but that he is setting before her no abstract doctrine, but a message with an entirely practical bearing upon life and full of ethical content. It is in the latter group of speculations rather than the former that we shall expect to find the stream of Theism flow most richly.’ For the thinker may forget for a time the religious implicates of his thought, while he moves in the region of speculation, or seeks to dissolve into its ultimate elements the spirit of man or the life of the universe, but when he turns his eye again upon the spectacle of human struggle and reflects upon the problem of human fate, his thought assumes another and a more vital hues Ihe region of Theism,<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">4</a></sup> we may claim, is the region of life, and every movement is antagonistic to it—whether it be engaged with the asceticism of the Yogi or with the speculation of the pure metaphysician —which turns its back upon the facts and upon the claims of life, In seeking to make clear to ourselves the course of development of the religious teaching of the Upanisads and to decide how far it is in harmony with an ethical Theism, one is confronted at the outset by the difficulty of arranging the documents in their historical sequence. The most that we can do is to arrange them in certain groups and judge of the development of their thought by the help of so much of order as that affords us in their chaos. Perhaps we may further suggest as probable that of them all the Aztareya Aranyaka is oldest while the Brihaddramyaka comes next to it in age. The probability that the Aztareya Aranyaka is of great antiquity appears to follow from the fact that it is so closely associated with the Brahmana and gives an allegorical account of the Uktha. The whole character of its reflection, too, gives evidence of its antiquity. An examination then of the Upanisads contained in it and of the Arikaddranyaka and especially of its Vajfiavalkya sections, which certainly belong to a very early period in the development of the Upanisad doctrine and carry much authority, will help to determine at least whether, as Sankaracdrya maintained and as Professor Deussen too holds to-day, the original and normative teaching of the Vedanta was an idealistic monism, or whether it was something more in harmony with a theistic interpretation of the universe. Here we have to remind ourselves once more that, as in the popular religion, so in these tentative constructions of a theory of the universe a full-orbed Theism is not likely to discover itself. What we may expect to find is that the views here and there propounded bear, some of them one, and others of them another, and yet another, of the characteristics of an ethical Theism. None of them is likely to possess them all.) What Ruskin says of the difficulty of pronouncing whether certain buildings are truly Gothic in their architecture or not illustrates appositely the question we are considering. He points out that all he can reason upon is ‘a greater or less degree of Gothicness in each building’, for, as he goes on to say, ‘ pointed arches do not constitute Gothic, nor vaulted roofs, nor flying buttresses, nor grotesque sculptures; but all or some of these things, and many other things with them, when they come together so as to have life’. The case before us here is exactly similar. “We shall find in all probability a greater or less degree of Theism in the various speculations of this literature; and it is when this characteristic and the other ‘come together so as to have life’—so as-to present what may be a living ethical religion—that we can pronounce with confidence that this is truly theistic thought. What, then, are those characteristics of Upanisad doctrine which we can pronounce theistic, even as pointed arches and vaulted roofs are Gothic? And what are those elements, on the other hand, the presence of which seems to negate Theism and to show that the direction of the speculation in which they are found was away from it and hostile to it? (There are three main lines of inquiry which it will be necessary to pursue in order to answer these questions in regard to the teaching of the Upanisads. Whether or not that teaching is theistic will depend upon the conclusion to which those lines of inquiry lead us. ‘In the first place we must ask, Were the Upanisads rightly interpreted by Sankara ‘as inculcating as their highest truth the illusoriness of the world and of the individual spirit, and the sole reality of an undifferentiated Brahman? Is Méayavada doctrine the true Vedanta? On such a view Theism is of course impossible. Further we have to ask, How is Brahman attained? /Tn the measure in which the ‘knowledge’ which is prescribed as the means by which this goal is reached is purely intellectual, in that measure it is antagonistic to an ethical and theistic religion. The knowledge of and fellowship with a person which Theism sets before it as its aim and end must be the expression of other elements in the worshipper’s personality than his intellect alone.; The less there is of ethical content in it, the more it approaches a metaphysical process and recedes from the region of faith and devotion.: And in the third place the question must be asked, whether the union with Brakman which is sought is an absorption in which all difference is lost, or whether some element of awareness, such as Theism postulates, is supposed to remain to the emancipated soul: The spheres of these different inquiries do indeed overlap and cannot be demarcated strictly the one from the other, but each of them indicates a point at which Theism differentiates itself from what can quite definitely be designated Pantheism or Monism, and.each of them therefore demands separate inquiry. As pointed arches and vaulted roofs and flying buttresses ‘coming together so as to have life’ constitute decisive Gothicness in a building, so we may call that thought theistic without hesitation or reserve which accepts the world and the individual soul as real alongside of Brahman, which recognizes a moral enlightenment as necessary to union with Brahman, and which demands a continuance of self-consciotsness for the spirit that has passed into that final fellowship It may almost be accepted as demonstrated without further necessity of discussion that the doctrine of maya is unknown to the Upanisads. Of those twelve that are considered oldest and most authoritative the word only occurs in one, the Svedasvatara,an Upanisad of the second period, and then only once. Even there, where prakritz is said to be maya and the great Lord the Mayiz, the word need mean no more than that he is the artificer and the world the product of his miraculous power. Only Safkara’s strained and unnatural effort to make the Upanisads consistent with each other and with his interpretation of them by postulating a higher and a lower level of truth can explain away the repeated representation of the world as a real creation. If the Upanisads in the Aztareya Aranyaka are the oldest, then this and not ‘ idealistic monism’ is the earliest view of the relation of the world and the Supreme Self. ‘Verily in the beginning all this was Self, one only ; there was nothing else blinking whatsoever. He thought, ‘Shall I send forth worlds?” He sent forth these worlds.... He thought, “ There are the worlds ; shall I send forth guardians of the worlds?” Fle then formed the purusa, taking him forth from the water.’' So far this account except for the word ‘sent forth’ is indistinguishable from that of ordinary Occidental Theism. Its distinctive note is struck later when it is said, ‘When born, He (the Supreme Self) looked through all things in order to sec whether anything wished to proclaim here another (Sclf). He saw=this person only as the widely spread Brahman. “ L saw. it,” thus, he said.2 From this passage it is plain that to this early thinker it already was an axiom that all was Lrakman—‘one only without a second,’ as a later Upantsad puts it—but nowhere is it suggested either that the worlds ‘sent forth’ from him or the purusas he formed were other than real. A closely similar passage is to be found in the Chéudogya,s where the old doctrine, to be found in the earlier literature, of creation out of nothing is explicitly rejected, as it is implicitly in the Aztareya, and the eternity of being is affirmed. Creation is) the revelation of ‘names and forms’,* that is the communication of separate existence and individuality within the original, unmodified unity. There is no question of the reality of these modes of Brakman. Their reality in fact consists in their entire pervasion by Brahman which ‘entered thither to the very tips of the finger-nails, as a razor might be fitted in a razor-case or a fire in a fireplace’.® In these and other passages the ‘individualization of the Infinite’ is due to his ‘thought’ or ‘vision’ —‘ Shall I send forth worlds?’ ‘May I-be many, may I grow forth.’ ®</p>
+<p>Ait. Aran. 1. 4. 1. ? Thid. IL. 4. 3. 10.<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">5</a></sup> There is no hint that this is a deceptive thought or that this creation, this plurality, is unreal. To deduce from these and similar passages a doctrine of maya because of the strong affirmation of the original unity is to interpret them with a pedantic literalness which is foreign to the whole spirit of the speculation. As a matter of fact a survey of the whole of the speculation of the earlier Upanisads justifies us in affirming the reality of the universe as due to the fact that it is Brakman ‘sent forth’ and fashioned into diverse forms distinguished by ‘name and form’, Everything depends on how much is meant by ‘name and form’, and it may well be that to some of the thinkers this implies a more real_and, permanent existence than to others In the case of man, as we shall see, the losing of ‘name and form’ seems to signify in the view of some of the Upanisads at least, something approaching to complete absorption,! but certainly that does not appear to be true of all. € In general, one may affirm that in the Upanisads the central thought is that ‘all these creatures’, as Uddalaka Aruni says to his son Svetaketu, ‘have their root in the true, they dwell in the true, they rest in the true’ Even when he uses the formula which is accounted the very charter of idealistic monism—‘ Thou, O Svetaketu, art it’—‘ tat tvam asi? ®—it is probable that no more was meant than that the inner reality of man’s life is Brakman—that in it which is true and abiding. Sometimes, no doubt, this thought is mainly presented as a metaphysical or physical explanation of the universe, and this seems to be in the background even of these words of Aruni, for he speaks of this Self as the ‘subtle essence’* As a matter of fact the spiritual and physical spheres are not yet demarcated in these speculations, and we must not look for systematization and consistency in what is as yet with all its subtlety only the childhood of Indian thought. This strong assertion of the essential and inner identity of the universe ? Mund. Up. W1.2.8; Pras. Up. Vi 5. 2 Chand. Up. VI. 8. 6. ® Tbid. VL. 8. 7. * Ibid. VI. 8 7. and the Azmaz is really in its ethical aspect nowise different from the great message of Yajfiavalkya to Maitreyi: ‘ Verily the worlds are not dear that you may love the worlds, but that you may love the Azman, therefore the worlds are dear. ‘So long as the permanence and the freedom of the individua soul are recognized, this strong affirmation of the divine immanence in all things is not necessarily antagonistic to Theism. How far this doctrine tends to become anti-theistic will appear when we consider whether in the Upanisads the souls of the emancipated are absorbed and indistinguishably lost in the Universal Self. Meantime we can conclude that while the direction of Upanisad thought is towards an abstract and empty Brahman, out of which a universe in which are real distinctions and a real plurality can with difficulty be conceived to emerge, yet its whole emphasis meantime is upon the reality of that universe as in the last analysis produced and sustained by Brahman . Its error, which produces in the end the doctrine of mdya, lies just in the fact that it is by a process of analysis and of continual abstraction that the ultimate reality is reached. ,-The thought now is that there zs such an ultimate reality, and that it constitutes the reality of all things. { Later it might appear to follow as a consequence that all things were empty and unreal.::In the Upanisads, however, that consideration has not yet emerged with any distinctness. The quest for the ultimate truth has reached for them its goal in Brahman, and in it all things are real.4 So far it seems possible to rule out of the teaching of the Upanisads the Mayavada doctrine, and to claim at least that that fatal obstacle to a theistic interpretation of their message has not yet presented itself. The question we have now to ask is whether the ‘knowledge’ with which Brahman is so often identified, and which for that reason is so often prescribed as the chief means by which the goal of Brahman is reached, is compatible with any conception of it which leaves room for<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">6</a></sup> a real Theism.¢ It is fairly obvious that in any religion excessive intellectualism is opposed to a warmly ethical Theism. It leads both in the teaching of the Upanisads and of Aristotle to the view that the highest life is one of contemplative activity in the presence of a God who is at best a pure self-contemplative intelligence. The more the Upanisads tend to limit the nature of Brahman to prajné (intelligence), and the method of attaining that goal to processes predominatingly intellectual, the farther they recede from Theism or from any view of the religious life which is likely to be ethically valuable i Now it can hardly be disputed that there is a tendency throughout the Upanisads in that direction and away from Theism,} The quest for unity, which underlies-alike the speculations ‘of the philosopher and the aspirations of the religious man, naturally at first—as we see in the case of Aristotle and of the Neoplatonists no less than of the unknown authors of these works—endeavours to reach its goal by the method of excluding all difference. It seemed to some of these thinkers at least that in the exercise of the intelligence alone was man able to emancipate himself from individual conditions and from the contingency of things, and to rise into intimate communion with the divine which, just because it is divine, must be, as they considered, pure undifferenced being. * Now it is obvious, as has been said, that the tendency of such a view of things, by divorcing contemplation as the highest state of spiritual attainment from action, and God or Brahman as the highest Being from all participation in phenomena! existence, must necessarily be away from anything like a true ethical Theism. It can hardly be denied that a considerable portion of the teaching of the Upanisads is in that direction, and that Sankara’s doctrine is the fine flower that blossoms from this root.} But at the same time, on the one hand, it does not appear that the logical consequences of this tendency were present to the majority of the thinkers of the Upanisads any more than they were to Aristotle or to Plotinus, or that they were aware that their view of ultimate Being and of man’s relation to it must prove fatal to a real religious life. Nor, on the other hand, was their method of abstraction and of pure intellectualism the method of conceiving of Brahman and of reaching union with him which presented itself by any means to all of these xés7s, It may further be claimed in this connexion that the Upanisad doctrine which is earliest in date was less predominatingly intellectual than that which grew up later, and that it was quite in harmony with a theistic interpretation of the world. In the oldest of the three Upanisads of the Aztareya the nature of the Atman is not conceived of as purely prajfd (intelligence). Man is ‘he who looks before and after and.pines for what is not’, and in these characteristics, which differentiate him from the other animals, consists his greatness.'” He is ‘the sca, rising beyond the whole world. If he should reach that (heavenly) world, he would wish to go beyond’. Here man’s greatness and his divinity are rightly perceived to rest in his full and manifold nature and the infinite reaches of his soul. It is not suggested that he must unlade the rich cargo of his spirit, that he may come into fellowship with. God. In the second Upanisad in this Avanyaka, while a further step is taken, and it is definitely stated that the Self is knowledge, and that knowledge is Brahman; that knowledge is vitally connected with all life and action, and is that by which we will and breathe, love and desire. It is not yet suggested that these practical interests are alien to Brahman, or unworthy of him who seeks his fellowship. It is only in the third and latest Upanisad of this Aranyaka that a later agnostic doctrine makes its appearance, and it is declared that the knowing Self cannot be known.* So also in the Aythada@ranyaka and the Chandogya the process by which Lrakman is realized and reached is not purely intellectual, and not therefore irreconcilable with a theistic conception of his nature. It is largely a moral process of sclfpurification and self-control, of meditation and insight. No doubt intellectual perception has a chief place among the</p>
+<p>13.2. 2 1h3.3f. SIL 6.1 5. * HL 2. 4. 19. means by which the goal of the spirit is reached. ! It has to be admitted that the Upanisads are, as philosophy has a tendency often to be, aristocratic works placing intellectual culture first as a means to man’s highest attainment, while a really practical Theism with its appeal to the whole man is generally democratic.:{But while it is affirmed in the brihadéranyaka that he that knows attains, it is only when with his knowledge he has ‘become quiet, subdued, satisfied, patient and collected’ that he ‘sees self in Azman and sees all as Atman’. More important than the possession of learning (panditya) is the attainment of the spirit of the child (dalya) and of the spirit of the sage (Mauna).*, Even in the Sandilya Vidya it is man as AJAY, which Max Miiller translates ‘a creature of will’, who-obtains the Atman3 Similarly elsewhere in the Chandogya the way to Brahman and to satisfaction is largely a moral progress, by which the seeker ‘shakes off all evil as a horse shakes his hairs, and as the moon frees herself from the mouth of Rahu’.* It is not necessary to refer to passages in other Upanisads, about whose Theism there is no controversy, to show that the method of attaining to the A¢man according to their teaching is not that of making the human spirit a desert save for the pale wind-flowers of the intellect. No one questions that.in the Katka and the Mundaka, for example, we find set forth a moral discipline as the means by which the soul is to be prepared for the self-communication of an Az¢man who ‘chooses’ it.2 What is here maintained is that from the first to many of the viszs of the Upanisads ‘knowledge’, as in the Hebrew use of the word, though not to the same extent, is an ethical as well as an intellectual activity. They lay, indeed, perhaps excessive stress on the intellectual element in the means of man’s deliverance, in the guidance that his reason gives him in travelling along the path ‘narrow as a razor’s edge’ to the<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">7</a></sup><sup id="fnref:p71-2"><a class="footnote-ref" href="#fn:p71-2">8</a></sup><sup id="fnref:p71-3"><a class="footnote-ref" href="#fn:p71-3">9</a></sup> high goal from whence there shall be no return to lower levels, even as did also Plato and Philo. No doubt this element is largely determinative of the whole process, and affects in a vital manner the series of speculations which make up the Vedanta, overlaying and obscuring the purely religious idea which was to be found in all probability at that very period more vividly expressed in the devotional cults in which later the word bhakti came to be commonly employed. But, while that has to be admitted, it remains that to many the knowledge which Brahman was conceived to be was not a cold and colourless atmosphere stirred by no breath of moral life, nor was the way there a purely intellectual process. In less measure no doubt than.to the Hebrew prophets and to St. John, yet in some real measure, the word had an ethical content which made it the means to a genuine religious fellowship with a God still recognized as able to enter into personal relations with men. There was room for the exercise of moral discipline, and for the experience, in the presence of one who was not only knowledge but bliss, of a truly spiritual peace. The reflections of these seers may not have been often productive of a passionate Theism, but they were not, in spite of their emphasis on knowledge, necessarily anti-theistic. We now pass to the third question and that which is most important of all in determining whether or not the thought of the Upanisads is such as to make Theism impossible. This question is whether the union with Brahman which is always the goal of effort is an absorption in which all difference is lost or whether the emancipated soul still retains self-consciousness. It is certainly the case that there are many passages in which the identification of the individual self and the universal Self is affirmed with an absoluteness that seems to justify the conclusion of Thibaut that the one is ‘completely merged and indistinguishably lost’ in the other.t} But here again we must bear in mind that the language of these seers is not that of precise definition. Just because they are seers, as much as</p>
+<p>1S. BE. XXXIV, p. exxi. they are thinkers, their statements should not be treated with a too pedantic literalness. If we take, for example, one of the most striking passages in which Yajiiavalkya expounds the state of final liberation, we shall perhaps realize that this is the case. ‘Now as a man, he says, ‘when embraced by a beloved wife, knows nothing that is without, nothing that is within, thus this person, when embraced by the intelligent (grajta) Self, knows nothing that is without, nothing that is within. It is indeed in his (true) form, in which his wishes are fulfilled, in which the Self (only) is his wish, in which no wish is left—free from any sorrow.’! It appears to be the case that the simile made use of here, and common to all mystical doctrines of union, really-expresses.what is meant in most ot the passages that describe-in language.almost of ecstasy the supreme goal of human longing. ‘Asa man, when embraced by a beloved wife, knows nothing that is without, nothing that is within ’—this symbol of union is the hall-mark of mysticism in every country and in every age. The state imagined is one that may also be compared to the condition in deep sleep or to the mingling of rivers in the sea or salt melted in the water, but it is a state which defies definite determination; for it aims, if we may so express it, at the loss of individuality or what the Upanisads would call ‘name and form’ but the preservation at the same time in some subtle sense of conscious personality. ‘When it is said’, the writer goes on in a passage from the Brihadaranyaka quoted above, ‘ that there he does not see, yet he is seeing, though he does not see. For sight is inseparable from the seer, because it cannot perish. But there is then no second, nothing else different from him that he could see.? And so on with the other senses. In the words of Dr, Sukhtankar,’ ‘there is no actual empirical consciousness, but this is not because the souls cease to be conscious subjects’. How near the seer, Yajfiavalkya, who is supposed to be the founder of the doctrine of complete absorption,<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">10</a></sup><sup id="fnref:p73-2"><a class="footnote-ref" href="#fn:p73-2">11</a></sup> approached to that view, while at the same time claiming to preserve for the emancipated soul continued existence and continued consciousness, is indicated in two passages by Maitreyi’s expression of dismay and his response to it. On both occasions she, supposing that he had pointed her to the gulf of complete annihilation, cries, ‘Sir, thou hast landed me in utter bewilderment,’ and his reassuring response in the one case is ‘ Verily, beloved, that Self is indestructible and of an imperishable nature’, and in the other, according at least to Dr. Sukhtankar’s interpretation, ‘ Consciousness is possible in this state.’! The fact is that the title of Pantheism so often applied to this whole body of speculations'is a misnomer. Dr. E. Caird, in his luminous exposition. of the closely parallel speculation of Plotinus, has distinguished the body of ideas to which it appears to me the reflection of the Upanisads belongs as mysticism from what is properly to be denominated Pantheism. Pantheism loses God in the world; this doctrine separates God or Brahman altogether from the world. ‘The Adman is to the Indian’, says Oldenberg, ‘certainly the sole actuality, light diffusing; but there is-a remainder left in things which He is not”? There is no remainder in the view of Pantheism. The thesis of the Upanisads is that the Atman is the only valuable, and we must not cease from mental and from moral toil until we reach it—hard as it is to reach. According to Pantheism one can never get away from God, for all is He and He is all; according to this type of mysticism, the problem always supremely urgent—for it is the one thing that mattersand always in a strict application of its principles impossible, is how to get to God. Emptying his life of every finite interest, the mystic seeks to climb to a divine unity, so rarefied and so remote, that it cannot be characterized and therefore cannot be known. He would lose even his consciousness of self, for<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">12</a></sup><sup id="fnref:p74-2"><a class="footnote-ref" href="#fn:p74-2">13</a></sup> so only it seems to him that he can know God; and yet he dare not lose it, for then he knows he would himself be lost. Thus this view embodies a continual struggle to express what is inexpressible and to reach what is unattainable. The later doctrine of Sankara may. perhaps be named Pantheismstrange as its Pantheism is—for it says that Brahman is all, because all but Brahman is false. But the teaching of the Upanisads, though it seems akin to Pantheism in that it holds that Brahman, the real, is immanent in all things, yet differs from Pantheism in that that real is only reached and known by emptying all things of that which seems to give them being and strength. Pantheism rejoices in the world and in all the things of the world; for.are they not God? This mysticism is continually purging’ the world of its dross to reach that ultimate and subtle essence which is Brahman. Properly speaking Srakman is conceived of rather as transcendent than as immanent; for if all things are real in it, that reality is something ever beyond and elusive. Again and again, it is said, ‘That Azman is a bank, a boundary,so that these worlds may not be confounded.’ . ~.. ‘Therefore when that bank has been crossed, night becomes day indeed, for the world of Brahman is lighted up once forall’! But to reach that further bank, how difficult it is! To accomplish this and enter into the light of that day has been the task that has absorbed the labour of the mystic’s spirit in every age. But who can climb where the ladder of the human consciousness cannot reach? Who can abide in an atmosphere so rare that human spirits cannot breathe in it and live? ‘That Self is to be described by “Neti, Neti”, says Yajiiavalkya to Maitreyi. ‘It is in truth unspeakable,’ says Plotinus, ‘for if you say anything of it you make it a particular thing.” Even St. Augustine repeats with approval the saying that we must not even call God ineffable, since this is to make an assertion about Him, and He is above every name that is named; and again 1 Chand, Up. VUL 4. 1.25 cf Brihad. Up. IV. 4. 22; Matt. Up. VIL 7.</p>
+<p><em>Scan pages 57–75 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Religious_Quest_of_India:_Indian_Theism_fro.../nid=240110">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p57-1">
+<p>Chand, Up, 1. 12. 4-5.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>1A, [Skt.] 15; Hopkins, A”. 7, p. 153.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-2">
+<p>Chand. Up. V. 10. 3.&#160;<a class="footnote-backref" href="#fnref:p61-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>Brihad, Up. V. 10.1.&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>a te Om Chand. Up. V1. 2.1 ff. Chand. Up. Vi. 3.2. Also Brihad. Up. 1. 4.7. Brihad. Up. . 4.7. Ait. Aran. (. g.5,23; Chand, UP. V3.2. 3.&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>Brahman (masc.) is found in Sankhdyana Aran. lL. 5, and drahma- Joka, which almost postulates a personal Brahman (A, Berriedale Keith).&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>Brihad, UP AV. 4. 23.&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-2">
+<p>Ibid. HI. 5. 1. Ch S.B.£., vol. XV, p. 130, note, and Deussen, Phit, of Upanisads, p. 58. 5 Chand. Up. 111.14. 1.&#160;<a class="footnote-backref" href="#fnref:p71-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-3">
+<p>Ibid. VIII. 13. 1. [Skt.] Katha Up. 1.2. 23,24; Mund. UP. 1. 2.3, 4.&#160;<a class="footnote-backref" href="#fnref:p71-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>Brihad. Up AV. 3. 21. 2 Thid. IV. 3. 23.&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-2">
+<p>Sukhtankar’s Teachings of Vedanta according to Ramanuja, p. 12, n.&#160;<a class="footnote-backref" href="#fnref:p73-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>Brihad. Up. WV. 53 UL. 4.133 ef. Jacobi in 2. A. £. 1, p. 8012, “it may be doubted whether absolute identity is meant.’&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-2">
+<p>Oldenberg’s Buddha (English transl.), p. 39.&#160;<a class="footnote-backref" href="#fnref:p74-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="part-i-history.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. PART I. HISTORY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. PART I. HISTORY
+</div>
+</div>
+</a>
+<a href="iv.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. IV">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. IV
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

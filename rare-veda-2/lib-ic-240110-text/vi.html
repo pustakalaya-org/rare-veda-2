@@ -1,0 +1,629 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-240110-text/vi.html">
+<link rel="prev" href="v.html">
+<link rel="next" href="vii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=48da8e47c0"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. VI - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-vi" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. VI
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Religious Quest of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-religious-quest-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE RELIGIOUS QUEST OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-abbreviations.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF ABBREVIATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I. HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. V
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. VI
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="vi.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. VI
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-vi" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 VI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-theism-of-the-vedanta-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE THEISM OF THE VEDANTA SUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. PART II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. PART III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX C
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-d.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX D
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-e.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX E
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-vi" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 VI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-vi">Chapter 5: VI<a class="headerlink" href="#chapter-5-vi" title="Permanent link">&para;</a></h1>
+<h2 id="51-vi">5.1 VI<a class="headerlink" href="#51-vi" title="Permanent link">&para;</a></h2>
+<p>THEISM DURING THE MAHABHARATA PERIOD WITH the appearance of the Bhagavadgité, Indian Theism has advanced to a new level of significance, and occupies a position of authority not hitherto attained.. For while still, as a genuine Theism must, keeping its hold upon the people’s hearts and demanding their devotion, it at the same time attempts to vindicate itself as a speculative system; it endeavours to relate the worship of the simple to the wisdom of the ghilosopher. The popular devotion to Bhagavat, for long, in all probability, a pious tradition among earnest souls, now obtained a new sanction and a new importance. The genius of the unknown author of this:poem, or perhaps we should rather say, the religious-and philosophic power present in the syncretistic movement of ‘which this poem is the expression, ifts it out of the category, to which it properly belongs, of sectarian literature. In the Mahabharata, into which it has geen inserted as an episode, it really forms one of many docunents exalting Visnu-Krisna and'his worship that are placed n this great encyclopaedia of early Hinduism, side by side with similar documents exalting Siva and his cult. We have iow definitely passed beyond the anonymous speculations ind intuitions of the Upanisadsto.the rivalries of the Hindu sects. For one fortunate moment reflection and the spirit of Jevotion unite in the Gz7#é@ in harmonious union. The coldness of the Upanisads is warmed by the glow of a pious ardour, while the exuberance of popular fancy is restrained from nythological excesses. At times, indeed, in the poem this \:quilibrium fis lost, and we have now the pedantry of the icholastic, and again, fantastic nightmares of the popular imagination. In sectarianism, outside of this exceptional expression of it, there is little to restrain the exuberance of the mythopoeic faculty. It is only in the case of exceptional individuals like the Buddha and the unknown author of the Gité that spiritual fervour will be combined with imaginative austerity, and the native hue of devotion not sicklied over by the pale cast of thought. For the most part, as we see them in the ‘jungle of the Mahabharata’, the sectarian religions are all overgrown with the rank vegetation of popular mythology among which the simplicities of Theism are hard indeed to trace. How far the one or the other of the two great rival deities and the one or the other of the powerful sects that gather round them predominated during. the period of the Mahdbhérata, or may be said to predominate in the poem itself, can hardly be definitely decided. ‘ The: Epic, in the opinion of Hopkins, who has given so much study to this treasure-house of Indian religious lore, stretches its unwieldy bulk over a period of at least eight centuries, extending perhaps from the fifth century before Christ to the fifth century after Christ. Throughout the whole of that period these rival sects no doubt exercised an influence that was greater over some classes than over others, and in some areas than in others. Anything more definite than that as regards their relations and their relative importance can scarcely be conjectured with any certainty. There is, indeed, a third god, Brahma, who has certain claims to that pre-eminence which is more actively demanded on behalf of the other two deities who, along with him, were at a later period grouped into a trinity. But his adherents were not, it would appear, so numerous or so aggressive on his behalf as were those of Visnu and of Siva. No doubt, as the fully personalized Brahman of the Upanisad philosophy, he had a prestige among a certain class that the others did not have. But that was of little value compared with the popular ardour which characterized the worship of the other gods. The high place once accorded to Brahma was little 88 THEISM DURING THE more by that time than a tradition—a survival. Later, when the attempt is made to adjust their quarrels for supremacy by means of a hierarchy of gods, he has his place assigned to him as one of the first three, but in reality he never disputes for a moment the first place with his two great rivals, nor does he seem to have done so at this earlier period. {We may go so far as to say that Indian religion was at this time divided into two camps, each with its own religious characteristics, and each claiming for its favourite deity the first or even the sole place in the godhead. éThe impartiality with which the Epic divides its favours between the two popular deities, applying to each alternately identical epithets of supremacy, is only explicable on the supposition that each séct was able to secure the insertion of documents corresponding to those of its rival. Evidently they possessed almost equal authority and prestige, so that equality of recognition could be accorded them. Both Visnu and Siva are devadeva, par excellence, while only once or twice is such a title given to any other god; both are devadhideva. That in the course of the development of the religious consciousness, such a struggle for the first place between rival modes of representing and approaching God should take place in India as in other countries, was inevitable perhaps, but there are certain characteristics of the thought of India that differentiate the process, as we discover it there, from what is to be found elsewhere. It was only later, for example, as has been already indicated, that the attempt, which appears in a fully developed form among the Greeks and Romans with their strong sense of order and government, was made to adjust the claims of rival deities by federating them. The instinct of the Indian spirit with its decided pantheistic bias is rather to amalgamate and blend its godsto encourage one as the ‘All-god’ to swallow the others. Neither Visnu, Siva, nor Brahma has a personality so clearly outlined, or lineaments so distinct that it is impossible for one to dissolve into the other. At one time it is said, ‘I am</p>
+<p>MAHABHARATA PERIOD 89 Visnu, I am Brahma, I am Siva’;! and, again, a hymn is addressed ‘to Siva having the form of Visnu, to Visnu having the form of Siva’? All the gods are minor manifestations of one or other in turn.. We find here in active operation the struggle which in one fashion or another is present throughout the whole of the Indian religious development, and differentiates it from every other similar development of which we have any record. It is a struggle between what we may call the natural Theism of the devout spirit on the one hand, with its demand for a personalized worship, and certain physical or metaphysical presuppositions on the other, which, whether we suppose them to be indelible characteristics of Indian mentality, or doctrines which have come to be accepted there as axioms, seem always to control the Indian point of view. The belief in transmigration in Combination with an incurable instinct to seek a monistic solution of the universe, contends with the demand of the devout heart for a God with whom it can have fellowship. The result almost always is either that this devout desire is quenched in hopelessness by the thought of the endless revolutions of the inevitable wheel of birth, or that, alternatively, the object of worship being submerged in the ocean of the All, the fervour of personal affection becomes impossible. This conflict can be discerned in process among the doubtful shadows of the Mahabharata jungle.</p>
+<p>The struggle throughout the Epic, as throughout the whole of Indian religious history, inclines now to one side and now to another, but on the whole those forces are strongest that are arrayed in opposition to that spirit of devotion which seeks a personal object for its worship. This is shown by the importance of Yoga practices in the Epic, and by the recourse so often had to mantras, and what is no better than magic. The paralysing effect upon religion of the Zarma doctrine is seen in these relapses into superstition and in the indications of the appearance of a spirit of scepticism. It is no surprise to find the conclusion—‘ Time and fate and what will be—this</p>
+<p>1 Moh, U1. 189. 5 f. 2 Moh. III, 39. 76. go THEISM DURING THE is the only Lord.’ ' In these respects the Mahabharata is an accurate reflection, no doubt, of Hinduism as it existed in all its variety, and with all its contradictions throughout, perhaps, five hundred years. Some of its best characteristics, as well as some of its worst, are to be found in the types of worship that connect themselves with the names of Visnu and of Siva. As between those two great sects there is a difference which gives to the one rather than to the other a bias towards Theism. The Visnuite cult, by the association of its god with Krisna as Visnu’s incarnation, is able to emphasize the personal characteristics of the object of its worship, and so to resist more successfully the prevailing Pantheism. ‘It is with the philosopher’s Visnu’, says Hopkins, ‘ that Krisna is identified.’ Philosophy had done much, no doubt, for the old Vedic sun-god, purifying and dignifying his figure, setting it far apart from his bloody counterpart, Siva, so manifestly begotten of demonic fears. Philosophy had done much for Visnu, and it was all the easier for that reason for the worship of the devout to attach itself to him, all the more so as attributes of help and condescension had been his from the earliest times, But his figure needed to be humanized and brought near to men, and that was accomplished when the popular Krisna was linked up with him as his avadara, his ‘descent’ or incarnation. Throughout the Mahabharata we recognize that the strength and energy of the Vaisnavite sect is due to the name and fame of Krisna, while his prestige and his authority are furnished by the ancient Vedic deity. The combination is a peculiarly strong one, and has secured for this sect a powerful and continuous theistic tradition throughout the whole of the subsequent course of the Hindu development. ‘It is true that the relation of Krisna and Visnu is not yet in the Epic clearly defined. The avatdra idea, in one crude form or another, was an old one, but its application to the purpose of reconciling the discordant claims of rival gods was<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">1</a></sup></p>
+<p>MAHABHARATA PERIOD gI new. . The Indian mind has always found it easy to identify the remoter gods with one another. Varuna, Soma, Indra, Aryaman—no one had any very vital interest in those old deities as independent personalities. It was no difficult matter to dissolve them into one another. But this was not the case with the gods of the popular worship. Krisna and Rima—and even Siva, as the people knew and worshipped him, and before the philosophers had begun to take him in hand—were too definite in their characteristics, and too near to the unreflective multitude to be so manipulated. Simple devotion could be content to worship Krisna as supreme—or it might be Siva—and i ignore_the rest. Love—or, more likely, in the case of the latter, fear--could behold its object so close at hand and so exalted that all others become remote and shadowy. But, presently, when the mood of spiritual exaltation had passed, the sky filled again with a crowd of competing deities. A simple plan in such a difficulty, and one that always has commended itself to many, was to glorify one’s own god and to decry his rivals—to reduce them in more or less express terms to the rank of demi-gods or even demons, So when Krisna is exalted, it is said of him that ‘ Brahma was born from his lotus-navel, and Siva sprang from his angry forehead’ It may even be that some super-sectarian among them relegates the whole company of the common gods, Visnu himself along with the rest, to the second rank in the presence of an anonymous Supreme before whom the gods themselves bow down. ‘The sages say to Visnu, “ All men worship thee; to whom dost thou offer worship?” And he says, “To the Eternal Spirit”? Or, again, the peculiar characteristics of the Indian mind assert themselves in the resolute endeavour to digest even these stubborn personalities, and dissolve them into one another, and to identify Krisna<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">2</a></sup><sup id="fnref:p106-2"><a class="footnote-ref" href="#fn:p106-2">3</a></sup><sup id="fnref:p106-3"><a class="footnote-ref" href="#fn:p106-3">4</a></sup> 92 THEISM DURING THE divided into spheres of influence, and Brahma the creator, Krisna the protector, and Siva the destroyer ‘are the three appearances or conditions (avasthd) of the Father-god y But no method of linking up the gods is so satisfying at once to the philosopher and to the devout worshipper as is that of avataras, by means of which the rivalries of the popular Theisms were reconciled, while in the persons of Krisna and Rama and the others that followed them, ‘Visnuism found its true divinities’? We have not yet reached the fully reflective period of Indian religion. The philosophers of the Upanisad age were not system builders, They are to Sankara and Ramanuja as Xenophanes and Anaxagoras are to Aristotle and Plotinus. But, as in the Upanisads, so in the Mahabharata and in the Puranas, materials for the systems to come, tentative theologizings are to be found, and the fruitful idea embodied in the theory of avaidras was never lost sight of. The idea of ‘descents’, bringing a remote God near to man, is in full agreement with those mystical conceptions of the divine that had become associated with the name of Visnu. At the same time, the abstractions of the older mysticism were, by the help of the human figures of Krisna and the rest, rendered concrete and vivid and powerful, so as to be able to attract the heart of the common man, whether, devout, or superstitious, or sensual, or all three at once. In the Mahabharata period the philosophical and theological possibilities of the avatara idea have not yet become explicit. It has not yet passed decisively beyond the stage of mythology., But at last a means has been found by the help of which a new stream of faith and passion, fed from sources where the sensual and the spiritual mingle undistinguished, could be poured into the old riverbed, now wellnigh dry, of philosophic Visnuism. ; A natural accompaniment of the doctrine of avataras, bringing as it does a remote god near to men in gracious condescension, is the belief, not altogether new, but by this<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">5</a></sup><sup id="fnref:p107-2"><a class="footnote-ref" href="#fn:p107-2">6</a></sup></p>
+<p>MAHABHARATA PERIOD 93 doctrine made more credible and real, of the grace of God in man’s salvation. The theistic Upanisads had spoken, as we have seen, of the Self as manifesting itself of its own (or his own) good pleasure. ‘He whom the Self chooses, that one obtains it.’1* The same thought is vitally related to the view of Krisna in his relations with men that finds its expression in the Bhagavadgité, while the idea is at least latent in much that is included within the Buddhist system. The doctrine in one form or another of the grace that manifests itself, that condescends to human weakness, that has pity and saves, is, no doubt, an ancient one, as old as the immemorial convictions that God is good and that man is weak and ignorant and sinful. In the Mahabharatathe way of salvation is especially to be attained by means of the divine grace, but that is not, as in the Upanisads, the grace of the anonymous Self, but the grace of Krisna who is human and near. ‘That man to whom he gives his grace (prasa@da) can behold him.’? Not the knowledge of the atheist or of the pantheist but the personal help of a personal saviour is the means of man’s deliverance. Throughout the whole of the Makabhdrata, and, no doubt, throughout the whole period across which it stretches, one finds an almost inextricable confusion of speculations and counter-speculations, sectarian dogmas, mythology and mystic interpretations of mythology. The power of thought and the activity of a grossly superstitious fancy, combined with the pantheistic instinct for unity, are continuously at work with results that baffle and bewilder. We have seen how, in the case of the Bhagavadgita, Theism and Pantheism alternate in their expression in the poem so as to make it a matter of considerable difficulty to determine what doctrine is really intended to be taught. So throughout the entire Epic the Theism that had been strengthened within the circle of Visnu worship by the reinforcement of the name of Krisna and the popular devotion that attached to him, appears again<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">7</a></sup><sup id="fnref:p108-2"><a class="footnote-ref" href="#fn:p108-2">8</a></sup> 94 THEISM DURING THE and again to be almost overwhelmed by the tide of that philosophic Pantheism which was associated with the name of the older Vedic deity. A non-pantheistic element in the poem and one distinct—as far as one thing can be said to be distinct from another in the Indian religious atmospherefrom the devout Krisna cult, is that which is associated with the name Yoga. . This was, to begin with, a system closely related to the practices of magic, which, by means of certain exercises, sought to obtain for the adept, supernatural powers. With the lapse of time the aim it set before itself and the methods it employed were refined to something less primitive and crude. Following the example practically universal in India, it came to recognize deliverance from repeated birth as the one object whose attainment was worth seeking. Its method likewise was modified till it became mainly one of concentration and of ecstasy. It was thoroughly practical in its purpose and had no speculative interests. Just as the philosopher might in his own religious life be a Bhagavadbhakta, ‘a devout worshipper of the Lord’, so he might also quite possibly follow the practices of the Yoga and use them as auxiliaries for the attainment of his goal. But in general the Yoga implied a belief in a personal God--though his réle might seem a somewhat superfluous one—and_ stood in sharp contrast in that respect with the atheistic system of the Sankhya, It implied such a belief just because it was a practical scheme of deliverance, while the other was a theory of things. ‘There is no knowledge like the Sankhya—no power like the Yoga,’! says one of the reconcilers who are so common in the later Epic. The statement indicates how the complementary character of the two systems could render their amalgamation possible. There was far less difficulty in forming an alliance between deistic Yoga and theistic d4ak¢éz, The aim of Yoga, is, no doubt, different from that of a doctrine inspired by personal devotion and aspiring to personal fellowship with God. It seeks to withdraw the soul into its eternal isolation<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">9</a></sup></p>
+<p>MAHABHARATA PERIOD 95 (kevalatva), so that it may be ‘released from birth and death, ill and weal’,! or even so that it may there ‘shine glorious like a king’* But if it was possible to combine this with a doctrine of absorption into unconditioned Brahman, it was certainly no less possible and more in accordance with the whole Yoga tradition to seek an alliance rather with the Krisna sect. There were certain respects in which the two were sharply antagonistic to each other. Especially the idea at the root of Yoga, as of so much else in the Indian view of life, the idea of relation as implying bondage, of the profitable way as necessarily a via negativa, of the best life as a life of asceticism, was deeply and inevitably opposed to the doctrine of loving faith in a personal God: ~The one breaks bonds where the other knits them. The one seeks a goal of separation, the other a goal of union. The latter worships a God whose hand is upon the world as Creator and upon man’s heart as Saviour. To the former it must always be a problem to conceive of a God as related and so bound to the world that he has created and to man who seeks deliverance.* The shallow speculations of the twelfth book of the A/ahabhdrata are not sufficient to secure the reconciliation of philosophy and devotion. A deeper synthesis was required to unite them and to give the popular Theism a more secure position. The avatdéra doctrine had helped greatly to establish the respectability of its connexions, but the danger remained lest it should be speedily absorbed by the prevailing Pantheism. To avoid that danger a method was required more serious and less shallow than the easy compromises of the later Mahabharata.<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">10</a></sup><sup id="fnref:p110-2"><a class="footnote-ref" href="#fn:p110-2">11</a></sup><sup id="fnref:p110-3"><a class="footnote-ref" href="#fn:p110-3">12</a></sup> the place of the free and more living speculation of the Upanisads. The formulation of Sitras in different departments of religious practice and speculation was significant of the stage that had now been reached in the Hindu development. Their appearance marks the conclusion of the literature of revelation, Sruti is now at an end—no voice of divine inspiration can any longer be heard. It remains to codify the truths received, and this is the aim and purpose of the Saras. The Vedanta Siitras, which, if we accept the tradition, belong to a later period than the Bhagavadgité,’ sum up Vedic speculation or what is called Uttara Mimamsd. The jana kanda or theory of the universeywhich is here set forth with a conciseness that renders it scarcely intelligible, was revealed in the Upanisads ; and, if indeed these scriptures are faithfully reproduced and systematized in this scholastic treatise, it will be theistic or non-theistic according as the orthodox tradition interpreted the originals in the one sense or the other. { The Siitras, accordingly, ought to be decisive as to whether the Vedanta is or is not a theistic system. } Unfortunately, however, if the question is debatable in regard to the Upanisads themselves, the Siitras give little help in coming to a decision. The ‘almost algebraic mode of expression’,? to which in their zeal for compression the authors of this class of literature attained, renders it impossible to decide with certainty what view they set forth, and leaves at least as much scope for the commentator and the controversialist as the original Sruti itself. For a long period, accordingly, we have to choose, in forming an opinion of the Indian religious development, between the complex of a multitude of worships which such a poem as the Mahabharata presents to us,and the ambiguity and obscurity of the philosophers and theologians. f Through the shadows we can dimly see Hinduism organizing itself with a view to overcoming or absorbing its rivals, Buddhism<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">13</a></sup><sup id="fnref:p111-2"><a class="footnote-ref" href="#fn:p111-2">14</a></sup> and Jainism, and succeeding in its aim; we can see Muhammadanism descending upon the land and bringing confusion and ferment. The whole period has aspects of similarity in the history of Hinduism to the ‘dark ages’ of Mediaevalism in the history of the Christian Church, and what Thomas Aquinas and the great schoolmen were in the one development Sankara and Ramanuja were in the other.. When we come to these names we find ourselves for the first time in Southern India, and realize that through those ambiguous centuries Hinduism was engaged in absorbing new peoples and steadily extending her sway. As Buddhism and Jainism arose outside the ‘holy land’ of Aryan orthodoxy, so those two personalities, whose. appearance marks a new era in Indian religious reflection; belong to-a new land where thought can be active and untrammelled. Whether Sahkara contributed ideas of his own to his presentation of the old teaching, or whether he was merely a brilliant interpreter, it is not easy now to determine, but at all events this man of the South, who was not even, it is alleged, a pure Brahman, possessed an intellectual power and an audacity of speculation such as are likeliest to be found—not where the springs of life and thought are beginning to fail, but where they are welling up, vigorous and new. But_it is. not-with Sankara that this investigation has to do. If his account of the meaning of the Sttras is accepted, then their doctrine must be acknowledged to be completely anti-theistic, and, presumably, the Vedanta also that they claim to summarize. Theism can find no place in a system of such absolute and unflinching monism as this is, which makes self-consciousness an illusion, and to the sole existent Being denies all attributes whatever. If a place is found on a lower plane for ISvara as the creation of the empiric mind and useful for practical purposes, all the: time he is recognized by the wise man as unreal. Theism, of course, cannot recognize this pinchbeck deity* Such a device is far more fraudulent than the pragmatism which we found exercising so great an influence over Buddhist thought. Buddha said, ‘Problems which are of no avail to salvation I do not solve. He did not say, ‘Believe for practical ends what all the time is metaphysically false. To refuse to face ultimate problems, and to limit one’s stock of ideas to working hypotheses or ‘necessary knowledge’, may not be a heroic course to follow, but it is essentially different from the deliberate acceptance, for the satisfaction of the understanding and the heart, of a view of the world which the reason all the time declares to be untrue. Sankara’s apara vidya opens the door, as it was intended no doubt to do, not only to theistic religion but to every form of superstition and idolatry. It is perhaps a corollary of Pantheism to recognize and accept things as they are to the empiric consciousness, and, therefore, ‘the god of things as they are’,, An ethical Theism cannot build on such phenomenal foundations. ' The system of Ramanuja is, on the other hand, a serious Theism, nowhere—as Sankata’s to the plain man seems to be—‘ stanchioned with a lie’. Though the founder of this school, which has exercised so notable an influence in the development of Vaisnavite religion, lived three centuries after Sankara, there is evidence that his views rested upon an old and influential tradition. "He was not the first to attempt to formulate in systematic form the doctrines of the Bhagavata or Paficardtra faith. In the Mahabhavata the four-fold manifestation of the Supreme Being---one of its distinctive tenets—-is mentioned, while a similar reference in the Vedanta Sitras indicates that the theology of this ancient system, whether approved by the Sitrakéra or not—and this is a matter of controversy—was recognized and treated with respect in the highest quarters.1; If any reliance is to be placed upon the South Indian tradition in this matter, it would appear that Vaisnavism had a continuous history there almost from the beginning of the Christian era. There is said to have been a succession of twelve Vaisnavite saints, called Alvars, and a similar series of Aciryas, of whom six</p>
+<p>1S. BLE. XXXIV, p. xxiii.</p>
+<p>Ho 2 are named as preceding Ramadnuja. One of these is Yamunacarya, who is said to have been Ramanuja’s immediate predecessor in this apostolic succession of Vaisnavism. Several of his works have survived. One of them, the Siddhi-traya, is said to have for its object the demonstration of the real existence of the individual soul and the refutation of the doctrine of avidyé, while another, the Agamapramanya, attacks the view that the S#ras condemn the Bhagavata teaching, and maintains the orthodoxy of that teaching. Another work of a different character attributed to this spiritual ancestor of Ramanuja is the Stotra Ratna, a brief devotional poem, dedicated to Visnu. Its spirit of earnest piety may be taken as indicative of the real religious value of this Vaisnavism of the South: ~The emotion of which Ramanuja was to furnish the intellectual expression, utters itself with unmistakable earnestness in such a cry as this :}-</p>
+<p>The vessel of a thousand sins, and plunged</p>
+<p>Deep in the heart of life’s outrageous sea,</p>
+<p>I seek in Thee the refuge of despair;</p>
+<p>In mercy only, Hari, make me Thine. ..</p>
+<p>But for Thee I am masterless; save me</p>
+<p>There’s none to earn Thy mercy. Since our fate</p>
+<p>Weaveth this bond between us, Master mine,</p>
+<p>O guard it well and -cast-it-not away. ...</p>
+<p>Lord Madhava, whatever mine may be,</p>
+<p>Whatever I, is all and wholly Thine.</p>
+<p>What offering can I bring, whose wakened soul</p>
+<p>Seeth all Being bond to Thee for aye?? There is little doubt that when Ram4anuja arose in the eleventh or twelfth century,’ Vaisnavism had had a long ‘See The Vaisnavite Reformers of India, by T. Rajagopala Chariar. The author in his sketch of Yamundcarya quotes from the Siddhi-traya, which, he says, is frequently quoted by Ramanuja, this passage :—‘ The individual soul is a separate entity in each body which is by nature eternal, subtle, and blissful. It is distinct from the body, the senses, the vital air, and the intellect, and is self-contained’ (the word he translates ‘self-contained’ is svatah). He also quotes a passage controverting the advaita explanation of ‘ ekam evaduttiyam’, pp. 37, 35.<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">15</a></sup><sup id="fnref:p114-2"><a class="footnote-ref" href="#fn:p114-2">16</a></sup> history, and had established for itself a strong position in South India, though it is there that the worship of Siva has always had its chief stronghold. ; He was born at Sriperumbudur, near Madras, and appears to have resided and taught chiefly at Srfrahgam, near Trichinopoly, where he is said to have written his commentary on the Vedanta Sitras, the Sri Bhasya. Certain characteristics of the religious practice—as distinguished from the theory—of the Vaisnavism of which he is the most distinguished representative deserve to be noted, especially as they are such as we have already seen to accompany a genuine Theism. - For one thing it seems to have appealed to the common people, and to have won them largely to its worship. This was, of course, natural in a religion which emphasized devotion rendered to a personal God, and thereby, in a measure at least, opposed itself to the more aristocratic and exclusive ‘way of knowledge’. tIf the followers of Ramanuja, like so many other of the Vaisnavite cults, found the power of caste too great for them to overcome, they, nevertheless, opened the way of salvation to the lower classes no less than to the higher. The same democratic spirit, which, indeed, must ‘accompany every message which is in any real sense evangelic and theistic, is shown in the adoption of the practice-of using the Tamil works of the Alvars in connexion with the service of their temples. There is also a story related of Rama&amp;nuja, which may well have a true tradition behind it, and is significant of the implications of the Vaisnavite religion. It is said that a famous guru of the time conveyed to Ramanuja under the customary pledge of secrecy his esoteric doctrine. Having learned it, however, Ramanuja, believing it to be a message of salvation which all should learn, promptly broke his promise, and proceeded to proclaim it to all about him.!’ Another characteristic of this Vaisnavism which marks it off from most other sects in India is its religious exclusiveness. The Indian pantheistic mind has always been too ready to extend an easy tolerance to<sup id="fnref:p115-1"><a class="footnote-ref" href="#fn:p115-1">17</a></sup> every form of faith, and to believe that every god is but one form or another of the nameless One. It was certainly possible for the Advaita doctrine to encourage, though it might despise, all varieties of superstition as portions—harmless, perhaps, or even useful, portions—of the cosmic illusion. But this course was not open to Ramanuja and those who held with him to faith in a real personal deity. There is a movement towards monotheism, such as India seldom betrays, in the refusal on the part of those who follow Ramanuja, to recognize the worship of any other gods than those of the Vaisnavite pantheon. {The absence from the religion of India of the intolerance, and what we may almost call the monotheistic arrogance, of the Hebrew prophets, is due more than anything else to the pantheistic root of so much of the thought of India and its consequent half-heartedness in affirming the divine unity. Raméanuja, perhaps, more than any one since the Vedic Varuna was worshipped, seems to have been possessed of this peculiarly Semitic conviction. Not only does Ramanuja belong to an ancient and strongly defined religious tradition which shows itself in its practical aspects to be decisively theistic, but /his theology purports to be a faithful presentation of the old Vedantic teaching, and to have the authority of the ancient interpreters behind it. All the schools of Vedanta philosophy—Advaita, Visistadvaita, and Dvaita—claim to derive their teaching from three great sources—the prasthana traya of the Upanisads, the Bhagavadgita, and the Vedanta Sitras. In that consists their authority. No commentary was written by Ramanuja, as by Sankara, upon the Upanisads, which have the first place among the three in age and in importance, and, indeed, are alone properly described as Vedanta. But Ramanuja’s &#36;7z Bhasya, in expounding the Sitras, professes to follow the ‘ancient teachers’, the puirvacaryas, who may be supposed to have handed on the pure tradition of Vedantic teaching. There is sufficient evidence at least to prove that a theistic interpretation of the S#¢ras, and, therefore, of the Upanisads, was no innovation, but had great names in the past among its adherents. The designation, Saririka Mimémsé, as well as Brahma Mimamsé, is given to this systematic account of the doctrines of the Vedanta, which is contained in the Vedanta Satras, and it has been suggested that that name itself contains an indication that Ramanuja rightly represents these doctrines as theistic. The name signifies an ‘inquiry concerning the embodied soul’. Here Brahma and Séririka are used as if they were synonyms, the reason being, according to Ramanuja, that the world and individual souls form the body of Brahma, who, therefore, is the ‘embodied soul’ par excellence. This, as we shall see, is one of the central doctrines of Ramanuja’s philosophy of Theism, and as such might well give its designation to it.) Certainly at first ‘the embodied soul’ seems a strange name by which to call the supreme Being, and especially strange when it is the nase given to the Brakman of the Upanisads, seeing that the chief end of Vedantic teaching is to obtain deliverance from the body, and so to attain to Brahman, When we understand, however, what this central doctrine of Ramanuja’s teaching really signifies, it will be seen that it is quite in agreement with the emphasis that the Upanisads place upon the immanence of Brahman in the universe and in man. Avrahman is the Saririka, because he is the ‘manifested soul’—‘the entire complex of intelligent and non-intelligent beings’ constitutes his body or form, or Sakti, or vibhiiti (manifestation of power). ‘The highest Brahman is essentially free from all imperfection whatsoever, comprises within itself all auspicious qualities, and finds its pastime in originating, preserving, re-absorbing, pervading, and ruling the universe.’ ‘ Brahman alone is the material, as well as the operative, cause of the universe.” *® It has no<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">18</a></sup><sup id="fnref:p117-2"><a class="footnote-ref" href="#fn:p117-2">19</a></sup><sup id="fnref:p117-3"><a class="footnote-ref" href="#fn:p117-3">20</a></sup> existence apart from him. In the beginning, in the Vedanta phrase, there was ‘one only without a second’. Ramanuja, thus, is a monist no less than Sankara, but his monism is Visistadvaita, one that recognized attributes of God as real, that ‘cognises Brahman as carrying plurality within itself (?himself), and the world which is the manifestation of his power as something real’! All creatures have their source in Brahman, their home in Brahman, their support in Brahman; they exist only as ‘modes’ (prakara) of Brahman. The objection that on this view Brakman being ‘ embodied’ suffers, is met by the reply that ‘it is not generally true that embodiedness proves dependence on karma’, and it is karma, and not ‘embodiedness’,. that brings suffering as its consequence. Further, Brahman is free from all dependence on karma, ‘his nature being fundamentally antagonistic to all evil.’? Again, it is to be noticed that this immanence of Brahman in souls does ‘not deprive them of freedom. The individual is able to will his actions, but the power that carries out his purpose is Brahman, ‘The inwardly ruling, highest Self promotes action in so far as it (?he) regards in the case of any action the-volitional effort made by the individual soul, and then aids that effort by granting its (his) favour or permission (anumatz)’*~ Dr. Sukhtankar quotes the following passage as summing up Ramanuja’s view of the relation of the soul to God: ‘The soul is created by Brahman, is controlled by it ? him), is its body, is subservient to it, is supported by it, is reduced to the subtle condition by it (viz. in the dissolution state of the world), is a worshipper of it, and depends on its grace for its welfare.’ + “It will be seen that Ramanuja by his doctrines of God and of man secures, as far as the limits imposed by certain Indian presuppositions which he shares permit, the possibility of a theistic faith. The universal Soul is he who alone possesses<sup id="fnref:p118-1"><a class="footnote-ref" href="#fn:p118-1">21</a></sup><sup id="fnref:p118-2"><a class="footnote-ref" href="#fn:p118-2">22</a></sup> unconditioned personality, having ‘the mastery over all worlds and wishes, and capability of realizing his own purposes’. Individual souls, on the other hand, so long as they are bound to the wheel of re-birth, are of limited personality—-they have apurusartha, which Dr. Sukhtankar translates by ‘want of the powers of a person’ Full self-realization (satyakamatva) is accordingly declared to be one of the qualities that form part of the experience of the released soul.®) The method by which this experience is attained and the character of that experience are matters only second to his doctrines of God and man as indicating the value of Ramanuja’s Theism. There are two rocks in especial on which in this connexion an Indian theologian is in danger of being wrecked. The one is represented by the doctrine of karma, the other by the question of the persistence of conscious personality after release. .Ramanuja endeavours to avoid both those dangers. He does so in the former case, as the theist must, by emphasizing the supremacy of the ‘ Highest Person’ over the karma of men. ‘It is he only—the all-knowing, all-powerful, supremely generous one—who, being pleased by sacrifices, gifts, offerings, and the like, as well as by pious meditation, is in a position to bestow the different forms of enjoyment in this and the heavenly world, and release which consists in attaining to a nature like his own. For action which is non-intelligent and transitory is incapable of bringing about a result connected with a future time.’* The attribute ‘supremely generous One’, applied in this passage to the Supreme Person, is specially significant, as it points to another aspect of the freedom which Ramanuja claims for him in relation to the acts of men. He interferes to ‘check the tendency on the part of individual beings to transgress his laws’,? and further, ‘wishing to do a favour to those who are resolved on acting so as fully to please the Highest Person, he engenders in their minds a<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">23</a></sup><sup id="fnref:p119-2"><a class="footnote-ref" href="#fn:p119-2">24</a></sup><sup id="fnref:p119-3"><a class="footnote-ref" href="#fn:p119-3">25</a></sup> tendency towards highly virtuous actions suchas are means to attain to him”! Similarly it is maintained that he hardens the heart of the wicked--his action throughout being without cruelty or partiality. ,That Ramanuja feels the bonds of the imperfectly moralized karma doctrine a constraint upon his Theism is evident. -He scarcely ventures as far as the more strongly ethical ; ‘Buddhist teachers in casting off its yoke; Certainly, however, throughout his whole teaching he places much more emphasis than is common within Hinduism on the autonomy of man in determining his fate, on the ability of moral personality to transcend the merely natural laws of the universe, and on the supremacy over it all, as the supreme moral personality, of him ‘whose namevis the highest Brakman’? ‘It follows from this view of man’s nature and of God’s that the teaching of Ramanuja is unambiguous also in claiming permanence of conscious life for the soul that, being set free, abides with the highest Brakman. This summit is attained by two means, the one, d/akdz, which is ‘steady remembrance, mediated by love,® and the other vidya or meditation ‘which cannot be accomplished without the devotee having previously broken with evil conduct’ By these means—by ‘ praise, worship, and meditation’ ®—the soul reaches the ‘abode of Brahman’ and there ‘abides;within, i.e. is conscious of the highest Brahman’.® ‘As moreover the released soul has freed itself from the bondage of harman, has its powers of knowledge fully developed, and has all its being in the supremely blissful intuition of the highest Brahman, it evidently cannot desire anything nor enter on any other form of activity, and the idea of its returning into the samsdara, therefore, is altogether excluded. Nor indeed need we fear that the Supreme Lord, once having taken to himself the devotee whom he greatly loves, will turn him back into the samsara.’"</p>
+<p>It has seemed desirable to set forth with some fullness the main doctrines of Ram&amp;nuja’s system, especially in those</p>
+<p>VOL, iit. 41. 2 TV, iv. 22. 3 Lit. * IV. i. 13.</p>
+<p>5 11. ii, 40, 6 [V. iv. 19. T TV, iv. 22. aspects which make clear the character of its Theism, because he certainly presents to us the highest intellectual altitude reached in all its varied history by Indian Theism, and because, further, his influence in strengthening that aspect of Indian religion through the centuries that followed was so remarkable. Devotion was now, as it had not hitherto been, definitely linked with reflection, and the combination gave it a new dignity. The weight of authority had up to this time been largely anti-theistic. It was the heart of the plain man, not the reason of the philosopher, that demanded a personal God to worship. The theistic expansion which we can trace in the succeeding centuries throughout the whole Indian continent was undoubtedly due in large. measure to the new prestige that the school of Ramanuja brought.to the religion of bhakti by linking it to the ancient tradition of Vedantic teaching. At the same time we can perceive how what had come to be the presuppositions of all Indian thought constrain and hamper even so convinced a theist and so ethical a thinker as Ramanuja appears to have been.. We have seen how he seeks to overcome the stubborn resistance. that a formal doctrine of karma must always present to any attempt to reach a consistently theistic explanation of the universe. What he calls prarabdha karma proves too strong for even the grace of the Supreme Person to abrogate. It must be worked out to its conclusion. One way by which the binding influence of the ‘deed’ could be evaded, as already the Bhagavadgila had taught, was to perform it with no desire for reward—with a heart not knit to it. This is oftener, perhaps, expressed by Ramanuja as a heart that seeks in doing the act to propitiate the Supreme Person. A later teacher of his school, Pillai Lokacarya, puts it thus: ‘Motivelessness of all act arises from its being done as divine service; and is hence bereft of all binding character, such as entails phenomenal existence for the soul that does it.’1 Such a view is perhaps satisfactory enough as regards the creature, but how of the Creator? How<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">26</a></sup> is it that he is not bound by arma? This was a problem that, as we have seen,! had already presented itself to sceptical spirits in the AZahkabharata, and neither Sankara nor Ramanuja nor the Sitrakara himself could fail to face it. Their solution is the same, though Sankara treats the problem perfunctorily as only a matter that concerns that lower plain of knowledge which is indeed no knowledge but delusion, He hints, indeed, at something better when he suggests that the work of the Creator ‘may procecd from his own nature (svabhava), like breathing in a man’.? (It is necessary, however, in view of the arma doctrine, that this and indeed every act of the Lord should be motiveless, and this they can only construe as signifying that his work of creation is ‘mere sport’, as when a king plays a game of balls? He cannot put his heart into the work, for then it would bind him even as it binds man. There is an ambiguity in the whole relation of the Supreme Person to this power that to the Indian vision has so great a grip upon the universe. It is beginningless. It controls ‘all the activities of the soul, from thinking to winking of an eye’.+ According even to the G7té the Lord neither creates one’s sarma nov-its fruits ; ‘it is its own nature that moves’.© Ramanuja endeavours to sect the Supreme Person above this law, but; his supremacy over it seems even here to have its limits, and their relations are never fully adjusted on an ethical basis. The divine authority is never sufficiently vindicated as against this ancient rival that still retains about him so many signs of his dark and savage origin. The place accorded to the theistic God seems just to fall short of that from which he could rule men’s hearts with an unchallengeable authority.<sup id="fnref:p122-1"><a class="footnote-ref" href="#fn:p122-1">27</a></sup><sup id="fnref:p122-2"><a class="footnote-ref" href="#fn:p122-2">28</a></sup> It is the moral and emotional warmth that pervades all his doctrine that gives to the system of Ramanuja much of its power and of its distinction., That it should have still a near relation with mythology and with the idolatry of the multitude is not surprising. {In harmony with the emphasis he lays upon the grace of God is the doctrine of incarnations which he adopts into his system. But here, as elsewhere, it is not easy to disentangle a moral conception of a God, whose nature is to reveal himself and to draw near to men, from a metaphysical doctrine—inspired by pantheistic and mystical presuppositions —which supposes God in his essential nature to be so remote and so exalted that mediating principles must intervene between him and a crude material world of men and things. Thus Sri or Laksmi} the wife of Visnu, typifies, according to Ramanuja, the activity of the Supreme Spirit in the region of the finite, and has been claimed by modern members of this School as corresponding to Jesus Christ. After he had created the universe ‘from Brahma down to stocks and stones’, he ‘withdrew into his own nature’... ‘But’, Ramanuja goes on, ‘as he is a great ocean of boundless grace, kindness, love, and generosity, he assumed. various similar forms without putting away his own essential godlike nature, and time after time incarnated himself in the-several worlds, granting to his worshippers rewards according to their desires, namely religion, riches, earthly love, and salvation, and descending, not only with the purpose of relieving the burden of earth, but also to be accessible to men even such as we are.’? /Further,<sup id="fnref:p123-1"><a class="footnote-ref" href="#fn:p123-1">29</a></sup> according to this School, God has not only a para form, a transcendent essence, but vyi#a forms, or manifestations fitted to ‘perform severally the functions, in the material or manifested kosmos, of the making, the keeping, and the breaking of the fabric of worlds, countless. These derived godships take the names Pradyumna, Aniruddha, Sankarsana, and so forth.’ } “In this and in all his teaching Ramanuja was true to the long tradition to which he belongs in making the grace of God and the ‘loving faith’ of the worshipper central to his doctrine. But soon these very tenets became a cause of schism in his followings The relation of the divine grace to man’s free will has been, elsewhere than in South India, a cause of theological strife, andthe ‘ Tengalai*.and ‘Vadagalai’ schools have their parallel in the Calvinists and Arminians of the Christian Church. The former, otherwise called the adherents of the Marjara-nyaya or Cat doctrine, maintained that God by his grace bears to the goal a passive worshipper, even as the cat her kitten. The latter claimed that man must be co-operant with God, clinging to him-as the young of the monkey do to their mother. Theirs is’ the Markata-nyaya—the Monkey doctrine. This schism is said to have shown itself a century after the time of Ramanuja; the leader of the latter and more orthodox section being Vedanta Desika, and that of the former being Pillai Lokacirya. The innovating section set prapattz or self-sacrificing faith, as a means of deliverance from samsdara and of access to God, above mere bhakti. Along with this went increased emphasis on the openness of the path of approach to God for all men. ‘This path of prapattd is accessible to all irrespective of caste, colour, or creed.’? This sect further attaches much importance to Acadryabhimana or ‘resort to a mediator’, ‘who submits to personal suffering in order to redeem the fallen’. ‘ The Mediator, then, is the ready means, under the grace of which souls may take refuge and<sup id="fnref:p124-1"><a class="footnote-ref" href="#fn:p124-1">30</a></sup> shape their conduct entirely at his sole bidding.’ 1 The Vacana Bhitsana, one of Pillai Lokacarya’s works, which ‘is held in extraordinary veneration by the followers of this school’, is said to have as its chief features, ‘the doctrine of surrender to one’s Acarya or Guru, advocated by this writer as a sufficient means of salvation, the emphasis given to the doctrine of grace by the assertion that even the sins of men are agreeable to God, and the somewhat unceremonious rejection of caste superiority as a ground for respect among men otherwise equally venerable as lovers of God’.? While the Tengalai school which maintained at once all of those advanced and somewhat startling doctrines was limited mainly to South India, we shall find that-in ‘different, parts of the country Vaisnavite sects arose from time to time holding one or another of those views, A failure to maintain the balance of a sane Theism and a tendency to fantastic exaggeration in certain directions characterize almost all the developments of Vaisnavite doctrine, and seem to indicate a weakness somewhere. Even the well-knit fabric of Ramanuja’s system did not prevent his followers from wild and dangerous aberrations.<sup id="fnref:p125-1"><a class="footnote-ref" href="#fn:p125-1">31</a></sup><sup id="fnref:p125-2"><a class="footnote-ref" href="#fn:p125-2">32</a></sup></p>
+<p>VUl</p>
+<p><em>Scan pages 101–125 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Religious_Quest_of_India:_Indian_Theism_fro.../nid=240110">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p105-1">
+<p>AMbh, U1. 273.6; Hopkins, &amp;. /, p. 386. M. N. Dutt (III. 272. 6) interprets the passage differently. himself with his terrible rival. fOr, yet again, the universe is&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>Moh. [Skt.] 12. 37 £5 Hopkins, R. 2, p. 411.&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-2">
+<p>Meh, X11. 335. 26 ff.; Hopkins, A. /, p. 413.&#160;<a class="footnote-backref" href="#fnref:p106-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-3">
+<p>MbA, AI. 12, 21, 43.&#160;<a class="footnote-backref" href="#fnref:p106-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>Hopkins, 2. 7, p. 412; 0A, III. 271 (272). 47.&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-2">
+<p>Barth, 2. 7, p. 172.&#160;<a class="footnote-backref" href="#fnref:p107-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>Katha Up. 1. 23. 2 XI. 53.&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-2">
+<p>Moh. XII. 337. 20.&#160;<a class="footnote-backref" href="#fnref:p108-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>Atbh. [Skt.] 317. 23 Hopkins, Great Epic, p. 102.&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-1">
+<p>Hopkins, Great Epic, p. 110.&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-2">
+<p>WbA, VII.71. 17; Hopkins, Great Epic, p. 185.&#160;<a class="footnote-backref" href="#fnref:p110-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-3">
+<p>Cf. ALbA. XII. 341. 99, ‘The Lord created fravritdi as a picturesque effect’ (Hopkins, Great Epic, p. 103).&#160;<a class="footnote-backref" href="#fnref:p110-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>IV. ii, 21 of the Vedanta Sutras is supposed by the commentators to refer to the [Skt.]&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-2">
+<p>Macdonell’s Sumshrit Literature, p. 35.&#160;<a class="footnote-backref" href="#fnref:p111-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-1">
+<p>? L. D. Barnett’s translation in Heart of India, p. 42.&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-2">
+<p>The date of his death is usually given as 1137, and he is alleged to have lived for 120 years.&#160;<a class="footnote-backref" href="#fnref:p114-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-1">
+<p>Sri Ramdanuja, by 8. Krisnaswami Ayengar, p. 17.&#160;<a class="footnote-backref" href="#fnref:p115-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>? Sukhtankar’s Zeachings of Vedanta according to Ramanuja, p. 8; cf. S. BE. XLVI, p. 230.&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-2">
+<p>S.BLE. XLVI, p. 88; Commentary on Ved, Sit. 1. i. 1&#160;<a class="footnote-backref" href="#fnref:p117-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-3">
+<p>Commentary on Ved, Sit. 1. iv. 23.&#160;<a class="footnote-backref" href="#fnref:p117-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-1">
+<p>Bhasya on Ved. Sit. ici; S.B. [Skt.] XLVI, p. 89. ? 9 BE. XLVI, pp. 239, 240. 3 Op. cit., p. 557.&#160;<a class="footnote-backref" href="#fnref:p118-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-2">
+<p>Sukhtankar, op. cit., pp. 49, 50.&#160;<a class="footnote-backref" href="#fnref:p118-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>Bhasya on Ved. Sut. 1.1, 21. ? Sukhtankar, op. cit, p. 21.&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-2">
+<p>Bhasya on Ved. Sit, 111, iii. 40. * Ibid, [Skt.] ii, 37.&#160;<a class="footnote-backref" href="#fnref:p119-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-3">
+<p>Thid. IL. ii. 3.&#160;<a class="footnote-backref" href="#fnref:p119-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-1">
+<p>[Skt.] S., 1910, p. 585.&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p122-1">
+<p>See p. 82 above. [Skt.] Closely similar seems to have been the view put forth in the Karika of Gaudapada, an earlicr work than Sankara’s. It states ‘that the world is not an illusion or a development in any sense but the very nature or essence (svaéhiva) of Brahma’, just ‘as the rays which are all the same (i. e. light) are not different from the sun’, Macdonell’s Saashrrt Litera- Lure, P. 242. , [Skt.] di 34.&#160;<a class="footnote-backref" href="#fnref:p122-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p122-2">
+<p>Quoted from Sri Lhdsya by Sukhtankar, p. 47. [Skt.] Bhag. V. 14. ? Later opinion in this School was divided on this subject. ‘The [Skt.] lais look upon Sri as a form or phase of the Supreme assumed mainly for spreading the truth, and equally with him infinite and uncreate. The Tengalais, on the other hand, give her an independent personality. She is looked upon as the mediator between God and man and while from one point of view she is created by the Supreme, from another point of view she is one with him.’ G. A. Grierson in J. &amp;. 4. S., 1910, pp. 566, 367. But according to A. Govindacharya Swamin Sri is not ‘a former phase of the Supreme’, but ‘a distinct personality’, /. R. A. S., 1912, p- 715.&#160;<a class="footnote-backref" href="#fnref:p122-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-1">
+<p>Barnett’s translation in Heart of India, p. 41.&#160;<a class="footnote-backref" href="#fnref:p123-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-1">
+<p>The Arthapaficaka of Lokacarya: /. R.A. S., igto, p. 576. 27. RA.S., 1910, p. 584.&#160;<a class="footnote-backref" href="#fnref:p124-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-1">
+<p>The Arthapaticaka of Lokacarya: /. 2. A. S., 1910, p. 587.&#160;<a class="footnote-backref" href="#fnref:p125-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-2">
+<p>The Vaisnavite Reformers of India, by T. Rajagopala Chariar, p. 131.&#160;<a class="footnote-backref" href="#fnref:p125-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="v.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. V">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. V
+</div>
+</div>
+</a>
+<a href="vii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. VII">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. VII
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

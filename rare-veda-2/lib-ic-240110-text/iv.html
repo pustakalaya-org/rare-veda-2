@@ -1,0 +1,584 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-240110-text/iv.html">
+<link rel="prev" href="iii.html">
+<link rel="next" href="v.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=48da8e47c0"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. IV - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-iv" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. IV
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Religious Quest of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-religious-quest-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE RELIGIOUS QUEST OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-abbreviations.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF ABBREVIATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I. HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. III
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. IV
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="iv.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. IV
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-iv" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 IV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-theism-of-the-vedanta-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE THEISM OF THE VEDANTA SUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. PART II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. PART III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX C
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-d.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX D
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-e.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX E
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-iv" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 IV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-iv">Chapter 3: IV<a class="headerlink" href="#chapter-3-iv" title="Permanent link">&para;</a></h1>
+<h2 id="31-iv">3.1 IV<a class="headerlink" href="#31-iv" title="Permanent link">&para;</a></h2>
+<p>WHILE the main course of religious speculation and reflection in India in the pre-Christian centuries lies through the Upanisads and the perplexing manifold of their conjectures, and while there can be little doubt that during that period, as always, the popular faith in all the variety of its expressions, sometimes sincerely devout, sometimes simply superstition, continued to persist, the religious situation is far from being completely presented so long as we neglect those great movements of revolt of which Jainism and Buddhism are the most important.’ It may seem strange that one should have to follow the tracks of Indian Theism even across the borders of systems such as these. ‘Widely as they differ from each other, they are both at one in denying a personal Supreme Spirit. And yet a closer examination reveals the fact that genuine elements of the theistic tradition were present especially in Buddhism from its very inception, and that with the development of the religion these discovered themselves more and more fully., It is natural indeed that this should be the case; for those new religions did not, any more than other religions elsewhere, spring full-grown from the brains of their founders, nor are they out of organic relation to the speculation and the devotion that precede them, as though they were, to use the metaphor of the Sanskrit schoolmen ‘flowers in the sky’ or ‘horns ona hare’. { Both Jainism and Buddhism are after all phases of the long Hindu development, absorbing elements from its complexity and responding to certain demands of the spirit it expresses. In consequence we may expect to find within them in greater or less degree the devout aspirations, the religious inwardness, the recognition of the claims of purity of life which are among the characteristics of the Theism which these new religions expressly repudiate. ‘It is not necessary that Jainism should long detain us. Perhaps for the reason that within it the theistic elements of which we are in search are few and feeble, its significance in the Indian religious development is not great, and the extent of its influence has not been wide. Two characteristics, however, which it shares with Buddhism may well have passed into it from the popular worship of the period. These are its opposition to the system of caste! that was even then laying its grasp upon the community, and which the Brahmanic intellectualism fostered and,;-along with this, the missionary spirit which it inspired in its adherents. Its opposition to caste may indeed have been little more than an opposition to Brahman exclusiveness; and certainly the caste spirit soon reasserted its power within the religion; but for a while the logic of the heart prevailed) The way of salvation that Mahavira preached may also have been a difficult one which could be followed only by those who were willing to practise the cruellest asceticism, yet the fact remains that, as distinguished from the aristocratic Brahman way of knowledge, it was open to all to tread., The Jainas have long since forsaken the message that Mahavira gave to them in this matter at least, and perhaps this fact accounts to some extent for the failure of the movement he initiated to grow to anything greater in India than Jainism is to-day.’ Certainly in its original democratic character and in its universalism, we have two notes of Theism which the sect of Mahavira may have learned from such worships as that of Vasudeva-Krisna, and which at least testify to a certain religious vitality within its borders. The closely allied sect of Ajivikas are said? to have<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">1</a></sup><sup id="fnref:p77-2"><a class="footnote-ref" href="#fn:p77-2">2</a></sup> been worshippers of Narayana, and if so would seem to have been recruited from the adherents of the popular Visnu worship, even as the Buddhists, were from the Jatilas who were worshippers of fire.’ The religious earnestness that expressed itself in these various reforming movements must frequently have had its source among the devout adherents of those theistic cults.?, There must indeed have been much religious earnestness and much questioning at the time when these new ways of deliverance were sought and found. In the sixth century before Christ the Magadha or middle district of Northern India seems to have been the scene of much religious activity. The doctrine of transmigration had by this time laid its heavy burden upon the hearts-of the people, with the result that the passionate quest of all awakened spirits, whether they were mendicants or kings, was for immortality, for deliverance from that bondage which was life itself. The orthodox—the majority with little clear consciousness of an ultimate goalpursued it along the ‘road of. works’, the way of rite and of oblation, established and guarded by the Brahmanic hierarchy. The intellectuals, not able.to remain content with this, sought the same goal along the ‘road of knowledge’, reaching it at last by the intuition that perceives the spirit within to be one with the spirit that is ultimate and alone, The devout worshipped in loving faith the god of their devotion, believing that his grace would save them in the midst of a world of samsara, But the most earnest among all these, whatever their doctrine or their worship, ‘their hair grown white and having seen their son’s son’—would take the staff of the mendicant and go forth as seekers, Sramanas, Yogis, Munts, Vatis—labouring to reach by self-torture or by mental exercises, the goal of deliverance so passionately desired.<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">3</a></sup><sup id="fnref:p78-2"><a class="footnote-ref" href="#fn:p78-2">4</a></sup> ‘sciendo ignoratur et nesciendo cognoscitur’.) ‘The double aspect of God as the one in whom all is lost and yet the one in whom all is found seems to be expressible only by asserting the failure of all expression.’? If the Christian Mystics, who never doubted their own Theism, shared with the rzszs of the Vedanta these speculations and these hopes, setting their whole heart’s desire on a fellowship which at the same time they placed beyond all properly conscious attainment, surely we need not doubt that those older thinkers may have cherished, and certainly in some cases ad cherish, the same theistic faith. It is these religious longings—mingling with their speculations, and giving their.writings, as they gave the writings of Plotinus, a ‘troubled intensity’ —in which, more<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">5</a></sup><sup id="fnref:p79-2"><a class="footnote-ref" href="#fn:p79-2">6</a></sup> Two young men, afterwards among the most distinguished of the disciples of Sakyamuni, bound themselves by a promise that the first to win the prize of immortality would tell his friend. ‘Everywhere were to be met those who claimed, “Tam a duddha; I possess enlightenment, the true way of salvation”, blind leaders of the blind.’? When Gautama Sikyamuni made this same claim, he did so as one who had found a way in many respects indeed new and untried, but into which at the same time elements are certain to have entered of the older religious experience and the older discipline. ‘The Buddhist tradition’, says M. Senart,? ‘ certainly moves in a Krisnaite.atmosphere. . . . More or less altered and distorted, a*certain Visnuite inheritance survives, carried down by Buddhist currents.” That this is the case there is abundant evidence to prove. {The marks, for example, on the new-born child designating him as the future Buddha and the title mahapurusa frequently given to him connect his story unmistakably with pre-Buddhistic solar legends, and in particular with Narayana, the deity of the Bhagavatas, as he was of the Ajivikas, and himself identifed with the sun-god Visnu. MM. Senart and Poussin® are of opinion that there was an intimate relation between the new way of deliverance and the old theistic cults, and affirm with confidence that devout worshippers of Narayana, as well as other Visnuite sectaries, had much to do in the making of the Buddhist doctrine even from its inception.: The evidence of this is not merely in the numerous indications of the survival within Buddhism of fragments of the solar worships to which the converts to the new faith had formerly belonged. It is impossible to break altogether the entail of human thought. The early history of Christianity, we know, tells of similar legacies from paganism, of Greek heroes baptized into saints, of Greek philosophy imposing its categories upon the teaching<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">7</a></sup><sup id="fnref:p80-2"><a class="footnote-ref" href="#fn:p80-2">8</a></sup><sup id="fnref:p80-3"><a class="footnote-ref" href="#fn:p80-3">9</a></sup> af tha Church _ Sa within Buddhicm we nat anly—fndthe old. doubt. It is essentially a ‘humanism’—not a metaphysic or a theology, but a ‘vehicle’ for man’s salvation, a ‘path’ for man’s feet to walk in. It was all the more emphatically this because it presented itself to its founder as a‘ middle way’, avoiding not only the extreme of bloody ritual and cruel asceticism, but also that of unfruitful metaphysics. Each of these, no less than the new doctrine, was a marga, a way of deliverance for the sufferer, but the jAa@zamdarga, by maintaining the redemptive efficacy of knowledge, had lost its way among the mazes of over-subtle speculation, In contrast with those who occupied themselves with such barren problems, Buddha is a physician of the sick soul. Others, it seemed to him, had busied themselves with all sorts of unessential questions as to the patient's circumstances, and meantime the poor sufferer had died. ‘Ihave not elucidated’, says the Blessed One, ‘that the world is eternal or that the world is not eternal, that it is finite or that it is infinite.... And why have I not elucidated this? Because this profits not nor has to do with the fundamentals of religion... ..| Misery have I elucidatedthe origin of misery, the cessation of misery have I elucidated . . . because this. does profit.’ This pragmatic agnosticism which is so characteristic of Buddhism is not something peculiar to this system alone. Even Yajiavalkya in the midst of his most daring speculations seems at times to have the sense that knowledge may be pursued with too great an ardour. He warns Gargi that if her questions search too deep she may endanger her head.? (Buddha builds his whole system upon such opportunism, avoiding especially any such definition of Nirvana as would imply either survival on the one hand or annihilation on the other, and refusing to his disciples any metaphysical revelation.} Confucius in China appears to have followed a similar course and to have declined ‘to say the dead were conscious, lest rash sons should waste their substance in sacrifice’, ‘or to assert that they<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">10</a></sup><sup id="fnref:p82-2"><a class="footnote-ref" href="#fn:p82-2">11</a></sup> were unconscious, lest careless sons should not sacrifice at all’.</p>
+<p>But such pragmatism or positivism in the Buddhist system does not necessarily prove theistic influences to be at work within its borders. That deduction can only be made if we are justified in maintaining that Buddha limited his horizon and rejected metaphysics in order to give more room to ethics. This is certainly the case, and it is here that the fundamental affinity of Buddhism with ethical Theism first betrays itself. It calls its adherents back to the moral law and to its claim. The distinctive character both of the Buddhist asceticism and of the Buddhist doctrine of 4arma lies in the fact that in contrast with the doctrines that preceded and that surrounded them they have been largely moralized. The central fact of Gautama’s Enlightenment is his perception of the defect in this respect of the old order of things. &amp; What justification by faith was to Luther that the perception of dod/7 was in Buddha’s own spiritual life and in the religious reformation that he initiated. This dedhz, in contrast with the goal sought by means of /apas and of sacrifice and of knowledge, is something primarily ethical and to be reached by ‘moral conduct, meditation, and insight’.‘ The asceticism that Buddha rejected, appeared to him to bear along with it all that was useless, ‘even as punting pole and steering pole may bring along a water-snake ’.” ‘ There seems indeed to be little doubt that the whole body of ideas and of practices that gather round the word /apas, and also probably the theory of transmigration itself, had their roots among the worships of dark and evil forces and among the machinery for obtaining magical powers which were probably largely, though by no means exclusively, aboriginal in origin, and which throughout the whole history of Hinduism have proved lIcast tractable to the influence of an ethical religion. The influence of this ancient tradition is still felt<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">12</a></sup><sup id="fnref:p83-2"><a class="footnote-ref" href="#fn:p83-2">13</a></sup> within Buddhism, but while it claims for its saints the miraculous prerogatives that were sought by Yoga practices, it remains true that, theoretically, moral perfection is alone important, for it alone leads to salvation. Its asceticism is a discipline, a ‘ placing of the bit in the colt’s mouth’, having for its aim in their relation to the things of this world the attainment of liberty—‘just as a bird with his wings, O King, whithersoever he may fly, carries his wings with him as he flies.’ With all the deductions that one has to make on account of the contradictions and corruptions of its doctrine, it remains true that the place that Buddha holds in it and which is due, we may say, almost entirely to his moral authority, vindicates our claim for it thatit-is a system essentially ethical.</p>
+<p>In bringing back the thoughts of men from ritual to conduct, from the brutalities of a self-torture that has no moral aim to the regulation and the restraint of passion, from the doctrine of a mechanical and fatal Zarnza to one which could discern in it some justice and could hope for deliverance, Buddha was serving the interests and obeying the instincts of a true ethical Theism. The old doctrine of transmigration must have proved itself the implacable enemy of any such spiritual life as Theism at least recognizes. By moralizing it and finding a place within it for repentance (sayzvega) Buddha did something to reconcile this opposition.” Further, he secures recognition for one of the chief aspects of the divine by disclosing to his followers in the law of karma a justice absolutely infallible and supreme. Amara refused to do wrong not only because she could not keep wrong-doing secret from the gods or from herself, but because ‘even could she have remained ignorant of it herself, yct she could not have kept it secret from (the law of the result which follows on) unrighteousness’? On this account alone, in the view of<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">14</a></sup><sup id="fnref:p84-2"><a class="footnote-ref" href="#fn:p84-2">15</a></sup><sup id="fnref:p84-3"><a class="footnote-ref" href="#fn:p84-3">16</a></sup> M. Poussin,! it is a slander to charge Buddhism with being an atheistic system. By recalling men to the virtue and the power of goodness and setting before them in his own person a human guide whose supremacy rested upon his moral achievement, Buddha at once brings back to religion the possibility of faith. Svaddha, faith, which is identified with bhakti, is ‘the root of the correct view’®; it purifies the soul, and weakens or destroys evil passions ; it enables us to cross in safety the river of life and to reach on the other bank Nirvana. Buddha has made this faith possible to men because, while they were hesitating in ignorance and fear on the brink of the stream, he has come and, leading the way, enables them by faith likewise to leap,‘as it were by a bound into higher things’. Here we have surely, though struck with a certain hesitation, those essential notes which in their harmony make up almost the entire diapason of Theism. Buddhism calls its followers back to purity of conduct; it sets before them a moral ideal which is at once awful as law and humanly near and gracious as the Master, Buddha; it is universal in its appeal to man. + These characteristics have but to be made mofe articulate and to be knit together closer into one for this atheistic doctrine to be recognized as.the vindicator, in an age when God was being lost, of a truly ethical religion. During its long and complex history it has presented at one time and another various and often strongly antagonistic phases, and indeed the materials of these antagonisms are within it from the very beginning. ts animism and superstition developed to the hideous extravagances of Tantric demonology ; its monasticism opened more and more a gulf between it and the people and exchanged the old apostolic fervour for egoistic com-<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">17</a></sup><sup id="fnref:p85-2"><a class="footnote-ref" href="#fn:p85-2">18</a></sup><sup id="fnref:p85-3"><a class="footnote-ref" href="#fn:p85-3">19</a></sup> placencyand futile dialectic. But alongside of these movements, bearing it farther and farther away from Theism, there isa continuous process by which within the Mahayana development the elements that we have claimed as theistic in their affinities are emphasized and exaggerated.: When he died, Buddha had said that the Law would take ‘his place, but soon he was recognized as himself the Law personified. From the begin-~ ning there was rendered to Buddha what can only be described as worship, though it was not at first a bakt7, a devotion. No place is found in the early ‘Vehicle’ for grace or for prayer in any sense that religion can recognize. But Buddha places himself in a relation to his monks such as is bound to develop into a full-orbed worship with a service of love, when he says to them, ‘Whosoever would wait upon me, he should wait upon the sick.’! It is no surprise to find springing from these roots a doctrine of grace, a view of Buddha closely approaching to that of avafaras or descents, and a conception of the message of the Master as a gospel to be preached to all men, whose salvation.is something worthier for the saint to win than any #rvaza of egoistic contemplation. The birth of Buddha, as-M. Senart has pointed out,? was in reality not a birth but an avatéra, and it was by his own will that he chose to limit himself within the ordinary bounds of human life. It is nothing surprising to find that by the beginning of the Christian era the personality of Sakyamuni had been completely elevated to deity. In the ‘ Lotus of the True Law’ Buddha is not merely deva: he is devatideva. Even in earlier times a docetic heresy had arisen alleging his descent into the womb of his mother Maya to be merely an illusion and his manifestation to the world to be that not of his real self but of a phantom.* At the same time, however, we have evidence that the current of Theism flowing through Buddhism is not strong enough to restrain the polytheistic<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">20</a></sup> instincts of the common Indian worshipper. As a consequence Sakyamuni soon occupied no more than a position of primus inter pares, while Amitabha sits on the right hand or on the left of Buddha in paradise and Avalokita saves the faithful by his irresistible grace, like a cat bearing her young to safety in her mouth. Here the reappearance of the old sectarian Theisms is manifest, for both of these great Bodhisattvas are described as possessing solar characteristics, while the latter, according to Poussin ‘is the Visnu of the Buddhist’, exercising his grace in a manner that is described in the very metaphor adopted by one of the Vaisnavite schools of the later day.! . We have in fact to recognize that Buddhism is best understood as a portion of the great amorphous whole of Hinduism, if we use that ambiguous word to describe the entire course of the long evolution of the Indian religious spirit, When it passed beyond the borders of India, other influences entered powerfully into its working—Tibetan, Chinese, Japanese—but its history till well on into the Christian era is the history of a phase of Hinduism thatincludes:within it all the characteristic moods of the Hindu soul. As a consequence it contains, as we have seen, along with much else that seems difficult enough to reconcile with it, an undeniable theistic element, even distinct traces of the old mythology and superstitions in which the popular Theism has its roots. That this theistic strain persists within a professedly atheistic system, until it loses itself—corrupted and degraded—in polytheism and superstition, is due to certain characteristics of Buddhism present in it almost from the first. It was, to begin with, a religion of the spirit, recalling the worshipper from the barrenness of Gnosis and of ritual to piety and good conduct, and setting before them in Sakyamuni a being supernatural! and infinitely gracious, whom the heart could trust and could adore. The person of the Buddha at once gives the opportunity to faith, while his teaching makes clear what Yajfiavalkya had only groped after—that self-denial is the beginning of wisdom. To<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">21</a></sup> love oneself truly it is necessary that one love not oneself at all.! It may be, as M. Poussin suggests, that the Great Vehiclé ‘in giving a large place to devotion, to bhakti, in the discipline of salvation’, ‘opened the breaches to Tantrism’,? but that should not hide from us the fact that, however grossly it was corrupted, in that circle of Buddhist ideas a genuine theistic message must be recognized. , Had Buddhism at the same time been able to maintain the balance and spiritual sanity which characterized it in its earlier stages, it might have avoided so lamentable a conclusion. The title of ‘ teachers of the mean’, which the Buddhists claimed, was fitly borne by them so long as they emphasized, in full agreement with the demands of ethical religion, the need-of the occupation of the whole man with spiritual things., Not pvaj#aé, (intelligence) alone, as the Upanisad teachers were apt to suggest, is to be exercised, but it in due accord with other mental powers, with sraddha (faith), with virya (effort), with samadhi (contemplation) and with ssritz (mindfulness).? As the exaggeration of the place of knowledge in the Brahmanic speculation of the time was peculiarly fatal to a religious life in any sense of the word that Theism is aware of, so the recovery for religion of the whole inner man in the harmonious exercise of his spiritual faculties means at least the recovery;for the worshippers of the possibility of theistic religion. i And further we cannot but recognize a like tendency in the emphasis that Buddhism lays always upon its message of deliverance, which penetrates with its savour the whole system ‘even as is the great sea by the savour of salt’. :The influence of this thought had much to do, no doubt, with the development of the doctrine, until along with a theory of descents or ava/dras on the part of the Bodhisattva in later Buddhism goes, as its motive, a sense that the Bodhisattva’s duty requires him even to renounce Nirvana, that he may not only deliver himself but deliver<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">22</a></sup><sup id="fnref:p88-2"><a class="footnote-ref" href="#fn:p88-2">23</a></sup> suffering men.!'):We see them ‘rushing into Avichi (hell) like swans into a lotus pool’ in order to save creatures. They take upon themselves ‘the whole burden of the suffering of all creatures’, ‘in order to bear it in the regions of hell’. This doctrine of compassion and of grace belongs to the very essence of the most advanced theistic religion, and it is in it that we find the peculiar vitality of Mahayana which enabled it to prevail over the colder Hinayana.. The Bodhisat belongs to a far higher moral and spiritual region of ideas than the self-complacent Arahat, who is the ideal saint of the more orthodox system.. The same ardent spirit is seen in the missionary zeal of the Mahayana saints, in Purna the Apostle to the Sronaparantakas—a spirit far enough removed from the apathy of the canonical literature. {In all these respects Buddhism proves itself truly heir to the theistic inheritance in Indian religion, though one must recognize that in its later phases, turned prodigal, it squanders its precious heritage in the wildest and most fantastic excesses.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0081.jpg" alt="Page 81 of the scan: a picture, a plate or a page with little text." loading="lazy" width="550" height="880">
+<figcaption><strong>Scan page 81.</strong> Page 81 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 76–89 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Religious_Quest_of_India:_Indian_Theism_fro.../nid=240110">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p77-1">
+<p>The most advanced position taken up by early Buddhism is that presented in the Assaldyana Sutta, ‘the drift of which is to show the indifference of caste.’&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-2">
+<p>Kern, Geschiedenis, I, p. 14.&#160;<a class="footnote-backref" href="#fnref:p77-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>Poussin, Opinions, pp. 223, 224.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-2">
+<p>For evidence that even Jainism, in spite of its denial of a Supreme Spirit, could find room within itself for such devotion to a. personal Redeemer as is so often found in theistic faiths, see the BAzpala Stotra, translated by L. D. Barnett in his Heart of India, p. 45. than in any positive results they reach, consist their value and their fascination.&#160;<a class="footnote-backref" href="#fnref:p78-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>‘Our knowledge hides Him from us: by our ignorance He is known.’ Inge’s Christian Mysticism, p. 111; E. Caird’s Evolution of Religion, 1, p- 141.&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-2">
+<p>EB. Caird, Evolution of Theol. in the Greek Philosophers, 11, 307.&#160;<a class="footnote-backref" href="#fnref:p79-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>Poussin’s Opinions, p. 63.&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-2">
+<p>Senart’s Origines bouddhiques, p. 24.&#160;<a class="footnote-backref" href="#fnref:p80-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-3">
+<p>Opinions, pp. 241-8.&#160;<a class="footnote-backref" href="#fnref:p80-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>Majjhima-Nrkaya in Warren’s Buddhism in Translations, p. 122.&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-2">
+<p>Brihad, Up. 11. 6.&#160;<a class="footnote-backref" href="#fnref:p82-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>Parker's Studies in Chinese Religion.&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-2">
+<p>ERE, [Skt.] Samyutta Mikaya, I. 103.&#160;<a class="footnote-backref" href="#fnref:p83-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>Rhys Davids’s Dialogues of the Buddha, p. 81; Digha, 1.71.&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-2">
+<p>Cf. the repentance of the robber Ahimsaka or Angulimala in the Angulimdls Sutta of the Majjhima.&#160;<a class="footnote-backref" href="#fnref:p84-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-3">
+<p>Milinda, p. 207; S. BE. XXXV, p. 295; Rhys Davids in a note says that these words ‘look very like a personification of farma’,&#160;<a class="footnote-backref" href="#fnref:p84-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>Poussin’s Opinions, p. 70. [Skt.] Ibid., p. 135.&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-2">
+<p>Ibid., p. 134; Sumangalavilasini, I, p. 231; Magjhima, 11, p, 176.&#160;<a class="footnote-backref" href="#fnref:p85-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-3">
+<p>Milinda, p. 36; S.B. EH. XXXV, p. 56. Rhys Davids has a note on this passage that ‘although the Buddhist faith and the Christian faith are in things contradictory, the two conditions of heart are strikingly similar both in origin and in consequence’, } Mahdvagga, VIII. 26. * Légende, p. 270.&#160;<a class="footnote-backref" href="#fnref:p85-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-1">
+<p>Poussin’s Opinions, p. 237. ‘ERLE, p. 743'; Saddharmapundarika (S. BE, XX1, p. 301 n.).&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>See p. 110, 77/ra. ) Bodhicaryavatara, VIII. 173; Poussin’s Opinions, p. 299.&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-1">
+<p>Poussin’s Opinions, p. 412.&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-2">
+<p>See Visuddhi Magya, Chap. IV. ? Agvaghosa’s Awakening of Faith teaches that Buddha has three bodies --‘ the eternal substance of the Truth revealed by him’, which is his true body, as well as ‘the Buddha in enjoyment (samésoga)’, and ‘the Buddha incarnate or in kenosis (#érmdza), as, for example, Saikyamuni’. ‘In order to attain the ideal of enlightenment it is necessary for us to believe in any of these three aspects of Buddha’s personality, and to be saved by his grace (farigraha, lit. “grasping”).” Anesaki in E.R. [Skt.] p. 1608.&#160;<a class="footnote-backref" href="#fnref:p88-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="iii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. III">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. III
+</div>
+</div>
+</a>
+<a href="v.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. V">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. V
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
