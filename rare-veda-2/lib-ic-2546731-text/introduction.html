@@ -1,0 +1,776 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-2546731-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="katha-upanishad.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=48da8e47c0"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Books of the East (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE UPANISHADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="katha-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. KATHA-UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mundaka-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MUNDAKA-UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="taittiriyaka-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. TAITTIRIYAKA-UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brihadaranyaka-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. BRIHADARANYAKA-UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="svetasvatara-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SVETASVATARA-UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prasna-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PRASNA-UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maitrayava-brahmana-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. MAITRAYAVA-BRAHMANA-UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>THIS second volume completes the translation of the principal Upanishads to which Sankara appeals in his great commentary on the Vedanta-Sftras', viz.:</p>
+<p>1, KAandogya-upanishad,</p>
+<p>2 Talavakara or Kena-upanishad,</p>
+<p>3. Aitareya-upanishad,</p>
+<p>4. Kaushitaki-upanishad,</p>
+<p>5» VAgasaneyi or fs4-upanishad,</p>
+<p>6. Katka-upanishad,</p>
+<p>7. Musdaka-upanishad,</p>
+<p>8. Taittirfyaka-upanishad,</p>
+<p>9. Bréhad4razyaka-upanishad,</p>
+<p>Io. Svetdsvatara-upanishad,</p>
+<p>11, Pras#a-upanishad. These eleven have sometimes? been called the old and genuine Upanishads, though I should be satisfied to call them the eleven classical Upanishads, or the fundamental Upanishads of the Vedanta philosophy. Vidy4ramya*, in his ‘Elucidation of the meaning of all the Upanishads,’ Sarvopanishadarthanubhiti-prakasa, confines himself likewise to those treatises, dropping, however, the fsa, and adding the Maitrayasa-upanishad, of which I have given a translation in this volume, and the Nv#- simhottara-tapaniya-upanishad, the translation of which had to be reserved for the next volume.<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">1</a></sup><sup id="fnref:p12-2"><a class="footnote-ref" href="#fn:p12-2">2</a></sup><sup id="fnref:p12-3"><a class="footnote-ref" href="#fn:p12-3">3</a></sup> It is more difficult to determine which of the Upanishads were chosen by Sankara &#36;édeserving the honour of a special commentary. We possess his commentaries on the eleven Upanishads mentioned before’, with the exception of the Kaushitaki?-upanishad. We likewise possess his commentary on the MA4zdikya-upanishad, but we do not know for certain whether he left commentaries on any of the other Upanishads. Some more or less authoritative statements have been made that he wrote commentaries on some of the minor Upanishads, such as the Atharvasiras, Atharva-sikha, and the Nrzsimhat&amp;pant®. But as, besides Sankara#arya, the disciple of Govinda, there is Sankarananda, the disciple of Anandatman, another writer of commentaries on the Upanishads, it is possible that the two names may have been confounded by less careful copyists ‘. With regard to the Nrzsishatapani all uncertainty might seem to be removed, after Professor Ramamaya Tarkaratna has actually published its text with the commentary of Safkari#arya in the Bibliotheca Indica, Calcutta, 1871. But some uncertainty still remains. While at the end of each Khanda of the Nrisimha-pirvatdpani we read that the Bhashya was the work of the Paramahassa-parivragakikarya Sri-Sankara, the pupil of Govinda, we have no such information for the Nvrésimha-uttaratapani, but are told on the contrary that the words Sri-Govindabhagavat &amp;c. have been added at the end by the editor, because he thought fit todo so. This is, to say the least, very suspicious, and we must wait for further confirmation. There is another commentary on this Upanishad by Narayanabhadta, the son of Bhatéa Ratn4kara’, who is well known as the author of Dipikas on several Upanishads.,<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">4</a></sup><sup id="fnref:p13-2"><a class="footnote-ref" href="#fn:p13-2">5</a></sup><sup id="fnref:p13-3"><a class="footnote-ref" href="#fn:p13-3">6</a></sup><sup id="fnref:p13-4"><a class="footnote-ref" href="#fn:p13-4">7</a></sup> I subjoin a list of thirty of the smaller Upanishads, published by Professor RAamamaya Tarkaratna in the Bibtiotheca Indica, with the commentaries of Narayazabha/za. . Sira-upanishad, pp. 1~10; Dipika by Narayasa,pp.42-6o, . Garbha-upanishad, pp, 11-15; ”</p>
+<p>pp. 60-73. . Nadavindu-upanishad, pp. 15-17; » pp. 73-78. . Brahmavindu-upanishad, pp. 18-20;</p>
+<p>pp. 78-82. . Amritavindu-upanishad, pp. 21-25; ,, pp. 83-ro01. . Dhy4dnavindu-upanishad, pp. 26-28; _,,</p>
+<p>Ppp. 102-114, Tegovindu-upanishad, pp. 29-30; » pp. 114-118, . Yogasikh4-upanishad, pp. 31-32; ”</p>
+<p>pp. 118-122. Yogatattva-upanishad, pp. 33-34; s pp. 122-127. . Sanny4sa-upanishad, pp. 35-39; ”</p>
+<p>pp. 128-184, Aruneya-upanishad, pp. 39-41; ”</p>
+<p>pp. 184-196, . Brahmavidya-upanishad, pp. 197-203; ,, ibidem. . Kshuriké-upanishad, pp. 203-218; » . Xdlik4-upanishad, pp. 219-228; » . Atharvasikh4-upanishad, pp. 229-238; ,, . Brahma-upanishad, pp. 239-259; » . PrAzAgnihotra-upanishad, pp. 260-2713 ,, . Nilarudra-upanishad, pp. 272-280; . Kanthasruti-upanishad, pp. 281-294; ,, . Pizda-upanishad, pp. 295-298; ” . Atma-upanishad, pp. 299-303; » . Ramapfrvatapaniya-upanishad,</p>
+<p>PP- 304-358; » Raémottaratapantya-upanishad,</p>
+<p>PP. 359-384; » Hanumadukta-R4ma-upanishad,</p>
+<p>PP: 385-393; " Sarvopanishat-sdra#, pp. 394-404; ” Hamsa-upanishad, pp. 404-416; » Paramahamsa-upanishad, pp. 417~436; 5, Kaivalya-upanishad, pp. 456-464; ” Kaivalya-upanishad, pp. 465-479; Dipika by</p>
+<p>Satkarananda, 30. Garuda-upanishad, pp. 480 seq.; Dipika by</p>
+<p>Nardyaza, We owe to the same editor in the earlier numbers of the Bibliotheca the following editions NeisimhapOrvatapani-upanishad, with commentary. Nrisi»zhottaratapani-upanishad, with commentary. Shatkakra-upanishad, with commentary by Narayana. Lastly, Harafandra Vidyabhishama and Visvanatha SAstri have published in the Bibliotheca Indica an edition of the Gopalat4panf-upanishad, with commentary by Visvesvara. These editions of the text and commentaries of the Upanishads are no doubt very useful, yet there are many passages where the text is doubtful, still more where the commentaries leave us without any help. Whatever other scholars may think of the difficulty of translating the Upanishads, I can only repeat what I have said before, that I know of few Sanskrit texts pre-senting more formidable problems to the translator than these philosophical treatises. It may be said that most of them had been translated before. No doubt they have been, and a careful comparison of my own translation with those of my predecessors will show, I believe, that a small advance, at all events, has now been made towards a truer understanding of these ancient texts. But I know full well how much still remains to be done, both in restoring a correct text, and in discovering the original meaning of the Upanishads; and I have again and again had to translate certain passages tentatively only, or following the commentators, though conscious all the time that the meaning which they extract from the text cannot be the right one. As to the text, I explained in my preface to the first volume that I attempted no more than to restore the text, such as it must have existed at the time when Safkara wrote his commentaries. As Sankara lived during the ninth century A.D.', and as we possess no MSS. of so early a date, all reasonable demands of textual criticism would thereby seem to be satisfied. Yet, this is not quite so. We may draw such a line, and for the present keep within it, but scholars who hereafter take up the study of the<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">8</a></sup> Upanishads will probably have to go beyond. Where I had an opportunity of comparing other commentaries, besides those of Sankara, it became quite clear that they often followed a different text, and when, as in the case of the Maitrayana-brahmava-upanishad, I was enabled to collate copies which came from the South of India, the opinion which I have often expressed of the great value of Southern MSS. received fresh confirmation. The study of Grantha and other Southern MSS. will inaugurate, I believe, a new period in the critical treatment of Sanskrit texts, and the text of the Upanishads will, I hope, benefit quite as much as later texts by the treasures still concealed in the libraries of the Dekhan. The rule which I have followed myself, and which I have asked my fellow translators to follow, has been adhered to in this new volume also, viz. whenever a choice has to be made between what is not quite faithful] and what is not quite English, to surrender without hesitation the idiom rather than the accuracy of the translation. I know that all true scholars have approved of this, and if some of our critics have been offended by certain unidiomatic expressions occurring in our translations, all I can say is, that we shall always be most grateful if they would suggest translations which are not only faithful, but also idiomatic. For the purpose we have in view, a rugged but faithful translation seems to us more useful than a smooth but misleading one.</p>
+<p>However, we have laid ourselves open to another kind of censure also, namely, of having occasionally not been literal enough. It is impossible to argue these questions in general, but every translator knows that in many cases a literal translation may convey an entirely wrong meaning- I shall give at least one instance.</p>
+<p>My old friend, Mr. Nehemiah Goreh—at least I hope he will still allow me to call him so—in the ‘Occasional Papers on Missionary Subjects,’ First Series, No. 6, quotes, on Pp. 39, a passage from the XAindogya-upanishad, translates it into English, and then remarks that I had not translated it accurately. But the fault seems to me to lie entirely with him, in attempting to translate a passage without considering the whole chapter of which it forms a part. Mr, Nehemiah Goreh states the beginning of the story rightly when he says that a youth by name Svetaketu went, by the advice of his father, to a teacher to study under him. After spending twelve years, as was customary, with the teacher, when he returned home he appeared rather elated. Then the father asked him: Uta tam A4desam apréksho’ yendsrutam srutam bhavaty amatam matam avig#dtam vig#atam iti? I translated this: ‘Have you ever asked for that instruction by which we hear what cannot be heard, by which we perceive what cannot be perceived, by which we know what cannot be known?’ Mr. Nehemiah Goreh translates: ‘Hast thou asked (of thy teacher) for that instruction by which what is not heard becomes heard, what is not comprehended becomes comprehended, what is not known becomes known?’ I shall not quarrel with my friend for translating man by to comprehend rather than by to perceive. I prefer my own translation, because manas is one side of the common sensory {anta/karava), buddhi, the other ; the original difference between the two being, so far as I can see, that the manas originally dealt with percepts, the buddhi with concepts*. But the chief difference on which my critic lays stress is that I translated asrutam, amatam, and avig#4tam not by ‘not heard, not comprehended, not known,’ but by ‘what cannot be heard, what cannot be perceived, what cannot be known.’ Now, before finding fault, why did he not ask himself what possible reason I could have had for deviating from<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">9</a></sup><sup id="fnref:p17-2"><a class="footnote-ref" href="#fn:p17-2">10</a></sup><sup id="fnref:p17-3"><a class="footnote-ref" href="#fn:p17-3">11</a></sup> what cannot be known, rather than by unknown, as every one would be inclined to translate these words at first sight? If he had done so, he would have seen in a moment, that without the change which I introduced in the idiom, the trans- Jation would not have conveyed the sense of the original, nay, would have conveyed no sense at all. What could Svetaketu have answered, if his father had asked him, whether he had not asked for that instruction by which what is not heard becomes heard, what is not comprehended becomes comprehended, what is not known becomes known? He would have answered, ‘ Yes, I have asked for it; and from the first day on which I learnt the Siksha4, the ABC, I have every day heard something which I had not heard before, I have comprehended something which I had not comprehended before, I have known something which I had not known before.’ Then why does he say in reply, ‘ What is that instruction?’ Surely Mr. Nehemiah Goreh knew that the instruction which the father refers to, is the instruction regarding Brahman, and that in all which follows the father tries to lead his son by slow degrees to a knowledge of Brahman'., Now that Brahman is called again and again ‘that which cannot be seen, cannot be heard, cannot be perceived, cannot be conceived,’ in the ordinary sense of these words; can be learnt, in fact, from the Veda only*. It was in order to bring out this meaning that I translated asrutam not by ‘not heard,’ but by ‘not hearable,’ or, in better English, by ‘ what cannot be heard 3,’<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">12</a></sup><sup id="fnref:p18-2"><a class="footnote-ref" href="#fn:p18-2">13</a></sup><sup id="fnref:p18-3"><a class="footnote-ref" href="#fn:p18-3">14</a></sup> Any classical scholar knows how often we must translate invictus by invincible, and how Latin tolerates even invictissimus, which we could never render in English by ‘the most unconquered,’ but ‘the unconquerable.’ English idiom, therefore, and common sense required that avig#ata should be translated, not by inconceived, but by inconceivable, if the translation was to be faithful, and was to give to the reader a correct idea of the original. Let us now examine some other translations, to see whether the translators were satisfied with translating literally, or whether they attempted to translate thoughtfully. Anquetil Duperron’s translation, being in Latin, cannot help us much, He translates: ‘Non auditum, auditum fiat; et non scitum, scitum ; et non cognitum, cognitum.’</p>
+<p>Rajendrala! Mitra translates; ‘ Have you enquired of your tutor about that subject which makes the unheard-of heard, the unconsidered considered, and the unsettled settled?’</p>
+<p>He evidently knew that Brahman was intended, but his rendering of the three verbs is not exact.</p>
+<p>Mr, Gough (p. 43) translates: ‘Hast thou asked for that instruction by which the unheard becomes heard, the unthought thought, the unknown known?’</p>
+<p>But now let us consult a scholar who, in a very marked degree, always was 2 thoughtful translator, who felt a real interest in the subject, and therefore was never satisfied with mere words, however plausible. The late Dr. Ballantyne, in his translation of the Vedénta-S4ra}, had occasion to translate this passage from the A Aandogya-upanishad, and how did he translate it? ‘The eulogizing of the subject is the glorifying of what is set forth in this or that section (of the Veda); as, for example, in that same section, the sixth chapter of the A/#dndogya-upanishad, the glorifying of the Real, besides whom there is nought else, in the following terms: “Thou, O disciple, hast asked for that instruction whereby the unheard-of becomes heard, the inconceiv-<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">15</a></sup> able becomes conceived, and the unknowable becomes thoroughly known.”’ Dr. Ballantyne therefore felt exactly what I felt, that in our passage a strictly literal translation would be wrong, would convey no meaning, or a wrong meaning; and Mr. Nehemiah Goreh will see that he ought not to express blame, without trying to find out whether those whom he blames for want of exactness, were not in reality more scrupulously exact in their translation than he has proved himself to be. Mr. Nehemiah Goreh has, no doubt, great advantages in interpreting the Upanishads, and when he writes without any theological bias, his remarks are often very useful. Thus he objects rightly, I think, to my translation of a sentence in the same chapter of the A #4ndogya-upanishad, where the father, in answer to his son’s question, replies: ‘Sad eva, Somya, idam agra Asid ekam evddvitiyam.’ I had tried several translations of these words, and yet I see now that the one I proposed in the end is liable to be misunderstood. I had translated: ‘In the beginning, my dear, there was that only which is, one only, without a second.’ The more faithful translation would have been: ‘ The being alone was this in the beginning.’ But ‘the being’ does not mean in English that which is, 74 dv, and therefore, to avoid any misunderstanding, I translated ‘that which is.’ I might have said, however, ‘ The existent, the real, the true (satyam) was this in the beginning,’ just as in the Aitareya-upanishad we read: ‘The Self was all this, one alone, in the beginning*.’ But in that case I should have sacrificed the gender, and this in our passage is of great importance, being neuter, and not masculine.</p>
+<p>What, however, is far more important, and where Mr. Nehemiah Goreh seems to me to have quite misapprehended the original Sanskrit, is this, that sat, 76 dv, and Atma, the Self, are the subjects in these sentences, and not predicates. Now Mr. Nehemiah Goreh translates: ‘This was the existent one itself before, one only without a second ;’ and he<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">16</a></sup> explains: ‘This universe, before it was developed in the present form, was the existent one, Brahma, itself.’ This cannot be. If ‘idam,’ this, ie. the visible world, were the subject, how could the Upanishad go on and say, tad aikshata bahu sy4am pragayeyeti tat tego ’srigata, ‘that thought, may I be many, may I grow forth. It sent forth fire.’ This can be said of the Sat only, that is, the Brahman!, Sat, therefore, is the subject, not idam, for a Vedantist may well say that Brahman is the world, or sent forth the world, but not that the world, which is a mere illusion, was, in the beginning, Brahman. This becomes clearer still in another passage, Maitr. Up. VI, 17, where we read: Brahma ha va idam agra dsid eko ’nantad, ‘In the beginning Brahman was all this. He was one, and infinite.’ Here the transition from the neuter to the masculine gender shows that Brahman only can be the subject, both in the first and in the second sentence. In English it may seem to make little difference whether we say, ‘Brahman was this,’ or ‘this was Brahman.’ In Sanskrit too we find, Brahma khalv idam vava sarvam, ‘ Brahman indeed is all this’ (Maitr. Up. IV, 6),and Sarvas khalv idam Brahma, ‘all this is Brahman indeed’ (KAand, Up. III, 14, 1), But the logical meaning is always that Brahman was ail this, i.e. all that we see now, Brahman being the subject, idam the predicate, Brahman becomes idam, not idam Brahman.</p>
+<p>Thus the Pa#​#adasi, I, 18, says:</p>
+<p>Ek4dasendriyair yuktya sastrexadpy avagamyate</p>
+<p>YAvat kiméid bhaved etad idamsabdoditam gagat, which Mr. A. Venis (Pandit, V, p. 667) translates: ‘ Whatever may be apprehended through the eleven organs, by argument and revelation, i.e. the world of phenomena, is expressed by the word idam, this.’ The Pa#ékadast then goes on:</p>
+<p>Idam sarvam pura srzsh¢er ekam evadvitiyakam</p>
+<p>Sad evasin ndmarfipe nAstdm ity Aruver vakaA, This M.. Venis translates: ‘Previous to creation, all this<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">17</a></sup> was the existent (sat), one only without a second: name and form were not :—this is the declaration of the son of Arusa.’ This is no doubt a translation grammatically correct, but from the philosophical standpoint of the Vedanta, what is really meant is that, before the srishfi (which is not creation, but the sending forth of the world, and the sending forth of it, not as something real, but as a mere illusion), the Real alone, i.e. the Brahman, was, instead of this, i.e. instead of this illusory world. The illusion was not, but the Real, i.e. Brahman, was. What became, or what seemed to change, was Brahman, and therefore the only possible subject, logically, is Brahman, everything else being a predicate, and a phenomenal predicate only.</p>
+<p>If I were arguing with a European, not with an Indian scholar, I should venture to go even a step further, and try to prove that the idam, in this and similar sentences, does not mean this, i.e. this world, but that originally it was intended as an adverb, meaning now, or here. This use of idam, unsuspected by native scholars, is very frequent in Vedic literature, and instances may be seen in Boehtlingk’s Dictionary. In that case the translation would be: ‘ The real (rd dv), O friend, was here in the beginning.’ This meaning of idam, however, would apply only to the earliest utterances of ancient Brahmavdadins, while in later times idam was used and understood in the sense of all that is seen, the visible universe, just as iyam by itself is used in the sense of the earth.</p>
+<p>However, difficulties of this kind may be overcome, if once we have arrived at a clear conception of the general drift of the Upanishads. The real difficulties are of a very different character. They consist in the extraordinary number of passages which seem to us utterly meaningless and irrational, or, at all events, so far-fetched that we can hardly believe that the same authors who can express the deepest thoughts on religion and philosophy with clearness, nay, with a kind of poetical eloquence, could have uttered in the same breath such utter rubbish. Some of the sacrificial technicalities, and their philosophical interpretations with which the Upanishads abound, may perhaps in time assume a clearer meaning, when we shall have more fully mastered the intricacies of the Vedic ceremonial. But there will always remain in the Upanishads a vast amount of what we can only call meaningless jargon, and for the presence of which in these ancient mines of thought I, for my own part, feel quite unable to account. ‘ Yes,’ a friend of mine wrote to me, after reading some of the Sacred Books of the East, ‘you are right, how tremendously ahead of other sacred books is the Bible. The difference strikes one as almost unfairly great.’ So it does, no doubt. But some of the most honest believers and admirers of the Bible have expressed a similar disappointment, because they had formed their ideas of what a Sacred Book ought to he, theoretically, not historically. The Rev. J. M. Wilson, in his excellent Lectures on the Theory of Inspiration, p. 32, writes: ‘The Bible is so unlike what you would expect; it does not consist of golden sayings and rules of life; give explanations of the philosophical and social problems of the past, the present, and the future; contain teachings immeasurably unlike those of any other book; but it contains history, ritual, legislation, poetry, dialogue, prophecy, memoirs, and letters; it contains much that is foreign to your idea of what a revelation ought to be. But this is not all. There is not only much that is foreign, but much that is opposed, to your preconceptions. The Jews tolerated slavery, polygamy, and other customs and cruelties of imperfect civilisation. There are the vindictive psalms, too, with their bitter hatred against enemies,—psalms which we chant in our churches. How can we do so? There are stories of immorality, of treachery, of crime. How can we read them?’ Still the Bible has been and is a truly sacred, because 2 truly historical book, for there is nothing more sacred in this world than the history of man, in his search after his highest ideals. All ancient books which have once been called sacred by man, will have their lasting place in the history of mankind, and those who possess the courage, the perseverance, and the self-denial of the true miner, and of the true scholar, will find even in the darkest and dustiest shafts what they are seeking for,—real nuggets of thought, and precious jewels of faith and hope.</p>
+<p>THE KATAA-UPANISHAD.</p>
+<p>THE Katha-upanishad is probably more widely known than any other Upanishad. It formed part of the Persian translation, was rendered into English by Rammohun Roy, and has since been frequently quoted by English, French, and German writers as one of the most perfect specimens of the mystic philosophy and poetry of the ancient Hindus.</p>
+<p>It was in the year 1845 that I first copied at ‘Berlin the text of this Upanishad, the commentary of Sankara (MS. 127 Chambers’), and the gloss of Gopalayogin (MS. 224 Chambers). The text and commentary of Sankara and the gloss of Anandagiri have since been edited by Dr. Roer in the Bibliotheca Indica, with translation and notes. There are other translations, more or less perfect, by Rammohun Roy, Windischmann, Poley, Weber, Muir, Regnaud, Gough, and others. But there still remained many difficult and obscure portions, and I hope that in some at least of the passages where I differ from my predecessors, not excepting Sankara, I may have succeeded in rendering the original meaning of the author more intelligible than it has hitherto been. The text of the KaéAa-upanishad is in some MSS. ascribed to the Yagur-veda. In the Chambers MS. of the commentary also it is said to belong to that Veda’, and in the Muktikopanishad it stands first among the Upanishads of the Black Yagur-veda. According to Colebrooke (Miscellaneous Essays, I, 96, note) it is referred to the Sama-veda also. Generally, however, it is counted as one of the Atharvaza Upanishads. The reason why it is ascribed to the Yagur-veda, is probably because the legend of Nagiketas occurs in the Bréhmava of the Taittiriya Yagur-veda. Here we read Vagasravasa, wishing for rewards, sacrificed all his<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">18</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">19</a></sup> wealth, He had a son, called Natiketas. While he was still a boy, faith entered into him at the time when the cows that were to be given (by his father) as presents to the priests, were brought in, He said: ‘ Father, to whom wilt thou give me?’ He said so a second and third time. The father turned round and said to him: ‘To Death, I give thee.’ Then a voice said to the young Gautama, as he stood up: ‘He (thy father) said, Go away to the house of Death, I give thee to Death.’ Go therefore to Death when he is not at home, and dwell in his house for three nights without eating. If he should ask thee, ‘Boy, how many nights hast thou been here?’ say, ‘Three.’ When he asks thee, ‘What didst thou eat the first night?’ say, ‘Thy offspring. ‘What didst thou eat the second night?’ say, ‘Thy cattle.” ‘What didst thou eat the third night?’ say, ‘Thy good works.’</p>
+<p>He went to Death, while he was away from home, and he dwelt in his house for three nights without eating. When Death returned, he asked: ‘Boy, how many nights hast thou been here?’ He answered: ‘Three.’ ‘What didst thou eat the first night?’ ‘Thy offspring. ‘What didst thou eat the second night?’ ‘Thy cattle.’ ‘What didst thou eat the third night?’ ‘Thy good works.’</p>
+<p>Then he said: ‘My respect to thee, O venerable sir! Choose a boon.’<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">20</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">21</a></sup><sup id="fnref:p25-3"><a class="footnote-ref" href="#fn:p25-3">22</a></sup> Nadziketa, was used as a peg on which to hang the doctrines ofthe Upanishad. In its original form it may have constituted one Adhydya only, and the very fact of its division into two Adhyayas may show that the compilers of the Upanishad were sti]l aware of its gradual origin. We have no means, however, of determining its original form, nor should we even be justified in maintaining that the first Adhy4ya ever existed by itself, and that the second was added at a much later time. Whatever its component elements may have been before it was an Upanishad, when it was an Upanishad it consisted of six Vallis, neither more nor less.</p>
+<p>The name of valli, lit. creeper, as a subdivision of a Vedic work, is important. It occurs again in the Taittiriya Upanishads. Professor Weber thinks that valli, creeper, in the sense of chapter, is based on a modern metaphor, and was primarily intended for a creeper, attached to the sakhas or branches of the Veda’. More likely, however, it was used in the same sense as parvan, a joint, a shoot, a branch, ie. a division. Various attempts have been made to distinguish the more modern from the more ancient portions of our Upanishad*. No doubt there are peculiarities of metre, grammar, language, and thought which indicate the more primitive or the more modern character of certain verses. There are repetitions which offend us, and there are several passages which are clearly taken over from other Upanishads, where they seem to have had their original place. Thirty-five years ago, when I first worked at this Upanishad, I saw no difficulty in re-establishing what I thought the original text of the Upanishad must have been. I now feel that we know so little of the time and<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">23</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">24</a></sup> before expunging even the most modern-sounding lines from the original context of these Vedantic essays’. The mention of Dhatr#, creator, for instance (Katz. Up. II, 20), is certainly startling, and seems to have given rise to a very early conjectural emendation, But dhatr? and vidh&amp;trz occur in the hymns of the Rig-veda (X, 82, 2), and in the Upanishads (Maitr. Up. VI, 8}; and Dhatri, as almost a personal deity, is invoked with Pragapati in Rig-veda X, 184, 1. Deva, in the sense of God (Kark. Up. II, 12), is equally strange, but occurs in other Upanishads also (Maitr. Up. VI, 23; Svetésv. Up. J, 3). Much might be said about setu, bridge (Kath. Up. III, 2; Mund. Up. II, 2, 5), Adarsa, mirror (Kath. Up. VI, 5),as being characteristic of a later age. But setu is not a bridge, in our sense of the word, but rather a wall, a bank, a barrier, and occurs frequently in other Upanishads (Maitr. Up. VII, 7; KAand. Up. VIII, 4; Brzh. Up. IV, 4, 22, &amp;c.), while Adarsas, or mitrors, are mentioned in the Brthadéravyaka and the Srauta-sitras. Tili we know something more about the date of the first and the last composition or compilation of the Upanishads, how are we to tell what subjects and what ideas the first author or the last collector was familiar with ? To attempt the impossible may seem courageous, but it is hardly scholarlike. With regard to faulty or irregular readings, we can never know whether they are due to the original composers, the compilers, the repeaters, or lastly the writers of the Upanishads. It is easy to say that adresya (Mud. Up. I, 1, 6) ought to be adrisya; but who would venture to correct that form? Whenever that verse is quoted, it is quoted with adresya, not adrisya. The commentators themselves tell us sometimes that certain forms are either Vedic or due to carelessness (pramAdapatha) ; but that very fact shows that such a form, for instance, as samiy4ta (KAand. Up. I, 12, 3) rests on an old authority.</p>
+<p>No doubt, if we have the original text of an author, and can prove that his text was corrupted by later compilers<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">25</a></sup> or copyists or printers, we have a right to remove those later alterations, whether they be improvements or corruptions. But where, as in our case, we can never hope to gain access to original documents, and where we can only hope, by pointing out what is clearly more modern than the rest or, it may be, faulty, to gain an approximate conception of what the original composer may have had in his mind, before handing his composition over to the safe keeping of oral tradition, it is almost a duty to discourage, as much as lies in our power, the work of reconstructing an old text by so-called conjectural emendations or critical omissions.</p>
+<p>I have little doubt, for instance, that the three verses 16-18 in the first Valli of the Kassa-upanishad are later additions, but I should not therefore venture to remove them. Death had granted three boons to Natiketas, and no more. In a later portion, however, of the Upanishad (II, 3), the expression sriika vittamayi occurs, which I have translated by ‘the road which leads to wealth.’ As it is said that Nagiketas did not choose that sr7nka, some reader must have supposed that a sr7fika was offered him by Death. S7iika, however, meant commonly a string or necklace, and hence arose the idea that Death must have offered a neck- Jace as an additional gift to Na#iketas. Besides this, there was another honour done to Na#iketas by Mrityu, namely, his allowing the sacrifice which he had taught him, to be called by his name. This also, it was supposed, ought to have been distinctly mentioned before, and hence the insertion of the three verses 16-18, They are clumsily put in, for after punar evdha, ‘he said again, verse 16 ought not to have commenced by tam abravit, ‘he said to him.’ They contain nothing new, for the fact that the sacrifice is to be called after Naziketas was sufficiently indicated by verse 19, ‘ This, O Naéiketas, is thy fire which leads to heaven, which thou hast chosen as thy second boon.’ But so anxious was the interpolator to impress upon his hearers the fact that the sacrifice should in future go by that name, that, in spite of the metre, he inserted tavaiva, ‘of thee alone,’ in verse I9.</p>
+<p>THE MUNDAKA-UPANISHAD. TuIs is an Upanishad of the Atharva-veda. It is a Mantra-upanishad, i.e. it has the form of a Mantra. But, as the commentators observe, though it is written in verse, it is not, like other Mantras, to be used for sacrificial purposes. Its only object is to teach the highest knowledge, the knowledge of Brahman, which cannot be obtained either by sacrifices or by worship (updsana), but by such teaching only as is imparted in the Upanishad. A man may a hundred times restrain his breath, &amp;c., but without the Upanishad his ignorance does not cease. Nor is it right to continue for ever in the performance of sacrificial and other good works, if one wishes to obtain the highest knowledge of Brahman. The Sanny4sin alone, who has given up everything, is qualified to know and to become Brahman. And though it might seem from Vedic legends that Gvshasthas also who continued to live with their families, performing all the duties required of them by law, had been in possession of the highest knowledge, this, we are told, is a mistake. Works and knowledge can be as little together as darkness and light.</p>
+<p>This Upanishad too has been often translated since it first appeared in the Persian translation of Dara Shukoh. My own copy of the text and Sankara’s commentary from the MS. in the Chambers Collection was made in October 1844. Both are now best accessible in the Bibliotheca Indica, where Dr. Roer has published the text, the commentary by Sankara, a gloss by Anandagé#ana, and an English translation with notes.</p>
+<p>The title of the Upanishad, Musdaka, has not yet been explained. The Upanishad is called Musdaka-upanishad, and its three chapters are each called Musdakam, Native commentators explain it as the shaving Upanishad, that is, as the Upanishad which cuts off the errors of the mind, like a razor. Another Upanishad also is called Kshurika, the razor, @ name which is explained in the text itself as meaning an instrument for removing illusion and error. The title is all the more strange because Mundaka, in its commonest acceptation, is used as a term of reproach for Buddhist mendicants, who are called ‘ Shavelings,’ in opposition to the Brahmans, who dress their hair carefully, and often display by its peculiar arrangement either their family or their rank. Many doctrines of the Upanishads are, no doubt, pure Buddhism, or rather Buddhism is on many points the consistent carrying out of the principles laid down in the Upanishads, Yet, for that very reason, it seems impossible that this should be the origin of the name, unless we suppose that it was the work of a man who was, in one sense, a Mumdaka, and yet faithful to the Brahmanic law.</p>
+<p>III.</p>
+<p>THE TAITTIRIYAKA-UPANISHAD. THE Taittiriyaka-upanishad seems to have had its original place in the Taittiriya-Aravyaka. This Aramyaka consists, as Rajendralal Mitra has shown in the Introduction to his edition of the work in the Bibliotheca Indica, of three portions, Out of its ten Prap&amp;sdakas, the first six form the Aranyaka proper, or the Karma-kazda, as S&amp;yaza writes. Then follow Prap4zdakas VII, VIH, and IX, forming the Taittiriyaka-upanishad ; and lastly, the tenth Prapazsaka, the YAg#iki or Mahandrayama-upanishad, which is called a Khila, and was therefore considered by the Brahmans themselves as a later and supplementary work.</p>
+<p>Sankara, in his commentary on the Taittiriyaka-upanishad, divides his work into three Adhydyas, and calls the first Siksh4-valli, the second the Brahm4nanda-valli, while he gives no special name to the Upanishad explained in the third Adhyaéya. This, however, may be due to a mere accident, for whenever the division of the Taittiriyaka-upanishad into Vallis is mentioned, we always have three’, the<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">26</a></sup></p>
+<p>i, the Brahmananda-valli, and the Bhrigu-valli?. Properly, however, it is only the second Anuvdka of the seventh Prapaékakea which deserves and receives in the text itself the name of Sikshadhydya, while the rest of the first Valli ought to go by the name of Samhita-upanishad 4, or Samhiti-upanishad, Sayana', in his commentary on the Taittiriya-Aranyaka, explains the seventh chapter, the Sikshadhydya (twelve anuvakas), as Samhiti-upanishad. His commentary, however, is called Siksha-bh4shya. The same SAyava treats the eighth and ninth PrapasAakas as the Varuvy-upanishad 4. The Ananda-valli and Bhrigu-valli are quoted among the Upanishads of the Atharvana ® At the end of each Vallt there is an index of the Anuv&amp;kas which it contains. That at the end of the first Valli is intelligible. It gives the Pratikas, i.e. the initial words, of each Anuvdka, and states their number as twelve. At the end of the first Anuvdka, we have the final words ‘satyam vadishyami,’ and pa#éa a, i.e. five short paragraphs at the end. At the end of the second Anuvéka, where we expect the final words, we have the initial, i.e. siksham, and then pavka, i.e. five sections in the Anuvaéka, At the end of the third Anuvika, we have the final words, but no number of sections. At the end of the fourth Anuvdka, we have the final words of the three sections, followed by one para- ‘graph ; at the end of the fifth Anuvaka, three final words, and two paragraphs, though the first paragraph belongs clearly to the third section. In the sixth Anuvaka, we have the final words of the two Anuvakas, and one paragraph, In the seventh Anuvdka, there is the final word<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">27</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">28</a></sup><sup id="fnref:p31-3"><a class="footnote-ref" href="#fn:p31-3">29</a></sup><sup id="fnref:p31-4"><a class="footnote-ref" href="#fn:p31-4">30</a></sup> sarvam, and one paragraph added. In the eighth Anuv4ka, we have the initial word, and the number of sections, viz. ten. In the ninth Anuvaka, there are the final words of one section, and six paragraphs. In the tenth Anuvaka, there is the initial word, and the number of paragraphs, viz. six. In the eleventh Anuvdka, we have the final words of four sections, and seven paragraphs, the first again forming an integral portion of the last section. The twelfth Anuvaka has one section, and five paragraphs. If five, then the santi would here have to be included, while, from what is said afterwards, it is clear that as the first word of the Vaili is sam nak, so the last is vaktéram.</p>
+<p>In the second Valli the index to each Anuvaka is given at the end of the Valli. tst Anuvéka: pratika: brahmavid, and some other catchwords, idam, ayam, idam. Number of sections, 21. and Anuvaka: pratika: ann4d, and other catchwords;</p>
+<p>last word, puékha. Sections, 26. ard Anuvaka: pratika: prazam, and other catchwords;</p>
+<p>last word, pu&amp;éka,. Sections, 22. 4th Anuvéka: pratika: yata#, and other catchwords;</p>
+<p>last word, puééha. Sections, 18. 5th Anuvaka: pratika: vig#z4nam, and other catchwords;</p>
+<p>last word, pu&amp;éa. Sections, 22. 6th Anuvaka: pratika: asanneva, then atha (deest in</p>
+<p>Taitt. Ar. 7), Sections, 28. 7th Anuvadka: pratika: asat. Sections, 16. 8th Anuvaéka: pratika: bhishdsmat, and other catchwords ; last word, upasankrdmati. Sections, 51. gth Anuvaka: pratika: yata#—kutastana; then tam</p>
+<p>(deest in Taitt. Ar.). Sections, 11.</p>
+<p>In the third Valli the Anukramasf stands at the end. 1. The first word, bhvégué, and some other catchwords.</p>
+<p>Sections, 13. 2. The first word, annam. Sections, 12. 3. The first word, prazam. Sections, 12. 4. The first word, manaé#, Sections, 12. 5. The first word, vig#idnam, and some other words, Sections, 12, 6. The first word, Ananda, and some other words. Sections, Io. 7. The first words, annam na nindy&amp;t, prasza%, sariram.</p>
+<p>Sections, 11, 8, The first words, annaw na parigakshita, Apo gyotiA.</p>
+<p>S ctions, 11. g. The first words, annam bahu kurvita prithivim 4k4sa.</p>
+<p>Sections, 11. to, The first words, na ka#​#ana. Sections 61. The last words of each section are given for the tenth Anuvaka.</p>
+<p>THE BRJHADARAVYAKA-UPANISHAD.</p>
+<p>THIS Upanishad has been so often edited and discussed that it calls for no special remarks, It forms part of the Satapatha-brahmava. In the MAdhyandina-sakh4 of that Brahma#a, which has been edited by Professor Weber, the Upanishad, consisting of six adhydyas, begins with the fourth adhy4ya (or third prapAzsaka) of the fourteenth book.</p>
+<p>There is a commentary on the Brzhad4ranyaka-upanishad by Dvivedasrinérayavasinu Dvivedagaiga, which has been carefully edited by Weber in his great edition of the Satapatha-brahmawa from a MS. in the Bodleian Library, formerly belonging to Dr. Mill, in which the Upanishad is called Madhyandiniya-brahmava-upanishad. In the Kazva-sakha the Brzhadarazyaka-upanishad forms the seventeenth book of the Satapatha-brahmava, consisting of six adhydyas. As Sankara’s commentary and the gloss of Anandatirtha, edited by Dr. Roer in the Bibliotheca Indica, follow the KAazva-sakh4, I have followed the same text in my translation. Besides Dr. Roer’s edition of the text, commentary, and gloss of this Upanishad, there is Poley’s edition of the text. There is also a translation of it by Dr. Roer, with large extracts from Safkara's commentary.</p>
+<p>THE SVETASVATARA-UPANISHAD. THE Svetasvatara-upanishad has been handed down as one of the thirty-three Upanishads of the Taittiriyas, and though this has been doubted, no real argument has ever been brought forward to invalidate the tradition which represents it as belonging to the Taittirlya or Black Yagur-veda. It is sometimes called Svetasvataranam Mantropanishad (p. 274), and is frequently spoken of in the plural, as Svetasvataropanishada#. At the end of the last Adhydya we read that Svetasvatara told it to the best among the hermits, and that it should be kept secret, and not be taught to any one except to a son or a regular pupil. It is also called Svetasva}, though, it would seem, for the sake of the metre only, The Svetasvataras are mentioned as a Sakha?, subordinate to the Karakas; but of the literature belonging to them in particular, nothing is ever mentioned beyond this Upanishad.</p>
+<p>Svetasvatara means a white mule, and as mules were known and prized in India from the earliest times, Svetasvatara, as the name of a person, is no more startling than Svetasva, white horse, an epithet of Arguna. Now as no one would be likely to conclude from the name of one of the celebrated Vedic Xzshis, Syv4sva, i.e. black horse, that negro influences might be discovered in his hymns, it is hardly necessary to say that all speculations as to Christian influences, or the teaching of white Syro-Christian missionaries, being indicated by the name of Svetdsvatara, are groundless °,</p>
+<p>The SvetAsvatara-upanishad holds a very high rank among the Upanishads. Though we cannot say that it is quoted by name by Badardyaza in the Vedanta-sfitras,<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">31</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">32</a></sup><sup id="fnref:p34-3"><a class="footnote-ref" href="#fn:p34-3">33</a></sup> it is distinctly referred to as sruta or revealed'. It is one of the twelve Upanishads chosen by Vidy4razya in his Sarvopanishad-arthanabhitiprakasa, and it was singled out by Sankara as worthy of a special commentary. The Svetasvatara-upanishad seems to me one of the most difficult, and at the same time one of the most interesting works of its kind. Whether on that and on other grounds it should be assigned to a more ancient or to a more modern period is what, in the present state of our knowledge, or, to be honest, of our ignorance of minute chronology during the Vedic period, no true scholar would venture to assert. We must be satisfied to know that, as a class, the Upanishads are presupposed by the Kalpasitras, that some of them, called Mantra-upanishads, form part of the more modern Samhités, and that there are portions even in the Rig-veda-samhita? for which the name of Upanishad is claimed by the Anukramamis. We find them most frequent, however, during the Brahmamaperiod, in the Brahmamas themselves, and, more especially, in those portions which are called Arazyakas, while a large number of them is referred to the Atharva-veda. That, in imitation of older Upanishads, similar treatises were composed to a comparatively recent time, has, of course, long been known ®,</p>
+<p>But when we approach the question whether among the ancient and genuine Upanishads one may be older than the other, we find that, though we may guess much, we can prove nothing. The Upanishads belonged to Parishads or settlements spread all over India. There is a stock of ideas, even of expressions, common to most of them. Yet, the ideas collected in the Upanishads cannot al] have grown up in one and the same place, still less in regular succession, They must have had an independent growth, determined by individual and local influences, and opinions which in one village might seem far advanced, would in another be looked upon as behind the world. We may<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">34</a></sup> admire the ingeniousness of those who sometimes in this, sometimes in that peculiarity see a clear indication of the modern date of an Upanishad, but to a conscientious scholar such arguments are really distasteful for the very sake of their ingeniousness. He knows that they will convince many who do not know the real difficulties; he knows they will have to be got out of the way with no small trouble, and he knows that, even if they should prove true in the end, they will require very different support from what they have hitherto received, before they can be admitted to the narrow circle of scientific facts. While fully admitting therefore that the SvetAsvatara-upanishad has its peculiar features and its peculiar difficulties, I must most strongly maintain that no argument that has as yet been brought forward, seems to me to prove, in any sense of the word, its modern character.</p>
+<p>It has been said, for instance, that the Svetdsvatara-upanishad is a sectarian Upanishad, because, when speaking of the Highest Self or the Highest Brahman, it applies such names to him as Hara (I, 10), Rudra (11,17; Ill,2; 43 IV, 12; 21; 22), Siva (II1,14; IV, 10}, Bhagavat (III, 14}, Agni, Aditya, Vayu, &amp;c. (IV, 2). But here it is simply taken for granted that the idea of the Highest Self was developed first, and, after it had reached its highest purity, was lowered again by an identification with mythological and personal deities. The questions whether the conception of the Highest Self was formed once and once only, whether it was formed after all the personal and mythological deities had first been merged into one Lord (Pragapati), or whether it was discovered behind the veil of any other name in the mythological pantheon of the past, have never been mooted, Why should not an ancient Rishi have said: What we have hitherto called Rudra, and what we worship as Agni, or Siva, is in reality the Highest Self, thus leaving much of the ancient mythological phraseology to be used with a new meaning? Why should we at once conclude that late sectarian worshippers of mythological gods replaced again the Highest Self, after their fathers had discovered it, by their own sectarian names? If we adopt the former view, the Upanishads, which stil! show these rudera of the ancient temples, would have to be considered as more primitive even than those in which the idea of the Brahman or the Highest Self has reached its utmost purity.</p>
+<p>It has been considered a very strong argument in support of the modern and sectarian character of the Svetasvatara-upanishad, that ‘it inculeates what is called Bhakti}, or implicit reliance on the favour of the deity worshipped.’ Now it is quite true that this Upanishad possesses a very distinct character of its own, by the stress which it lays on the personal, and sometimes almost mythical character of the Supreme Spirit; but, so far from inculcating bhakti, in the modern sense of the word, it never mentions that word, except in the very last verse, a verse which, if necessary, certain critics would soon dispose of as a palpable addition. But that verse says no more than this: ‘If these truths (of the Upanishad) have been told to a high-minded man, who feels the highest devotion for God, and for his Guru as for God, then they will shine forth indeed.” Does that prove the existence of Bhakti as we find it in the Again, it has been said that the Svet4svatara-upanishad is sectarian in a philosophical sense, that it is in fact an Upanishad of the Sankhya system of philosophy, and not of the Vedanta. Now I am quite willing to admit that, in its origin, the Ved4nta philosophy is nearer to the Vedic literature than any other of the six systems of philosophy, and that if we really found doctrines, peculiar to the Sankhya, and opposed to the Vedanta, in the Svet4svataraupanishad, we might feel inclined to assign to our Upanishad a later date. But where is the proof of this? No doubt there are expressions in this Upanishad which remind us of technical terms used at a jater time in the Sankhya system of philosophy, but of Sankhya doctrines, which I had myself formerly suspected in this Upanishad,<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">35</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">36</a></sup> I can on closer study find very little. I think it was Mr. Gough who, in his Philosophy of the Upanishads, for the first time made it quite clear that the teaching of our Upanishad is, in the main, the same as that of the other Upanishads. ‘The Svet4svatara-upanishad teaches,’ as he says, ‘the unity of souls in the one and only Self; the unreality of the world as a series of figments of the self-feigning world-fiction; and as the first of the fictitious emanations, the existence of the Demiurgos or universal soul present in every individual soul, the deity that projects the world out of himself, that the migrating souls may find the recompense of their works in former lives.’ I do not quite agree with this view of the Isvara, whom Mr. Gough calls the Demiurgos, but he seems to me perfectly right when he says that the Svet4svatara-upanishad propounds in Sankhya terms the very principles that the SafAkhya philosophers make it their business to subvert. One might doubt as to the propriety of calling certain terms ‘Sankhya terms’ in a work written at a time when a Sankhya philosophy, such as we know it as a system. had as yet no existence, and when the very name sankhya meant something quite different from the Sankhya system of Kapila. Sankhya is derived from sankhy4, and that meant counting, number, name, corresponding very nearly to the Greek Adyos. Sahkhya, as derived from it, meant otiginally no more than theoretic philosophy, as opposed to yoga, which meant originally practical religious exercises and penances, to restrain the passions and the senses in general. Al! other interpretations of these words, when they had become technical names, are of later date.</p>
+<p>But even in their later forms, whatever we may think of the coincidences and differences between the Sankhya and Vedanta systems of philosophy, there is one point on which they are diametrically opposed. Whatever else the Sankhya may be, it is dualistic; whatever else the Vedanta may be, it is monistic. In the Sankhya, nature, or whatever else we may call it, is independent of the purusha; in the Vedanta it is not. Now the Svetasvatara-upanishad states distinctly that nature, or what in the Saéikhya philosophy view, the Upanishads, which still show these rudera of the ancient temples, would have to be considered as more primitive even than those in which the idea of the Brah~ man or the Highest Self has reached its utmost purity.</p>
+<p>It has been considered a very strong argument in support of the modern and sectarian character of the Svetasvatara-upanishad, that ‘it inculcates what is called Bhakti’, or implicit reliance on the favour of the deity worshipped.’ Now it is quite true that this Upanishad possesses a very distinct character of its own, by the stress which it Jays on the personal, and sometimes almost mythical character of the Supreme Spirit; but, so far from inculcating bhakti, in the modern sense of the word, it never mentions that word, except in the very last verse, a verse which, if necessary, certain critics would soon dispose of as a palpable addition. But that verse says no more than this: ‘If these truths (of the Upanishad) have been told to a high-minded man, who feels the highest devotion for God, and for his Guru as for God, then they will shine forth indeed.’ Does that prove the existence of Bhakti as we find it in the Sandilya-sitras?? Again, it has been said that the Svet4svatara-upanishad is sectarian in a philosophical sense, that it is in fact an Upanishad of the Sankhya system of philosophy, and not of the Vedanta. Now I am quite willing to admit that, in its origin, the Vedanta philosophy is nearer to the Vedic literature than any other of the six systems of philosophy, and that if we really found doctrines, peculiar to the Sankhya, and opposed to the Vedanta, in the Svetasvatara-upanishad, we might feel inclined to assign to our Upanishad a Jater date. But where is the proof of this? No doubt there are expressions in this Upanishad which remind us of technical terms used at a later time in the Sankhya system of philosophy, but of Sadnkhya doctrines, which I had myself formerly suspected in this Upanishad,<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">37</a></sup><sup id="fnref:p39-2"><a class="footnote-ref" href="#fn:p39-2">38</a></sup> I can on closer study find very little. I think it was Mr. Gough who, in his Philosophy of the Upanishads, for ‘the first time made it quite clear that the teaching of our Upanishad is, in the main, the same as that of the other Upanishads. ‘The Svet4svatara-upanishad teaches,’ as he says, ‘the unity of souls in the one and only Self; the unreality of the world as a series of figments of the self-feigning world-fiction; and as the first of the fictitious emanations, the existence of the Demiurgos or universal soul present in every individual soul, the deity that projects the world out of himself, that the migrating souls may find the recompense of their works in former lives.’</p>
+<p>I do not quite agree with this view of the fsvara, whom Mr. Gough calls the Demiurgos, but he seems to me perfectly right when he says that the Svetdrvatara-upanishad propounds in Sankhya terms the very principles that the Sankhya philosophers make it their business to subvert. One might doubt as to the propriety of calling certain terms ‘Sankhya terms’ in a work written at a time when a Saikhya philosophy, such as we know it as a system, had as yet no existence, and when the very name s4nkhya meant something quite different from the Sénkhya system of Kapila. Sankhya is derived from safkhy&amp;, and that meant counting, number, name, corresponding very nearly to the Greek Adyos. Sankhya, as derived from it, meant originally no more than theoretic philosophy, as opposed to yoga, which meant originally practical religious exercises and penances, to restrain the passions and the senses in general. All other interpretations of these words, when they had become technical names, are of later date.</p>
+<p>But even in their later forms, whatever we may think of the coincidences and differences between the Sankhya and Vedanta systems of philosophy, there is one point on which they are diametrically opposed. Whatever else the Sankhya may be, it is dualistic; whatever else the Vedanta may be, it is monistic. In the S4fkhya, nature, or whatever else we may call it, is independent of the purusha; in the Vedanta it is not. Now the Svetésvatara-upanishad states distinctly that nature, or what in the Sankhya philosophy is intended by Pradh4na, is not an independent power, but a power (sakti) forming the very self of the Deva. ‘Sages,’ we read, ‘devoted to meditation and concentration, have seen the power belonging to God himself, hidden in its own qualities.’ What is really peculiar in the Svet4svatara-upanishad is the strong stress which it lays on the personality of the Lord, the fsvara. Deva, in the passage quoted, is perhaps the nearest approach to our own idea of a personal God, though without the background which the Vedanta always retains for it. It is God as creator and ruler of the world, as isvara, lord, but not as Paramdtman, or the Highest Self. The Paramatman constitutes, no doubt, his real essence, but creation and creator have a phenomenal character only’, The creation is m4yA, in its original sense of work, then of phenomenal work, then of illusion. The creator is mayin, in its original sense of worker or maker, but again, in that character, phenomenal only*% The Guvas or qualities arise, according to the Vedanta, from prakriti or mayd4, within, not beside, the Highest Self, and this is the very idea which is here expressed by ‘the Self-power of God, hidden in the guaas or determining qualities, How easily that sakti or power may become an independent being, as M4y&amp;, we see in such verses as:</p>
+<p>Sarvabhiteshu sarvatman y4 saktir aparabhava</p>
+<p>Gurasrayé namas tasyai sasvatayai paresvara*, But the important point is this, that in the Svetasvatara-upanishad this change has not taken place. Throughout the whole of it we have one Being only, as the cause of everything, never two. Whatever Sankhya philosophers<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">39</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">40</a></sup><sup id="fnref:p41-3"><a class="footnote-ref" href="#fn:p41-3">41</a></sup><sup id="fnref:p41-4"><a class="footnote-ref" href="#fn:p41-4">42</a></sup><sup id="fnref:p41-5"><a class="footnote-ref" href="#fn:p41-5">43</a></sup> support of a dualistic philosophy such as the Sankhya, as a system, decidedly is.</p>
+<p>If we want to understand, what seems at first sight contradictory, the existence of a God, a Lord, a Creator, 2 Ruler, and at the same time the existence of the super-personal Brahman, we must remember that the orthodox view of the Vedanta? is not what we should call Evolution, but Iilusion. Evolution of the Brahman, or Pariz4ma, is heterodox, illusion or Vivarta is orthodox Vedanta. Brahman is a concept involving such complete perfection that with it evolution, or a tendency towards higher perfection, is impossible. If therefore there is change, that change can only be illusion, and can never claim the same reality as Brahman. To put it metaphorically, the world, according to the orthodox Vedantin, does not proceed from Brahman as a tree from a germ, but as a mirage from the rays of the sun. The world is, as we express it, phenomenal only, but whatever objective reality there is in it, is Brahman, ‘das Ding an sich, as Kant might call it. Then what is [svara or Deva, the Lord or God? The answers given to this question are not very explicit. Historically, no doubt, the idea of the fsvara, the personal God, the creator and ruler, the omniscient and omnipotent. existed before the idea of the absolute Brahman, and after the idea of the Brahman had been elaborated, the difficulty of effecting a compromise between the two ideas, had to be overcome. fsvara, the Lord, is Brahman, for what else could he be? But he is Brahman under a semblance, the semblance, namely, of a personal creating and governing God. He is not created, but is the creator, an office too low, it was supposed, for Brahman. The power which enabled {svara to create, was a power within him, not independent of him, whether we call it Devatmasakti, May4, or Prakriti. That power is really inconceivable, and it has assumed such different forms in the mind of different VedAntists, that in the end MAy4 herself is represented as the creating power, nay, as having created fsvara himself. In our Upanishad, however, fsvara is the creator, and though, philosophically speaking, we should say that he was conceived as phenomenal, yet we must never forget that the phenomenal is the form of the real, and fsvara therefore an aspect of Brahman’. ‘This God,’ says Pramdda Dasa Mitra’, ‘is the spirit conscious of the universe. Whilst an extremely limited portion, and that only of the material universe, enters into my consciousness, the whole of the conscious universe, together, of course, with the material one that hangs upon it, enters into the consciousness of God.’ And again, ‘Whilst we (the givdtmans) are subject to May4, Maya is subject to [svara. If we truly know {svara, we know him as Brahman; if we truly know ourselves, we know ourselves as Brahman. This being so, we must not be surprised if sometimes we find {svara sharply distinguished from Brahman, whilst at other times fsvara and Brahman are interchanged.’ Another argument in support of the sectarian character of the Svetésvatara-upanishad is brought forward, not by European students only, but by native scholars, namely, that the very name of Kapila, the reputed founder of the Sankhya philosophy, occurs in it. Now it is quite true that if we read the second verse of the fifth Adhyaya by itself, the occurrence of the word Kapila may seem startling. But if we read it in connection with what precedes and follows, we shall see hardly anything unusual in it. It says:</p>
+<p>‘It is he who, being one only, rules over every germ (cause), over all forms, and over all germs; it is he who, in the beginning, bears in his thoughts the wise son, the fiery, whom he wished to look on while he was born.’</p>
+<p>Now it is quite clear to me that the subject in this verse is the same as in IV, 11, where the same words are used, and where yo yonim yonim adhitishtAaty eka refers clearly to Brahman, It is equally clear that the prasfta, the son, the offspring of Brahman, in the Vedanta sense, can only be the same person who is elsewhere called Hiranyagarbha,<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">44</a></sup><sup id="fnref:p43-2"><a class="footnote-ref" href="#fn:p43-2">45</a></sup> the personified Brahman. Thus we read before, III, 4, ‘ He the creator and supporter of the gods, Rudra, the great seer (maharshi), the lord of all, formerly gave birth to Hirazyagarbha ;’ and in IV, 11, we have the very expression which is used here, namely, ‘that he saw Hirasyagarbha being born.’ Unfortunately, a new adjective is applied in our verse to Hirawzyagarbha, namely, kapila, and this has called forth interpretations totally at variance with the general tenor of the Upanishad. If, instead of kapilam, reddish, fiery’, any other epithet had been used of Hirasyagarbha, no one, I believe, would have hesitated for a moment to recognise the fact that our text simply Tepeats the description of Hirazyagarbha in his relation to Brahman, for the other epithet rishim, like maharshim, is too often applied to Brahman himself and to Hirasyagarbha to require any explanation.</p>
+<p>But it is a well known fact that the Hindus, even as early as the Brahmasza-period, were fond of tracing their various branches of knowledge back to Brahman or to Brahman Svayambhd and then through Pragapati, who even in the Rig-veda (X, 121, 10) replaces Hirawyagarbha, and sometimes through the Devas, such as Mrityu, Vayu, Indra Agni ®, &amp;c., to the various ancestors of their ancient families.</p>
+<p>In the beginning of the Murdakopanishad we are told that Brahman told it to Atharvan, Atharvan to Angir, Aagir to Satyavaha Bharadvaga, Bhéradvaga to Angiras, Afigiras to Saunaka. Manu, the ancient lawgiver, is called both Hairazyagarbha and Svayambhuva, as descended from Svayambhu or from Hirazyagarbha*. Nothing therefore was more natural than that the same tendency should have led some one to assign the authorship of a great philosophical system like the Sankhya to Hirazyagarbha, if not to Brahman Svayambhi. And if the name of Hirawyagarbha had been used already for the ancestors of other sages, and the inspirers of other systems, what could be more natural than that another name of the same Hiravya-<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">46</a></sup><sup id="fnref:p44-2"><a class="footnote-ref" href="#fn:p44-2">47</a></sup> garbha should be chosen, such as Kapila. if we are told that Kapila handed his knowledge to Asuri, Asuri to Pa#- kasikha, this again is in perfect keeping with the character of literary tradition in India. Asuri occurs in the Vamsas of the Satapatha-brahmama (see above, pp. 187, 226) ; Pastkasikha?, having five tufts, might be either a general name or a proper name of an ascetic, Buddhist or otherwise. He is quoted in the Sankhya-sitras, V, 32; VI, 68.</p>
+<p>But after ali this was settled, after Kapila had been accepted, like Hirazyagarbha, as the founder of a great system of philosophy, there came a reaction. People had now learnt to believe in a real Kapila, and when looking out for credentials for him, they found them wherever the word Kapila occurred in old writings, The question whether there ever was a real historical person who took the name of Kapila and taught the Saakhya-sttras, does not concern us here. I see no evidence for it. What is instructive is this, that our very passage, which may have suggested at first the name of Kapila, as distinct from Hiranyagarbha Kapila, was later on appealed to to prove the primordial existence of a Kapila, the founder of the SAnkhya philosophy. However, it requires but a very slight acquaintance with Sanskrit literature and very little reflection in order to see that the author of our verse could never have dreamt of elevating a certain Kapila, known to him as a great philosopher, if there ever was such a man, to a divine rank *. Hirawyagarbha kapila may have given‘birth to Kapila, the hero of the Saakhya philosophers, but Kapila, a real human person, was never changed into Hirawyagarbha kapila. Let us see now what the commentators say. Sankara first explains kapilam by kanakam* kapilavaryam.... Hiravyagarbham. Kapilo ’graga iti puramavazanat. Kapilo Hiramyagarbho v4 nirdisyate. But he afterwards quotes some verses in support of the theory that Kapila was a<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">48</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">49</a></sup><sup id="fnref:p45-3"><a class="footnote-ref" href="#fn:p45-3">50</a></sup> Paramarshi, a portion of Vishzru, intended to destroy error in the Keita Yuga, a teacher of the Saakhya philosophy.</p>
+<p>Vig#anatman explains the verse rightly, and without any reference to Kapila, the Sankhya teacher.</p>
+<p>Sankarananda goes a step further, and being evidently fully aware of the misuse that had been made of this passage, even in certain passages of the Mahabharata (XII, 13254, 13703), and elsewhere, declares distinctly that kapila cannot be meant for the teacher of the Séikhya (na tu sankhyaprazet4é kapilaZ, namamatrasdmyena tadgrahave sydd atiprasanga#). He is fully aware of the true interpretation, viz. avydkritasya prathamakaryabhitaw kapilam vikitravarnzam ghanakriya4saktyatmakam Hirasyagarbham ityartha/, but he yields to another temptation, and seems to prefer another view which makes Kapila Vasudevasyavatarabhitam Sagaraputravdm dagdharam, an Avatara of Vasudeva, the burner of the sons of Sagara. What vast conclusions may be drawn from no facts, may be seen in Weber's Indische Studien, vol. i, p. 430, and even in his History of Indian Literature, published in 1878.</p>
+<p>Far more difficult to explain than these supposed allusions to the authors and to the teaching of the Sankhya philosophy are the frequent references in the Svetasvatara-upanishad to definite numbers, which are supposed to point to certain classes of subjects as arranged in the Sankhya and other systems of philosophy. The Sankhya philosophy is fond of counting and arranging, and its very name is sometimes supposed to have been chosen because it numbers (sankhya) the subjects of which it treats. It is certainly true that if we meet, as we do in the Svetasvatara-upanishad, with classes of things?, numbered as one, two, three. five, eight, sixteen, twenty, forty-eight, fifty and more, and if some of these numbers agree with those recognised in the later Sankhya and Yoga systems, we feel doubtful as to whether these coincidences are accidental, or whether, if not accidental, they are due to borrowing on the part of those later systems, or on the part of the Upanishads. I feel<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">51</a></sup> it impossible to come to a decision on this point. Even so early as the hymns of the Rig-veda we meet with these numbers assigned to days and months and seasons, rivers and countries, sacrifices and deities. They clearly prove the existence of a considerable amount of intellectual labour which had become fixed and traditional before the composition of certain hymns, and they prove the same in the case of certain Upanishads. But beyond this, for the present, I should not like to go; and I must say that the attempts of most of the Indian commentators at explaining such numbers by a reference to later systems of philosophy or cosmology, are generally very forced and unsatisfactory. One more point I ought to mention as indicating the age of the Svetasvatara-upanishad, and that is the obscurity of many of its verses, which may be due to a corruption of the text, and the number of various readings, recognised as such, by the commentators. Some of them have been mentioned in the notes to my translation.</p>
+<p>The text of this Upanishad was printed by Dr. Roer in the Bibliotheca Indica, with Sankara’s commentary. I have consulted besides, the commentary of Vigw#4ndtman, the pupil of Paramahassa-parivragakasarya-srimag-G#anottamaéarya, MS. I, O. 1133; and a third commentary, by Sankarananda, the pupil of Paramahamsa-parivragakasaryanandatman, MS. I. O. 1878. These were kindly lent me by Dr. Rost, the learned and liberal librarian of the India Office.</p>
+<p>THIS Upanishad is called the Pras#a or Shat-praséaupanishad, and at the end of a chapter we find occasionally iti pras#aprativakanam, i.e. thus ends the answer to the question. It is ascribed to the Atharva-veda, and occasionally to the Pippalada-sakha, one of the most important sakhas ot that Veda. Pippaldda is mentioned in the Upanishad as the name of the principal teacher.</p>
+<p>Satkara, in the beginning of his commentary, says: Mantroktasy4rthasya vistaranuvddidam Brahmaxzam 4rabhyate, which would mean ‘this Brahmanxa is commenced as more fully repeating what has been declared in the Mantra.’ This, however, does not, I believe, refer to a Mantra or hymn in the Atharva-veda-samhita, but to the Murdaka-upanishad, which, as written in verse, is sometimes spoken of as a Mantra, or Mantropanishad. This is also the opinion of Anandagiri, who says, ‘one might think that it was mere repetition (punarukti), if the essence of the Self, which has been explained by the Mantras, were to be taught here again by the Brahmama.’ For he adds, ‘by the Mantras “Brahma devan4m,” &amp;c.,’ and this is evidently meant for the beginning of the Musdaka-upanishad, ‘ Brahma devanam.’ Anandagiri refers again to the Muzdaka in order to show that the Pras%a is not a mere repetition, and if Sankara calls the beginning of it a Brahmama, this must be taken in the more general sense of ‘what is not Mantra.’ Mantropanishad is a name used of several Upanishads which are written in verse, and some of which, like the fsa, have kept their place in the Samhitas,</p>
+<p>VIL.</p>
+<p>MAITRAYANA-BRAHMAWA-UPANISHAD.</p>
+<p>In the case of this Upanishad we must first of all attempt to settle its right title. Professor Cowell, in his edition and translation of it, calls it Maitri or Maitrayaviya-upanishad, and states that it belongs to the Maitrayasiya-sakha of the Black Yagur-veda, and that it formed the concluding portion of a lost Braéhmama of that SAkha, being preceded by the sacrificial (karma) portion, which consisted of four books.</p>
+<p>In his MSS. the title varied between Maitry-upanishad and Maitri-sakha-upanishad, A Poona MS. calls it Maitrayamiya-sékh4-upanishad, and a MS. copied for Baron von Eckstein, Maitrayaztyopanishad. I myself in the Alphabetical List of the Upanishads, published in the Journal of<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">52</a></sup> the German Oriental Society, called it, No. 104, Maitrayana or Maitri-upanishad, i.e. either the Upanishad of the Maitrayasras, or the Upanishad of Maitri, the principal teacher.</p>
+<p>In a MS. which I received from Dr. Burnell, the title of our Upanishad is Maitrayai-brahmama-upanishad, varying with Maitréya#i-brahmasa-upanishad, and Sriyagussikhayam Maitrayamiya-brahmama-upanishad. The next question is by what name this Upanishad is quoted by native authorities, Vidydravya, in his Sarvopanishad-arthanubhitiprak4sa', v. 1, speaks of the Maitrayaniyanamni yd4gushi sakh4, and he mentions Maitra (not Maitri) as the author of that Sakha (vv. 55, 150).</p>
+<p>In the Muktik4-upanishad? we meet with the name of Maitrayawi as the twenty-fourth Upanishad, with the name of Maitreyi? as the twenty-ninth; and again, in the list of the sixteen Upanishads of the Sama-veda, we find Maitr4yani and Maitreyi as the fourth and fifth. Looking at all this evidence, I think we should come to the conclusion that our Upanishad derives its name from the Sakha of the Maitrayavas, and may therefore be called Maitrayava-upanishad or Maitrayawi Upanishad. Maitrayana-brahmama-upanishad seems likewise correct, and Maitrayani - brahmama-upanishad, like Kaushitaki- brahmama-upanishad and VAagasaneyi-samhitopanishad, might be defended, if Maitrayanin were known as a further derivative of Maitrayava. If the name is formed from the teacher Maitri or Maitra, the title of Maitri-upanishad would also be correct, but 1 doubt whether Matri-upanishad would admit of any grammatical justification *. Besides this Maitraéyaza-brahmama-upanishad, however, I possess a MS. of what is called the Maitreyopanishad, sent to me likewise by the late Dr. Burnell. It is very short, and contains no more than the substance of the first Prapatiaka of the Maitrayaza-brahmava-upanishad. I give<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">53</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">54</a></sup><sup id="fnref:p49-3"><a class="footnote-ref" href="#fn:p49-3">55</a></sup> the text of it, as far as it can be restored from the one MS. in my possession: Hari# Om. Brthadratho vai nama raga vairdgye putram nidhapayitvedam asasvatam manyamanaé sariram vairagyam upeto 'ramyam nirgag4ma, Sa tatra paramam tapa! Adityam udiksham4za airdhvas tish’Aaty. Ante sahasrasya muner antikam 4gag4ma*® Atha Brthadratho brahmavitpravaram munindraw sampigya stutva bahusa# praxadmam akarot. So ’bravid agnir ividhOmakas tegas4 nirdahann ivatmavid Bhagava# &amp;#akayanya, uttishzottishtha varam vrinishveti raginam abravit®. Sa tasmai punar namaskyityovaéa, Bhagavan na(ha)matmavit tvam tattvaviét #hustumo vayam; sa tvam# no brdhity etad vratam purastad asakyam ma prikkha pras#am Aikshvakaényan kaindén vrinishveti Saka4yanya#, Sarirasya sarire (sic) éarandv abhimrisyam4no ragemam gatham gagdda. 1 Bhagavann, asthi#armasnayumaggAmaésmsasuklasonitasreshmasrudashikavizmitrapittakaphasamghate durgandhe nidsdre ’smi# £Aarire kim kAmabhogais, 2</p>
+<p>KAamakrodhalobhamohabhayavishadershesh/aviyoganishfasamprayogakshutpipasagaramrstyurogasokadyair abhihate ’smi# éAarire kim kamabhogaiz. 3 Sarvam #edam kshayishvu pasyamo yathcme daszsamasakAdayas trinavan* nasyata yodbhitapradhvamsinak. 4 Atha kim etair v4 pare ‘nye dhamarthards (sic) &amp;akravartinaA §=SudyumnabhiridyumnakuvalayasvayauvanasvavaddhriyasvasvapatidA sasabindur hariséandro ‘smbarisho nanukastvayatir yayatir aarawyokshasenddayo marutabharataprabhvitayo ragano mishato bandhuvargasya mahatin sriyam tyaktvasmal lokad amu lokam prayanti. 5. Atha kim etair va pare ‘nye gandharvasurayaksharakshasabhitagamapisi#oragrahAdinam nirodhanam pasyamad. 6 Atha kim etair vdnydnds: soshawam maharvavandm<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">56</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">57</a></sup><sup id="fnref:p50-3"><a class="footnote-ref" href="#fn:p50-3">58</a></sup><sup id="fnref:p50-4"><a class="footnote-ref" href="#fn:p50-4">59</a></sup> sikharin€m prapatanamy: dhruvasya pragalanam nimagganam prithivya# sthdnapasarazam surdnz4m. So "ham ity etadvidhe ‘smin samsdre kim kamopabhogair yair evAsritasya sakezd avartanas: drisyata ity uddhartum arhasi tyandodap4nabheka ivaham asmin sam Bhagavas tvam gatis tvam no gatir iti. 7 Ayam! agnir vaisvanaro yo’yam anta# purushe yenedam annam pakyate yad idam adyate tasyaisha ghosho bhavati yam etat karziv apidhaya srizoti, sa yadotkramishyan * bhavati nainaw: ghoshay: srixoti. 8 Yatha * nirindhano vahniz svayondv uphsamyati. 9* Sa sivaé so ‘nte vaisvanaro bhitv4 sa dagdhv4 sarvani bhitani prithivyapsu praliyate*, Apas tegasi liyante 5, tego vayau praliyate’, vayur 4kase viliyate®, AkAsam indriyeshv, indriyévi tanmAtreshu, tanmatra#i bhoitadau viliyante9, bhitadi mahati viliyate°, mah4n avyakte viliyate 44, avyaktam akshare viliyate)*, aksharam tamasi viltyate’5, tama ekibhavati parasmin, parastan na™ san n4san na sad ityetan anus4sanam iti vedfanusdsanam.</p>
+<p>We should distinguish therefore between the large Maitrayava-brahmaza-upanishad and the smaller Maitreyopanishad. The title of Maitreyi-brahmava has, of course, a totally different origin, and simply means the Bréahmawa which tells the story of Maitreyi ©. As Professor Cowell, in the Preface to his edition and translation of the Maitrayaza-brahmama-upanishad, has discussed its peculiar character, I have little to add on that subject. I agree with him in thinking that this Upanishad has grown, and contains several accretions, The Sanskrit commentator himself declares the sixth and seventh chapters to be Khilas or supplementary. Possibly the Maitreya-upanishad, as printed above, contains the earliest framework. Then we have traces of various recensions. Professor Cowell (Preface, p. vi) mentions a MS., copied<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">60</a></sup><sup id="fnref:p51-2"><a class="footnote-ref" href="#fn:p51-2">61</a></sup><sup id="fnref:p51-3"><a class="footnote-ref" href="#fn:p51-3">62</a></sup> for Baron Eckstein, apparently from a Telugu original, which contains the first five chapters only, numbered as four. The verses given in VI, 34 (p. 177), beginning with atreme sloka bhavanti, are placed after IV, 3. In my own MS. these verses are inserted at the beginning of the fifth chapter’. Then follows in Baron Eckstein’s MS, as IV, 5, what is given in the printed text as V, 1, 2 (pp. 69-76). In my own MS., which likewise comes from the South, the Upanishad does not go beyond VI, 8, which is called the sixth chapter and the end of the Upanishad.</p>
+<p>We have in fact in our Upanishad the first specimen of that peculiar Indian style, so common in the later fables and stories, which delights in enclosing one story within another. The kernel of our Upanishad is really the dialogue between the VAlakhilyas and Pragapati Kratu. This is called by the commentator (see p. 331, note} a Vy4khy4na. i.e. a fuller explanation of the Sitra which comes before, and which expresses in the few words, ‘He is the Self, this is the immortal, the fearless, this is Brahman, the gist of the whole Upanishad. This dialogue, or at all events the doctrine which it was meant to illustrate, was communicated by Maitri (or Maitra) to Sakayanya, and by Sakayanya to King Brzhadratha Aikshvaka, also called Marut (II,1; VI, 30). This dialogue might seem to come to an end in VI, 29, and likewise the dialogue between SAakdyanya and Brzhadratha ; but it is carried on again to the end of VI, 30, and followed afterwards by a number of paragraphs which may probably be considered as later additions. But though admitting all this, I cannot bring myself to follow Professor Cowell in considering, as he does, even the earlier portion of the Upanishad as dating from a late period, while the latter portions are called by him comparatively modern, on account of frequent Vaishvava quotations. What imparts to this Upanishad, according to my opinion, an exceptionally genuine and ancient character, is the preservation in it of that peculiar Sandhi which,<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">63</a></sup> thanks to the labours of Dr. von Schroeder, we now know to be characteristic of the Maitrayana-sakha. In that Sakha final unaccented as and e are changed into 4, if the next word begins with an accented vowel, except a. Before initial a, however, e remains unchanged, and as becomes 0, and the initial a is sometimes elided, sometimes not. Some of these rules, it must be remembered, run counter to PAxini, and we may safely conclude therefore that texts in which they are observed, date from the time before Pa#zini. In some MSS., as, for instance, in my own MS. of the Maitrayamabrahmava-upanishad, these rules are not observed, but this makes their strict observation in other MSS. all the more important. Besides, though to Dr. von Schroeder belongs, no doubt, the credit of having, in his edition of the Maitrayant Sashitaé, first pointed out these phonetic peculiarities, they were known as such to the commentators, who expressly point out these irregular Sandhis as distinctive of the Maitrayaxt sakhé. Thus we read Maitr. Up. II, 3 (p. 18), that tigmategasi drdhvaretaso, instead of tigmategasa, is evamvidha etake/dkhasanketapathas &amp;AandasaA sarvatra, ie, is throughout the Vedic reading indicatory of that particular Sakha, namely the Maitrdyazt. A still stranger peculiarity of our Sakha is the change of a final t before initial s into 4. This also occurs in our Upanishad. In VI, 8, we read sva# sarirad ; in VI, 27, ya# s4rirasy2. Such a change seems phonetically so unnatural, that the tradition must have been very strong to perpetuate it among the Maitrdyazas. Now what is important for our purposes is this, that these phonetic peculiarities run through all the seven chapters of our Upanishad, This will be seen from the following list: I. Final as changed into 4 before initial vowel?:</p>
+<p>Il, 3, tigmategasa ardhvaretaso (Comm. etak&amp;AakhasanketapafAas kA&amp;ndasah sarvatra).</p>
+<p>II, 5, vibodha evam. II, 7, avasthita iti.<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">64</a></sup></p>
+<p>III, 5, etair abhibhata iti. ‘IV, 1, vidyat4 iti.</p>
+<p>VI, 4, praxava iti; bhdmyddaya eko.</p>
+<p>VI, 6, Adity4 iti; Ahavanty4 iti; sOry4 iti; ahank4éra iti; vy4né iti. VI, 7, bharga iti.</p>
+<p>VI, 7, sannivish¢a iti. VI, 23, deva onkaro.</p>
+<p>VI, 30, pray4ta iti. VI, 30, vinirgata iti. If. Final e before initial vowels becomes 4. For instance</p>
+<p>I, 4, drésyata iti. II, 2, nishpadyata iti.</p>
+<p>III, 2, A4padyata iti. ITI, 2, pushkara iti.</p>
+<p>IV, 1, vidyata iti. VI, 10, bhunktaé iti.</p>
+<p>VI, 20, asnuta iti. VI, 30, eka 4hur, Even pragrzhya e is changed to 4 in—</p>
+<p>VI, 23, eta upasita, i.e. ete uktalakshave brahmazi. In VI, 31, instead of te etasya, the commentator seems to have read te v4 etasya. ITI. Final as before 4, u, and au becomes a, and is then contracted. For instance:</p>
+<p>I, 4, vanaspatayodbhita, instead of vanaspataya udbhita. (Comm. Sandhis é44ndaso va, ukaéro vatra lupto drashzavyaz.)}</p>
+<p>II, 6, devaushwyam, instead of deva aushvyam.</p>
+<p>(Comm. Sandhis 444ndasah.)</p>
+<p>VI, 24, atam4vishvam, instead of atama-avishfam</p>
+<p>(Comm. Sandhis &amp;A4andasah); cf. KAand. Up.</p>
+<p>VI, 8, 3, asandyeti (Comm. visarganiyalopa%). IV. Final e before i becomes a, and is then contracted. For instance:,</p>
+<p>VI, 7, Atma ganiteti for ganita iti. (Comm. ganite,</p>
+<p>VI, 28, avaéaiva for avata iva. (Comm. Sandhivriddhi &amp;Andase.) V. Final au before initial vowels becomes 4. For in- VI. Final o of atho produces elision of initial 4. For instance</p>
+<p>III, 2, atho bhibhatatvat. (Comm, Sandhis &amp;/andasak.) Various reading, ato 'bhibhitatvat.</p>
+<p>VI, 1, so antar is explained as sa u. VII. Other irregularities;</p>
+<p>VI, 7, 4po pyayanat, explained by pydyanat and apydyanat. Might it be, apo ’py ayanat?</p>
+<p>VI, 7, 4tmano tma neta.</p>
+<p>II, 6, so tmanam abhidhyatva.</p>
+<p>VI, 35, dvidharmondham for dvidharmandham.</p>
+<p>(Comm. £Aandasa.)</p>
+<p>VI. 35, tegasendham, i.e. tegasa-iddhan. (In explaining other irregular compounds, too, as in I, 4, the commentator has recourse to a &#4;ndasa or pramadika licence.)</p>
+<p>VI, 1, hirawzyavasthat for hiravyavasthat. Here the dropping of a in avasthat is explained by a reference to Bhaguri {vash/i Bhagurir allopam avapyor upasargayok). See Vopadeva III, 171. VITL. Vislishéapatha</p>
+<p>VII, 2, brahmadhiydlambana. (Comm. vislish/a-</p>
+<p>VI, 35, apyay ankura for apy ankura. (Comm.</p>
+<p>yakarad# pramAdapazhitas.) On the contrary VI, 35, vliyante for viliyante. If on the grounds which we have hitherto examined there seems good reason to ascribe the Maitrayava-bréhmamaupanishad to an early rather than to a late period, possibly to an ante-Pazinean period, we shall hardly be persuaded to change this opinion on account of supposed references to Vaishuava or to Bauddha doctrines which some scholars have tried to discover in it. As to the worship of Vishvu, as one of the many manifestations of the Highest Spirit, we have seen it alluded to in other Upanishads, and we know from the Brahmasas that the name of Vishvu was connected with many of the earliest Vedic sacrifices. As to Bauddha doctrines, including the very name of Nirv4sa (p. xlvi, 1. 19), we must remember, as 1 have often remarked, that there were Bauddhas before Buddha. Brthaspati, who is frequently quoted in later philosophical writings as the author of an heretical philosophy, denying the authority of the Vedas, is mentioned by name in our Upanishad (VII, 9), but we are told that this Brzhaspati, having become Sukra, promulgated his erroneous doctrines in order to mislead the Asuras, and thus to insure the safety of Indra, i.e. of the old faith. The fact that the teacher of King Brzhadratha in our Upanishad is called Sakayanya, can never be used in support of the idea that, being a descendant of Saka!, he must have been. like Sakyamuni, a teacher of Buddhist doctrines. He is the very opposite in our Upanishad, and warns his hearers against such doctrines as we should identify with the doctrines of Buddha. As I have pointed out on several occasions, the breaking through the law of the Asramas is the chief complaint which orthodox Brahmans make against Buddhists and their predecessors, and this is what Sakayanya condemns. A Brahman may become a Sanny4sin, which is much the same as a Buddhist Bhikshu, if he has first passed through the three stages of a student, a householder, and a Vanaprastha. But to become a Bhikshu without that previous discipline, was heresy in the eyes of the Brahmans, and it was exactly that heresy which the Bauddhas preached and practised. That this social laxity was gaining ground at the time when our Upanishad was written is clear (see VII, 3}. We hear of people who wear red dresses (like the Buddhists) without having a right to them; we even hear of books, different from the Vedas, against which the true Brahmans are warned. All this points to times when what we cal! Buddhism was in the air, say the sixth century 1.c., the very time to which I have always assigned the origin of the genuine and classical Upanishads. The Upanishads are to my mind the germs of Buddhism.<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">65</a></sup> while Buddhism is in many respects the doctrine of the Upanishads carried out to its last consequences, and, what is important, employed as the foundation of a new social system. In doctrine the highest goal of the Vedanta, the knowledge of the true Self, is no more than the Buddhist Samyaksambodhi ; in practice the Sannydsin is the Bhikshu, the friar, only emancipated alike from the tedious discipline of the Brahmanic student, the duties of the Brahmanic householder, and the yoke of useless penances imposed on the Brahmanic dweller in the forest. The spiritual freedom of the Sannydsin becomes in Buddhism the common property of the Safigha, the Fraternity, and that Fraternity is open alike to the young and the old, to the Brahman and the Sidra, to the rich and the poor, to the wise and the foolish. In fact there is no break between the India of the Weda and the India of the Tripifaka, but there is an historical continuity between the two, and the connecting link between extremes that seem widely separated must be sought in the Upanishads'.</p>
+<p>F. MAX MULLER.</p>
+<p>Oxrorp, February, 1884.<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">66</a></sup><sup id="fnref:p57-2"><a class="footnote-ref" href="#fn:p57-2">67</a></sup> FIRST ADHYAYA.</p>
+<p>First Vattt,</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0058.jpg" alt="Page 58 of the scan: a picture, a plate or a page with little text." loading="lazy" width="515" height="877">
+<figcaption><strong>Scan page 58.</strong> Page 58 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0059.jpg" alt="Page 59 of the scan: a picture, a plate or a page with little text." loading="lazy" width="515" height="877">
+<figcaption><strong>Scan page 59.</strong> Page 59 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 12–59 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Sacred_Books_of_the_East_Vol._XV_:_The_Upan.../nid=2546731">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p12-1">
+<p>See Deussen, Vedanta, Einleitung, p. 38. Saakata occasionally refers also to the Paiigi, Agnirahasya, Gabfla, and Narfyamtys Upanishads,&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-2">
+<p>Deussen, loc, cit. p, 82.&#160;<a class="footnote-backref" href="#fnref:p12-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-3">
+<p>I state this on the authority of Professor Cowell. See also Fitzedward Hall, Index to the Bibliography of the Indian Philosophical Systems, pp. 116 and 236,&#160;<a class="footnote-backref" href="#fnref:p12-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>They have been published by Dr. Roer in the Bibliotheca Indica,&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-2">
+<p>Dr. Weber's statement that Sahkara wrote a commentary on the Kanshitakinpanishad has been corrected by Deussen, loc. cit. p. 39.&#160;<a class="footnote-backref" href="#fnref:p13-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-3">
+<p>See Deussen, loc. cit. p. 39. &#36; A long list of works ascribed to Sankara may be seen in Regnaud, Philosophie de I’Inde, p. 34, chiefly taken from Fitzedward Hall's Index of Indian Philosophical Systems,&#160;<a class="footnote-backref" href="#fnref:p13-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-4">
+<p>See Tarkaratua’s Vig#ipana, p. 3, 1. 5.&#160;<a class="footnote-backref" href="#fnref:p13-4" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>India, What can it teach ua! p. 360,&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>the original, and for translating avig#ata by unknowable or&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-2">
+<p>Mr. Nehemiah Gorch writes aprikshyo, and this is no doubt the reading adopted by Roer in his edition of the AAandogya-upanishad in the Bibliothece Indica, p. 384. In Sankara’s commentary also the same form is given. Stilt grammar requires apraksho.&#160;<a class="footnote-backref" href="#fnref:p17-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-3">
+<p>The Pa?kadast (1, 20) distinguishes between manas and buddhi, by saying, mano vimarsarlipam syid buddbi# syan nistayftmik4, which places the difference between the two rather in the degree of certainty, ascribing deliberation to manas, decision to buddbi&#160;<a class="footnote-backref" href="#fnref:p17-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>Inthe Vedinta-Sara, Sadananda lays great stress on the fact that inthis very chapter of the Khindogya-upanishad, the principal subject of the whole chapter is mentioned both in the beginning and in the end, ‘Tatra prakara#apratipadyasy4rthasya tadidyantayor upadaoam upakramasamhiram. Yatha AAandogyashashrhaprapisiake prakarasapratipadyasyfdvitlyavastnna ekam evadvitiyam (VI, 2, 1) ityiddv aitadatmyam idam sarvam (VI, 16, 3) ity ante da pratipidanam, ‘ The beginning with and ending with’ imply that the matter to be declared in any given section is declared both at the beginning and at the end thereof :—as, for instance, in the sixth section of the X#4ndogya-upanishad, ‘the Real, besides which there is nought else '"—which is to be explained in that section—is declared at the outeet in the terms, ‘ One only, without a second,’ and at the end in the terms ‘ All this consists of That.’&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-2">
+<p>Vedanta-Sira, No. 118, tatraivadvittyavastono mangntardvishaytkaraxam.&#160;<a class="footnote-backref" href="#fnref:p18-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-3">
+<p>See Muad. Up. I, 1, 6, adresyam ayrahyam.&#160;<a class="footnote-backref" href="#fnref:p18-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>Lecture on the Vedanta, embracing the text of the Vedanta-Sira, Allahabad, 1851, p. 69. Vedantasdra, with Nv#simha-Sarasvati’s Subodhinf, and Ramatirtha’s Vidvanmanorfgini, Calcotta, 1860, p. 89. Here we find the right reading, aprakshak,&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>Atmé vi idam eke evagra dsit. [rs] b&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Sankara says (p. 398, lL. 5): ekam evaddvitiyam paramarthata idam buddhikile "pi tat sad aikshata.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>} MS. 133 is a mere copy of MS, 127.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>Yagurvede Kashavallibhashyam.&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>May I return living to my father,’ he said.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>Choose 2 second boon.’ ‘Tell me how my good works may never perish.’ Then he explained to him this Natiketa fire (sacrifice), and hence his good works do not perish. ‘Choose a third boon.’ ‘Tell me the conquest of death again.’ Then he explained to him this (chief) Nékiketa fire (sacrifice), and hence he conquered death again}.</p>
+<p>This story, which in the Bréhmama is told in order to explain the name of a certain sacrificial ceremony called&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-3">
+<p>The commentator explains punar-mrityu as the death that follows after the present inevitable death, the circumstances when these half-prose and half-metrical Upanishads were first put together, that I should hesitate&#160;<a class="footnote-backref" href="#fnref:p25-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>History of Indian Literature, p. 93, note; p. 157-&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>Thongh it would be unfair to hold Professor Weber responsible for his remarks on this and other questions connected with the Upanishads published many years ago (Indiache Stodien, 1853, p. 197), and though J have hardly ever thought it necessary to criticise them, some of his remarks are not without their value ever now,&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>See Regnaud, Le Pessimisme Brahmanique, Annales du Musée Guimet, 1880; tom. i, p. ror.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Setkara (ed. Roer, p. 141) himself speaks of two Vallts, teaching the paramatmagiina (the Sikshi-vallf has nothing to do with this), and Anquetil has Anandbli= Ananda-valli, and Bharkbli =&lt; Bhrign-valli. } The third Vallf ends with Bhrzgur ity upanishat.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>See Taittirtyaka-upanishad, ed. Roer, p. 13.&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>See M. M., Alphabetisches Verzeichniss der Upanishads, p. 144.&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-3">
+<p>The Anokramant of the Atreyt school (see Weber, Indische Studien, II, p- 208) of the Taittiriyaka gives likewise the name of VAruzf to the eighth and ninth Prapfithaka, while it calls the seventh Prapaskaka the Sambiti, and the tenth Prapathaka the Yag#ikt-upanishad. That Anukramant! presupposes, however, a dificrent text, as may be seen both from the number of Anuvikas, and from the position assigned to the Vagfikt as between the Samhitt and Virani Upanishads.&#160;<a class="footnote-backref" href="#fnref:p31-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-4">
+<p>See M. M., Alphabetisches Verzeichniss der Upanishads,&#160;<a class="footnote-backref" href="#fnref:p31-4" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>Vabaspatyam, p. 1222.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>Catal. Hod, p. a71a; p. aaa.&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-3">
+<p>See Weber, Ind. Stud. I, pp. 490, 421. ? See Deussen, Vedfnta, p. a4; Ved. Siitra I, x, 11; 1, 4,8; Il, 3, 22- ? See Sacred Books of the East, vol. i, p, levi,&#160;<a class="footnote-backref" href="#fnref:p34-3" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Loc. cit. p, lxvii.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>Weber, Ind. Stud. 1, 432; and History of Indian Literature, p. 238.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>The Aphorisms of Samdilya, or the Hindu Doctrine of Faith, translated by E. B, Cowell, Calcutta, 1878.&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>Weber, Ind, Stud, I, 422; and History of Indian Literature, p. 238.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-2">
+<p>The Aphorisms of Sandilya, or the Hinda Doctrine of Faith, translated by E. B. Cowell, Calcutta, 1878.&#160;<a class="footnote-backref" href="#fnref:p39-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>of a later date may have imagined that they could discover in that Upanishad in support of their theories‘, there is not one passage in it which, if rightly interpreted, not by itself, but in connection with the whole text, could be quoted in&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>Prathamam frvaritmana méyiripesavatish‘Aate brahme ; see p. 280, I. 5.&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-3">
+<p>May! evzgate sarvam etat.&#160;<a class="footnote-backref" href="#fnref:p41-3" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-4">
+<p>See p. 279, 1.5. Sarvitman seems a vocative, like parervata.&#160;<a class="footnote-backref" href="#fnref:p41-4" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-5">
+<p>See Sarvadarsanasaigraha, p. 152. } Vedantaparibhish4, in the Pandit, vol. iv, p, 496.&#160;<a class="footnote-backref" href="#fnref:p41-5" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>Savisesham Brahma, or sabalam Brahma.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-2">
+<p>Journal of the Royal Asiatic Society, 1878, p. 40.&#160;<a class="footnote-backref" href="#fnref:p43-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>Other colours, instead of kapila, are nila, harita, lohitéksha; see IV, 1; 4.&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-2">
+<p>See Vamesa-bréhmama, ed. Burnell, p. 10; Brshadarayaka-up. pp. 185, 324. &gt; Seo M. M., India, p. 372.&#160;<a class="footnote-backref" href="#fnref:p44-2" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>For fuller information on Pa#Zasikha, Kapila, &amp;c., see F, Hall’s Preface to Sahkhya-pravakana-bhashya, p. 9 seq.; Weber, Ind, Stud. I, p. 433.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>Weber, Hist. of Indian Literature, p. 236.&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-3">
+<p>This ought to be Kanakevarsam, and I hope will not be identified with the name of Buddha in a former existence.&#160;<a class="footnote-backref" href="#fnref:p45-3" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>See 1,4; 53 [Skt.] 3.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>Mantravyatiriktabhage tu brahmanasabdas, Rig-veda, Sdyasa’s Introduction, vol i, p. 23.&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>See Cowell, Maitr. Up. pref. p. iv.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>Calcutta, 1791 (1869), p. 4; also asquoted in the Mahfvékya-ratnfvali, p. 2°.&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-3">
+<p>Dr. Burnell, in bis Tanjore Catalogue, mentions, p. [Skt.] a Maitriyastbrihmasopanishad, which can hardly be a right title, and p. 36" a Maitrayastya and MaitreyYbrahmasse.&#160;<a class="footnote-backref" href="#fnref:p49-3" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>One expects Sathaya,&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>This seems better than the Maitriyawa text. He went near a Mani, viz. Sfkfyanya.&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-3">
+<p>This seems unnecessary.&#160;<a class="footnote-backref" href="#fnref:p50-3" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-4">
+<p>There may be an older reading hidden in this, from which arose the Treading of the Maitriyasa B. U. trinavanaspatayodbhitapradhvamsinad, or yo bhitapradhvassinak, ? Maitr. Up. II, 6; p. 3a. * kramishyan, m. * Yadha, m.&#160;<a class="footnote-backref" href="#fnref:p50-4" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>Maitr. Up. VI, 34; p. 178. &gt; lipyate. * lipyante. 7 Iiyyate.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-2">
+<p>iyyate. [Skt.] liyante. 10 liyyate. 1 lipyate. 18 jiyyate.&#160;<a class="footnote-backref" href="#fnref:p51-2" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-3">
+<p>liyyate. it tinesanné. 15 Bee Khand, Up. p. 623.&#160;<a class="footnote-backref" href="#fnref:p51-3" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>See p. 303, note 1; p. 305, Hote 1; p. 312, note fr.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>I have left ont the restriction as to the accent of the vowels, because they are disregarded in the Upanishad. It should be observed that this peculiar Sanghi occurs in the Upanishad chiefly before iti. stance II, 6, yena va etd anugrshita iti. VI, 22, asA abhidhyata. On abhibhiyamanay iva, see p. 295, note 2. V, 2, asa Atma (var. lect. asav 4tma).&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>Sakdyanya means a grandson or further descendant of Saka ; see Gawaratnavali (Baroda, 1874), p. [Skt.]&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>As there is room left on this page, I subjoin a passage from the Abhidharma-kosha-vyikhyi, ascribed to the Bhagavat, but which, as far as style and thought are concerned, might be taken from an Upanishad : Uktam hi Bhagavat&amp;: Prithivi bho Gautama kutra [Skt.] Prithivi Brahmasa abmandale pratishf#ita, Abmazdalam bho Gautama kva pratish/Aitam? Vayau pratishthitam. V4yur bho Gautama kva [Skt.] ? Akase pratishtfitah, Akasam bho Gautama kutra pratishtditam? Atisarasi Mahabrihmama, atisarasi Mahibrahmava. Akésam [Skt.] andlambanam iti vistaras. Tasmfd asty &amp;k4sam iti Vaibh4shik&amp;t, (See Brzhad-Ar, Up. III, 6,1. Burnoaf, Introduction A Phistoire du Buddhisme, p. 449.)&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-2">
+<p>For it is said by the Bhagavat ; ‘‘O Gautama, on what does the earth rest?" “The earth, O Brihmaa, rests on the sphere of water.” “O Gr atama, on what does the sphere of water rest?” “It rests on the air.” “O C autama,on what does the air rest?” “It rests on the ether (Akasa).” “QO .autama, on what does the ether rest?” ‘Thou goest too far, great Brf masa; thon poest too far, great Brahmava. The ether,O Brihmasa, dor not rest. It has no support.” Therefore the Vaibbashikas hold that there is an ether,’ &amp;c.&#160;<a class="footnote-backref" href="#fnref:p57-2" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="katha-upanishad.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. KATHA-UPANISHAD">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. KATHA-UPANISHAD
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,962 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-2537550-text/third-part-of-the-system-of-the-upanishads.html">
+<link rel="prev" href="second-part-of-the-system-of-the-upanishads.html">
+<link rel="next" href="fourth-part-of-the-system-of-the-upanishads.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=48da8e47c0"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. THIRD PART OF THE SYSTEM OF THE UPANISHADS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-third-part-of-the-system-of-the-upanishads" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. THIRD PART OF THE SYSTEM OF THE UPANISHADS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Philosophy of the Upanishads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-philosophy-of-the-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE PHILOSOPHY OF THE UPANISHADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-by-the-author.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE BY THE AUTHOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-system-of-the-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SYSTEM OF THE UPANISHADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-part-of-the-system-of-the-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST PART OF THE SYSTEM OF THE UPANISHADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-part-of-the-system-of-the-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND PART OF THE SYSTEM OF THE UPANISHADS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. THIRD PART OF THE SYSTEM OF THE UPANISHADS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="third-part-of-the-system-of-the-upanishads.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. THIRD PART OF THE SYSTEM OF THE UPANISHADS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-third-part-of-the-system-of-the-upanishads" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 THIRD PART OF THE SYSTEM OF THE UPANISHADS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="fourth-part-of-the-system-of-the-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH PART OF THE SYSTEM OF THE UPANISHADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="review-of-upanishad-teaching.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. REVIEW OF UPANISHAD TEACHING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-third-part-of-the-system-of-the-upanishads" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 THIRD PART OF THE SYSTEM OF THE UPANISHADS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-third-part-of-the-system-of-the-upanishads">Chapter 3: THIRD PART OF THE SYSTEM OF THE UPANISHADS<a class="headerlink" href="#chapter-3-third-part-of-the-system-of-the-upanishads" title="Permanent link">&para;</a></h1>
+<h2 id="31-third-part-of-the-system-of-the-upanishads">3.1 THIRD PART OF THE SYSTEM OF THE UPANISHADS<a class="headerlink" href="#31-third-part-of-the-system-of-the-upanishads" title="Permanent link">&para;</a></h2>
+<p>PSYCHOLOGY, OR THE DOCTRINE OF THE SOUL</p>
+<p>XI. Tue SUPREME AND THE INDIVIDUAL SouULs</p>
+<p>1. The Theory of the later Vedénta Tue Vedanta of Sankara and his school makes a distinction between the supreme soul (paramdtman) and a multitude of individual souls (jiva dtman, s‘drira dtman). The former is omniscient, omnipotent, omnipresent; the latter are limited in wisdom, power and capacity of movement. The former is neither active nor passive, and is therefore free from the very beginning; the latter are active and receptive, and are therefore entangled in the eternal round of samsara, and stand in need of deliverance. Yet the individual Atmans are not properly distinct from the supreme 4tman. Each of them is in full and complete measure the supreme Atman himself, as he manifests himself, though his real nature is concealed by the upddhis (manas, indriyas, etc.). These upddhis are unable to change his real nature, as little as the purity of the rock crystal is destroyed by the red colour with which it is externally smeared. Rather is it solely avidyd, ignorance, which imposes the upidhis on the supreme &amp;tman, and thus comes to regard him as an individual atman. Accordingly the entire individual soul as such has no reality, and yet the system cannot avoid treating it as a reality, and discussing in detail its organs and attributes, its wandering and final deliverance. This internal contradiction inherent in the system, as well as the designation of two different and yet not different entities by the one word atman, points to the conclusion that the whole theory of a twofold soul, supreme and individual, is of secondary origin. We have now to trace its rise in the Upanishads.</p>
+<p>2. Originally only one Soul</p>
+<p>The texts of the oldest Upanishads do not recognise two souls, but only one. “It is thy soul, which is within all.”! He who while dwelling in the earth, the water, the fire, in space, wind, heaven, sun, etc., is distinct from them, whose body they are, who rules them all from within, “he is thy soul, the inner guide, the immortal. He sees but is not seen, hears but is not heard, comprehends but is not comprehended, knows but is not known; there is none beside him that sees or hears or comprehends or knows.”* This 4tman who alone exists is the knowing subject in us, and as such sustains the whole universe of conceptions, in which is everything and beyond which nothing, and with the knowledge of the 4tman therefore all is known.* This is the point of view of pure idealism, which denies the existence of a manifold universe, and of everything outside the knowing subject. It becomes pantheism, when it concedes a relative existence to the universe, but identifies this entire universe with the Atman, the knowing subject. Such an_ identification however, often as it is repeated, is always very obscure, and in order to bring it within the range of empirical comprehension a return is effected to the old cosmogony, and it is taught that the 4tman created<sup id="fnref:p276-1"><a class="footnote-ref" href="#fn:p276-1">1</a></sup> the universe and then entered into it as soul :—anena jivena dtmand anupravis'ya.’ Here for the first time we meet with the word jiva dtman, which later denotes “ the individual soul” as contrasted with the supreme. But no such contrast yet exists here. It is the A4tman himself who alone exists and creates the universe, who as jiva aGiman enters into the universe that he has created. Neither from the point of view of pure idealism, nor in its empirical varieties of pantheism and cosmogonism, does any opposition exist between the supreme and individual souls, The contrast between them is first seen at the moment in which the 4tman who creates the universe and then enters into his creation becomes a duality, the parts of which are set over-against one another. We have described this further accommodation to the empirical consciousness as theism, since here the original unity of the Atman is divided into God and the soul.</p>
+<p>3. The Individual Souls by the side of the Supreme</p>
+<p>All the Upanishads, even the oldest, when they discuss the conditions of bondage in the samnsdra and of deliverance therefrom, distinguish between the imprisoned soul and that which has been delivered, between the soul entering on deliverance and that to which it enters in; and thus often enough a poetical personification of the two conditions is arrived at, as of the souls imprisoned in sazhsira, and of the divine emancipated souls. An example is furnished by Chand. 3. 14. 4 :—‘ To him shall I departing hence enter in”; or Kaush. 1, where a description is given how the souls that reach the other world appear before the throne of Brahman (masc.), and are questioned by him with regard to their knowledge. The answer however that is rendered :°— “ The self of every being art thou, and what thou art, that am I,” proves that these</p>
+<p>1 Chand. 6. 3, 2, ? Kaush. 1, 6, poetical contrasts remain throughout dominated by the consciousness of the unity of the atman. A real distinction between the individual and the supreme soul is first found in those texts in which the latter becomes concrete in the idea of a personal god over-against the souls, whose “ grace” then is the condition of deliverance. This first occurs, as we saw before, in the KAthaka Upanishad, and in harmony with this we meet the first real distinction of supreme and individual souls in Kath. 3. 1 :—</p>
+<p>Two, quaffers of the recompense for their deeds,</p>
+<p>Yonder in the other world, entered into the pit;</p>
+<p>Light and shadow are they called by him who knows Brahman.</p>
+<p>The unity of the two souls here distinguished is expressed in the fact that the “ quaffing of the recompense ” which is true only of the individual souls is ascribed to both, and also that the supreme soul is designated as the light, to which the individual soul clings as mere unsubstantial shadow.’ On this passage Pras‘na 3. 3 probably depends :—‘‘ From the 4tman this préna originates; as the shadow on a man, so it projects itself on the other.” In the words that immediately follow? we meet also for the first time with the description of the individual soul as the bhoktar, the ‘‘ enjoyer,” that through the whole course of life has to enjoy, t.e. to expiate the fruit of the works of the preceding life. This enjoyer, the individual soul, results from the union of the d4tman (the supreme soul) with the organs, manas and the indriyas.* The description of the individual soul as bhoktar recurs in S'vet. 1. 8, 9,12; 5.7. The borrowing from Kath. 3. 4 is, to judge from the entire relation of the two works, quite beyond doubt. Precisely the same contrast between individual and supreme souls is stated with remarkable heightening of the</p>
+<p>1 ep, Kath. 6. 5. 2 Kath, 3, 4, 3 Kath. 3, 4, effect in S’vet. 4. 6-7,! adapting the verse Rigv. J. 164. 20 :2—</p>
+<p>Two fair-plumaged close friends</p>
+<p>Surround one and the same tree;</p>
+<p>One of them tastes the sweet berries,</p>
+<p>The other, without eating, only gazes downwards,®</p>
+<p>To such a tree the spirit sunk down</p>
+<p>In its impotence mourns, a prey to delusion,</p>
+<p>Yet when it worships and beholds of the other</p>
+<p>The omnipotence and majesty, then its grief departs.</p>
+<p>The entire adhydya, S'vet. 5, serves as a further exposition of this contrast. Here, to begin with, vv. 2-6 depict the supreme soul, how at the beginning it gave birth to Hiranyagarbha (kapila rishi) as first-born, how it ever expands and contracts the web of the broad universe, how as Isvara exacting recompense it makes to grow and brings to maturity the fruit of all works. Then follows in vv. 7-12 the description of the “other” (the expression links itself with the verses 4, 7 already quoted), ie. the<sup id="fnref:p279-1"><a class="footnote-ref" href="#fn:p279-1">2</a></sup><sup id="fnref:p279-2"><a class="footnote-ref" href="#fn:p279-2">3</a></sup></p>
+<p>10. He is neither male nor female,</p>
+<p>And yet is he not neuter;</p>
+<p>Even according to the body which he chooses,</p>
+<p>He resides in this or in that.</p>
+<p>11. Through the delusion of thought, touch, sight,</p>
+<p>He moves as soul, in harmony with his work,</p>
+<p>By the eating, drinking, begetting, which he himself effects,</p>
+<p>Changing here and there into various forms.</p>
+<p>12. As soul he selects many gross forme,</p>
+<p>Many subtle also, corresponding to his virtue; —</p>
+<p>And that which fetters him by force of his deeds and self</p>
+<p>To these, fetters him also to others.</p>
+<p>The individual soul is here contrasted with the supreme soul as being endowed with sankalpa (the activity of the manas), ahankdra and buddha, enjoying the fruit of its action; and is described in a descending scale as ‘an inch in height,” “small as a needle’s point,” small as the ten-thousandth part of the tip of a hair,—“ and it,” so it is further said, “ wins immortality”; ae. after getting rid of the delusion of empirical reality, we recognise this infinitely small individual soul as identical with the infinitely great supreme soul. The clear distinction and yet repeatedly asserted identity of the two is already the standpoint of the later Vedanta, as it has been characterised above at the beginning of this Chapter.</p>
+<p>4, Reason for the Assumption of Bodily Form</p>
+<p>If however the individual soul is a mere apparition as compared with the supreme soul, how comes the eternally free and blesyed supreme soul to assume this apparitional form, and as individual soul, having strayed from its true being to become fettered, to wander and to suffer? This question first arises in the latest Upanishads, and the answers to it are very indefinite and unsatisfactory.</p>
+<p>In Pras‘na 3. 1 the question is proposed :—‘‘ Whence does this prana (the individual soul) originate, and how does it enter into this body ? and the answer runs :—From the 4tman (the supreme soul) this prina originates ; as the shadow on a man, so he projects himself on it; and he enters into this body manokritena.” This term S'ankara explains as manah-sairkalpa-rw'chdé-ddi nshpanna-karmanimittena, “because of his works which have originated from the will, desire, etc. of the manas”; thus actions and imprisonment in the sazhsira as_ their inevitable consequence would be the result of the free will of the soul. It must be admitted that this explanation is disputable on grammatical grounds, since manokritena can only be resolved as mano-(a)kritena, and would mean,—Without assent of its will, contrary to its will the soul is involved in the samasira.</p>
+<p>The answer which is given to the same question in Maitr. 3. 2, falling back upon the terminology current later in the Sankhya, shows a deeper insight. After establishing the distinction between the immortal (supreme) atman and the natural (individual), it goes on to say here :—‘ Assuredly his immortal Atman continues to exist (uncontaminated) like the drops of water on the lotus flower (which only apparently assume its colouring); but yet this 4tman is overcome by the gunas of prakriti. Being thus overcome then it falls into an illusion, and because of this illusion it fails to recognise the august and holy creator subsisting in itself; but torn asunder and defiled by the stream of gunas it becomes without support, weak, broken down, sensual, disordered, and a prey to delusion fancies ‘This is I,’ ‘This is mine,’ and fetters itself by its own action, as a bird by its nest.”</p>
+<p>Finally the verse may be quoted which forms the conclusion of the Maitr. Up. 7. 11 :—</p>
+<p>To taste of reality and illusion</p>
+<p>The great Self becomes twofold. According to this the individual soul would be dependent on the desire of the supreme soul to experience the illusion of a life in the world as well as eternal reality. In ancient times therefore the same difficulties were encountered which meet us when we search for causal relations in a sphere which by its very nature is beyond the reach of the entire rule of causality.</p>
+<p>XII. THe Orcans or THE Sout</p>
+<p>1. Later View</p>
+<p>Here also it is worth while to begin with the teaching of the later Vedanta in order then to trace in the sphere of the Upanishads the development which led up to it.</p>
+<p>In agreement with the views of modern physiology, Sankara distinguishes (1) manas and indriyas (the organs of relation), and (2) the five prdanas (the organs of nutrition), with which are associated as accompanying upddhis of the soul (3) sékshmam s‘artram, the subtle body, and (4) a factor that changes from one birth to another, karma, the actions of each several existence.</p>
+<p>(1) To the brain as the central organ, and its two dependents the sensible and the motor nerves, corresponds the relation of manas (mind and conscious will) to the five jiina—indriyas, or organs of knowledge (these are, following the order of the five elements to which they correspond,—hearing, touch, sight, taste and smell), and the five karma-indriyas, or organs of action (speech, hands, feet, and the organs of generation and secretion). The jfiana-indriyas convey the impressions of the senses to the manas, which manufactures them into ideas (sankalpa). On this side therefore it corresponds to our mind. These ideas are then formed into resolves (sankalpa) by the manas in its function as “ conscious will,” and are carried into execution by the five karma-indriyas. The assigning a common organ (manas) for mind and conscious will, and a common function (sankalpa) for ideas and resolves corresponds to the physiological fact, according to which the brain both shapes the impressions of the sensible nerves into ideas, and also carries into execution these ideas, so far as they become resolves of the will, by means of the motor nerves: Manas in S‘ankara’s view is the sole internal organ. Buddhi, ahankara and cittam, which are treated as separate organs by the Sénkhya and Yoga, are with him merely functions of manas.*</p>
+<p>(2) Breathing, circulation of the blood, and nourishment equally with the quickening of the body are the functions of the prina, which penetrates the whole body in its varieties as prdéna, apdna, vydna, uddna and samdna. According to S'ankara, the prdna causes exspiration (ue’chvdsa), the apdna inspiration (nis‘vdsa).? The vydna sustains life when the breath is arrested. The samdna is concerned with digestion. The uddna effects the departure of the soul from the body at death. According to other teachers,® the prdéna serves for breathing, the apdna for evacuation, the vydna for quickening, the uddna for the departure of the soul, the samdna. for the assimilation of food.</p>
+<p>(3) A third companion of the soul in its wanderings is the “subtle body” (sdkshmam s‘artram), 1.e. “ the subtle parts of the elements which form the seed of the body” (deha-vijdni-bhita-sikshmdnt). While the gross body is dissolved at death, the subtle body departs with the<sup id="fnref:p283-1"><a class="footnote-ref" href="#fn:p283-1">4</a></sup><sup id="fnref:p283-2"><a class="footnote-ref" href="#fn:p283-2">5</a></sup> organs. It is related to the gross body as the seed to the plant, or as the functions of seeing, hearing, etc., which depart with the soul, to the physical eye and ear.</p>
+<p>(4) Besides this substratum of the elements (bhdtads‘raya), out of which the body is built up in the following birth, the soul lastly is further attended by the ethical substratum (karma-ds‘raya), which determines the character of the new body and life. This ethical substratum is formed by the actions committed in the course of each several life, and is therefore different for each soul and for each life course. Without these factors the souls with their organs would be indistinguishable from one another.</p>
+<p>2. The Atman and the Organs</p>
+<p>“In the beginning the 4tman alone in the form of a man was this universe. He gazed around ; he saw nothing there but himself. Thereupon he cried out at the beginning :—‘It is I.’ Thence originated the name I. Therefore to-day, when anyone is summoned, he answers first ‘It is I’; and then only he names the other name which he bears.”* According to this passage, the first consciousness, and therefore the starting-point and vehicle of all certainty is self-consciousness,” and that for the supreme as well as for the individual soul, for the two are one. Only later, when this original idealism had been obscured by the advancing realism, and a distinction had been set up between supreme and individual soul, does ahankdra appear among the functions or organs of the latter,® as though the Atman the creator of the universe were something other than the self in me; a proposition which to the Indians as well as to Descartes serves already<sup id="fnref:p284-1"><a class="footnote-ref" href="#fn:p284-1">6</a></sup><sup id="fnref:p284-2"><a class="footnote-ref" href="#fn:p284-2">7</a></sup> -as the alpha and omega of all knowledge of the truth. \: “The self is the basis (@s’raya) for the validity of proof, and therefore is constituted also before the validity of proof. And because it is thus formed it is impossible to call it in question. For we may call a thing in question which comes up (dégantuka) to us (from without), but not our own essential being. For if a man calls it in question, yet is it his own essential being.” This thought is found expressed in the Upanishads, besides the passage above quoted from Brih. 1. 4. 1, in S'vet. 1. 2 also, in so far as it is there said :—</p>
+<p>There are time, nature, necessity, chance,</p>
+<p>Primitive matter, spirit,—is the union of these</p>
+<p>As primal basis conceivable? Not so. For it is one Self. All the first principles proposed by other schools, time, nature, necessity, etc., are to be abandoned, étmabhdavat, because the self, the atman, is to be assumed as the first principle of things, since it is the necessary presupposition of them all.</p>
+<p>This 4tman which in each one of us, as before the beginning of things is conceived as the J, as the passage from the Brih. sets forth further from the empirical standpoint, created the universe of names and forms, and then as soul entered into it :—“ right to the tips of the fingers ” he fills the body, and is hidden in it like the knife in the sheath or the fire in the fuel. ‘‘ Therefore he is not seen, for he is divided ; as breathing he is called breath, as speaking speech, as secing eye, as hearing ear, as understanding mind ; all these are only names for his effects.”? As eye he is the centre (ekdyanam) of all forms, as ear the centre of all sounds, etc.® ‘When the eye directs itself into space, it is the spirit in the eye, the eye (itself) serves<sup id="fnref:p285-1"><a class="footnote-ref" href="#fn:p285-1">8</a></sup><sup id="fnref:p285-2"><a class="footnote-ref" href="#fn:p285-2">9</a></sup> Atman, the nose serves only for odours,” etc. The eye is nothing but eye, the ear nothing but ear, of that he who knows Brahman is aware,’ and abandons the hearing of hearing, the thought of thinking, the speaking of speech, etc., in order to grasp that by which speech, breath, eye, ear and manas are harnessed and dismissed to their occupations.* This essential identity of the organs with the Atman, when regarded empirically, appears as a creation of them from it :—“ from it originates-breath, the mind, and all the senses.”* According to Chand. 6. 5, manas, priéna and speech are the most subtle product of the elements, food, water and heat, created by the Atman. To the organs of the individual ftman there correspond in the universe the forces of nature (nature gods) as organs of the cosmical itman. Following up the ideas, which we learnt to know from the hymn of the purusha,’ Ait. 1. 1-2 represents the gods Agni, Vayu, Aditya, Dis’, etc. as originating from the mouth, nose, eyes, ears, etc. of the primeval man, and these then enter into the individual man as speech, smell, sight, hearing. According to the Brih. Up., on the contrary, which in general prefers to start from the individual,® the individual organs, speech, smell, eye, ear, manas, which are born at first as children of Prajapati, are filled with evil by the demons, and then by the prana are led beyond the reach of evil and death, to enjoy a continued existence as fire, wind, sun, the heavenly regions and the moon.’ The later theory ° of the protectorate which the nature gods exercise over the psychical organs depends upon conceptions of this kind. It makes its appearance first in Brih. 4. 4. 1, where a<sup id="fnref:p286-1"><a class="footnote-ref" href="#fn:p286-1">10</a></sup><sup id="fnref:p286-2"><a class="footnote-ref" href="#fn:p286-2">11</a></sup><sup id="fnref:p286-3"><a class="footnote-ref" href="#fn:p286-3">12</a></sup><sup id="fnref:p286-4"><a class="footnote-ref" href="#fn:p286-4">13</a></sup><sup id="fnref:p286-5"><a class="footnote-ref" href="#fn:p286-5">14</a></sup> description is given how at death the material eye is set free, and the spirit that dwells in the eye returns outwards to the sun,” while the psychical organ of the faculty of sight gathers with the rest of the organs in the heart around the soul, in order to journey forth in its company.</p>
+<p>The names and number of the organs are still uncertain in the older texts. In Chand. 3. 1. 3 and Brih. 6. 4. 5f. the word indriyam has still the meaning of “force” ; it is first employed by Kaush. 2. 15, Kath. 3. 4 as a name for the organs, as the physical forces in man. In the older texts the organs collectively are called the prdnas, the “ vital breaths,” by virtue of a denominatio a potiort, from the organ of breathing (prdna), as being the most important and that upon which the life is dependent. “Therefore they are not called voices, eyes, ears, minds, but vital breaths (prdndh), for the breath (prdénca) is all of them.”* As regards the number also of the organs, no agreement exists. It is frequently mentioned that man, like Prajapati in his character as the moon,‘ consists of sixteen parts. This is the case in the narrative of Chand. 6. 7." How little what was intended by the sixteen parts was understood is shown by S’atap. Br. X. 4. 1. 17, where the sixteen syllables of the words loman, tvac’, asr1j, medas, mdmsam, sndvan, asthi, magia (hair, skin, blood, sap, flesh, sinew, bones, marrow) do duty as such. In Pras‘na 6 the sixteen parts are enumerated as (1) prdna, (2) s’raddha, faith, (3-7) the five elements, (8) indriyam, the organs of sense considered as one, (9) manas, (10) annam, food, (11) viryam, strength, (12) tapas, (18) mantrdh, (14) karman, (15) lokéh, (16) néman. The same are to be understood in S'vet. 5. 14, according to the commentary. It is perhaps on this sixteenfold enumeration of the parts<sup id="fnref:p287-1"><a class="footnote-ref" href="#fn:p287-1">15</a></sup><sup id="fnref:p287-2"><a class="footnote-ref" href="#fn:p287-2">16</a></sup><sup id="fnref:p287-3"><a class="footnote-ref" href="#fn:p287-3">17</a></sup> of a man that the later summary of the organs as the ten indriyas with manas and the five pranas depends. By the “seven prinas” of Mund. 2. 18 should be understood, as in Satap. Br. VI. 4. 2. 5 and elsewhere, the seven openings in the head; these with the two lower are described in S'vet. 3. 18 and later’ as the nine gates of the city of the body. Adding the navel and Brahmarandhram ? the number becomes eleven.* An older verse ‘ describes the head as a drinking bow! with thé opening at the side, on whose edges (the seven openings in the head) seven rishis (the seven organs of sense) dwell, who are identical with the seven guardians of the universe. A modification of this verse ° names speech as the eighth, and therefore by the seventh rishi (after ears, eyes, nostrils) vac’ must again be understood as the organ of taste, and to this the explanation that follows ° refers.</p>
+<p>The seven so-called openings of the head have undoubtedly been the starting-point for the original enumeration of the organs of sense, as is clear from the fact that in the texts of the older Upanishads only speech, breath (smell), eye, ear and manas as a fifth are usually named as organs of sense (prdnas).” Where the number is fewer, special reasons are generally present, as in Brih. 3. 1. 3-6, where the number four is found, or Chand. 3. 138. 5, 5. 23. 2, where the surprising omissions are perhaps to be explained by the fact that smell was supposed to be already included in the five pranas.® Where more than five organs are named the additions are usually appended to, or even made to precede the original speech, breath, eye,<sup id="fnref:p288-1"><a class="footnote-ref" href="#fn:p288-1">18</a></sup><sup id="fnref:p288-2"><a class="footnote-ref" href="#fn:p288-2">19</a></sup><sup id="fnref:p288-3"><a class="footnote-ref" href="#fn:p288-3">20</a></sup><sup id="fnref:p288-4"><a class="footnote-ref" href="#fn:p288-4">21</a></sup> 13, 3. 7. 16-23 (tvac’, vijiidnam, retas), 4. 1. 2-7 (hridayam).' Brih. 3. 2. 2-9 is peculiar, where eight organs of sense are enumerated as the eight grahas or seizers (organ of smell, speech, tongue, eye, ear, manas, hands, skin), to which their objects correspond as atigrahas or over-seizers (smell, name, taste, form, sound, desire, action, touch). The assigning here of the names préna and apdna severally to the organ of smell and to smell itself will be discussed later on. The name graha (seizer) for the organs of sense, according to S'ankara? would signify that by them the soul is fettered to objects (Ladhyate kshetrajfio ‘nena graha-safyiiakena bandhanena iti). In this may be found a confirmation of our conjecture * that the later conception of the “ bands of the heart” ‘ is derived from this passage or the view contained in it, that graha and atigraha tie the knots, which are unloosed on deliverance. ‘The name indriyas for the organs of sense first meets us in the Upanishads in the rite of Kaush. 2.15. The later enumeration of ten together with manas is followed with one exception. In the summary at the close they are again described by the old name of praénas. The oldest passage which cites the ten later indriyas complete, with the addition of manas and hridayam, is Brih. 2. 4.11.2 With manas but without hridayam in the later total of eleven they appear first in Pras‘na 4. 2, in evident contrast with the five pranas; while in the continuation of the passage ° there are enumerated the five elements, five tanmétras, ten indriyas with their objects, together with manas, buddhi, ahankara, c’ittam, tejas and prina. This passage is at one and the same time the pre-<sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">22</a></sup><sup id="fnref:p289-2"><a class="footnote-ref" href="#fn:p289-2">23</a></sup><sup id="fnref:p289-3"><a class="footnote-ref" href="#fn:p289-3">24</a></sup><sup id="fnref:p289-4"><a class="footnote-ref" href="#fn:p289-4">25</a></sup> cursor of the Vedinta’s sixteenfold enumeration of the psychical organs, and of the Sinkhya’s twenty-five principles.</p>
+<p>3. Manas and the Ten Indriyas</p>
+<p>The earliest passage in which, as in the later Vedanta, the indriyas are specified as neither more nor less than ten, subordinated to the manas as the central organ, and with it placed in contrast with the five prinas as the forces of unconscious life that are active evenin sleep, is Pras‘na 4. 2. As the rays of light are gathered into the sun at sunset “so also (on falling asleep) all this becomes one in the manas as supreme deity ; therefore it comes to pass that then nothing is heard by a man, nothing seen, nothing smelt, nothing tasted, and nothing felt, nothing spoken, nothing comprehended, nothing begotten, nothing evacuated, no motion hither and thither, but as it is said he is asleep. Then the fires of prana awaken (prdna, apdna, vydna, saména, uddna, which are then further explained) in this city (of the body).” This conception of manas as the central organ of the faculties of knowledge and action, of the powers of perception and conscious determination, and therefore of that which we call ‘ mind” and “conscious will,” was at first gradually elaborated. Originally manas had a more general meaning, and in its indefinite character corresponded nearly to our “ disposition,” “ feeling,” “ heart,” “spirit.” As such manas represents not infrequently the spiritual principle in general, and becomes sometimes a name for the first principle of things, Brahman or the Atman.* Even in the Upanishads, epithets of Brahman like manomaya, “ consisting of manas,” are occasionally found,’ and manas is one of the<sup id="fnref:p290-1"><a class="footnote-ref" href="#fn:p290-1">26</a></sup> symbols under which Brahman is worshipped.?' In Ait. 3. 2 also manas appears still among the functions or modifications of Brahman described as “consciousness ” (prajiiénam) :— what this heart and manas is, reflection, imagination, meditation, invention, mind, insight, resolve, purpose, desire, emotion, recollection, conception, force, life, love, will,—all these are names of consciousness.” Nay, even in the section Kaush. 3, where generally manas appears in its later signification as an organ side by side with speech, sight, hearing,? and as such is subordinated to “consciousness ” (prajnid = prana = brahman ; ep. 3. 8 :— “we should not seek for manas, but to know the thinker), even here in 3. 7, in contradiction to the ordinary usage, manas is again employed in the old way as a synonym for “consciousness” :—‘‘ For speech bereft of prajiia (consciousness) cannot bring any name whatever to consciousness, for it is said, ‘My manas (mind) was elsewhere (anyatra me mano ’bhat), therefore have I not become conscious of that name.” Precisely the same is then further said of the remaining organs, breath, eye, ear, tongue, etc., until the series reaches manas, where the formula is dropped, in order to conceal the contradiction in the double use of the word. In its second narrower meaning as the psychical organ of conception and will manas stands originally on a line with the organs of sense, as is shown by the description of the organs of sense (prdénas) quoted above, and frequently repeated as speech, breath, eye, ear and manas. All five are subordinated to the 4tman :—“ As breathing he is called breath, as speaking speech, as seeing eye, as hearing ear, as understanding mind (manas); all these are only names for his effects.” *<sup id="fnref:p291-1"><a class="footnote-ref" href="#fn:p291-1">27</a></sup><sup id="fnref:p291-2"><a class="footnote-ref" href="#fn:p291-2">28</a></sup><sup id="fnref:p291-3"><a class="footnote-ref" href="#fn:p291-3">29</a></sup> In Brih. 1. 3. 2-6 all five are filled with evil by the demons, and then by the vital breath in the mouth (dsanya prdna) are led beyond evil and death. But the true knowledge that every sensible perception is a work of the mind (manas), from which it follows that the rest of the organs of sense are subordinated to the manas, comes to the front in the Upanishads, appearing in the famous oft-quoted saying of Brih. 1. 5. 3.7. ‘‘‘ I was elsewhere with my mind (manas), therefore I did not see; I was elsewhere with my mind, therefore I did not hear,’ so it is said; for only with the mind do we see, and only with the mind do we hear. Desire, judgement, doubt, belief, unbelief, firmness, weakness, modesty, knowledge, fear,—all this is only manas. When then anyone is touched from behind, he knows it through the manas.” This passage which is reproduced in Maitr. 6. 3, and countless times subsequently, and which all future ages regarded as authoritative, asserts that the manas, although only the organ of the Atman, is yet the central organ of the entire conscious life ; which not only as “the primary root of the five faculties of knowledge ”” shapes into ideas* the impressions of sight, hearing, taste, smell, touch, since we “‘see only with the mind, hear with the mind,” but stamps these ideas further as resolves of the will (sankalpa, ep. Chand. 7. 4), so that in the latter sense the manas becomes the organ of the will and its expression by the five organs of action (speech, grasp, movement, evacuation, begetting). “For by the manas is a man impelled towards his wife, and begets with her a son, who is like him”;* ‘And when a man directs his manas to the study of the sacred hymns and sayings, then he<sup id="fnref:p292-1"><a class="footnote-ref" href="#fn:p292-1">30</a></sup><sup id="fnref:p292-2"><a class="footnote-ref" href="#fn:p292-2">31</a></sup><sup id="fnref:p292-3"><a class="footnote-ref" href="#fn:p292-3">32</a></sup><sup id="fnref:p292-4"><a class="footnote-ref" href="#fn:p292-4">33</a></sup> studies them ; or to the accomplishment of works, then he accomplishes them; or to the desire for sons and cattle, then he desires them ; or to the desire for the present and the future world, then he desires them.”* Accordingly in Taitt. 2. 3 also, of the purusha consisting of manas (manomaya) “the Yajus is the head, the Ric’ is the right side, the Saman the left side,” etc. ; because the sacrificial cult depends upon the Vedas, and this is founded on the selfish desires of the gods for offerings, and of men for the blessings of the gods. The superiority of manas to the indriyas is further expanded in Kath. 6. 7 :—‘‘ Manas stands higher than the senses”; and in Kath. 3. 3, where the senses are represented as the horses yoked to the waggon of the body, but the manas as their bridle. This illustration is changed in a sense still more favourable to the manas in Maitr. 2. 6, where the organs of knowledge (buddht-indriydnt) are the five reins, the organs of action (karma indriydnt) are the horses, the manas is the driver, and the prakriti his whip. By means of this manas drives the organs of action (speech, grasp, movement, evacuation, begetting) to their work, and they are then guided and controlled by manas by means of the organs of knowledge (sight, hearing, taste, smell, touch). Later passages which exhibit manas side by side with the buddhindriydnt and karmendriydnt are Garbha 4 and Prandgnihotra 4. Mention is made in Maha 1 of ten indriydni with manas as an eleventh. Their ten functions are already named in the passage quoted above from Prasna 4. 2. An enumeration of the ten corresponding organs is not found within our recollection earlier than Manu 2. 89 f.</p>
+<p>5. The Préna and its Five Varieties</p>
+<p>Prana also, like manas, is a word of very varied meaning, which only gradually attained its later technical<sup id="fnref:p293-1"><a class="footnote-ref" href="#fn:p293-1">34</a></sup> ‘significance. Originally préna is the “ breath” ; then the “life” as connected with the process of breathing. In this character the prana frequently becomes an empirical and consequently symbolical representation of the 4tman. In the older period’ all the vital powers (speech, breath, eye, ear, manas, etc.), like the life, were called the pranas. Only gradually manas and the indriyas as the forces of conscious life were separated from the prina; which with its five subdivisions is incessantly active in waking and in sleep, and is consequently the especial vehicle of life as such. In sleep manas enters into the prana,’ and causes the soul “to guard its lower nest by the prana.” ® It is from this perhaps that the later conception is derived that in sleep, while the organs of sense are absorbed into manas, the fires of prana keep watch in the city of the body.* These fires of prana, which are on the watch in sleep, are themselves five in number, viz. prdna, apdna, vydna, samdna, uddna, and they are mentioned together both earlier and later numberless times, and employed in the most varied allegories, without its being possible to obtain a clear and consistent explanation of them. Sometimes only two (prdna and apdna) are named,® or three® (prdna, apdna, vydna), or four’ (préna, apdna, vydna, udaéna), usually however all five. This number is exceeded, as far as we know, only in Sarvopanishats. 10, where fourteen pranas are mentioned.°<sup id="fnref:p294-1"><a class="footnote-ref" href="#fn:p294-1">35</a></sup><sup id="fnref:p294-2"><a class="footnote-ref" href="#fn:p294-2">36</a></sup><sup id="fnref:p294-3"><a class="footnote-ref" href="#fn:p294-3">37</a></sup><sup id="fnref:p294-4"><a class="footnote-ref" href="#fn:p294-4">38</a></sup><sup id="fnref:p294-5"><a class="footnote-ref" href="#fn:p294-5">39</a></sup><sup id="fnref:p294-6"><a class="footnote-ref" href="#fn:p294-6">40</a></sup></p>
+<p>Often as the five pranas are enumerated in the Upanishads, it is rarely that anything is found which serves to explain them. We propose to attempt to determine the several conceptions involved, so far as is practicable.</p>
+<p>(1) Préna and (2) Apdéna. In the first place, it is certain from the witnesses cited on p. 264 that, according to Sankara,’ prdna denotes exspiration, apdna inspiration. The question is how this result is arrived at. Originally, in all probability prana and apdna both denoted the same thing, viz. breath (without distinction of exspiration and inspiration) in general (whether with the slight difference that pra-an signifies “to begin to breathe,” apa-an “to cease to breathe,” in support of which view Rigv. X. 189. 2 is quoted, may be left undetermined considering the uncertainty of this passage). There is nothing in the pre-positions to form the basis of a distinction, since pra (pe) “forwards, onwards” is quite ambiguous, and apa (d7o, from) may just as well mean “from within outwards ” as “from without inwards.” Prdna however is by far the more usual expression, and therefore where it stands alone frequently denotes the sense of smell, consequently inspiration, as in the passage S'atap. Br. X. 5. 2. 15 quoted by Bohtlingk, or in Brih. 1. 3. 3, Chand. 1. 2. 2, Ait. 1. 3. 4. So very clearly in Kaush. 2. 5:—ydvad vai purusho bhdshate, na tdvat prdénitum s‘aknoti. Where however préna and apdna stand side by side, there (apart from the conception of apdna as the wind of digestion, as to which see below), so far as a distinction can be recognised, préna is exspiration and apdna inspiration. This is the case probably as early as Chand. 1. 3. 3, because it is said previously * “ this is hot,” and ‘‘as sound is it described.”<sup id="fnref:p295-1"><a class="footnote-ref" href="#fn:p295-1">41</a></sup><sup id="fnref:p295-2"><a class="footnote-ref" href="#fn:p295-2">42</a></sup> Both definitions apply better to exspiration than to inspiration. Though in Brih. 1. 3. 3 and Chand. 1. 2. 2 prana as the vehicle of scent appears in its more general meaning of “breath” (inspiration and exspiration), in the parallel passage Tal. Up. Br. 2. 1. 16 the apna takes its place :—“ Its misfortune is that it inspires an evil odour by the apana.”’ Here therefore apana is certainly inspiration. So in Tal. Up. Br. 1. 60. 5 :—apdnena jighrati, “a man smells with inspiration,” not “one smells with exhalation (!).”. The same argument applies in Tal. Up. Br. 4. 22. 2-8; the world-producing waters “huss” iti eva précth prds‘vasan; sa vava préno ’bhavat. Tah pranya apdnan, sa vd apdno ’bhavat. The sound huss and the expression précih prds‘vasan point quite unmistakeably to prdina as exspiration, and consequently to apina as inspiration. The principal passage is Brih. 3. 2.2 :—prdano vai grahah ; so ’pdnena atigrahena grihito; *panena hi gandham jighrati. Everyone sees that the context requires the meaning faculty of smell and smell, and Béhtlingk need not have reproached me on the supposition that I failed to see it. He might have assumed that I had other reasons for my inability to accept his suggestion of a simple correction here in the desired sense. My reason was, that there existed here something in the background which exercised possibly a stronger attraction on the author or redactor of the passage than analogy or consistency, viz.—the wish to join préna and apina together here also as graha and atigraha in accordance with their usual association. Apdna therefore, inspiration as the vehicle of smell, represented the latter, and the explanatory addition (apdnena ht gandham<sup id="fnref:p296-1"><a class="footnote-ref" href="#fn:p296-1">43</a></sup> jighratt) was employed in order to justify the connnection, not as before and usually between graha and atigraha, but between ategraha and the object which it represented. That apina being inspiration, prana by its side (in its general meaning of “ breath”) could not at the same time denote the sense of smell, as so often elsewhere, would therefore be overlooked. That the original author of the paragraph caused this confusion, I find myself unable to believe; but the mistake, if we must so call it, is older than the separation of the Kanvas and MAadhyandinas, and therefore not much less than three thousand years old,’ and certainly would not have maintained its ground all this time if apana had not already at that period denoted the faculty of smell, and therefore inspiration. The same conclusion follows from the symbolical treatment in Brih. 6. 4. 10-11, where the direction is given, if unfruitfulness is desired, abhiprdnya apdnydt, if fruitfulness, apdnya abhiprdnydt. The suppression of the vital power is symbolised by inspiration, its excitation by exspiration. Since however the emphasis lies not on the gerund but on the finite verb, apdnydt signifies already in this passage “he inspires,” abhiprdnydt, “he exspires.”* It is doubtful whether in Kath. 5. 3 érddhvam pranam unnayiti, apdnam pratyag asyati, exspiration and inspiration are to be understood as suggested by 5. 5, or not rather already as breath and the wind of digestion. In contrast, that is to say, to the accepted idea of prana as exspiration, apdna as inspiration, a disposition was formed, and grew stronger as time went on, to see in prina the breath (exspiration and inspiration), and in apana the wind of digestion dwelling in the bowels. For this view the following passages are cited. The prana<sup id="fnref:p297-1"><a class="footnote-ref" href="#fn:p297-1">44</a></sup> originates from the nose, the apina from the navel of the primeval man ;' Vayu corresponds to the prina, Mrityu to the apina;* the préna smells the food, the apana overmasters it. So possibly in the passage quoted, Kath. 5. 3. In Pras‘na 3. 5, the préna has its seat in eye, ear, mouth and nose, the apéna presides over the organs of evacuation and generation.* The prana makes its exit upwards, the apina downwards, and carries off the excrements.° The apaina serves for evacuation.® The prana dwells in the heart, the apana in the bowels.’ The apana is neighbour to the testicles. This is the view adopted also by Vedantasira 94-95, and the commentary on Chand. 3. 13. 3 and S'ankara’s judgement on 1. 3. 3 maintains the same.</p>
+<p>(3) Vydna, “interspiration,” is “the bond between prana and apana.’ The conception of it is accommodated to that of apana. If this is inspiration, then vydna is the breath which sustains the life, when e.g. in drawing a stiff bow a man neither inspires nor exspires.” If, on the contrary, apina is the wind of digestion, then vy4na is the bond of union between it and the prana,” rules in the veins,” and sweeps like‘a flame through all the limbs.* So also in Vedantasara 96.</p>
+<p>(4) Saména, “ all-breathing,” bears the name because, according to Pras‘na 4. 4, it “leads to union” (samam nayatt) exspiration and inspiration. On the other hand, according to Pras‘na 3. 5 and Maitr. 2. 6, it assimilates the food, and according to Amritab. 34, 37 dwells white as milk in the navel. Op. Vedantasara 98.</p>
+<p>1 Ait. 1.1. 4. 2 Ait. 1.2. 4, 3 Ait. 1. 3. 4, 10.</p>
+<p>*In Pras’na 4. 2-3, on the contrary, evacuation and generation are subordinated to the manas, not to the prinas ; apparently therefore it follows the view first discussed.</p>
+<p>5 Maitr. 2. 6. ® Garbha 1. 7 Amritabindhu 34.</p>
+<p>§ Sannyiisa 4. 9 Chand. 1. 3. 3. 10 Chand. 1. 3. 5. Ml Maitr. 2. 6. 12 Pras na 3. 6. 13 Amritab. 35. 37.</p>
+<p>(5) Uddna, or “up-breathing,” according to the usual view maintained also in Pras‘na 3. 7, conducts the soul from the body at death, while according to Pras‘na 4. 4 already in deep sleep it guides to Brahman ; it is maintained however in Maitr. 2. 6 that udana “either brings up again or swallows down that which is eaten and drunk.” Elsewhere it is represented as dwelling in the throat.’ Similarly also in Vedantasira 97, where it is otherwise explained as the wind of exit.</p>
+<p>5. The subtle Body and its ethical Qualification</p>
+<p>As further companions of the soul on its wanderings together with the indriyas, manas, and the pranas, the later Vedanta reckons “the primitive substance ” (bhdtads‘raya), i.e. the subtle body, and “the foundation of works” (karma-ds‘raya), t.e. the moral qualification which conditions the future life. On both we are able to adduce but little from the Upanishads.</p>
+<p>In Chand. 6. 8. 6? it is said of the dying man :—“ In the case of this man, my dear sir, when he dies, his speech enters into the manas, manas into the prana, préna into the heat, heat into the supreme godhead.” Here, according to S'ankara,® as by speech the indriyas as a whole are to be understood, so by heat (tejas) the elements as a whole, as they constitute the subtle body in their character of vehicles of the organs on the departure of the soul. According to the words of the text however nothing further is implied here than the thought that the organs, manas, prana and speech, as they have been derived according to Chand. 6. 5 by means of food, water, and heat from the ‘‘one being without a second,” so in a similar way at death they are again resolved into it as the supreme godhead.</p>
+<p>We may recognise a trace of the later theory of the</p>
+<p>1 Amritab. 34. 2 cp. 6. 15. 2. 3 Sitra 4. 2. 8, subtle body more clearly in the great transmigration text Chand. 5. 3-10, where a description is given how the waters, having been five times in succession offered in sacrifice as faith, soma, rain, food and seed, in the sacrificial fires of the heavenly world, of rain, the earth, man and woman, “at the fifth sacrifice became endowed with human voice.” * Here by the “ waters” which were offered as faith, etc., may certainly be understood the still undivided unity of the two companions of the soul, which later were distinguished from one another as the subtle body and the ethical qualification.*</p>
+<p>The same is true of the leading passage for both doctrines,* where it is said of the soul as it departs and hastens to a new birth :—‘‘In truth, this self is Brahman, consisting of knowledge, manas, life, eye and ear, consisting of earth, water, wind and ether, consisting of fire and not of fire, of desire and not of desire, of anger and not of anger, of justice and not of justice, consisting of all. Exactly as a man in this life consists of this or of that, exactly as he acts, exactly as he moves, so will he be born; he who does good will be born good, he who does evil will be born evil, he becomes holy by holy deeds, evil by evil.” If we leave out of consideration the addition ‘‘ and not by fire” which is wanting in the Madhyandina recension, and from which a satisfactory meaning can only with difficulty be extracted, the passage enumerates as permanent companions of the soul the organs and five elements, as changing factors the moral qualities. We yee here the theories of the subtle body and the ethical qualification growing up side by side. The following verse is appended :—<sup id="fnref:p300-1"><a class="footnote-ref" href="#fn:p300-1">45</a></sup><sup id="fnref:p300-2"><a class="footnote-ref" href="#fn:p300-2">46</a></sup><sup id="fnref:p300-3"><a class="footnote-ref" href="#fn:p300-3">47</a></sup> Here we meet, apparently already a technical term, the word lingam, by which the adherents of the Sankhya were accustomed later to denote the subtle body.* It is perhaps to be taken in the same meaning further on in Kath. 6. 8 and S'vet. 6. 9; where moreover the Atman is described as “lord of the lord of the senses,” 2.e. lord of the subtle body. A similar conception may underlie the description of the Atman as “higher than this highest complex of life.” The lingam makes its appearance precisely as in the later Sankhya in Maitr. 6. 10, especially if we read *® mahad-ddi-avis‘esha-antam lingam, removing the anusvara point, since the subtle body extends from the mahdn to the subtle elements (avisesha), not to the gross (vis‘esha).* The lingas‘ariram is described in Sarvopanishats. 16 as the vehicle of the organs, the prénas, the gunas, and the ethical qualification, and accordingly is identified with the bands of the heart, of which we have put forward another explanation (sup. p. 270), referring to Brih. 3. 2. 1-9.</p>
+<p>That finally the actions of the soul (the later karma-ds‘raya) accompany it in the other world, and determine the formation of the next life, is often emphasized in the Upanishads, and will demand fuller consideration hereafter. The principal passages for this doctrine are Brih. 3. 2. 18, 4. 4. 5-6, Chand. 3. 14. 1, Kath. 5. 7, Is 17, etc.; above all Brih. 4. 4. 3 :-—* Then knowledge and actions take it by the hand, and its earlier formed experience.” According to later belief also’ the thoughts which occupy a man in the hour of death are of especial significance. This idea is found suggested in Pras‘na 3. 10.°<sup id="fnref:p301-1"><a class="footnote-ref" href="#fn:p301-1">48</a></sup><sup id="fnref:p301-2"><a class="footnote-ref" href="#fn:p301-2">49</a></sup><sup id="fnref:p301-3"><a class="footnote-ref" href="#fn:p301-3">50</a></sup><sup id="fnref:p301-4"><a class="footnote-ref" href="#fn:p301-4">51</a></sup></p>
+<p>6. Physiological Conclusions from the Upanishads</p>
+<p>The gross body which the soul abandons at death as the mango fruit its stalk,’ must be distinguished from the subtle body, which in its capacity as vehicle of the psychical organs accompanies the soul on its wanderings up to the time of its release. We propose here by way of appendix to collect all that the Upanishads have to say on the body, its organs and functions.</p>
+<p>The body is the prana’s habitation, of which the head forms the roof, in which it is bound to the breath as posts by food as the rope.” It is the 4tman “ consisting of the juice of food,” annarasamaya, in which is enclosed the prénamaya dtman, in this again the manomaya, in this the vijidnamaya, and in this as the innermost the dnandamaya. Only later‘ is the dnandamaya atman also described, like the rest, as a sheath kos‘’a of the soul.® Usually following Brih. 2. 5. 18, and especially Chand. 8. 1. 1, the body is described as the city of Brahman (brahmapuram), heavenly,® desirable,’ the highest dwelling of Brahman,’ in which as a house the lotus flower of the heart abides,’ in which during sleep the fires of the prana keep watch.” This city of the body has eleven,” or more usually nine gates,” viz., the nine openings in the body, to which when eleven are reckoned the navel and the Brahman orifice (brahmarandhram) are added. The latter is an imaginary orifice of the skull on the top of the head, through which, according to Ait. 1. 3.12, Brahman entered into the body,<sup id="fnref:p302-1"><a class="footnote-ref" href="#fn:p302-1">52</a></sup><sup id="fnref:p302-2"><a class="footnote-ref" href="#fn:p302-2">53</a></sup><sup id="fnref:p302-3"><a class="footnote-ref" href="#fn:p302-3">54</a></sup><sup id="fnref:p302-4"><a class="footnote-ref" href="#fn:p302-4">55</a></sup><sup id="fnref:p302-5"><a class="footnote-ref" href="#fn:p302-5">56</a></sup><sup id="fnref:p302-6"><a class="footnote-ref" href="#fn:p302-6">57</a></sup><sup id="fnref:p302-7"><a class="footnote-ref" href="#fn:p302-7">58</a></sup> ‘and by which the soul, or according to the more usual view only the souls of the emancipated,’ having ascended by the hundred and first vein (subsequently named, following Maitr. 6. 21, sushumnd), attains to union with Brahman.? Thus the conception is old. The name brahmarandhram is first found in Hansa Up. 3 in connection with the six mystical and imaginary regions on the body that occur there for the first time (the regions of the belly, loins, navel, heart, neck and eyebrows). It is perhaps an anticipation of this when, in Ait. 1. 3. 12, eye, manas and the ether of the heart (as the scholiast reckons them), are distinguished as special stations of the purusha, or in Brahma Up. 4, eye, throat, heart and head (in Brahma Up. 2, navel, heart, throat and head). From him who forms the light within men proceeds also, according to Chand. 3. 13. 8, the warmth of the body and the noises in the ear. The latter like digestion are ascribed by Brih. 5. 9 to the Vais’vanara fire in men, which when we bear in mind S‘atap. Br. X. 6. 1 amounts to the same thing. The passages Mahan. 11. 10, Maitr. 2. 6, 6. 27, 6. 31 depend on a combination of the other two.</p>
+<p>Descriptions of the body and its parts, usually with a pessimistic colouring, are first found at a later period. “In this evil-smelling unsubstantial body, shuffled together out of bones, skin, sinews, marrow, flesh, seed, blood, mucus, tears, eye-gum, dung, urine, gall and phlegm, how can we enjoy pleasure?”* “This body, originating from copulation, grown in the pit (of the mother’s womb) and issuing forth through the passages of the excretions, is a collection of bones daubed over with flesh, covered with skin, filled full with dung, urine, phlegm, marrow, fat and grease, and to crown all with many diseases, like a treasure store crammed with<sup id="fnref:p303-1"><a class="footnote-ref" href="#fn:p303-1">59</a></sup> treasure.” A definition of the body is given by Atma Up. 1:—“That self, in which are skin, bones, flesh, matrow, hairs, fingers, thumbs, spine, nails, joints, belly, navel, pudenda, hips, thighs, cheeks, brows, forehead, arms, sides, head, veins, eyes and ears, and which is born and dies, is called the external self.”</p>
+<p>The most complete elucidation of the body and its relations is furnished by the late and unfortunately very corrupt Garbha Upanishad. Its explanations are attached to a verse, which we quote, inserting the explanations that follow it :—‘‘ Consisting of five (earth, water, fire, wind, ether), ruling in these groups of five (the so-called five elements, or the five organs of knowledge, or the organs of generation and evacuation with buddhi, manas, and speech), supported on six (the sweet, sour, salt, bitter, acid and harsh juices of food), endowed with six qualities (unexplained), made up of seven elementary substances (the white, red, grey, smoke-coloured, yellow, brown, pale fluid in the body which is produced from the juice of the food), made up of three kinds of mucus (unexplained, probably the three dosha, humours, viz.,—vdéyu wind, pittam gall, kapha phlegm), twice-begotten (from the father’s seed and the mother’s blood), partaking of various kinds of food (that which is eaten, drunk, licked and sucked up) is the body.” On the parts of the body and their importance the Upanishad declares at the close :— “The head has four skull-bones, and in them there are (on each) side sixteen sockets. (In the body) there are 107 joints, 180 sutures, 900 sinews, 700 veins, 500 muscles, 360 bones, and 44 crore (45 million) hairs. The heart weighs eight pala (864 grammes), the tongue 12 pala (546 grammes), the gall a prastham (728 grammes), the phlegm an Adhakam (2912 grammes), the seed a kudavam (182 grammes), the fat two prastha (1456<sup id="fnref:p304-1"><a class="footnote-ref" href="#fn:p304-1">60</a></sup> grammes; the dung and the urine are indeterminate, depending on the quantity of food.”</p>
+<p>The head is compared in a verse from Atharvav. X. 8. 9 to a goblet tilted sideways, the opening of which is formed by the seven openings of the organs of sense as seven rishis. The same verse with the addition of speech as an eighth organ is repeated and explained in Brih. 2. 2. 3. According to this passage the eyes are two rishis, although immediately before the red black and white in the eye with the pupil, the humour, and the upper and lower lashes, had been inconsistently described as seven gods remaining in attendance’ on the eye. Of the purusha in the eye as the symbol of the Atman we have already spoken.’ According to Brih. 4. 2. 2-3, Indra and Viraj dwell in the right and left eye; they are nourished from the heart through the veins Aitah,’ and are, by virtue of their “union” in the ether of the heart, the individual 4tman identical with the supreme.</p>
+<p>As an appropriate punishment for arrogance in questioning or for the darkness of false knowledge there frequently occurs in the Upanishads the bursting of the head.* The expression may perhaps have its origin in the sensation of bursting which attends any excessive rush of blood to the head. This is indicated by Brih. 1. 3. 24 also, where the reference is to a bursting of the head caused by indulgence in soma. As a rule this punishment is only threatened.* Only once is it actually inflicted.*</p>
+<p>The heart more than the head occupies the attention of the thinkers of the Upanishads. It is there that the<sup id="fnref:p305-1"><a class="footnote-ref" href="#fn:p305-1">61</a></sup><sup id="fnref:p305-2"><a class="footnote-ref" href="#fn:p305-2">62</a></sup><sup id="fnref:p305-3"><a class="footnote-ref" href="#fn:p305-3">63</a></sup><sup id="fnref:p305-4"><a class="footnote-ref" href="#fn:p305-4">64</a></sup> vital breaths reside. Not only the five pranas, but also eye, ear, speech and manas originate from the heart.’ The heart and not the head is the home of manas;* and the former therefore is the centre also of conscious life. In sleep the organs of the soul remain in the heart,* and there also they gather at death;° “through the heart we recognise forms,” * through the heart we recognise faith, beget children, know the truth, on it speech also is based, while the further question on what the heart is based is angrily rejected.” Not the organs however alone, but all beings are based upon and supported by the heart; and even setting aside the actual definition of the heart as Brahman,’ it is yet the empirical home of the soul, and therefore of Brahman :—‘“ here within in the heart is a cavity, wherein he resides, the lord of the universe, the ruler of the universe, the chief of the universe.”® The heart is called hridayam, because “it is he” who dwells “in the heart” (hridit ayam, Chand. 8. 3. 3), small asa grain of rice or barley ;*° an inch in height the purusha dwells in the midst of the body, as the self of created things in the heart.”</p>
+<p>On the ground of Chand. 8. 1. 1 the heart is frequently in the later Upanishads compared with the hanging cup of a lotus flower,” or even with banana blossom ;” and is more fully described in Mahanar. 11. 8, Dhyanab. 14-16, Yogat. 9, Maha 3. In this lotus flower of the heart there is a small space,“ in which, according to Chand. 8. 1. 3, heaven and earth, sun, moon and stars are enclosed, in which “the lights of the universe shine enclosed,” * which<sup id="fnref:p306-1"><a class="footnote-ref" href="#fn:p306-1">65</a></sup><sup id="fnref:p306-2"><a class="footnote-ref" href="#fn:p306-2">66</a></sup><sup id="fnref:p306-3"><a class="footnote-ref" href="#fn:p306-3">67</a></sup><sup id="fnref:p306-4"><a class="footnote-ref" href="#fn:p306-4">68</a></sup><sup id="fnref:p306-5"><a class="footnote-ref" href="#fn:p306-5">69</a></sup> is ‘the strong support of this universe.”* Into this space the soul enters in sleep,’ in it the immortal golden purusha abides.’ It is the cavity (guhd@), so often referred to, in which Brahman lies concealed,‘ and from which he issues in the meditation of yoga, when he pushes on one side the ether of the heart,’ or forces his way through it.° _ Several accounts are found of the veins that originate from the heart and surround it, and these are related in a peculiar and hardly definable way.</p>
+<p>Brih. 4. 2. 3:—The veins called hitéh, fine as a hair a thousand times subdivided, have their home in the heart, and nourish the individual soul. A special vein leading upwards is the path on which it travels.</p>
+<p>Brih. 4. 38. 20 :—The veins called hitéh, fine as a hair a thousand times subdivided, are filled with white, grey, brown, green and red fluid. They are the abode of the soul in deep sleep.</p>
+<p>Brih. 2. 1. 19:—The veins called Jitéh, 72,000 in number, ramify from the heart outwards into the pericardium (puritat). They are the abode of the soul in deep sleep.</p>
+<p>These passages are in essential agreement ; and Kaush. 4. 19 appears to be derived from a combination of them :—‘“ The veins called Jitéh, fine as a hair subdivided a thousand times, surround the pericardium They are the abode of the soul in deep sleep. They are filled with brown, white, black, yellow and red fluid.” All this is like the passages from Brih., only that the succession and names of the colours’ agree with Chand. 8. 6. 1.</p>
+<p>Chand. 8. 6. 1 connects the idea of the brown, white,<sup id="fnref:p307-1"><a class="footnote-ref" href="#fn:p307-1">70</a></sup><sup id="fnref:p307-2"><a class="footnote-ref" href="#fn:p307-2">71</a></sup><sup id="fnref:p307-3"><a class="footnote-ref" href="#fn:p307-3">72</a></sup> gray, yellow and red “veins of the heart” with the theory * of the rays of the sun similarly five coloured, which form the continuation of the veins unto the sun, thus uniting heart and sun, like two villages by a high road. In deep sleep the soul glides into these veins,” and through them becomes one with the heat.* At death the soul ascends to the sun by way of the veins and the sun’s rays. The wise gain the sun, the ignorant find the entrance to it closed. ~</p>
+<p>The verses Brih. 4. 4. 8-9 may perhaps be derived from this passage. They describe an ancient path, extending even to the individual man, which leads up to the heavenly world, and is white, gray, yellow and green. On this the soul of the wise man travels, after it has become heat, tayjasa. The expression tazjasa recalls the passages quoted from the Chandogya;* the colours are as in the Brihadaranyaka. In the main point all the passages hitherto cited agree.</p>
+<p>A different view however seems to attach to the verse (perhaps derived from Brih. 4. 4. 2), which is appended to Chand. 8. 6. 6 and recurs in Kath. 6. 16 : —</p>
+<p>’ The veins of the heart are a hundred and one.</p>
+<p>Of these one leads to the head;</p>
+<p>By it he ascends who wins immortality.</p>
+<p>The others issue forth on all sides. According to this verse only one vein leads upwards to immortality, while according to the preceding prose all the veins are connected with the sun’s rays, and therefore lead to the sun, where first a separation takes place.</p>
+<p>Later passages all depend on a combination of the theories of the 72,000 and the 101 veins. Thus on the<sup id="fnref:p308-1"><a class="footnote-ref" href="#fn:p308-1">73</a></sup><sup id="fnref:p308-2"><a class="footnote-ref" href="#fn:p308-2">74</a></sup><sup id="fnref:p308-3"><a class="footnote-ref" href="#fn:p308-3">75</a></sup> basis of them Pras’na 3. 6 enumerates 101 chief veins, each with 100 branch veins, to each of which again there are 72,000 tributary branch veins, making a total of 101 +101 x 100 +101 x 100 x 72,000 = 727,210,201, ae. 72 crores, 72 lacs, and 10,201 as the commentary * correctly reckons. According to Maitr. 6. 30, countless white, not white, blackish yellow, gray, reddish brown, and light-red rays proceed from the heart, of which one leads to the sun, 100 to the abodes of the gods, and the rest downwards to the ordinary world. Kshuriké 15-17 mentions the 72,000 veins, of which 101 are the most important. Through all these veins, which are grouped around the 101st, named sushumnd, as round a cushion, the yogin forces his way, when conducted on the sushumnd to Brahman. Similarly Brahmavidyé 11-12 describes how the syllable Om (z.e. that on which he meditates) ascends on the vein of the head which is attached to the sun, and breaks through the 72,000 veins and the head, in order to unite with Brahman. These and other fancies depend upon a combination of the passages quoted from Brih. Up. with the verse cited from Chand. 8. 6. 6.”</p>
+<p>The body consists on the usual hypothesis, which is traceable back to Brih. 4. 4. 5, of the five elements.* In Chand. 6. 5 also, where only three elements (food ze. earth, water, and heat) are assumed, it is shown how the body and the psychical organs originate from the most dense, the medium, and the finest parts of them according to the following scheme :—</p>
+<p>Densest. Medium. Finest.</p>
+<p>Food . . ._ feeces flesh manas</p>
+<p>Water. . . urine blood prana</p>
+<p>Heat . . . bones marrow _ speech<sup id="fnref:p309-1"><a class="footnote-ref" href="#fn:p309-1">76</a></sup></p>
+<p>In this case, just as with the milk when churned to butter, the fine parts float to the top.’ In proof of the statement that manas is composed of food, prana of water, it is declared that if a man abstains from food but drinks water the life (prdma) is maintained, but thought (manas) fails.” In Brih. 4. 2. 3 also it is declared that the individual soul is nourished by the mass of blood in the heart, and that it therefore, as the bodily self, “has a choice food” (prawivkta-dhdra-tara). From this is derived the doctrine that the waking atman “enjoys that which is gross” (sthilabhuj), the sleeping on the contrary “enjoys that which is choice” (pravivikta-bhuy).3</p>
+<p>Hunger and thirst, which according to Ait. 1. 2.5 make their home in men as demoniac powers, are explained in Chand. 6. 8 on etymological grounds on the supposition that in hunger (as‘andyd@) the waters carry off (asitam nayante) the food that is eaten (to build up the organism), while in thirst (udanyd@) the heat carries away (udakam nayate) the water that is drunk (likewise to build up the organism). When then in hunger and thirst the food becomes water, the water heat, they only return to the source from which according to Chand. 6. 2 they were derived.</p>
+<p>The states of waking, dreaming, deep sleep and death will have to be discussed in the immediately following chapters. Here we propose merely to summarise the most important teaching of the Upanishads on the origin of organisms (which collectively are the wandering souls).</p>
+<p>Organisms are divided according to their origin into four classes, viz.—born alive, born from an egg, born from moisture (insects and the like), and born from a germ (plants). This classification, which was universally<sup id="fnref:p310-1"><a class="footnote-ref" href="#fn:p310-1">77</a></sup><sup id="fnref:p310-2"><a class="footnote-ref" href="#fn:p310-2">78</a></sup> adopted with a few modifications by later Indian writers,* depends solely upon two passages of the Upanishads. The first is Chand. 6. 3. 1:—‘‘In truth, these beings have here three kinds of seeds, born from the egg, born alive, and born from the germ.” In Ait. 3. 3 where a fourth class is added, and the enumeration is “ born from an egg, born from the mother’s womb, born from moisture, and born from a shoot,” the impression is conveyed of a later origin and of apparent dependence on the former passage.</p>
+<p>In harmony with the doctrine of transmigration, generation is not the birth of the soul for the first time, but is only its return from the moon, where it has received the fruit of the works of its earlier existence. According to the principal text of the doctrine of transmigration,” the stations through which the soul passes on its return from the moon are ether, wind, smoke, mist, clouds, rain, plants, seed and the mother’s body. Hence is derived the description of Mund. 2. 1. 5; and the verses also of Kaush. 1. 2, in which the soul on its return from the moon directs its course through the bodies of father and mother, are connected with these ideas. Perhaps the obscure passage Pranignihotra Up. 2 is to be explained in a similar way. According to it the expiatory fire “by means of the brilliancy of the moon” effects generation.®&gt; The last receptacle of the soul on its descent from the other world to enter into a new body is the father’s seed ; this is the essence of men,* “ the power gathered together from all the limbs,”® it is the pro-<sup id="fnref:p311-1"><a class="footnote-ref" href="#fn:p311-1">79</a></sup><sup id="fnref:p311-2"><a class="footnote-ref" href="#fn:p311-2">80</a></sup><sup id="fnref:p311-3"><a class="footnote-ref" href="#fn:p311-3">81</a></sup><sup id="fnref:p311-4"><a class="footnote-ref" href="#fn:p311-4">82</a></sup><sup id="fnref:p311-5"><a class="footnote-ref" href="#fn:p311-5">83</a></sup> pagation itself; its home is in the heart;? Prajapati ‘ created the woman as its dwelling-place ;* into her the man pours forth his own self, and causes it thereby to be born :—‘then enters he into the very essence of the woman, as though he were a limb of hers; therefore it is that he does her no harm; she however, after that this his Atman has come to her, cherishes it; because she cherishes it, therefore is she to be cherished.”* According to this it is the soul of the father, which is born again in the child, while, according to the principal text of the doctrine of transmigration ® quoted above, the child is a soul on its return from the moon, and consequently in its view both the father’s seed and the mother’s womb are only stations on the road. The myth ascribed to Yajhavalkhya in Brih. 1. 4. 3-4 is not in agreement with either of these views, when it explains procreation as the desire for re-union of the two halves of one and the same being, originally belonging together, but divided by Prajépati into man and woman. This myth, like that analogous to it in the Symposium of Plato, departs from the truth only to the extent that it places in the past what lies in the future. For the being that brings together man and woman is indeed the child that will be born (cp. Deussen, Elements of Metaphysic, 153).</p>
+<p>To beget is represented as a religious duty. In Taitt. 1. 9 it is enjoined side by side with studying and teaching the Veda. Frequently it is allegorically described as an act of sacrifice. In Taitt. 1. 11 the pupil dismissed from study is charged,—“ After having delivered to the teacher the gifts of affection, take care that the thread of thy race be not broken.” ‘He who in his lifetime rightly continues to spin the thread of posterity thereby transfers</p>
+<p>1 Brih. 6. 1. 6. 2 Brih. 3. 9. 22. 3 Brih. 6. 4. 2.</p>
+<p>4 Ait. 2. 2-3. 5 Chand. 5. 10. 5-6.<sup id="fnref:p312-1"><a class="footnote-ref" href="#fn:p312-1">84</a></sup> his guilt to the fathers; for it (begetting) is the transference of his guilt.”* By the son his continued life is assured in the world of men,” he is admitted to the fathers to consummate his righteous deeds ;* “and if anything whatever has been committed perversely by him, his son will expiate all; therefore is his name ‘son’;* by the son that is to say he continues to exist in this world.”* Particular directions are given in Brih. 6. 4 how to proceed in order to beget a son or a daughter of a definite disposition. This chapter forms the conclusion of the Upanishad, and therefore probably the close of the religious instruction imparted to the student at the end of his student life.</p>
+<p>In contrast with these views, which include the act of procreation within the sphere of religious duties, an ascetic tendency gradually prevailed which rejected it altogether. In Brih. 1. 4. 17 the five natural objects of human endeavour (self, wife, child, kingdom, action) are replaced by five phenomenal forms of the 4tman (manas, speech, breath, eye and ear, body). In Brih. 3. 5. 1 it is said of Brahmans who have known the Atman that they hold aloof from the desire for children, possessions, and the world. Similarly in Brih. 4. 4. 22, where it has been said previously :—‘‘ This our ancestors knew, when they ceased to desire offspring, and said,—‘ What need have we of offspring, we whose soul this universe is.” If these assertions are put into the mouth of Yajiavalkhya, who nevertheless himself had two wives, this is only an additional proof that Yajiiavalkhya is a mere name, to which the loftiest and noblest thoughts of the school of the Vajasaneyins were assigned. Whether in the wish also of Chiind. 8. 14 :—-“ May not, the glorious of the</p>
+<p>1 Mahan. 63. 8. 2 Brih. 1. 5. 16. * Ait. 2. 4,<sup id="fnref:p313-1"><a class="footnote-ref" href="#fn:p313-1">85</a></sup><sup id="fnref:p313-2"><a class="footnote-ref" href="#fn:p313-2">86</a></sup> glorious, enter upon old age toothless,” the expression “toothless, grey, slobbery” is to be understood of a fresh entrance into the mother’s womb (as the scholiast takes it), or of a possibly long period of trial before old age and its troubles are reached may be left undecided. Of later passages only Mahan. 62. 7, 11, 68. 8, 13 need be cited, where self-renunciation is exalted above parentage, and Pras‘na 1. 18, 15, where the prajépativratam is still permitted on the condition that it is not practised by day, but the world of Brahman is promised only to those “who mortify themselves, in whom true chastity is firmly established.” That the later Sannydsa Upanishads are fullof this spirit needs no proof. Sacrifice to Prajapati, which is enjoined in them on the Sannydasin at his entrance,’ but is elsewhere forbidden,’ appears to denote a symbolical release from the duty of propagation.</p>
+<p>The length of the stay in the mother’s body is estimated in Chand. 5. 9. 1 at “ten (lunar) months, or as long as it is.” Detailed information on the development of the embryo is given in Garbha Up. 2-4 :—‘‘ The embryo is developed from the union of seed and blood, .. . from this union at the periodical time after one night a nodule arises, after seven nights a cyst, within half a month a lump, within one month it hardens, after two months the head is formed, after three months the parts of the feet, in the fourth month the ankle-bones, belly and hips, in the fifth the spine, in the sixth, mouth, nose, eyes and ears, in the seventh the embryo is furnished with the soul (j#va), in the eighth it is complete in all its parts. If the male seed is in excess a male is born, if the female a female, if both are equal a hermaphrodite; blind, lame, bent and dwarfed are the results of lack of power. If the seed on its entrance is</p>
+<p>1 Kanthas’r. 4. 2 Jabala 4. divided by the pressure of the wind on either side into two parts, the body also becomes twofold, and twins are born. . . . Finally in the ninth month it is complete in all its parts, and also in knowledge; then it recalls (as long as it remains still in the mother’s body, like Vamadeva, Ait. 2. 4) its former births, and has knowledge of its good and evil deeds; . . . when however, arriving at the gates of the sexual parts, it suffers pain by the pressure, is with difficulty and in great anguish born, and comes into contact with the Vaishnava wind (the wind of the external universe), it is unable any longer to bethink it of its births and deaths, and has no further knowledge of its good and evil deeds.” Voltaire’s mockery (Ep. XIII. sur les Anglais) has reference to similar ideas in the later Western philosophy, but it applies also to the Indian a priort imaginations :—je ne suis pas plus disposé que Locke &amp; imaginer que, quelques semaines aprés ma conception, j’étais une Ame fort savante, sachant alors mille choses que j'ai oubliées en naissant et ayant fort inutilement possédé dans lutérus des connaissances qui m’ont échappé dés que j’ai pu en avoir besoin et que je n’ai jamais bien pu reprendre depuis.</p>
+<p>XIII. Tue States oF THE SouL</p>
+<p>1. The Four States</p>
+<p>As the 4tman, “ becoming incarnate in bodily form,” ? in space occupies the body as the aggregate of the organs “right up to the finger-tips,”* so also in time it passes in this its individual condition through a series of states, in which its real metaphysical nature becomes gradually more and more plainly visible. These states are :—(1) waking, (2) dream sleep, (3) deep sleep (sushuptz), 1.e.</p>
+<p>1 sartratvdya dehin, Kath. 5. 7. 2 Brih. 1. 4. 7. deep, dreamless sleep, in which the soul becomes temporarily one with Brahman and enjoys a corresponding unsurpassable bliss, and (4) the “ fourth” state (caturtha, turya, turiya), usually called turiya, in which that disappearance of the manifold universe and the union with Brahman on which the bliss of deep sleep depends takes place not as before unconsciously, but with continued and perfect consciousness. _</p>
+<p>The theory of these four states took shape at first by degrees.</p>
+<p>To begin with, it may well have been the loss of consciousness in sleep, and its return on waking which aroused attention and suggested such questions as in Brih. 2. 1. 16:*“‘ When he fell asleep here, where was that spirit consisting of knowledge (vyjfidnamayah purusha), and whence has it now returned (on waking)?” This marvellous phenomenon of sleep was then explained as a transient immersion of the organs (speech, eye, ear and manas) in the prdna. This is the case in S/atap. Br. X. 3. 3. 6, and in the passage Chand. 4. 3. 3 which agrees with it almost verbally :—‘‘ For when a man sleeps, his speech enters into the préna, the eye into the prana, the ear into the prana, the manas into the prana.” Chand. 6. 8. 2isa mere amplification of this explanation of sleep (perhaps with a recollection of Brih. 4. 3. 19) :—‘‘ Just as a bird tied to a string flies to this side and to that, and having found no resting-place elsewhere settles down on the spot to which it is tied, so also, my dear sir, the manas flies to this side and to that, and having found no resting-place elsewhere, settles down into the prana, for the prana, my dear sir, is the spot to which the manas is tied.” The immediately preceding words of Chand. 6. 8. 1 are derived from a somewhat different conception :—‘ When it is said that the man is asleep, then has he, my dear sir, attained<sup id="fnref:p316-1"><a class="footnote-ref" href="#fn:p316-1">87</a></sup> to union with the self-existent (previously described in Chand. 6. 2 f.). He has entered into himself, therefore it is said of him “he sleeps” (svapvtr), for he has entered into himself (svam apita).”</p>
+<p>None of these passages make any distinction between the sleep of dreams and deep sleep. Such a distinction is first found in Brih. 4. 3. 9-18, 19-38, then in Brih. 2. 1. 18-19,’ and finally Chand. 8. 6. 3, 8. 10, 11-12.” This may well be the historical order. In Brih. 4. 3. 9-33 the distinction is not so fully carried out as in Brih. 2. 1. 18-19, where the name sushupta for the “deep sleeper,” which is still wanting in Brih. 4. 3. 9-33, first makes its appearance, and from this are further developed the terms sushuptam® and sushupti* for “deep sleep.” The amplifications of Chand. 8 seem to be the latest of all, and dependent already on Brih. 4. 3. 9-33; for when in Chand. 8. 3. 4° deep sleep is described (not as in Chand. 6. 8. 3 in connection with Chand. 6. 2. 3, 6. 8. 6 as a union with the tejas, but) as an entrance into the purest light, and an emergence therefrom as a necessary consequence in its own true form (param jyotir upasampadya svena ripena abhimshpadhyate), this peculiar conception may of course be referred back to Chand. 3. 13. 7, but it seems more natural to find in it a reminiscence of the “ spirit consisting of knowledge, giving light within in the heart” of Brih. 4. 3. 7, which, as is there further expounded, “ by virtue of its own brightness, its own light, serves as a light for itself” in waking, dreaming, and deep sleep. It is surely also a proof of dependence that the word samprasdéda, which in Brih. 4. 8. 15, a passage that had probably already suffered interpolation, still has the meaning of the “perfect rest” of deep sleep, is used in</p>
+<p>1 ep. Kaush. 4. 20. 2 ep. Chand. 8. 3. 4.<sup id="fnref:p317-1"><a class="footnote-ref" href="#fn:p317-1">88</a></sup><sup id="fnref:p317-2"><a class="footnote-ref" href="#fn:p317-2">89</a></sup> Chand. 8. 3. 4, 8. 12. 3 directly of “the soul in deep sleep.”</p>
+<p>The brief notice of Ait. 1. 3. 12 is drawn from these older passages, and the more detailed discussions on dream sleep and deep sleep of Prasna 4 are similarly dependent.</p>
+<p>By the side of waking, dreaming and deep sleep, there is found a fourth and higher condition of the 4tman, viz.—the c'aturtham, turyam, turtyam (sc. sthdnam), or the turtya (sc. Gtmd). It occurs first in Mand. 7, as compared with which the passages Maitr. 6. 19, 7. 11, which belong to the appendix, are probably later. Here also the three first: states are denoted by the mystical names Vais‘vdnara, Tayjasa, Préjiia. The waking soul is in this instance called vais‘vdnara perhaps because all men in their waking hours have a world in common,’ but in dreams each has his own; the dreaming soul tazjasa, probably because then the Atman alone is its own light ;? the deep-sleeping soul prdjiia, because in deep sleep the Atman, according to Brih. 4. 3. 21, is temporarily one with the prdjia. dtman, ae. Brahman.</p>
+<p>The discussion of the four states severally may be introduced by the definition of them given in Sarvopanishatsira 5-8 :-—</p>
+<p>“When using the fourteen organs of which manas is the first (manas, buddhi, c’ittam, ahankéra, and the faculties of knowledge and action), that are developed outwards, and besides are sustained by deities such as Aditya, etc., a man regards as real the external objects of sense, as sounds, etc., this is named the waking (jdgaranam) of the itman.”</p>
+<p>“When freed from waking impressions, and using only four organs (manas, buddhi, c’ittam, ahankira), apart from<sup id="fnref:p318-1"><a class="footnote-ref" href="#fn:p318-1">90</a></sup><sup id="fnref:p318-2"><a class="footnote-ref" href="#fn:p318-2">91</a></sup> the actual presence of the sounds, etc., a man regards as real sounds dependent on those impressions, this is named the dreaming (svapnam, here neuter) of the Atman.”</p>
+<p>“When as a result of the quiescence of all fourteen organs and the cessation of the consciousness of particular objects, a man (is without consciousness), this is named the deep sleep (sushuptam) of the dtman.”</p>
+<p>‘‘When the three states named have ceased, and the spiritual subsists alone by itself, contrasted like a spectator with all existing things as a substance undifferentiated, set free from all existing things, this spiritual state is called the turiyam (the fourth).”</p>
+<p>2. The Waking State</p>
+<p>“The Vais'vanara, that exists in a waking condition, recognising external objects, with seven limbs and nineteen mouths, enjoying that which is material, is his first quarter.”’ The Atman in the first of the four states, that of waking, is said to be ‘‘seven-limbed ” because, according to Chand. 5. 18. 2, whence the name vais’vdnara is derived, it consists of sky, sun, wind, ether, water, earth and (sacrificial) fire, and recognises this its cosmical being by means of its “ nineteen-mouthed” (ten indriyas, five pranas, manas, buddhi, ahankara, c’ittam) psychical being. Thus it enjoys the world of “ material” objects. Kaivalya 12 may be quoted in explanation :—</p>
+<p>When his soul is blinded by may4,</p>
+<p>It inhabits the body and accomplishes actions;</p>
+<p>By women, food, drink, and many enjoyments,</p>
+<p>It obtains satisfaction in a waking condition.</p>
+<p>As these passages already indicate, it is his own being alone which in the waking state the vais‘vdnara evolves</p>
+<p>1 Mand. 3. out of himself and enjoys as the world of material objects. On this the relation of waking and dreaming depends, which is already indicated when in Ait. 1. 3. 12 there are ascribed to the Atman “three dream-states” (trayah svapnah), by which, according to the commentators, waking, dreaming and deep sleep are to be understood. Even waking is a dream-state, because in it, as S'ankara remarks on this passage, “‘a waking of one’s own real self does not occur, and a false reality is contemplated, just as ina dream.”’ This connection of waking with the dream-state is discussed in great detail by Gaudapdda in the Mandikya-kariké. Waking, like dreaming, is a delusion, since it reflects for us a manifold universe ;* the perceptions of waking, just like those of a dream, have their origin solely within us,* and have no other existence than in the mind of him who is awake.* And as the reality of the dream is dissipated on awakening, so, on the other hand, the waking reality is dissipated by the oblivion of the dream. The same thought may perhaps be traced as early as Brih. 4. 8. 7, where the knowledge and initiative of the Atman are first explained as merely apparent, and then the reason for this is assigned, that the 4tman in the dream transcends the unreal phenomena of waking :—‘“ it is as though he meditated, it is as though he moved about; for® in sleep he transcends this world and the forms of death.” Just as a fish swims between two banks without touching them, so the &amp;tman between the states of waking and dreaming ;’ from waking he hastens to dreaming, and from this again ‘“‘ back to the waking state ; but by nothing which he sees therein is he affected; for nothing cleaves to this spirit.” §<sup id="fnref:p320-1"><a class="footnote-ref" href="#fn:p320-1">92</a></sup><sup id="fnref:p320-2"><a class="footnote-ref" href="#fn:p320-2">93</a></sup></p>
+<p>3. Dream-sleep</p>
+<p>The principal passage on which apparently all others depend is Brih. 4. 3. 9-14 :—</p>
+<p>“When now he falls asleep, he takes from this all-comprehending universe the timber, cuts it down, and himself builds up of it his own light, by virtue of his own brilliance ; when therefore he sleeps this spirit serves as light for itself. There are there no carts, no teams, no roads, but carts, teams and roads he fashions for himself; there is no bliss, joy or desire, but bliss, joy and desire he fashions for himself; there are no wells, pools and streams, but wells, pools and streams he fashions for himself; for he is the creator. To this the following verses refer :—</p>
+<p>Throwing off in sleep what pertains to the body,</p>
+<p>Sleepless he contemplates the sleeping organs;</p>
+<p>Borrowing their light he returns then back to his place,</p>
+<p>The golden spirit, the sole bird of passage.</p>
+<p>This lower nest he would have guarded by the life,</p>
+<p>And himself rises aloft immortal from the nest;</p>
+<p>Immortal he moves whither he will,</p>
+<p>The golden spirit, the sole bird of passage.</p>
+<p>In the dream-state he moves up and down,</p>
+<p>And fashions for himself as god many forms,</p>
+<p>At one time gaily sporting as it were with woman,</p>
+<p>At another again glowering as it were with terrible mien.</p>
+<p>Only his playground is seen here,</p>
+<p>He himself is not seen anywhere. Therefore it is said,—he should not be wakened suddenly, for it is difficult to find a cure for one to whom he fails to find his way back. Therefore it is said also,—it (sleep) is for him only a waking state, for what he sees waking, the very same also he sees in sleep. Thus therefore this spirit serves for a light for itself.”</p>
+<p>In this passage two methods of conceiving the dream are poetically united. According to the one, the spirit remains in its place, and fashions from itself “by virtue of its own brilliance its own light,” a new world of forms, using the materials of its waking hours. According to the other, the spirit in dreaming forsakes the body, and “moves whither it will,” and consequently at times finds difficulty in returning to the body.</p>
+<p>These two conceptions which are derived only from poetical imagination and do not essentially differ are taken up seriously in Brih. 2. 1. 18, and are reconciled with one another by limiting the wanderings of the dreamer to his own body :—‘‘ Where then he wanders in dreaming, these are his worlds; for he is as it were a great king or a great Brdhman; or he ascends as it were or descends.’ And just as a great king takes his subordinates with him, and journeys throughout his land at will,” so he takes with him those vital spirits, and journeys about at will in his body.” This extraordinary theory which has no natural foundation of a journeying about in the body during dreams, finds its explanation as an attempt to reconcile the different conceptions of the fundamental passage above quoted. The comparison also with the great king and great Brahman seems to be based on the succeeding words of Brih. 4. 3. 20, which describes as follows the transition from the dreaming consciousness of being this or that to the deep sleep consciousness of being another:—‘“ When now (in a dream) it is as though he were slain, as though he were flayed, as though he were trampled upon by an elephant (vic'chdyayati), or plunged into a pit,—everything of which he was afraid in his waking hours, that very<sup id="fnref:p322-1"><a class="footnote-ref" href="#fn:p322-1">94</a></sup> thing in his ignorance he regards as real; or, on the other hand, when it is as though he were a god or a king, on becoming conscious I alone am this universe,—this is his highest state.” That is to say, as the paragraph goes on to state, it is the condition of deep sleep, in which a man knows himself to be one with the universe, and is therefore without objects to contemplate, and consequently without individual consciousness." And when in Chand. 8. 10. 2 it is said of the dreamer :—“ It is still however as though he were slain, as though he were trampled upon (vic'chdyayanti), as though he experienced hardship, as though he lamented,” the connection with the passage quoted from Brih. 4. 3. 20 is obvious. The meaningless wic'chddayantit of Chand. 8. 10. 2 was changed by M. Miller? into wechdyayanti. An almost inevitable consequence of this change, bearing in mind the great rarity of this expression, is that Chand. 8. 10. 2 is immediately dependent on Brih. 4. 3. 20. The converse supposition, or even the idea of an interpolation of Brih. 4. 3. 20 from Chand. 8. 10. 2,° is scarcely probable in view of the general character of the two passages.</p>
+<p>Pras‘na 4, 5 is more certainly dependent on Brih. 4.3. There, after it has been shown how in sleep manas absorbs into itself the ten indriyas, so that only the prana fires keep watch in the city of the body, the dream is described as follows:—‘‘Then that god (viz. manas) enjoys greatness, inasmuch as he sees yet again that which was seen here and there, hears yet again things heard here and there, perceives again and again in detail that which was perceived in detail in its surroundings of place and circumstance; the seen and the unseen, the heard and the unheard, the perceived and<sup id="fnref:p323-1"><a class="footnote-ref" href="#fn:p323-1">95</a></sup><sup id="fnref:p323-2"><a class="footnote-ref" href="#fn:p323-2">96</a></sup> the unperceived, the whole he views, as the whole he views it (sarvam pas‘yati, sarvah pas'yatt).” The last words especially, when compared with Brih. 4. 3. 20 (aham eva idam sarvo ’smi, iti manyate), place the derivative character of this passage quite beyond doubt.</p>
+<p>Of later passages we cite only Mand. 4, where after the exposition of the waking state discussed above’ it is similarly said of dreaming :—‘The Jazjasa, existing in the dream-state, possessed of inner knowledge, with seven limbs and nineteen mouths, enjoying that which is excellent, is his second quarter.” The expressions “‘seven-limbed,” “ nineteen-mouthed” are explained as above on waking. The dream-soul is said to be “ enjoying that which is excellent” (praviviktabhuj) undoubtedly with reference to Brih. 4. 2. 3, where it is said of the individual soul that it in contrast to the body “has an excellent provision” (pravivikta-dharatara. )</p>
+<p>A discussion of the illusion of dreams with a view to elucidate the illusion of waking is furnished by Gaudapida 2. 1f,4. 33 f, where the same thoughts already appear, which later on S'ankara, a pupil of his pupil, has further expanded.”</p>
+<p>4, Deep Sleep</p>
+<p>Dream-sleep passes over into deep sleep, when by virtue of a nearer approach to the other world? the dreaming consciousness of being this or that, a god or king, etc., passes over, as is described in Brih. 4. 3. 20, into the consciousness of being the universe; and this, since there are no longer any contrasted objects, is no consciousness in an empirical sense, but a transient union with the prdjfia dtman, the eternal knowing subject, ae. with Brahman. These thoughts are expanded in the most important text that treats of deep sleep, and</p>
+<p>1 ep. Syst. d. Ved., p. 371. 2 Brih. 4. 3. 9. which is probably also the oldest, Brih. 4. 3. 19-33 :— “ Just as there however in space a hawk or an eagle, after it has circled round, folds its wings wearied, and drops to the ground, so also the spirit hastens to that state in which fallen asleep it no longer experiences any desires nor sees any dream image.” Then after a reference to the veins hitdh, in which according to Brih. 2. 1. 19, etc., the soul rests in deep sleep, and after the description of the transition from dreaming to deep sleep it is said :—‘‘ That is its real form, in which it is exalted above desire, free from evil and is fearless. For just as a man, embraced by a beloved wife, has no consciousness of outer or. inner, so also the spirit embraced by the self consisting of knowledge (prdjfiena dtmand, 1.e. by Brahman) has no consciousness of outer or inner. That is his real form, in which desire has been laid to rest, he is himself his own desire, is without desire and free from pain. Then the father is no longer father, the mother no longer mother, the worlds no longer worlds, the gods no longer gods,” etc., all contrasts are lost in the eternal One, “then is he unaffected by good and unaffected by evil, then has he overcome all the pangs of his heart. If he then sees not, yet is he seeing, though he sees not; since for the seeing One there is no interruption of seeing, because he is imperishable; there is moreover no second besides him, no other distinct from him for him to see.” It is in this prolongation of existence as pure objectless knowing subject that the bliss of this state consists; an existence such as is seen in deep sleep, as is expounded later on in a continuation of the passage already discussed.’ Brih. 2. 1. 19 might perhaps be regarded as a brief summary of the thought of this section :—‘‘ When however he is in deep sleep, when he is conscious of nothing, then the veins called</p>
+<p>1p. 142 f. hitéh, seventy-two thousand of which branch out from the heart into the pericardium, come into action; into these he glides, and rests in the pericardium; and just as a youth ora great king or a great Brahman is at rest enjoying an excess of bliss, so he “also 3 is then at rest.”</p>
+<p>Union with the prdéna (which is identified with the prajndtman) is the essential element of deep sleep in Kaush. 3. 3 also :—‘‘ When a man has fallen so sound asleep that he sees no dream-image, then he has attained union with this prana; then speech enters therein with all names, the eye with all forms, the ear with all sounds, the manas with all thoughts.” Kaush. 4. 19-20 is a combination of the two last-quoted passages.</p>
+<p>The passages of the Chand. Up. also which deal with deep sleep give throughout the impression of being of a derivative character. We quote them, referring as far as possible within parentheses to passages that have been employed as models.</p>
+<p>“When a man has fallen so sound asleep, and has so completely and perfectly been lulled to rest, that he knows no dream-image, then he has glided into these veins (Brih. 2. 1. 19, ‘into these he glides’); therefore no evil troubles him (Brih. 4. 3. 22, ‘then is he untouched by good and untouched by evil’), for he has then become one with the heat.” (Chand. 6. 2. 3, 6. 8. 6).? “When a man has fallen so sound asleep, and has so completely and perfectly been lulled to rest that he knows no dream-image, that is the Self, so he spake, that is the immortal, the fearless, that is Brahman.”* The rejoinder is given:—‘‘He has entered then into nothingness; ‘herein I can discern nothing consolatory,</p>
+<p>”4 and this is<sup id="fnref:p326-1"><a class="footnote-ref" href="#fn:p326-1">97</a></sup><sup id="fnref:p326-2"><a class="footnote-ref" href="#fn:p326-2">98</a></sup><sup id="fnref:p326-3"><a class="footnote-ref" href="#fn:p326-3">99</a></sup> met by a reference to wind and cloud, lightning and thunder, which emerge from the latent condition, and thereby reveal their true nature :—“ so-also this perfect tranquillity (samprasdda, in Brih. 4. 3. 15 ‘deep sleep,’ here and Chand. 8. 3. 4 ‘the soul in deep sleep,’ cp. Brih. 4, 3. 7 sa li svapno bhitvd) emerges from this body (Brih. 4. 3. 11 :—‘ casting away in sleep what pertains to the body’), enters into the purest light, and issues forth through it in its own form (Brih. 4. 3. 9 :—‘ when he thus sleeps, then this spirit serves for its own light’); that is the supreme spirit, who wanders about there (Brih. 4. 3. 12 :—‘ Immortal he roves whither he pleases’), while he sports and plays and amuses himself, whether it be with women (Brih. 4. 3. 13:—‘at one time as it were gaily sporting with women’), or with chariots (Brih. 4. 3. 10), or with friends, and gives no thought to this appendage of a body, to which the prina is yoked, like a team to the waggon (Brih. ‘Just as a cart, when it is heavily laden, goes creaking’).” It seems to be due to a misunderstanding of the verse Brih. 4. 3. 11-14 that here, as already in Brih. 4. 3. 15, that which belongs solely to dream-sleep is ascribed to deep sleep. In Pras‘na 4. 6 also, as in Chind. 8. 6. 3, deep sleep is conceived as a union with the heat (tejas):—‘ When however that god is overcome by the heat, then he sees no dreams, and then that joy rules in this body.”</p>
+<p>Finally the description of deep sleep in Mand. 5 is entirely composed of reminiscences of other passages :— “The state in which he, fallen asleep, no longer experiences any desires, nor sees any dream-image (Brih. 4 3. 19), is deep sleep. The prdjiia that exists in the state of deep sleep, that has become one (Brih. 4. 4. 2), that consists entirely through and through of knowledge (Brih. 4. 5, 13), consisting of bliss (Taitt. 2. 5), enjoying bliss, having consciousness as its mouth (Brih. 4. 3. 21, 35), is his third quarter. He is the lord of all (Brih. 4. 4. 22), he is the all-knowing (Mund. 1. 1. 9), he is the inner guide (Brih. 3. 7), he is the cradle of the universe (Mund. 1. 1. 6), for he is the creation and dissolution (Kath. 6. 11) of living beings.”</p>
+<p>5. The Turtya</p>
+<p>Waking, dream-sleep and deep sleep are the_only three states of the Atman which are found in the older Upanishads. According to their view, perfect union with Brahman, and therefore the highest attainable state, is reached in deep sleep. ‘This is his highest aim, this is his highest good fortune, this is his highest world, this is his highest bliss.’ These words, which are used of deep sleep, exclude the thought of a yet higher state.</p>
+<p>It was first later on, with the rise of the Yoga system, that in the yoga a state of the soul gained recognition, which was exalted above deep sleep, inasmuch as that union with Brahman and the supreme bliss associated therewith, which manifests itself in deep sleep apart from continued individual consciousness retaining its memory even after waking, is realised in the yoga together with complete maintenance of the waking individual consciousness. This distinction between the yoga and deep sleep is very clearly described by Gaudapada :’—</p>
+<p>As eternal changeless knowledge,</p>
+<p>Not distinct from that which is known,</p>
+<p>Brahman is ever known, —-</p>
+<p>By the eternal is the eternal known.</p>
+<p>This process consists in this,</p>
+<p>The irresistible suppression</p>
+<p>Of all movements of the spirit,—</p>
+<p>It is otherwise in deep sleep.</p>
+<p>1 Byih, 4. 3. 32, 2 Manddkya-K. 3, 33 f.</p>
+<p>The spirit gives light in deep sleep,</p>
+<p>But when suppressed it gives no light,</p>
+<p>It becomes Brahman, the fearless,</p>
+<p>The sole and entire light of knowledge.</p>
+<p>This suppression of consciousness of objects and union with the eternal knowing subject which is brought about by the yoga and is coincident with absolute wakefulness, is designated as the “fourth” state of the atman by the side of waking dreaming and deep sleep ; as c’aturtha,’ or, adopting the ancient Vedic and therefore more formal word for c‘aturtha, as turiya ;* and in the latter case both “the turiya” (sc. dtma, masc.) and also “ the turiyam” (se. sthdnam, neut.) were employed. Since this state forms in fact a part of the yoga system, we shall learn more of it in detail in our discussion of the latter in a later connection, and here we propose merely to cite the passages in which the doctrine of the turiya makes its first appearance. This conception is undoubtedly anticipated by the ancient doctrine of the four feet of Brahman in his character of Giyatri;* but the oldest passages in which the turiya is announced as a fourth distinct state of the 4tman are Mand. 7 and Maitr. 6. 19, 7. 11. Of these the passages from the Maitr. Up. (appendix) would seem to be the later, since they assume the turiya state as already known, which is not the case in Mand. 7. In the latter also the technical term turtya is still missing, and in its place caturtha is once employed. This passage, of which later writers make much use, runs as follows :—</p>
+<p>“ Knowing neither within nor without nor yet on the two sides, nor again consisting throughout of knowledge, neither known nor unknown,—invisible, intangible, incomprehensible, indescribable, unthinkable, inexpressible,<sup id="fnref:p329-1"><a class="footnote-ref" href="#fn:p329-1">100</a></sup><sup id="fnref:p329-2"><a class="footnote-ref" href="#fn:p329-2">101</a></sup><sup id="fnref:p329-3"><a class="footnote-ref" href="#fn:p329-3">102</a></sup> entire expanse of the universe, tranquil, blissful, timeless, —that is the fourth (c’aturtha) quarter, that is the dtman, that we must know.”</p>
+<p>The best exposition is given by the pertinent strophes of Gaudapada : *—</p>
+<p>Neither of truth nor untruth,</p>
+<p>Neither of itself nor another</p>
+<p>Is Prdjiia (deep sleep) ever conscious,</p>
+<p>The fourth (turya) views everything eternally.”</p>
+<p>In the refusal to recognise plurality</p>
+<p>The Prdjfia and the fourth are equal;</p>
+<p>Yet Prdjia lies in slumber like a germ,</p>
+<p>The fourth knows no slumber.</p>
+<p>Dreams and sleep belong to the two first,</p>
+<p>A dreamless sleep is the possession of the Préjiia,</p>
+<p>Neither dreams nor sleep does he who knows it</p>
+<p>Ascribe to the fourth.</p>
+<p>The dreamer’s knowledge is false,</p>
+<p>The sleeper knows nothing at all,</p>
+<p>Both go astray, where all this vanishes</p>
+<p>There the fourth state is reached.</p>
+<p>In the world’s illusion that has no beginning</p>
+<p>The soul sleeps; when it awakes</p>
+<p>Then there awakes in it the eternal,</p>
+<p>Timeless and free from dreams and sleep.</p>
+<p>Assuming this doctrine of the turiya in its description of the yoga, the passage Maitr. 6. 19 urges the “keeping under of the individual soul called préna in that which is called turyam”; and in 7. 11 assigns the four states of the Atman to the four feet of purusha (one of which is composed of all living beings, while three are immortal in heaven),? in such a way that waking, dreaming and deep</p>
+<p>A quarter of Brahman is in three,</p>
+<p>Three-quarters are in the last;</p>
+<p>In order to taste truth and delusion</p>
+<p>The great self became twofold.</p>
+<p>From later passages on the turiya* we propose to mention only the amplifications of Nrisimnhottaratap. Up. 2. and 8, where the conception is further refined, and four degrees of turiyaalso are distinguished, viz.— ota, anwjfidtri, anwid and avikalpa (pervading the universe, enlightening the mind, spirituality, indifference), of which the three first are still constantly affected by “deep sleep, dreaming and sheer illusion,” and only avikalpa, the entire obliteration of all distinction, purified from every taint of the world is, as turiya-turiya, “the fourth of the fourth” pure, absolute thought.<sup id="fnref:p331-1"><a class="footnote-ref" href="#fn:p331-1">103</a></sup></p>
+<p><em>Scan pages 275–331 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Philosophy_of_the_Upanishads/nid=2537550">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p276-1">
+<p>Brih, 3.4. 1, 3,5, 1. 2 Brih. 3, 7. 3-23, 8 Brih. 2 4.6.&#160;<a class="footnote-backref" href="#fnref:p276-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-1">
+<p>individual soul :— ) 7. The doer of works of inevitable result, abundant in fruit, Yea and the enjoyer of that which he does, He wanders as lord of life, in every form, Wrought of the three gunas, on triple path, even according to his work. 8. An inch in height, shining like the sun, Endowed with thought and self-consciousness, By virtue of his buddhi, his 4tman, The other appears, small as a needle’s point. 9. Split a hundred times the tip of a hair,</p>
+<p>And take therefrom a hundredth part,</p>
+<p>That deem I the size of the soul,</p>
+<p>And yet it wins immortality.&#160;<a class="footnote-backref" href="#fnref:p279-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-2">
+<p>Mund. 3, 1. 1-2 also is probably dependent on it.</p>
+<p>? On the original meaning, cp. Allgemeine Einleitung, pp. 112, 113.</p>
+<p>&#36; Rigv. I. 164. 20.&#160;<a class="footnote-backref" href="#fnref:p279-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-1">
+<p>Sftram 2. 4. 6, 2. 3, 22.</p>
+<p>? cp. Sankara on Chand. 1. 3. 3:—yad vai purushah prdniti, mukha-ndsikibhydm vdyum vahir nihsdrayati, sa prdna-dkhyo vdyor vyitti-vis'esho; yad apdniti, apasvasiti, tabhydm eva antar dkarshati vdyum, so pdno, pdna-dkhyd vrittih (otherwise on Chand. 3. 13. 3, Prawna 3. 5).&#160;<a class="footnote-backref" href="#fnref:p283-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-2">
+<p>eg. Vedantasira 94-98,&#160;<a class="footnote-backref" href="#fnref:p283-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-1">
+<p>Brih. 1. 4. 1. 2 In Chand. 7. 25. 1 termed ahaikéra.&#160;<a class="footnote-backref" href="#fnref:p284-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-2">
+<p>For the first time in S’vet. 5.8 and Prasna 4. 8; so later on in Maitr. 2. 5, 3. 2, 6. 5, Prinagnihotra 4, Mahé 1, and in the Sankhya. (only) for seeing ; and if a man desires to smell, that is the&#160;<a class="footnote-backref" href="#fnref:p284-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-1">
+<p>S’ankara on Brahmas(itra 2. 3. 7.&#160;<a class="footnote-backref" href="#fnref:p285-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-2">
+<p>Brih. 1. 4. 7. 3 Brih. 2. 4. 11.&#160;<a class="footnote-backref" href="#fnref:p285-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-1">
+<p>Chand. 8. 12. 4. 2? Brih. 4. 4. 18.&#160;<a class="footnote-backref" href="#fnref:p286-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-2">
+<p>Kena 1-2; cp. the paraphrase of this passage in Maitr. 6. 31.&#160;<a class="footnote-backref" href="#fnref:p286-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-3">
+<p>Mund. 2. 1. 3. &gt; Rigv. X. 90. 13-14; cp. Allgemeine Hinleitung, p. 157.&#160;<a class="footnote-backref" href="#fnref:p286-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-4">
+<p>op. especially Brih. 1. 4. 6 ad fin.&#160;<a class="footnote-backref" href="#fnref:p286-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-5">
+<p>Brih. 1. 3, 11-16; cp. Chand. 1. 2. 8 ey, Prasna 3. 8.&#160;<a class="footnote-backref" href="#fnref:p286-5" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-1">
+<p>Brih, 4. 3. 36. 2 cp. the amplifications in Brih. 3. 2. 13.&#160;<a class="footnote-backref" href="#fnref:p287-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-2">
+<p>Chand. 5. 1. 15. 4 Brih. 1. 5. 14.&#160;<a class="footnote-backref" href="#fnref:p287-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-3">
+<p>cp. Mund. 3. 2. 7, Prasna 6, ear, manas. Thus in Brih. 2. 5. 1-7 (s‘ariram, retas), 3. 2. leg. Yogas'ikha 4, Yogatattvam 13, Bhag. G. 5. 13.&#160;<a class="footnote-backref" href="#fnref:p287-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-1">
+<p>Ait. 1.3, 12. 3 Kath. 5. 1. * Atharvav. X. 8. 9.&#160;<a class="footnote-backref" href="#fnref:p288-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-2">
+<p>Brih, 2, 2.3, [Skt.] Brih, 2. 2. 4,&#160;<a class="footnote-backref" href="#fnref:p288-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-3">
+<p>This is the case in Brih. 1. 3. 2-6, 1. 4. 7, 2. 2, 3, Chand. 1. 2. 2-6, 2. 7. 1, 2. 11. 1, 3. 18. 1-6, 8, 12. 4-5, Kena 1, 4-8,&#160;<a class="footnote-backref" href="#fnref:p288-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-4">
+<p>ep. Taitt, 1, 7. J ep. Ait. 1.1. 4, Kaush, 3. 5.&#160;<a class="footnote-backref" href="#fnref:p288-4" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-1">
+<p>On Brahmasittra 2, 4. 6.&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-2">
+<p>See Deussen, Upun., p. 430.&#160;<a class="footnote-backref" href="#fnref:p289-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-3">
+<p>First in Chand. 7. 26. 2, then Kath. 6. 15, Mund. 2. 2. 8, 3. 2. 9, and as “bands of ignorance” in Mund. 2. 1. 10.&#160;<a class="footnote-backref" href="#fnref:p289-3" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-4">
+<p>=4, 5, 12, 6 Prasna 4, 8, lep. the tendency pointed out, Allgemeine Einlettung, pp. 205, 206, to conceive Prajipati as manas, and especially the beautiful hymn Vaj. Sathh. 34. 1-6 (translated 7b., p. 335), which as S'ivasankalpa was included by the Oupnek’hat even in the Upanishads.&#160;<a class="footnote-backref" href="#fnref:p289-4" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-1">
+<p>Chand. 3. 14, 2, Brih, 5. 6, 1, Taitt. 1. 6, 1, Mund. 2. 2. 7.&#160;<a class="footnote-backref" href="#fnref:p290-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p291-1">
+<p>sup. p. 111f.&#160;<a class="footnote-backref" href="#fnref:p291-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p291-2">
+<p>ep. 3.3 :—“men live even without manas, for we see fools,” and so in what follows.&#160;<a class="footnote-backref" href="#fnref:p291-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p291-3">
+<p>Brih. 1. 4. 7.&#160;<a class="footnote-backref" href="#fnref:p291-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-1">
+<p>Forming a counterpart to the verse of Epicharmus :—vols épj cai vols dxovet, TdAAa Koa Kal ruprd.&#160;<a class="footnote-backref" href="#fnref:p292-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-2">
+<p>pattcra-buddhi-ddimdlam, S’vet. 1. 5.&#160;<a class="footnote-backref" href="#fnref:p292-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-3">
+<p>sankalpa=“ the definition of a presented object as black, white, etc.”; S’ankara on Brih. 1. 5. 3.;&#160;<a class="footnote-backref" href="#fnref:p292-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-4">
+<p>Brih. 4. 1. 6.&#160;<a class="footnote-backref" href="#fnref:p292-4" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-1">
+<p>Chand. 7. 3. 1.&#160;<a class="footnote-backref" href="#fnref:p293-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-1">
+<p>Occasionally also later, e.y. Prasna 3. 4.&#160;<a class="footnote-backref" href="#fnref:p294-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-2">
+<p>Chand. 6. 8. 2. . [Skt.] Byih. 4, 3.12. 4 Prawna 4. 3.</p>
+<p>5Taitt, Ar. 3. 14. 7; Atharvav. 11. 4. 13, Ait. Ar, 2.1; Kath. 5.8; Mund. 2.1. 7.&#160;<a class="footnote-backref" href="#fnref:p294-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-3">
+<p>Brih. 3. 1. 10, 5. 14. 3, Chand. 1. 3. 3, Taitt. 1. 5. 3, 2. 2.&#160;<a class="footnote-backref" href="#fnref:p294-3" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-4">
+<p>Brih. 3. 4. 1.&#160;<a class="footnote-backref" href="#fnref:p294-4" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-5">
+<p>Brih. 1. 5. 3,3. 9. 26, Chind. 3. 13. 1-5, 5. 19-23, Taitt. 1. 7, Prasna 3. 5, 4. 4, Maitr. 2. 6, 6. 4, 6. 9, 6. 33, 7. 1-5, Amritab. 34-35, Pranignih. 1. 4, Kanthasruti 1, Nrisirnhott. 9, etc.&#160;<a class="footnote-backref" href="#fnref:p294-5" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-6">
+<p>On their fourteen names, which the scholiast cites, cp. Vedantasira 93-104.&#160;<a class="footnote-backref" href="#fnref:p294-6" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-1">
+<p>On Brahmasitra, p. 723. 1-4, and on Chand. 1. 3. 3.&#160;<a class="footnote-backref" href="#fnref:p295-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-2">
+<p>In 1. 3. 2, where prina only can be the subject, since apina has not yet been named.&#160;<a class="footnote-backref" href="#fnref:p295-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-1">
+<p>ndpam gandham apdnitt. These words cannot signify, as Oertel maintains is possible, “exhaling bad odour,” since it is said previously of the prina, ae, breath in the mouth according to the parallel passages, na pdpam gandhamn apdniti.&#160;<a class="footnote-backref" href="#fnref:p296-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-1">
+<p>ep. Deussen, Upan., p. 377. ? In the translation I allow myself to be betrayed into regarding it vice versa.&#160;<a class="footnote-backref" href="#fnref:p297-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p300-1">
+<p>To this he clings, after this he aspires by his actions, Whereby his inner man (léiyam) and his desire (manas) abide.&#160;<a class="footnote-backref" href="#fnref:p300-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p300-2">
+<p>Brih. 6. 2. 2 Chand, 5. 3. 3, 5. 9. 1.&#160;<a class="footnote-backref" href="#fnref:p300-2" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p300-3">
+<p>ep. below, Chap. XIV. 5. * Brih. 4. 4. 5.&#160;<a class="footnote-backref" href="#fnref:p300-3" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p301-1">
+<p>sup. p. 242. 2 Pras’na 5. 5.&#160;<a class="footnote-backref" href="#fnref:p301-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p301-2">
+<p>As suggested, Deussen, Upun., p. 337.&#160;<a class="footnote-backref" href="#fnref:p301-2" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p301-3">
+<p>Sénkhya-kériké 38-40. 5 Bhag. G. 8. 6.&#160;<a class="footnote-backref" href="#fnref:p301-3" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p301-4">
+<p>ep. aleo Chand. 3. 14. 1, Brih. 4, 4. 5, and the prayer of the dying man in Ie’ 15-17=Brih. 5. 15.&#160;<a class="footnote-backref" href="#fnref:p301-4" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-1">
+<p>Brih. 4. 3. 36. ? Brih. 2. 2. 1.&#160;<a class="footnote-backref" href="#fnref:p302-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-2">
+<p>Taitt. 2.1 f. * by Maitr. 6. 27-28.&#160;<a class="footnote-backref" href="#fnref:p302-2" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-3">
+<p>ep. Sarvopanishats. 9 f., where the annamaya ftman is still further divided into six sheaths consisting of food (according to the commentator of the Calcutta edition, these are,—bones, marrow, fat, skin, flesh and blood.&#160;<a class="footnote-backref" href="#fnref:p302-3" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-4">
+<p>Mund. 2. 2. 7. 7 Brahma-Up. 1. 8 Mund, 3. 2. 1.&#160;<a class="footnote-backref" href="#fnref:p302-4" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-5">
+<p>Chand. 8. 1.1, Mahan. 10, 23, Naray. 5, Atmabodha.&#160;<a class="footnote-backref" href="#fnref:p302-5" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-6">
+<p>Pras’na 4, 3, 11 Kath. 5. 1.&#160;<a class="footnote-backref" href="#fnref:p302-6" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-7">
+<p>S'vet. 3. 18, Yogas’. 4, Yogat. 13, Bhag. G. 6. 13. 1Chind. 8. 6. 6=Kath. 6. 16.&#160;<a class="footnote-backref" href="#fnref:p302-7" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-1">
+<p>cp. Brahmavidyé 12, and especially Taitt. 1. 6. 3 Maitr. 1. 3.&#160;<a class="footnote-backref" href="#fnref:p303-1" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-1">
+<p>Maitr. 3. 4.&#160;<a class="footnote-backref" href="#fnref:p304-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-1">
+<p>sup. p. 114 f. 2 cp. Maitr. 6. 2.&#160;<a class="footnote-backref" href="#fnref:p305-1" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-2">
+<p>The phrase is better translated in this way than by the falling off of the head ; vi-pat might mean either.&#160;<a class="footnote-backref" href="#fnref:p305-2" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-3">
+<p>Chand. 1. 8. 6, 8, 1. 10. 9-11, 1. 11. 4-9, 5. 12. 2, Brih. 3. 6, 3. 7. 1.&#160;<a class="footnote-backref" href="#fnref:p305-3" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-4">
+<p>Brih. 3. 9. 26; cp. Atharvav. 19. 28. 4, S’atap. Br. 3. 6. 1. 23, 4. 4. 3. 4, 11, 4. 1. 9.&#160;<a class="footnote-backref" href="#fnref:p305-4" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-1">
+<p>Chand. 3. 12. 4. 2 Chand. 3. 13. 1-5. 8 Ait. 1.2.4.&#160;<a class="footnote-backref" href="#fnref:p306-1" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-2">
+<p>Brih. 2. 1. 17. &gt; Brih. 4. 4. 1. [Skt.] Brih. 3. 9. 20. ? Brih. 3. 9. 21-25. [Skt.] Brih, 4. 1. 7. 9 Brih. 4. 4. 22.&#160;<a class="footnote-backref" href="#fnref:p306-2" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-3">
+<p>Brih, 5, 6, Chand. 3. 14. 3. 1 Kath, 2, 20, 4. 12, 6. 17, etc.&#160;<a class="footnote-backref" href="#fnref:p306-3" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-4">
+<p>Mahfnfr. 10. 23, Nar. 5, Maitr. 6. 2, Brahmab. 15; Atmab, cp. Upan., p. 751; Hansa 6.&#160;<a class="footnote-backref" href="#fnref:p306-4" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-5">
+<p>Dhyanab. 14. 14 Or ether, dkasva. 15 Mund.-3. 2. 1.&#160;<a class="footnote-backref" href="#fnref:p306-5" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-1">
+<p>Brahma Up. 4. 2 Brih. 2. 1. 17. 3 Taitt. 1.6. 1.&#160;<a class="footnote-backref" href="#fnref:p307-1" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-2">
+<p>Taitt. 2.1, Kath. 2. 12, 2. 20, 3. 1, S’vet. 3. 20, Mund. 2. 1. 10, etc.&#160;<a class="footnote-backref" href="#fnref:p307-2" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-3">
+<p>Maitr. 6. 27. [Skt.] Maitr. 6. 38. 7 Up to krishna for nila,&#160;<a class="footnote-backref" href="#fnref:p307-3" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p308-1">
+<p>Of which Chand. 3, 1-5 is an anticipation.&#160;<a class="footnote-backref" href="#fnref:p308-1" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p308-2">
+<p>Chand. 8, 6. 3. 3 tejas, Chand, 6. 2. 3, 6. 8. 6, 6. 15. 2.&#160;<a class="footnote-backref" href="#fnref:p308-2" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p308-3">
+<p>cp. also however Brih, 4, 4. 7,&#160;<a class="footnote-backref" href="#fnref:p308-3" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-1">
+<p>According to the reading of the Anandisrama edition. *= Kath. 6, 16. [Skt.] Garbha 1,&#160;<a class="footnote-backref" href="#fnref:p309-1" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p310-1">
+<p>Chand. 6. 6. 2 Chand. 6. 7.&#160;<a class="footnote-backref" href="#fnref:p310-1" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p310-2">
+<p>Manddkya 3-4, interpreted differently in Vedantasira 120.&#160;<a class="footnote-backref" href="#fnref:p310-2" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p311-1">
+<p>Manu 1. 43-48, Mahabh. 14. 1136, 2543, etc.; cp. for the Vedanta, Syst. d, Ved., p. 259; for the Sankhya, Garbe, Sdnkhyaphilosophie, p. 243; for the Nyaya, Colebrooke, Misc. Essays, I. p. 269 f.&#160;<a class="footnote-backref" href="#fnref:p311-1" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p311-2">
+<p>Chand, 5. 10. [Skt.] 6. 2. 16.&#160;<a class="footnote-backref" href="#fnref:p311-2" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p311-3">
+<p>Narfyana’s explanation is different in the gloss quoted in Upan., p. 615, Anm. 2.&#160;<a class="footnote-backref" href="#fnref:p311-3" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p311-4">
+<p>Brih. 6. 4. 1.&#160;<a class="footnote-backref" href="#fnref:p311-4" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p311-5">
+<p>Ait. 2.1; on the expression sambhritam tejas, cp. Meghadiita 43.&#160;<a class="footnote-backref" href="#fnref:p311-5" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p312-1">
+<p>Chand. 3. 17. 5, 5. 8-9, Brih. 6. 2. 13, 6. 4. 3.&#160;<a class="footnote-backref" href="#fnref:p312-1" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-1">
+<p>putra, because he pirunena trdyati pitaram, S’ank.&#160;<a class="footnote-backref" href="#fnref:p313-1" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-2">
+<p>Brih. 1. 5. 17.&#160;<a class="footnote-backref" href="#fnref:p313-2" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p316-1">
+<p>ep. Kaush, 4. 19..&#160;<a class="footnote-backref" href="#fnref:p316-1" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p317-1">
+<p>From and after Maud. 5. 4 From and after Kaivalya 13. 17.&#160;<a class="footnote-backref" href="#fnref:p317-1" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p317-2">
+<p>=8, 12. 3.&#160;<a class="footnote-backref" href="#fnref:p317-2" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-1">
+<p>As Heracleitus says, on Plut. de Superstit. 3.&#160;<a class="footnote-backref" href="#fnref:p318-1" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-2">
+<p>svena bhdsd, svena jyotishd prasvapiti, Brih. 4. 3. 9.&#160;<a class="footnote-backref" href="#fnref:p318-2" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-1">
+<p>On other expressions of S’ankara in this sense, cp. Syst. d. Ved., pp. 297, 299, 372. 22. 5, 3. 29. 8 4, 37. 4 4, 66, 52.7, 4. 32. 6 sa hi, for which the Madhy. read sadhth.&#160;<a class="footnote-backref" href="#fnref:p320-1" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-2">
+<p>Brih, 4. 3, 18, 8 Brih. 4. 3, 16.&#160;<a class="footnote-backref" href="#fnref:p320-2" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p322-1">
+<p>1uc'cdvacam nigac’chati, according to Brih. 4. 3. 13 w'cdvac'am tyamdnah. -? Recalling Brih, 4. 3. 37-38,&#160;<a class="footnote-backref" href="#fnref:p322-1" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p323-1">
+<p>Brih. 4. 3. 21 £. 2 Followed by Bohtlingk and myself.&#160;<a class="footnote-backref" href="#fnref:p323-1" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p323-2">
+<p>The possibility of which was still in my mind in Upan., pp. 464, 470,&#160;<a class="footnote-backref" href="#fnref:p323-2" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p326-1">
+<p>atighntn Anandasya ; this expression combines the ideas of Brih. 4. 3. 33, sup. p. 142.&#160;<a class="footnote-backref" href="#fnref:p326-1" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p326-2">
+<p>Chand. 8. 6. 3. 3 Chand. 8. 11.1.&#160;<a class="footnote-backref" href="#fnref:p326-2" title="Jump back to footnote 98 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p326-3">
+<p>cp. the rejoinder of Maitreyi, Brih, 2. 4. 13,—“ Therefore, sir, you have led me astray, in that you say that after death there is no consciousness.”&#160;<a class="footnote-backref" href="#fnref:p326-3" title="Jump back to footnote 99 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p329-1">
+<p>founded solely on the certainty of its own self, effacing the&#160;<a class="footnote-backref" href="#fnref:p329-1" title="Jump back to footnote 100 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p329-2">
+<p>M&amp;nd. 7. 2 Also twrya.&#160;<a class="footnote-backref" href="#fnref:p329-2" title="Jump back to footnote 101 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p329-3">
+<p>Chand. 3. 12, 3. 18, 4. 5-8, Brih. 5. 14, where the very expression turtya is already found. sleep form the one foot, the turtya the three others :-— He who is in the eye, he who is in the dream, He who is in deep sleep, and he who is supreme,— These are his four varieties, Yet the greatest is the fourth. 11, 12-16. 2 Rigv. X. 90. 3.&#160;<a class="footnote-backref" href="#fnref:p329-3" title="Jump back to footnote 102 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-1">
+<p>cp, Brahma Up. 2, Sarvopanishats. 8, Harhsa Up. 8.&#160;<a class="footnote-backref" href="#fnref:p331-1" title="Jump back to footnote 103 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="second-part-of-the-system-of-the-upanishads.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. SECOND PART OF THE SYSTEM OF THE UPANISHADS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. SECOND PART OF THE SYSTEM OF THE UPANISHADS
+</div>
+</div>
+</a>
+<a href="fourth-part-of-the-system-of-the-upanishads.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. FOURTH PART OF THE SYSTEM OF THE UPANISHADS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. FOURTH PART OF THE SYSTEM OF THE UPANISHADS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

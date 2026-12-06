@@ -1,0 +1,1257 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-2545666-text/introduction.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="text.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=48da8e47c0"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hymns from the Rigveda (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="text.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>Or the four Vedas which constitute the earliest stage of Indian literature, the Rigveda is by far the most ancient and important. The exact period when its hymns were composed is a matter of conjecture. Al] that can be said is that the oldest of them cannot date from later than the thirteenth century B.C., because certain phases of literature subsequent to the Vedas are pre-supposed by Buddhism, which arose in the sixth century B.C. On the other hand, the most ancient part of the Avesta, which can hardly be older than 800 B.C., is linguistically very close to the AXigveda: it is therefore unreasonable to assume that the Indians separated from the Iranians more than 500 years earlier, or about 1300 B.C.</p>
+<p>When the Indo-Aryans entered the north-west of India, they brought with them a religion in which the gods were mostly personified powers of nature. A few of these, such as Dyaus, ‘‘Heaven,’’ and Usas, ** Dawn,’ come down from Indo-European times; otherg, such as Mitra, Varuna, and Indra, from the Indo-Iranian age; while yet others were the creation of Aryans on Indian soil. They also brought with them the cult of fire and of Soma, as well as skill in composing religious poems in several metres. The purpose of these ancient hymns was to propitiate the gods by laudations that accompanied offerings of melted butter poured on the sacrificial fire and of the juice of the Soma plant deposited in vessels on the sacrificial grass. The hymns which have been preserved in the Rigveda from the early period of the Indo-Aryan invasion, were almost exclusively composed by a hereditary priesthood. They were handed down in different families by memory, not by writing, which can hardly have been introduced into India before 700 B.C. These family groups of hymns were gradually brought together till, with successive additions, they assumed the earliest collected form of the Aigzveda. Then followed, about 600 B.C., the constitution of the Samhita text, which did not in any way alter the wording of the collected hymns, but only subjected the text to certain euphonic rules prevalent at that time, by which vowels are either contracted or changed into semi-vowels, and the vowel a is often dropped, so that the metre is constantly obscured. Soon after this work was completed, extraordinary precautions were taken to preserve from corruption or loss the sacred text thus fixed. The earliest expedient of this kind was the Pada or ‘‘ word”’ text, in which all the words of the Samhita text are separated and given in their original form, unaffected by euphonic rules, and in which most compounds, as well as some derivatives and inflected forms, are analysed. This text, virtually the earliest commentary on the Rigveda, was followed by other and more complex methods of reciting the text, and by various Indexes, which enumerate the initial words of every hymn, stating the number of stanzas in each hymn, their deities and their metres, for the entire Rigveda. By these means the text of the Aigveda has been handed down for 2,500 years with a fidelity that is unparalleled in any other literature.</p>
+<p>The Rigveda had 1,017 hymns with a total of about 10,600 stanzas, which give an average of slightly over 10 stanzas to each hymn. If printed continuously like prose in Roman characters, the Samhita text would fill an octavo volume of 600 pages of 33 lines each. It has been calculated that the Rigveda is equal in bulk to the extant poems of Homer. The Rigveda is divided into ten books (mandala, ‘‘ cycle’) andhymns (s@é/a). This division is a historical one, which shows how the collection came into being. Of the ten books, six (ii-vii) are homogeneous in character, the hymns in each of them having been composed by poets of the same family. The method of arrangement in these “ family books ’’ is uniform, each of them being similarly divided into groups addressed to different gods. On the other hand, books i, viii, and x were not each composed by a distinct family of seers, while the unity of the groups of which they consist depends on their being the work of different individual seers. Book ix differs from the rest by being addressed to one and the same deity, Soma, and by its groups being based on identity of metre, not of authorship. Internal evidence shows that the collection grew up in the following manner. The ‘‘family books’’ formed the nucleus. Then the second half of book i was prefixed ; the eighth book was next placed at the end, and the first half of book i at the very beginning. The ninth book was formed by extracting all the Soma hymns from the family books, and all but three (which invoke Soma only in his general character), from books i and viii, and placing them as a collection for the use of the ritual Soma priest at the end of book vili. Book x was the final addition, both its language and its subject-matter showing that it is later than the other books. Moreover, both its position at the end and the fact that the number of its hymns (191) is brought up to that of book i, indicate its supplementary character.</p>
+<p>The hymns of the Rigveda are composed in the earliest stage of that ancient literary language, of which the latest, or classical Sanskrit, was stereotyped by the grammar of Panini at the end of the fourth century B.C. It differs from the latter about as much as Homeric from Attic Greek. It has a much greater variety of forms, especially in the verb, than Sanskrit. The language of the Azgveda also differs from Sanskrit in its accent, which, like that of ancient Greek, is of @ musical nature, depending on the pitch of the voice, and is marked throughout the hymns. This accent has in Sanskrit been changed not only to a stress accent, but has shifted its position, depending now on quantity, and is no longer marked. The Vedic accent occupies a very important position in Comparative Philology, while the Sanskrit accent, being secondary, has no value of this kind. It may be affirmed with certainty that no student can understand Sanskrit historically without knowing the language of the Vedas.</p>
+<p>The hymns of the Rigveda are without exception metrica]. Their stanzas generally consist of four verses or lines, but also often of three and sometimes of five. The line, which forms the metrical unit, usually bas eight, eleven, or twelve syllables. A stanza generally consists of lines of the same type; but some of the rarer metres are formed by combining lines of different length. The line has a quantitative rhythm in which short and long syllables alternate, being generally of the iambic type. Only the rhythm of the last four or five syllables of the line is rigidly determined, and the lines of eleven and twelve syllables have also a caesura, which comes after the fourth or the fifth syllable. The prevailing scheme of the octosyllabic line is: “— = —} v—v-~. That of the eleven syllable line is either the chief difference between these two being that the caesura comes after the fourth syllable in the former and after the fifth in the latter. This metre ends trochaically (_. ~~). The twelve-syllable line is similarly constructed, but, as it is extended by one syllable, it receives an iambic rhythm at the end (.—v.-). There are some fifteen metres, but only about seven of these are at all frequent. By far the most common are the Tristubh (4 X 1] syllables), the Gayatri (3 X 8), and the Jagati (4X12), which together furnish two-thirds of the total number of stanzas in the Rigveda. Usually a hymn of the Rigveda consists of stanzas in the same metre throughout. A typical departure from this rule is to mark the conclusion of a hymn with a stanza in a different metre.</p>
+<p>The religion of the Rigveda is mainly concerned with the worship of gods that are largely personifications of the powers of nature. The hymns are pre-dominantly invocations of these gods, being meant to accompany the oblation of Soma juice and the firesacrifice of melted butter. The religion of the Veda is thus essentially a polytheistic one, but it receives a pantheistic colouring in a few of the latest hymns of the Rigveda. The gods are stated to number thirty-three, a figure which, of course, does not include groups like the Maruts or Storm-gods. The gods are regarded as having had a beginning, but not as having all come into being at the same time; for earlier gods are occasionally referred to, and some deities are described as the offspring of others. They are considered to have been mortal at first; for they are said to have acquired immortality by drinking Soma or as a gift of Agni and Savitar. The gods are human in appearance. Their bodily parts are often merely illustrative of the phenomena of nature which they represent. Thus the tongue and the limbs of the fire-god, Agni, merely denote his flames. Some of the gods are warriors, especially Indra; others are priests, especially Agni and Brhaspati. All of them drive through the air in cars, drawn chiefly by horses, but sometimes by other animals. Their favourite food consists in milk, butter, grain, and the flesh of sheep, goats and cattle. They receive it in the sacrifice, which is either conveyed to them in heaven by Agni, or which they come in their cars to enjoy on the litter of grass prepared for them. Their favourite drink is the intoxicating juice of the Soma plant. Their abode is heaven, the third heaven, or the highest step of Visnu, where, cheered by draughts of Soma, they live a life of bliss.</p>
+<p>The most prominent attribute of the gods is power: they regulate the order of nature and overcome the mighty forces of evil; they hold sway over all creatures; no one can thwart their laws or live beyond the time they appoint; and the fulfilment of desires depends on them. The gods are also benevolent and bestow welfare on mankind, Rudra being the only one showing injurious traits. They are ‘‘true’’ and “not deceitful ’’; friends and protectors of the honest and righteous, but punishers of sin and guilt. As in most cases the gods of the Atgveda have not yet become detached from their physical basis, they are indefinite and lacking in individuality. Having many qualities, such as power, brilliance, benevolence, and wisdom, in common with others, each god has very few distinctive traits. This vagueness is increased by the practice of invoking deities in couples, when both gods share characteristics that properly belong to one alone. When nearly every quality can thus be ascribed to every god, the identification of one deity with another becomes easy. Several such identifications actually appear in the Rigveda. The idea even occurs in more than one late hymn, that various deities are but different forms of a single god. This idea, however, never developed into monotheism. Finally, in other late hymns we find the deities, Aditi and Prajapati, identified not only with all the gods, but with nature as well. This brings us to the beginnings of that pantheism which became characteristic of later Indian thought in the form of the Vedanta philosophy.</p>
+<p>The most convenient classification of the Vedic gods is in accordance with the threefold division of the universe, into heaven, air and earth, found in the Rigveda itself, The celestial deities are Dyaus, Varuna, Mitra, the Adityas, Sirya, Savitar, Pisan, Visnu, the Aégvins, Usas and Ratri. The deities of the atmosphere are Indra, Rudra, the Maruts, Vayu or Vata, Apam Napat, Parjanya, Apas. The terrestrial deities are Prthivi, Agni, Brhaspati and Soma, Among these are included certain rivers, the Sindhu {Indus}, the Vipag (Bias), the Sutudri (Sutlej} and the Sarasvati. All these are personified and invoked. The personfication goes farthest in the case of Sarasvati, though the connexion of the goddess with the river is never lost sight of,</p>
+<p>Alongside of the great nature gods there arose during the period of the Rigveda a class of abstract deities of two types. The first and earlier seems to have started from epithets which were applicable to one or more older deities, but which became detached and acquired an independent character as the want of a god exercising the particular activity in question began to be felt. Some of these names denote an agent (formed with the suffix ¢ar). Such is Dhatar, otherwise an epithet of Indra, appearing as an independent deity, the creator of heaven and earth, sun and moon, The only agent god of this kind at all often mentioned in the Rigveda, though never invoked in an entire hymn, is Tvastar, the ‘‘ Artificer,’”’? the most skilled of workmen, who fashioned the bolt of Indra and a new drinking cup for the gods. A few other abstract deities, whose names, compound in form, originally epithets of older gods, represent the supreme god that was being evolved at the end of the Rigvedic period. These names are rare and late. The most important is Prajapati, “‘ Lord of Creatures.’’ Originally an epithet of gods like Savitar and Soma, this name is employed in a late verse of the tenth book to designate a distinct deity in the character of a creator. Similarly, the epithet Vigva-karman, ‘' all-creating,’”” appears as the name of an independent deity to whom two hymns are addressed. The only abstract deity of this type occurring in the oldest as well as the latest hymns of the Aigveda is Brhaspati, the “Lord of Prayer.”</p>
+<p>The second and smaller class of abstract deities comprises personifications of abstract nouns. There are seven or eight of these, all found in the last book. Thus two hymns are addressed to Manyu, ‘‘ Wrath,” and one to Sraddha, “* Faitb.”’ The rest occur only in a few isolated passages. There is besides a purely abstract deity, often incidentally celebrated throughonvt the Rigveda as Aditi, ‘‘ Freedom,’’ whose main characteristic is the power of delivering from the bonds of physical suffering and moral guilt. She is the mother of the small group of deities called Adityas. These were, according to a common idiom, called the ‘' Sons of Freedom,” originally only in a figurative sense, which easily Jed to the personification of Aditi.</p>
+<p>Goddesses play an insignificant part in the Aigveda. The only one of importance is Usas, “‘Dawn."’ Next comes Sarasvati, the river goddess, and Vc, ‘‘ Speech,”’ each invoked in two hymns. Prthivi, ‘‘ Earth,’’ Ratri, “Night,” and Aranydni, goddess of the forest, are each addressed in one hymn. Others are mentioned only in detached verses, The wives of the great gods are still more insignificant, lacking all individuality. They are mere names formed from those of their consorts, as Indrani, '‘ Wife of Indra.”</p>
+<p>A peculiar feature of the religion of the Rigveda is the invocation of pairs of deities, whose names are combined as compounds, each member being in the dual. About a dozen such pairs are invoked in entire hymns, and about a dozen more in detached stanzas. Mitra- Varuna are addressed in by far the most hymns, though the names of this type oftenest mentioned are Dyava-Prthivi, ‘“Heaven and Earth.”” The latter pair, having been associated as universal parents from the Indo-European period downwards, probably furnished the analogy for this dual type.</p>
+<p>There are a few more or less definite groups of deities generally associated with some particular god. The Maruts, the attendants of Indra, are the most numerous group. The much smaller group of the Adityas is constantly mentioned in company with their mother, Aditi. The Visve devas, the ‘ All-gods,’’ invoked in about forty hymns, form a comprehensive sacrificial group, intended to include all the gods so that none should be left out ; they are, strange to say, sometimes regarded as a narrower group, associated with other groups jike the Adityas.</p>
+<p>Besides the higher gods, several lesser deities are known to the Aigveda. The most prominent of these are the Rbhus, who are invoked in eleven hymns. They are a deft-handed trio, who by their marvellous skill acquired the rank of deities. Among their five great feats of dexterity the greatest consisted in transforming the bowl of Tvastar into four shining cups. They further exhibited their skill in renewing the life of their parents, by whom heaven and earth seem to have been meant. A few of the lesser deities are of the tutelary order. Such is the rarely mentioned Vastospati, ‘‘ Lord of the Dwelling,’’ who is invoked to grant a favourable entry, to remove disease, and to bestow protection and prosperity.</p>
+<p>Besides the great phenomena of nature, various natural and artificial objects are found deified in the Rigveda, In addition to the rivers and waters already mentioned, mountains are often addressed as divinities, but only along with other natural objects, or in association with gods. One entire hymn is addressed to plants regarded as divine powers, chiefly with reference to their healing properties. Sacrificial implements are also deified, such as the sacrificial post, the sacrificial grass, and the ‘‘divine doors ’’ Jeading to the sacrificial ground, the mortar and pestle used in pounding the Some plant, and in three whole hymns the pressing stones, which are described as immortal, unaging, mightier than heaven, and driving away demons and destruction. Weapons, finally, are sometimes deified: armour, bow, quiver, arrows, and drum are invoked in one hymn.</p>
+<p>Demons often appear in the Aigveda, and are of two kinds. The higher and more powerful are the aerial foes of the gods. The conflict is regularly one between a Single god and a single demon, as exemplified by Indra and Vrtra. The latter is by far the oftenest mentioned. Another powerful demon is Vala, the personified cave of the cows, which are set free by Indra. Other demon adversaries of Indra are Arbuda, a wily beast whose cows Indra drove out; ViSvariipa, a three-headed demon slain by Indra, who seized his cows; and Svarbhanu, who eclipsed the sun. A group of demons are the Panis, primarily foes of Indra, who with the aid of Saram3 tracked the cows concealed by them. The second or lower class of demons are terrestrial goblins, enemies of men. By far the commonest generic name for them is Raksas. They are nearly always mentioned in connexion with some god who destroys them. The much less frequent term Yatu or Yatu-dhana (primarily “‘ sorcerer ’’) alternates with Raksas and perhaps expresses a species.</p>
+<p>Some thirty of the hymns of the Rigveda are concerned with subjects other than the worship of gods or deified objects. About a dozen of these, almost entirely confined to the tenth book, deal with magical practices which properly belong tothe sphere of the Atharvaveda. The contents of these are augury (ii, 42, 43), or spells directed against poisonous vermin (i, 191), or disease (x, 163), or a demon destructive of children (x, 162), or enemies (x, 166), or rival wives (x, 145): a few are propitious incantations: to preserve life (x, 58, 60), or to induce sleep (vii, 55), or to procure offspring (x, 183); while one is a panegyric of frogs as bringers of rain (vii, 103). Four hymns have a didactic character, One of these (x, 34) is a monologue in which a gambler laments the misery he has brought on himself and his home by his inability to resist the attraction of dice. The other three describe the various ways in which men follow gain (ix, 112), or praise wise speech (x, 71) and the value of good deeds (x, 117). Two hymns consist of riddles: one of these (viii, 29) describes various gods without mentioning their names; the other is more elaborate and obscure, being a long poem of 52 stanzas (i, 164} in which a number of enigmas, largely connected with the sun, are propounded in mystica) and symbolic language. Thus the wheel of order with 12 spokes, revolving round the heayens and containing within it in couples 720 sons, means the year of 12 months with 360 days and 360 nights. Some half dozen are cosmogonic hymns, consisting of speculations on the origin of the world through the agency of a creator as distinct from any of the ordinary gods; one of them (x, 129) is particularly interesting as the starting point of the evolutionary philosophy represented in later times by the Saakhya system. One complete hymn, and appendages of three to five stanzas attached to over thirty others, called Danastutis or ‘' Praises of gifts,’ have a semi-historical character as being panegyrics of liberal patrons on behalf of whom the seers composed their hymns. They yield incidental genealogical information about the poets and their patrons, as well as about the names and the habitat of the Vedic tribes.</p>
+<p>Scattered incidentally throughout the Rigveda are to be found various geographical, historical, and social data throwing light on the life of the Indo-Aryans of those ancient days. Thus we can infer that the Vedic tribes, when the hymns were composed, occupied the territory more or less co-extensive with the North-West Frontier Province and the Panjab of to-day. They were still moving eastward as conquering invaders. Though divided into many tribes they were conscious of religious and racial unity, contrasting the aborigines with themselves by calling them non-sacrificers and unbelievers, as wellas “* black-skins’’ and the ‘ Dasa colour,’’ as opposed to the “Arya colour.”” Their food was mainly vegetarian; meat was eaten only when animals were sacrificed: the commonest kind appears to have been beef, as bulls were the chief offerings to the gods. Their main occupation was warfare: they fought either on foot or from chariots. Their ordinary weapons were bows and arrows, though spears and axes were also used. Cattle breeding seems to have been the main source of livelihood, cows being the principal object of desire in prayers to the gods. Agriculture was, however, also practised to some extent.</p>
+<p>The literary merit of the Rigveda may, I think, be fairly well judged from the representative hymns contained in the present volume. Its diction is on the whole simple and natural. Considering their great antiquity, the hymns are composed with a surprising degree of metrical skill and command of language. But as they were produced by a sacerdotal class and were generally intended to accompany a ritual no longer primitive, their poetry is often impaired by constant sacrificial allusions. This is especially apparent in the hymns addressed to the two ritual deities, Agni and Soma, in which the thought becomes affected by conceits and obscured by mysticism, Neverthless the hymns contain much genuine poetry. The gods being Mostly connected with natural phenomena, the praises addressed to them give rise to much beautiful and even noble imagery. The average level of literary merit is remarkably high. The most poetical hymns are those addressed to Dawn, which perhaps surpass in beauty the religious lyrics of any other literature. Some of the hymns to Indra show much graphic power in describing his conflict with the demon Vrtra. The hymns to the Maruts, or Storm-gods, often depict with vigorous imagery the phenomena of thunder and lightning, and the mighty onset of the wind. The hymn to Parjanya {p. 52), paints with great vividness the devastating effects of the rain-storm. The hymns in praise of Varuna (p. 20) describe the various aspects of his sway, as moral ruler of the world, in an exalted strain of poetry. Some of the mythical dialogues set forth the situation with much beauty of language: for instance, the colloquy between Indra’s messenger and the demons who drove off the cows (p. 94). The Gambler’s Lament (p. 88) is @ fine specimen of pathetic poetry. One of the funeral hymns (x, 18) expresses ideas connected with death (p. 86) in language of impressive and solemn beauty. One of the cosmogonic hymns (x, 129) illustrates (p. 19) how philosophical speculation can be clothed in poetry of no mean order.</p>
+<p>CREATION</p>
+<p>I, HYMN OF CREATION X, 129. METRE: TRISTUBH. Non-being then existed not nor being: There was no air, nor sky that is beyond it, What was concealed? Wherein? In whose protection ? And was there deep unfathomable water ? Death then existed not nor life immortal; Of neither night nor day was any token. By its inherent force the One breathed windless: No other thing than that beyond existed. Darkness there was at first by darkness hidden; Without distinctive marks, this all was water. That which, becoming, by the void was covered, That One by force of heat came into being. Desire entered the One in the beginning It was the earliest seed, of thought the product. The sages searching in their hearts with wisdom, Found out the bond of being in non-being. Their ray extended light across the darkness: But was the One above or was it under ? Creative force was there, and fertile power: Below was energy, above was impulse. Who knows for certain? Who shall here declare it ? Whence was it born, and whence came this creation? The gods were born after this world’s creation Then who can know from whence it has arisen P None knoweth whence creation has arisen; And whether he has or has not produced it;</p>
+<p>He who surveys it in the highest heaven,</p>
+<p>He only knows, or haply he may know not.</p>
+<p>VARUNA</p>
+<p>The greatest of the gods of the Rigveda, beside (ndra, is Varuna, though the number of hymns in which he alone (apart from Mitra) is addressed is only 12, as compared with the 250 to Indra. His physical features and activities are mentioned: he has face, eye, arms, hands and feet; he walks, drives, sits, eats and drinks. His eye, with which he observes mankind, is the sun. He sits on the strewn grass at the sacrifice. He wears a golden mantle orashining robe. His car, drawn by well-yoked steeds, gleams like the sun. Varuna sits in his mansion surveying the deeds of men; and the Fathers behold him in the highest heaven. He has spies who sit around him and observe the two worlds. By his golden-winged messenger the sun is meant. He is often called a king, but especially a universal monarch. His sovereignty, his divine dominion, and his occult power (maya) are specially emphasized. Varuna is characteristically an upholder of physical and moral order, the great maintainer of the laws of nature. He established heaven. and earth, which he keeps asunder. He caused the sun to shine in heaven, and made for it a wide path. He placed fire in the waters and Soma on the rock, The wind that resounds through the air is his breath By his ordinance the moon shining brightly moves at night, and the stars disappear by day. He is thus lord of light, both by day and by night. Varuna is alsoa regulator of the waters: he made the rivers flow; by his occult power they pour swiftly into the ocean without filling it. He is, however, more frequently connected with the atmospheric waters: thus he causes the inverted cask (the cloud) to shed its waters on heaven, earth and air, and to moisten the ground.</p>
+<p>The fixity of his laws, which the gods themselves follow, is frequently mentioned. His power is so great that neither the birds as they fly, nor the rivers as they flow, can reach the limits of his dominion. His omniscience is typical: he knows the flight of the birds in the sky, the path of the ships in the ocean, the course of the far-travelling wind; he beholds all the secret things that have been or shall be done, and witnesses men’s truth and falsehood; no creature can even wink without his knowledge.</p>
+<p>Varuna is pre-eminent among the Vedic gods as a moral ruler. His anger is aroused by sin, which he severely punishes. The fetters with which he binds sinners are characteristic of him. But he is merciful to the penitent, releasing them from sin, even that committed by their fathers, and from guilt due to thoughtlessness. Every hymn addressed to Varuna contains a prayer for forgiveness of sin. Varuna is on a footing of friendship with his worshipper, who communes with him in his heavenly mansion, and sometimes sees him with his mental eye. The righteous hope to behold in the next world Varuna and Yama (the god of Death), the two kings who reign together in bliss.</p>
+<p>Varuna seems originally to have represented the encompassing sky. But this conception has become obscured in the Rigveda, because it dates from a pre- Vedic period. It goes back to the Indo-Iranian age at least ; for the Ahura Mazda, the “ wise spirit’’ of the Avesta, agrees closely with the Asura (divine spirit) Varuna in character, though not in name. It may be even older, as Varuna is perhaps identical with the Greek otpavds, ‘‘sky.”” At any rate, the name appears to be derived from the root vr, to ‘‘cover’’ or “‘encompass.””</p>
+<p>Il. VARUNA VII, 88. METRE: TRISTUBR. 1. Present to Varuna the gracious giver</p>
+<p>A hymn, Vasistha, bright and very pleasant,</p>
+<p>That he may bring to us the lofty, holy</p>
+<p>And mighty steed that grants a thousand bounties. 2. Now having come to Varuna’s full aspect,</p>
+<p>I think his countenance like that of Agni;</p>
+<p>May he, the Jord, lead me to see the marvel:</p>
+<p>The light and darkness hidden in the cavern. 3. When Varuna and I the boat have mounted</p>
+<p>And have propelled it to the midst of ocean;</p>
+<p>When we shall move across the waters’ ridges</p>
+<p>We'll waver in the swing to raise its lustre. 4. Varuna has placed Vasistha in the vessel;</p>
+<p>The sage benignant by his mighty power</p>
+<p>His praiser in prosperity has settled,</p>
+<p>As long as days endure, as long as mornings. 5. What has become of those our former friendships,</p>
+<p>When we two held erstwhile unbroken converse ?</p>
+<p>O sovereign Varuna, thy lofty mansion,</p>
+<p>Thy home, I entered, with its thousand portals. 6. Who is, O Varuna, thy constant kinsman,</p>
+<p>Once dear, though sinful now, he claims thy friendships.</p>
+<p>As guilty may we not, O wizard, suffer:</p>
+<p>Do thou, O sage, grant shelter to thy praiser. 7. O may we, in these fixed abodes abiding,</p>
+<p>Now from the lap of Aditi find favour.</p>
+<p>May from his noose king Varuna release us.</p>
+<p>Ye gods protect us evermore with blessings.</p>
+<p>MITRA</p>
+<p>Mitra is so intimately associated with Varuna that he is invoked alone in only one hymn of the Rigveda. The information about him in his separate capacity being so limited, his individual character is somewhat indefinite. He is the great Aditya (p. 26) who by his voice marshals men and watches the tillers with unwinking eye. That he is thought of as regulating the course of the sun is indicated by the fact that the solar deity Savitar (p. 32) is identified with him because of his laws, and another solar deity, Visnu (p. 35), takes his three strides by the laws of Mitra. Agni (p. 69), who is kindled before dawn, is said to produce Mitra, and when kindled is identified with Mitra. In the Atharvaveda Mitra at sunrise is contrasted with Varuna in the evening, and in the Brahmanas Mitra is associated with day, Varuna with night.</p>
+<p>The Vedic evidence thus indicates that Mitra is a solar deity. This conclusion is confirmed by the cognate Iranian religion, in which Mithra is undoubtedly a sun-god.</p>
+<p>The kindly nature of Mitra is often referred to in the Veda; the word also frequently means “‘ friend’’ in the Rigveda, and in the Avesta Mithra is the guardian of faithfulness. The inference thus is that mitra, ‘friend,’ was originally a term applied to the sun-god in his capacity of a beneficent power of nature.</p>
+<p>HiIl. MITRA III, 59. METRE: 1-5 TRisfuBH ; 6-9 Giyatni. 1. Mitra stirs men to action when he calls them;</p>
+<p>Mitra supported both the Earth and Heaven;</p>
+<p>Mitra with steady eye regards the people:</p>
+<p>To Mitra offer now with ghee oblation. 2. Let him who, Mitra, brings thee food be foremost,</p>
+<p>Who to thy law, O Aditya, pays homage.</p>
+<p>Aided by thee no man is slain or vanquished;</p>
+<p>To him from near or far no trouble reaches. 3, Free from disease, in sacred food delighting,</p>
+<p>With knees set firm upon the earth’s wide surface,</p>
+<p>In this Aditya’s sacred law abiding,</p>
+<p>May we remain in the good will of Mitra. 4. This Mitra, worshippéd and most propitious,</p>
+<p>Is born to wield fair sway, a king, disposer,</p>
+<p>May we rest in the grace of him the holy,</p>
+<p>May we abide in his most kindly favour. 5. The great Aditya to be served with homage,</p>
+<p>Who stirs mankind, to singers most propitious:</p>
+<p>To him most highly to be praised, to Mitra,</p>
+<p>In fire present acceptable oblations. 6. The grace of Mitra, the divine</p>
+<p>Supporter of mankind, brings gain</p>
+<p>And splendour with most brilliant fame, 7. Mitra, whose fame is spread abroad,</p>
+<p>In greatness who transcends the sky,</p>
+<p>And in renown transcends the earth: 8. The peoples five submission yield</p>
+<p>To Mitra ever strong to sid:</p>
+<p>’Tis he who all the gods sustains. 9. Mitra, among both gods and men,</p>
+<p>For him who strews the sacred grass</p>
+<p>Has furnished food fixed by his will.</p>
+<p>MITRA AND VARUNA</p>
+<p>These two gods are addressed as a pair in the dual more frequently than any other couple except Heaven and Earth. The hymns in which they are thus conjointly invoked are far more numerous than those in which they are separately addressed. As Mitra by himself (p. 23) has hardly any individual traits, the two gods together have practically the same attributes and functions as Varuna (p. 20) alone.</p>
+<p>Mitra-Varuna are young and wear glistening garments, Their eye is the sun; they drive with the rays of the sun as with arms. They mount their car in the highest heaven. Their abode, which is golden, is located in heaven; it is great, very lofty, firm, with a thousand pillars and a thousand doors. They have spies who are wise and cannot be deceived. They are kings and universal monarchs, rulers and guardians of the whole world, who support heaven, air and earth. They are. also called ‘‘ divine spirits ’’ (asera), who wield dominion by means of occult power. By that power they send the dawns, make the sun traverse the sky, and obscure it with cloud and rain.</p>
+<p>They are lords of rivers, and they are the gods most frequently thought of and prayed to as bestowers of rain. One entire hymn dwells on their powers of granting rain. They control the rainy skies and the streaming waters. They send rain and refreshment from the sky. They bedew the pastures with ghee (i.e. rain) and the spaces with honey.</p>
+<p>Mitra-Varuga are upholders and cherishers of order (via}. Their ordinances are fixed and cannot be infringed even by the immortal gods. They are barriers against falsehood, which they dispel, hate, and punish. They afflict with disease those who neglect their worship.</p>
+<p>The dual worship of this divine pair goes back to the Indo-Iranian period, as Ahura and Mithra are thus coupled in the Avesia.</p>
+<p>IV. MITRA AND VARUNA VI, 61. Metre: TRISTUBH. 1. The beauteous eye of Varuna and Mitra,</p>
+<p>The Sun, now rises up, his light extending,</p>
+<p>Who with his gaze looks down upon all creatures:</p>
+<p>He ever notes the burning zeal of mortals. 2. This pious priest, heard far away, here utters</p>
+<p>His hymn for you, O Varuna and Mitra:</p>
+<p>Do ye, O sages, treat his prayers with favour,</p>
+<p>And may his autumns be replete with wisdom. 3. From wide-spread earth, O Varuna and Mitra,</p>
+<p>Ye bounteous gods, and from the lofty heaven,</p>
+<p>Ye have disposed your wandering spies in dwellings</p>
+<p>And plants, ye who with watchful eye protect us. 4. Praise thou the law of Varuna and Mitra:</p>
+<p>Their force the two worlds keeps with might asunder.</p>
+<p>The months of impious men shal! pass by sonless;</p>
+<p>May those on worship bent increase their homestead. 5, Ye both are wise, O mighty ones, for you two</p>
+<p>These lauds are sung without deceit or magic,</p>
+<p>Avenging spies purste men’s falsehoods closely</p>
+<p>There are no secrets that ye cannot fathom. 6. With reverence I will consecrate your offering;</p>
+<p>With zeal I call you, Varuna and Mitra.</p>
+<p>These novel thoughts to praise you are intended</p>
+<p>May these the prayers that I have offered please you. 7. For you, O gods, this service has been rendered</p>
+<p>At sacrifices, Varuna and Mitra.</p>
+<p>Across all dangers do ye safely take us.</p>
+<p>Ye gods protect us evermore with blessings.</p>
+<p>THE ADITYAS</p>
+<p>The group of gods called Adityas is celebrated in six entire hymns of the Azgveda and in parts of two others. Their original number was seven, but in one passage of the last book, an eighth, Martanda (probably the setting sun) is added. In the Asharvaveda their number is eight. In the Brahmanas it has grown to twelve; and in post-Vedic literature these are regularly twelve sun-gods connected with the twelve months. The names of the gods included in this group are not quite definite. Nowhere are more than six enumerated, and that only once: Mitra, Aryaman, Bhaga, Varuna, Daksa, Amsa. In a few passages Stirya is called an Aditya, which is a common name of the sun in the Brahmanas and later. He is therefore probably to be regarded as the seventh Aditya. Indra is, however, once coupled in the dual as an Aditya with Varuna, the chief of the Adityas, and he is once directly invoked as the '‘ fourth Aditya.”” When mention is made of one Aditya, itis generally Varuna; when of two, Mitra and Varuna; when of three, Varuna, Mitra, and Aryaman; when of five (which is only once the case), Varuna, Mitra, Aryaman, Bhaga, and Savitar. The Adityas are often invoked as a group, when the names of Mitra and Varuna are generally mentioned at the same time.</p>
+<p>The nature of the Adityas as a class resembles that of the gods in general. In the aggregate sense they are the gods of celestial light, without representing any particular manifestation of that light. In some of the hymns in which the Adityas are invoked, only the three most frequently mentioned together—Mitra, Varuna and Aryaman—seem to be meant.</p>
+<p>The name of the Adityas is a metronymic formation from that of their mother, Aditi, with whom they are naturally often invoked,</p>
+<p>V, ADITYAS II, 27. MzEtTrR=E : TRISTUBH, These songs that drip with butter, with the ladle I ever to the kings, Adityas, offer. May Mitra, Aryaman, and Bhaga hear us, Daksa, the mighty Varuna, and Améa. . This praise of mine may Aryaman and Mitra And Varuna to-day accept united The radiant Adityas, like sword-blades shining, From guile and falsehood free, unscathed, and blameless. . These Adityas are deep and far-extending, With many eyes, deceived not, but deceiving. They look within, and see the straight and crooked, Nigh to the kings is all, even what is farthest. . The Adityas support what’s fixed and moving; These gods are guardians of the whole creation: Far-sighted, cherishing their spirit-power, Observing holy law and guilt chastising. . May I, O Adityas, meet with your favour, Which even in danger, Aryaman, brings comfort. Guided by you, O Varuna and Mitra, May I avoid all troublous times, like pitfalls. Smooth is your path, O Aryaman and Mitra; It is straightforward, Varuna, and thornless. On that, O Adityas, speak in our favour; Bestow on us invincible protection. . May Aryaman, may Aditi, kings’ mother, By easy paths through enmities transport us. We would unscathed, possessed of many heroes, Win Varuna’s and Mitra’s high protection. . Three earths, three heavens, too, these gods supported,</p>
+<p>Three are their services within our synod,</p>
+<p>By Law is mighty, Adityas, your greatness</p>
+<p>And fair, Aryaman, Varuna and Mitra. Of golden aspect, radiant, bright, as sword-biades, They have upheld the three light realms of heaven. They slumber not, nor close their eyes, unfailing They rule afar to help the truthful mortal, Thou art, O Varuna, of all the sovereign, Both of the gods, O Asura, and mortals. To us vouchsafe to see a hundred autumns: May we attain to lives prolonged and happy. Neither the right nor left can I distinguish, Neither before nor yet behind, Adityas. May I by you directed, reach with safety, Bright gods, the light by innocence or wisdom. Who to the kings that lead the law pays worship, And whom thus constant blessings cause to flourish, He, affluent, rides foremost in his chariot, Bestowing gifts and in assemblies lauded, He pure, unhurt by guile, with many heroes, Robust, abides by waters rich in pasture, Either from near or from afar none slay him Who lives beneath the Adityas’ direction. O Aditi and Varuna and Mitra, Forgive us any sin we have committed. May I obtain the light, secure and spacious, O Indra; may long darkness never reach us. Both worlds, combined, for him shed in abundance The rain of heaven; fortunate and thriving He goes to battle, both the mansions winning. For him the world’s two halves remain propitious. Your wiles, intended, holy gods, for plotters, Your nooses, Adityas, for foes unloosened: These would I pass, as with his car a driver; May we unscathed be in your wide protection. May I not ever lack a friendly patron, Nor, Varuna, an open-handed comrade, May I, O King, not want well-managed riches, May we speak loud, with heroes, in the synod.</p>
+<p>SCRYA</p>
+<p>Stirya, who is addressed in about ten hymns of the Rigveda, is the most concrete of the solar deities, because his name designates the orb of the sun as well as the god. The solar disc is often called the eye of Stirya, or the eye of Mitra-Varuna, as well as of Agni and of the gods. He is all-seeing, the spy of the whole world, beholding the good and bad deeds of mortals. His car is drawn by a single steed or by seven swift mares. The Dawn reveals or produces Sirya; like a lover he follows the radiant goddess, He arouses men to activity ; he is the soul of all that moves or stands. He is the son of Heaven (Dyaus). Strya is variously described as a bird traversing space; as a mottled bull or a brilliant steed; as a gem of the sky, or a variegated stone set in the midst of heaven; as a brilliant weapon; or as a wheel, though the wheel of Surya is also spoken of. He dispels the darkness, which he casts off like a skin. He measures the days and prolongs life. He drives away disease and evil dreams.</p>
+<p>All creatures depend on him, and he is ‘‘all-creating.”’ At his rising he is implored to declare men sinless to Mitra-Varuna and to other gods.</p>
+<p>VI. SURYA I, 115. METRE; TRISTUBH, 1, The gods’ refulgent countenance has risen,</p>
+<p>The eye of Mitra, Varuna and Agni.</p>
+<p>He has pervaded air, and earth, and heaven:</p>
+<p>The sou! of all that moves and stands is Strya. 2. The Sun pursues the Dawn, the gleaming goddess,</p>
+<p>AS a young man a maiden, to the region</p>
+<p>Where god-devoted men lay on the harness</p>
+<p>Of brilliant offerings for the brilliant godhead. 3. The brilliant steeds, bay coursers of the sun-god,</p>
+<p>Refulgent, dappled, meet for joyful praises,</p>
+<p>Wafting our worship, heaven’s ridge have mounted,</p>
+<p>And in one day round earth and sky they travel. 4. This is the Sun’s divinity, his greatness:</p>
+<p>In midst of action he withdraws the daylight.</p>
+<p>When from their stand he has withdrawn his coursers,</p>
+<p>Then straightway night for him spreads out her garment. 5. This form the Sun takes in the lap of heaven,</p>
+<p>That Varuna and Mitra may regard him.</p>
+<p>One glow of his appears unending, splendid;</p>
+<p>His bay steeds roll] the other up, the black one. 6. To-day, O gods, do ye at Siirya’s rising</p>
+<p>Release us from distress and from dishonour</p>
+<p>This boon may Varuna and Mitra grant us,</p>
+<p>And Aditi and Sindhu, Earth and Heaven.</p>
+<p>Vii, SURYA 1, 50. Mzurre: 1-9 GAvatri ; 10 ANUSTUBH. 1. Aloft his beams now bring the god</p>
+<p>Who knows all creatures that are born,</p>
+<p>That all may look upon the Sun. 2. Away like thieves the stars depart,</p>
+<p>By the dark nights accompanied,</p>
+<p>At the all-seeing Sun's approach. 3. His beams, his rays, have shone afar</p>
+<p>Athwart the many homes of men,</p>
+<p>Flaming aloft like blazing fires. 4. Swift-moving, visible to aH,</p>
+<p>Maker of light thou art, O Sun,</p>
+<p>Iluming al] the shining space. 5. Thou risest toward the host of gods</p>
+<p>And toward the race of men: toward all,</p>
+<p>That they may see the heavenly light. 7, The broad air traversing, the sky,</p>
+<p>Thou metest, Sun, the days with nights,</p>
+<p>Seeing all creatures that are born, 8 The seven bay mares that draw thy car,</p>
+<p>Bring thee to us, far-seeing god,</p>
+<p>O Strya of the gleaming hair. 9. The Sun has yoked the seven bright mares,</p>
+<p>The shining daughters of his car:</p>
+<p>With that self-yoking team he speeds. 40, Athwart the darkness gazing up,</p>
+<p>To him the higher light, we now</p>
+<p>Have soared to Strya, the god</p>
+<p>Among the gods, the highest light.</p>
+<p>PUSAN</p>
+<p>This god, who is celebrated in eight hymns, has Q vague personality, with few anthropomorphic traits. His foot, his right hand, his beard and his braided hair are mentioned. He carries a golden spear, an awl and a goad. His car is drawn by goats instead of horses. Gruel is his characteristic food. He sees ail creatures clearly. He moves onward, observing the universe, and makes his abode in heaven. He is a guardian who knows and surveys all creatures. He traverses the distant path of heaven and earth. With his golden aerial ships he acts as the messenger of Strya. As best of charioteers he drove down the golden wheel of the sun. He is the wooer of his mother and the lover of his sister (z.e. Dawn), and was given by the gods as a husband to the Sun-maiden, Surya. One of his exclusive epithets is “ glowing.’ He conducts the dead on the far-off path of the Fathers. &lt;A guardian of roads, he removes dangers out of the way. He protects cattle, bringing them home when lost. The meaning of the name is ‘‘ Prosperer.”’ The evidence thus indicates that Pusan was originally a solar deity, chiefly as a benevolent patron of pastoral prosperity.</p>
+<p>VIII. PUSAN i, 42. Marre: Gayatri,</p>
+<p>1. O Pitsan pass along the roads,</p>
+<p>Free us, son of release, from care,</p>
+<p>Guide us, going before, O god.</p>
+<p>2. The wicked, ill-intentioned wolf,</p>
+<p>Piasan, that lies in wait for us,</p>
+<p>Him from our path smite thou away.</p>
+<p>3, The robber lurking round our path,</p>
+<p>Who there against us mischief plots,</p>
+<p>Far from the track drive him away.</p>
+<p>4. Tread under foot the burning brand</p>
+<p>Of crafty and malignant men,</p>
+<p>The miscreants whoe’er they be.</p>
+<p>5. Piisan, that help of thine we claim,</p>
+<p>O wonder-working, sapient god,</p>
+<p>Wherewith our fathers thou didst aid.</p>
+<p>6. Thou, lord of all prosperity,</p>
+<p>Best wielder of the golden axe,</p>
+<p>Make easy wealth for us to gain.</p>
+<p>7. Past our pursuers lead us, make</p>
+<p>Fair paths, easy for us to tread.</p>
+<p>Thus, Pisan, show in us thy might.</p>
+<p>8. Lead us to pastures rich in grass,</p>
+<p>Send on the road no early heat.</p>
+<p>Thus, Pisan, show in us thy might.</p>
+<p>10. We wrangle not with Pusan, him</p>
+<p>We call upon with songs of praise:</p>
+<p>For wealth we seek the wondrous god.</p>
+<p>SAVITAR</p>
+<p>Savitar is invoked in eleven whole hymns and in e good many detached stanzas as well. He is pre-eminently a golden deity. His golden car is drawn by two or more brown, white-footed steeds. With his golden arms, which he raises aloft, he arouses and blesses all beings. His mighty golden splendour illumines heaven, earth and air. He moves in his golden car on an upward and a downward path, observing all creatures. Yellow-haired, he constantly raises his light in the east. On his ancient paths in the air he conveys the dead to where the righteous dwe]l. Hedrives away evil dreams and sins, demons and sorcerers. He observes fixed laws. Wiud and waters are subject to, and regulated by him. He brings not only day but night, when he sends all beingstorest. The other gods follow his lead, and no being can resist his will, To Savitar is addressed the most famots stanza of the Rigveda (iii, 62,10), which has been a morning prayer in India for more than 3,000 years. It is called the Savitri, from the name of the god invoked, or Gayatri, from that of the metre in which it is composed</p>
+<p>May we attain that excellent</p>
+<p>Glory of Savitar the God,</p>
+<p>That he may stimulate our thoughts.</p>
+<p>Saviter is often distinguished from Strya, the sun. Thus he is said to shine with the rays of the sun, to impel the sun, or to declare men sinless to the sun. The name is derived from the root sa, ‘‘ to stimulate,” forms of which are perpetually used with it as an etymological play. The word deva,‘‘ god,” is constantly associated with his name, as with that of no other deity, in the sense of the ‘‘ stimulator god.’’ Savitar is thus a solar deity in the capacity of the great stimulator of life and activity in the world.</p>
+<p>IX. SAVITAR VI, 71, Murre; 1-3 Jacati; 5-6 TRistusy. 1, God Savitar, the dexterous, has stretched aloft</p>
+<p>His arms, that he may stimdlate all things to life.</p>
+<p>Young, vigorous, most skilled, with fatness he</p>
+<p>His hands besprinkles in the wide expanse of air. 2. May we possess god Savitar’s most excellent</p>
+<p>Impulsion, and enjoy his lavish gifts of wealth.</p>
+<p>Thou art the god who sends to rest and wakes in turn</p>
+<p>To life the whole two-footed and four-footed world. 3. With guards that never fail, auspicious, Savitar,</p>
+<p>Protect our habitation all around to-day.</p>
+<p>God of the golden tongue, for welfare ever new</p>
+<p>Preserve us: let no plotter hold us in his grasp. 5. Like one who rouses, Savitar has stretched out</p>
+<p>His golden arms that are so fair of aspect.</p>
+<p>The heights of heaven and earth he has ascended,</p>
+<p>And made each flying monster cease from troubling. 6. To-day wealth, Savitar, and wealth to-morrow,</p>
+<p>Bring wealth to us each day by thine impulsion;</p>
+<p>For over ample wealth, O god, thou rulest:</p>
+<p>Through this our hymn may we of wealth be sharers,</p>
+<p>VISNU</p>
+<p>Visnu, though one of the two leading gods of modern Hinduism, is in the Rigveda as yet a minor deity, being addressed in only five or six hymns. ‘The only anthropomorphic traits there attributed to him are that he isa youth of vast body and that he takes three strides. The latter is his chief characteristic, with which are associated his exclusive epithets of “‘ wide-going ”’ and ‘‘ wide-striding.’ With these steps he traverses the earth and the terrestrial regions. Two of his steps are visible to men, but the third is beyond the flight of birds or mortal ken, His highest step is like an eye fixed in heaven; it shines down brightly. Visnu’s three strides undoubtedly refer to the course of the sun as “it passes through the three divisions of the world: earth, air and heaven. Visnu is further said to set in motion his 90 steeds (z.c. days) with their four names (#.e. seasons), in allusion to the 360 days of the solar year. Thus Visnu seems to have been originally a personification of the sun in its activity of traversing the universe. Visnu is described as taking his steps for man’s existence, to bestow on him the earth as a dwelling place. The most prominent secondary characteristic of Visnu is his friendship with Indra, with whom he is often allied in his conflict with Vrtra. In hymns addressed to Visnu alone, Indra is the only other god incidentally associated with him. One hymn invokes these two gods conjointly.</p>
+<p>X. VISNU I, 154. METRE: TRISTUBH. 1. I will proclaim the mighty deeds of Visnu,</p>
+<p>Of him who measured out the earthly spaces;</p>
+<p>Who, firmly propping up the higher station,</p>
+<p>Strode out in triple regions, widely pacing. 2. Because of this his mighty deed is Visnu</p>
+<p>Lauded, like some fierce beast that is much dreaded,</p>
+<p>That wanders as it lists, that haunts the mountains:</p>
+<p>He in whose three wide strides abide all creatures. 3. Let my inspiring hymn go forth to Visnu,</p>
+<p>The mountain-dwelling bull, the widely pacing,</p>
+<p>Him who has measured out with but three footsteps,</p>
+<p>Alone, this long and far-extended station; 4. Him whose three footsteps filled with mead, unfailing,</p>
+<p>Revel in blissful joy ; who has supported</p>
+<p>Alone the universe in three divisions:</p>
+<p>The earth and sky and all created beings. 5. I would attain to that his dear dominion</p>
+<p>Where men devoted to the gods do revel.</p>
+<p>In the wide-striding Visnu’s highest footstep</p>
+<p>There is a spring of mead: such is our kinship. 6. We long to go to those your dwelling-places</p>
+<p>Where are the kine with many horns, the nimble</p>
+<p>For thence, indeed, the highest step of Visnu,</p>
+<p>Wide-pacing bull, shines brightly down upon us.</p>
+<p>USHAS</p>
+<p>Usas, the goddess of Dawn, who is celebrated in some twenty hymns of the Aigveda, is but slightly personified, for the underlying physical phenomenon is never absent from the mind of the poet. She appears in the east, clothed in light, adorned with bright raiment like adancer. She drives away the darkness and removes the black robe of night. Though ancient, she is ever young, being born again and again. She wastes away the life of mortals. She opens the gates of heaven, and her radiant beams appear like herds of cattle. She rides on a brilliant car, drawn by ruddy steeds or kine. She drives away bad dreams, evil spirits and the hateful darkness. When she shines forth, the birds fly from their nests, and men seek nourishment. She appears day after day at the appointed place, never infringing the law of nature and of the gods. She is born in the sky, and is constantly called the ‘“daughter of heaven.’’ She is also the elder sister of night (p. 41), with whose name hers is often joined as a compound in the dual. She is closely associated with the Sun, who is her lover, following her as a young man a maiden. She thus often becomes the wife of Strya. But as preceding the sun, she is sometimes called his mother, and is thus said to arrive with a bright child. The sacrificial fire being lit at dawn, Usas is often associated with Agni, whom she causes to be kindled and who is sometimes called her lover, She is also often connected with the ASvyins, the twin gods of early morning. As disclosing the treasures concealed by darkness, she distributes them liberally and is characteristically “* bountiful.’’ She not only brings the worshipper wealth and children, but bestows protection and long life, fame and glory on the benefactors of the poet.</p>
+<p>Forms of the root vas, “to shine,’’ from which the name of Usas is derived, are often used in describing her activity, somewhat in the same way as s@, ‘‘to stimulate,’’ is used with the name of Savitar (p. 33).</p>
+<p>Xi. USAS I, 92. Merre: 4 JaGatI; 5-12 TristuBH; 13-15 Usnm, 4. She throws gay garments round her like a dancing girl;</p>
+<p>E’en as a cow her udder, she displays her breast.</p>
+<p>Creating light for all the world, Dawn has unbarred</p>
+<p>The gates of darkness as when cows break from their stall. . Her radiant shimmer has appeared before us; It spreads, and drives away the swarthy monster. As one anoints the post at sacrifices The daughter of the sky extends her lustre. . We have crossed to the farther shore of darkness: Dawn shining forth, her webs of light is weaving. She smiles for glory, radiant, like a lover. To show good will she, fair of face, has wakened. . The radiant leader of rich gifts, the daughter Of Heaven by the Gotamas is lauded. Mete out to us, O Dawn, largesses: offspring, Brave men, conspicuous wealth in cows and horses. . May I attain that wealth renowned and ample, With many heroes, troops of friends, and horses, O Dawn, that shinest forth with wondrous glory, Urged on by mighty strength, auspicious lady. Looking on all created things, the goddess Shines far and wide, facing the eye of Strya. Awaking every living soul to motion, She has aroused the voice of every thinker. Born newly again and again though ancient, Herself adorning with the selfsame colour, The goddess wears away the life of mortals, Like stakes diminished by a skilful gambler. The ends of heaven disclosing, she awakens; To distance far she banishes her sister. Diminishing the years of life, the maiden Flushes afar with the light of her lover. Gracious and bright, spreading her rays like cattle, As a river its flood, afar she glimmers. Infringing not the gods’ unchanging statutes, She flushes radiant with the beams of Siirya. O Dawn, bring us that brilliant wealth, Q-thon that bearest rich rewards, Whereby both sons and grandsons we may well maintain. 14. Refulgent Dawn, to-day and here,</p>
+<p>Thou that art rich in kine and steeds,</p>
+<p>Shine forth on us abundant wealth, goddess benign. 15, Yoke, Dawn, to-day thy ruddy steeds,</p>
+<p>© thou that bearest rich rewards:</p>
+<p>Then on thy car to us all fortune’s gifts convey.</p>
+<p>XII. USAS I, 113. Metre : TRISTUBH, 1. This light has come, of all the lights the fairest:</p>
+<p>The brilliant brightness has been born effulgent.</p>
+<p>Urged onward for god Savitar’s uprising,</p>
+<p>Night now has yielded up her place to morning. 2. Bringing a radiant calf she comes resplendent</p>
+<p>To her the Black one has given up her mansions.</p>
+<p>Akin, immortal, following each the other,</p>
+<p>Morning and Night fare on, exchanging colours. 3. The sisters’ pathway is the same, unending:</p>
+<p>Taught by the gods alternately they tread it.</p>
+<p>Fair-shaped, of form diverse, yet single-minded,</p>
+<p>Morning and Night clash not, nor do they tarry. 4. Bright leader of glad sounds she shines effulgent:</p>
+<p>Widely she has wnclosed for us her portais.</p>
+<p>Pervading all the world she shows us riches:</p>
+<p>Dawn has awakened every living creature. 5. Men lying on the ground she wakes to action:</p>
+<p>Some rise to seek enjoyment of great riches,</p>
+<p>Some, seeing little, to behold the distant:</p>
+<p>Dawn has awakened every living creature. 6, One for dominion, and for fame another;</p>
+<p>Another is aroused for winning greatness;</p>
+<p>Another seeks the goal of varied nurture:</p>
+<p>Dawn has awakened every living creature. 7. Daughter of Heaven, she has appeared before us,</p>
+<p>A maiden shining in resplendent raiment.</p>
+<p>Thou sovereign lady of all earthly treasure,</p>
+<p>Auspicious Dawn, shine here to-day upon us, The path of those that have gone by she follows, The first of endless dawns to come hereafter. The living at her rising she arouses; The dead she never wakens from their slumber. . O Dawn, since thou hast made them kindle Agni, Since thou hast shone forth with the light of Sirya, Since thou the sacrificer hast awakened: Thou hast performed among the gods good service, How distant is the time when she comes midway Between the past and those to shine in future? The earlier dawns right willingly she follows. Expected, she fulfils the later’s wishes. Gone are those mortals who in former ages Beheld the flushing of the early morning; We living men now look upon her shining: Those will be born who shall hereafter see her. Dispelling foes, observer of world order, Born in due season, giver of enjoyment, Wafting oblations, bringing wealth and fortune, Shine brightly here to-day, O Dawn, upon us. The goddess Dawn has flushed in former ages, And here to-day the bounteous maiden flushes So also may she flush in days hereafter. With powers her own she fares, immortal, ageless. In the sky’s framework she has gleamed with brightness; The goddess has cast off the robe of darkness. Rousing the world from sleep, with ruddy horses, Dawn in her well-yoked chariot is arriving. She brings upon it many bounteous blessings; Brightly she shines and spreads her brilliant lustre. Last of innumerable morns departed, First of bright morns to come, has Dawn arisen. Arise! The vital breath again has reached us: Darkness has gone away and light is coming, She leaves a pathway for the sun to travel: We have arrived where men prolong existence, 17. The singer lauding the refulgent mornings,</p>
+<p>Like charioteer with reins, sends forth his message:</p>
+<p>To-day this grant thy praiser, bounteous goddess:</p>
+<p>Life rich in offspring shine thou down upon us. 18, The dawns that shine forth for the pious mortal,</p>
+<p>Bestowing kine and steeds and many heroes:</p>
+<p>May these be gained by zealous Soma-pregsers,</p>
+<p>When joyous songs break forth like gusty breezes, 19. Mother of gods and Aditi’s effulgence,</p>
+<p>Banner of sacrifice, shine forth exalted.</p>
+<p>Shine forth and look upon our prayer with favour:</p>
+<p>Bounteous, cause fruitfulness among the people. 20. What brilliant wealth the dawns convey, auspicious,</p>
+<p>To bless the zealous offerer of worship,</p>
+<p>All that may Varuna and Mitra grant us,</p>
+<p>And Aditi and Sindhu, Earth and Heaven.</p>
+<p>RATRI</p>
+<p>The following is the only hymn of the Atgueda in which, under the name of Ratri, the goddess of night is invoked. Like her sister, Usas, she is a daughter of Heaven. She is conceived not as the dark, but as the bright, starlit night, shining with her eyes. Decked with all splendour, she drives away the darkness. At her approach, men, beasts and birds go to rest, Protecting her worshippers from the wolf and the thief, she guides them to safety. Under the name of naka combined with usas, Night appears as a dual divinity with Dawn in some twenty scattered stanzas of the Rigveda,</p>
+<p>XIII. NIGHT X, 127. Metre: Giyatrt.</p>
+<p>1. When night comes on, the goddess shines</p>
+<p>In many places with her eyes:</p>
+<p>All glorious she has decked herself.</p>
+<p>2. Immortal goddess far and wide,</p>
+<p>She fills the valleys and the heights:</p>
+<p>Darkness she drives away with light,</p>
+<p>3. The goddess now, as she comes on,</p>
+<p>Is turning out her sister, Dawn:</p>
+<p>Far off the darkness hastes away.</p>
+<p>4, So, goddess, come to-day to us:</p>
+<p>At thy approach we seek our homes,</p>
+<p>As birds their nests upon the tree.</p>
+<p>5. The villagers have gone torest.</p>
+<p>And footed beasts and wingéd birds;</p>
+<p>The hungry hawk himself is still.</p>
+<p>6. Ward off from us she-wolf and wolf,</p>
+<p>Ward off the robber, goddess Night:</p>
+<p>So take us safe across the gloom.</p>
+<p>7. The darkness, thickly painting black,</p>
+<p>Has, palpable, come nigh to me:</p>
+<p>Like debts, O Dawn, clear it away.</p>
+<p>8. I have brought up a hymn, like kine,</p>
+<p>For thee, as one who wins a fight:</p>
+<p>This, Heaven’s daughter, Night, accept.</p>
+<p>THE ASVINS</p>
+<p>Next to Indra, Agni and Soma, the twin deities, called Agvins, ‘‘ Horsemen,’’ are the most prominent gods in the Aigveda, being invoked in more than 50 entire -hymns and in parts of several others. The time of their appearance is between dawn and sunrise, when darkness still abides among the ruddy cows (2. the rays of dawn). Usas awakens them; she is followed by them on their car. They dispel darkness and drive away evil spirits. Their car, which was fashioned by the three divine artificers, the Rbhus, and is sunlike and golden, is threefold and has three wheels. It is Grawn by horses, or by birds, or by winged steeds. Its revolving course traverses heaven and earth in one day.</p>
+<p>The ASvins are the children of Heaven, but are once called the sons of Vivasvant (the sun} and Saranyt (probably the dawn). Piisan is once said to be their son, and Dawn is probably meant by their sister, They are often associated with the daughter of the sun, Sirya, who rides with them on their car and is their spouse.</p>
+<p>The Aégvins are twins and inseparable. They are young and yet ancient, handsome, lords of lustre, of golden brightness, adorned with lotus garlands, and they follow a golden path. They are more closely associated than any of the other gods with mead (mtadhu), which they desire and drink, But they are also fond of Soma, which they drink with Usas and Strya. They possess profound wisdom and occult power, but their two most frequent epithets are ** wondrous’? and ‘‘true.’’ Typically rescuers from distress, they are divine physicians, who cure diseases with their remedies, healing the sick and maimed, and restoring youth and sight. Many legends are told of those whom they befriended, especially that of Bhujyu, whom they saved in a ship from the ocean, The meaning of their name is “‘the two horsemen,” not, however, as riders, but as charioteers. They evidently belong to the group of the deities of light, but the actual phenomenon which they represent is doubtful. The two most probable theories are that they originally tepresented either the morning twilight, as half light and half dark, or the morning and evening star. They probably go back to the Indo-European period, being akin to the two famous horsemen of Greek mythology, the sons of Zeus, brothers of Helena; and to the two Lettic god’s sons, who come riding on their steeds to woo the daughter of the sun.</p>
+<p>XIV, THE ASVINS VI, 71. Mztre: TRISTUSBE. 1. Night hastens far away from Dawn, her sister;</p>
+<p>The Black one yields the ruddy god a pathway.</p>
+<p>We call on you two rich in kine and horses:</p>
+<p>By day and night ward off from us the arrow. 2. Come to the pious mortal bringing bounty,</p>
+<p>QO Aévins, hither with your chariot speeding.</p>
+<p>Do ye ward off from us disease and weakness.</p>
+<p>By day and night, lovers of sweetness, guard us. 3. May your propitious coursers whirl your chariot</p>
+<p>Toward us at the dawn now flushing on us.</p>
+<p>Bring it, by traces drawn and fraught with riches,</p>
+<p>Hither with horses yoked by Order, ASvins. 4, That car, three-seated, lords of men, that bears you</p>
+<p>With riches laden well, drives forth at daybreak</p>
+<p>On it, O Nasatyas, to us come onward,</p>
+<p>That, with all nurture fraught, it may approach us. 5. Once from old age ye two released Chyavana;</p>
+<p>With a swift courser ye presented Pedu;</p>
+<p>Ye rescued Atri from distress and darkness;</p>
+<p>The fettered Jahusha ye placed in freedom. 6. To you this thought, this song is offered, ASvins,</p>
+<p>This hymn of praise enjoy, ye mighty heroes.</p>
+<p>From us these prayers have gone, to you directed.</p>
+<p>Ye gods protect us evermore with blessings.</p>
+<p>{ndra, being the favourite national god of the Vedic people, is invoked in about one-fourth of the hymns of the Aigveda—in far more than are addressed to any other deity. He is more anthropomorphic and more invested with mythological imagery than any other Vedic god. He is primarily a deity of the thunderstorm, who vanquishes the demons of drought or darkness, setting free the waters or winning the light. His physical parts, such as his body and his head, are often mentioned, His form, as well as his hair and his beard, is tawny. His two arms are specially often referred toas wielding the thunderbolt (vajra), which is his exclusive weapon. This missile, fashioned for him by the artificer god, Tvastar, is made of iron, but sometimes of stone, is sharp and many-pointed, and golden or tawny in colour. Sometimes he is armed with bow and arrows, and he also carries a hook, His golden car is drawn by two tawny steeds,</p>
+<p>Indra is, more than any other god, addicted to Soma, which stimulates him to carry out his warlike deeds, especially the slanghter of the demon Vrtra. One entire hymn consists of a monologue in which Indra, intoxicated with Soma, boasts of his greatness and his might. The inference from some hymns is that his father is Dyaus (Heaven), but from others that he is Tvastar. Agni and Piisan are his brothers. His wife, often mentioned, is Indrani. He is associated with various other deities. The Maruts, or storm gods, are his chief allies in conflicts. Agni is the god most often conjoined with him as a dual divinity. He is often also coupled with Varuna and Vayu, less often with Soma, Brhaspati, Pisan and Visnu.</p>
+<p>Indra is described as vast in size. His greatness and power are constantly dwelt on and emphasized by various epithets applied to him exclusively.</p>
+<p>The essentiat myth that forms the basis of his nature is described with great frequency and much variation. Exhilarated by Soma and generally accompanied by the Maruts, Indra attacks the chief demon of drought, usually called Vrtra, but also often the serpent. Heaven and earth tremble when the mighty combat takes place. With his bolt he shatters Vrtra, who encompasses the waters. The result of the conflict, which is regarded as being constantly renewed, is that Indra pierces the mountain and sets free the waters pent up like imprisoned cows. The physical elements in the conflict are nearly always the bolt, mountains, waters or rivers, while lightning, thunder, cloud, rain are seldom directly named. The waters are often terrestrial, but also aerial and celestial. The clouds are the mountains on which the demons lie or dwell, or from which he casts them down, or which he cleaves to release the waters. Or the cloud is 4 rock which encompasses the cows (as the waters are sometimes called}, and from which he sets them free. Clouds, as holding the waters, figure as cows also; they appear, moreover, under the names of udder, spring, cask, or pail, The clouds further figure as the fortresses of the serial demons, being described as moving, autumnal, made of iron or stone, and as ninety, ninetynine, or a hundred in number. Indra, who shatters them, is therefore called the ‘‘fort-destroyer.’’ But his chief and specific epithet is ‘‘ Vrtra-slayer,’’ as expressing his main activity. In his fight with the demon the Maruts are his regular allies, though Agni, Soma, and Visnu also often assist him. Indra also fights with various minor demons; sometimes he destroys demons in general (Raksases or Asuras).</p>
+<p>With the release of the waters is connected the winning of light, sun and dawn. Thus Indra is invoked to slay Vrtra and to win the Hight. When he had slain Vrtra and released the waters for man, he placed the sun visibly in the heavens. The sun shone forth when Indra blew the serpent from the air. In this connexion there is often no mention of the Vrtra fight. Indra is then simply said to find the light; he gained the sun or found it in the darkness, making a path for it. He produces the dawn as well as the sun; he opens the darkness with the dawn and the sun. The cows mentioned along with the sun and dawn, or with the sun alone, as found or won by Indra, are here probably the morning beams, which are elsewhere compared with cattle coming out of their dark stalls) Thus when the dawns went to meet Indra, he became the lord of the cows; when he overcame Vrtra, he made visible the cows of the nights. There seems to be a confusion between the restoration of the sun after the darkness of the thunderstorm and the recovery of the sun from the darkness of night at dawn, The latter feature is probably an extension of the former. With the Vrtra fight and the winning of the cows and of the sun, is also connected the gaining of Soma. Thus when Indra drove the serpent from the air, there shone forth fires, the sun, and the Soma; he won Soma at the same time as the cows.</p>
+<p>Great cosmic actions are often ascribed to Indra: he settled the quaking mountains and plains; he stretches out heaven and earth like a hide; he holds asunder heayen and earth; he turned the non-existent into the existent in a moment.</p>
+<p>As the destroyer of demons in combat, Indra is constantly invoked by warriors. As the great god of battle he is more frequently called upon than any other deity to help the Aryans in their conflicts with earthly enemies. He protects the Aryan colour and subjects the black skin. He dispersed 50,000 of the black race. He subjected the Dasyus to the Aryan, on whom he bestowed land.</p>
+<p>More generally, Indra is the protector, helper and friend of his worshippers. He grants them wealth, regarded as the result of victories. His liberality is so characteristic that the epithet ‘‘ Bountiful’’ (maghavan) is almost exclusively restricted to him.</p>
+<p>Several minor myths are connected with Indra. One of them is that of the winning of Soma: it is to him that the eagle brings the draught of immortality from the highest heaven. Another is the capture by Indra, with the help of Sarama, of the cows confined in a cave by demons called Panis.</p>
+<p>Moreover, various stories containing mythological elements, but probably having a historical foundation, are told about Indra’s fighting in aid of individual men, such as king Sudas, against terrestrial foes,</p>
+<p>Indra forms a striking contrast to Varuna, the other divine universal monarch of the Aigveda. His attributes are mainly those of physical superiority, and rule over the physical world. He is violent in action, an irresistible warrior, a lavisher of spoils on mankind, but also sensual and immoral in various ways, such as excess in eating and drinking, and cruelty in killing his father, Tvastar. Varuna, on the other hand, wields passive and peaceful sway, applies the laws of nature with uniformity, upholds mora] order, and in his character displays lofty ethical features,</p>
+<p>Indra is pre-Vediec, for his name occurs in the Avesta as that of demon; and the term Vrtra-slayer, as a designation of the god of Victory, occurs there, though unconnected with Indra. Itis therefore probable that there was already in the Indo-Iranian period a god resembling the Vrtra-slaying Indra of the Rigveda.</p>
+<p>XV. INDRA</p>
+<p>I, 32. Metre: TRISTUBH, 1. I will proclaim the manly deeds of Indra,</p>
+<p>The first that he performed, the lightning-wielder.</p>
+<p>He slew the serpent, then discharged the waters,</p>
+<p>And cleft the caverns of the lofty mountains. 2, He slew the serpent lying on the mountain:</p>
+<p>For him the whizzing bolt has Tvastar fashioned.</p>
+<p>Like lowing cows, with rapid current flowing,</p>
+<p>The waters to the ocean down have glided. 3. Impetuous like a bull he chose the Soma,</p>
+<p>And drank in threefold vessels of its juices,</p>
+<p>The bounteous god grasped lightning for his missile;</p>
+<p>He struck down dead that first-born of the serpents. 4. When thou hadst slain the first-born of the serpents,</p>
+<p>And thwarted all the wiles of crafty schemers,</p>
+<p>Anon disclosing sun, and dawn, and heaven,</p>
+<p>Thon truly foundest not a foe, O Indra. 5. Indra slew Vrtra and one worse than Vrtra,</p>
+<p>Vyamsa, with lightning, his resistless weapon</p>
+<p>Like trunks of trees, with axes hewn in pieces,</p>
+<p>The serpent clinging to the earth lay prostrate. 6. He like a drunken coward challenged Indra,</p>
+<p>The headlong, many-crushing, mighty hero.</p>
+<p>He parried not the onset of the weapons:</p>
+<p>The foe of Indra, faHing, crushed the channels. 7. Footless and handless he with Indra battled,</p>
+<p>Who smote him then upon his back with lightning.</p>
+<p>But, impotent, he strove to match the hero:</p>
+<p>He lay with scattered limbs in many places. &amp; As thus he lay, like broken reed, the waters,</p>
+<p>Now courage taking, surge across his body.</p>
+<p>He lies beneath the very feet of rivers</p>
+<p>Which Vrtra with his might had close encompassed. The strength began to fail of Vrtra’s mother, For Indra had cast down his bolt upon her, Above the mother was, the son was under; And like a cow beside her calf lies Dinu. The waters deep have hidden Vrtra’s body, Plunged in the midst of never-ceasing torrents That stand not still, but ever hasten onward: Indra’s fierce foe sank down to lasting darkness, Enclosed by demons, guarded by a serpent, The waters stood like cows by Pani captured. The waters’ orifice that was obstructed, When Vttra he had smitten, Indra opened. A horse’s tail thou didst become, O Indra, When, on his spear impaled, as god unaided, The cows, O hero, thou didst win and Soma, And free the seven streams to flow in torrents. Him lightning then availéd not nor thunder, Nor mist, nor hailstorm which around he scattered: When Indra and the serpent fought in battle, The bounteous god gained victory for ever. Whom saw’st thou as avenger of the serpent, As terror seized thy heart when thou hadst slain him, And thou didst cross the nine and ninety rivers And air’s broad spaces, like a hawk affrighted ? Indra is king of all that’s fixed and moving, Of tame and horned beasts, the thunder-wielder. He truly rules, as king of busy mortals; Them he encompasses as spokes the felly.</p>
+<p>XVI, INDRA UU, 12, METRE: TRISTUBH. He who just born as chief god full of spirit Went far beyond the other gods in wisdom Before whose majesty and mighty manhood The two worlds trembled: he, O men, is Indra. Who made the widespread earth when quaking steadfast, Who set at rest the agitated mountains, Who measured out air’s middle space more widely, Who gave the sky support: he, men, is Indra. Who slew the serpent, freed the seven rivers, Who drove the cattle out from Vala’s cavern, Who fire between two rocks has generated, A conqueror in fights: he, men, is Indra. » He who has made all earthly things unstable, Who humbled and dispersed the Dasa colour, Who, as the player’s stake the winning gambler, The foeman’s fortune gains: he, men, is Indra. Of whom, the terrible, they ask, ‘‘ Where is he ?”’ Of him, indeed, they also say, ‘‘ He is not.’’ The foemen’s wealth, like players’ stakes, he lessens. Believe in him: for he, O men, is Indra. He furthers worshippers, both rich and needy, And priests that supplicate his aid and praise him. Who, fair-lipped, helps the man that presses Soma, That sets the stones at work: he, men, is Indra. In whose control are horses and all chariots, In whose control are villages and cattle; He who has generated sun and morning, Who leads the waters: he, O men, is Indra. Whom two contending armies vie in calling, On both sides foes, the farther and the nearer; Two fighters mounted on the self-same chariot Invoke him variously : he, men, is Indra. . Without whose aid men conquer not in battle, Whom fighting ever they invoke for succour, Who shows himself a match for every foeman, Who moves what is unmoved: he, men, is Indra. Who with his arrow slays the unexpecting Unnumbered crew of gravely guilty sinners;</p>
+<p>Who yields not to the boasting foe in boldness,</p>
+<p>Who slays the demons: he, O men, is Indra. 11. He who detected in the fortieth autumn</p>
+<p>Sambara dwelling far among the mountains;</p>
+<p>Who slew the serpent that put forth his vigour,</p>
+<p>The demon as he lay: he, men, is Indra. 12. Who with his seven rays, the bull, the mighty,</p>
+<p>Let loose the seven streams to flow in torrents;</p>
+<p>Who, bolt in arm, spurned Rauhina, the demon,</p>
+<p>On scaling heaven bent: he, men, is Indra, 13. Both Heaven and Earth, themselves, bow down before him</p>
+<p>Before his might the very mountains tremble,</p>
+<p>Who, famed as Soma-drinker, armed with lightning,</p>
+<p>Is wielder of the bolt: he, men, is Indra. 14. Who with his aid helps him that presses Soma,</p>
+<p>That bakes and lauds and ever sacrifices;</p>
+<p>Whom swelling prayer, whom Soma pressings strengthen,</p>
+<p>And now this offering: he, O men, is Indra. 15. Who, fierce, on him that bakes and him that presses</p>
+<p>Bestowest booty: thou, indeed, art trusted.</p>
+<p>May we, for ever dear to thee, O Indra,</p>
+<p>Endowed with hero sons address the synod.</p>
+<p>INDRA AND VARUNA</p>
+<p>In the following hymn the two greatest deities of the Rigveda are associated as the dual divinity Indra- Varuna. Practically the whole of it might have been addressed to Indra, the warrior god, alone, with the exception of the ninth stanza, in which Varuna, as the guardian of order, is contrasted with Indra, the Vrtra-slayer.;</p>
+<p>XVII. INDRA AND VARUNA VII, 83. MerRE : JAGATI. 1. Looking to you, O heroes, and your friendly aid,</p>
+<p>They with broad sabres armed and battle-eager moarched;</p>
+<p>Then ye two smote the Dasa and the Aryan foes:</p>
+<p>Ye favoured, Indra-Varuna, Sudas with help. 2. Where men with banners raised in fight together rush,</p>
+<p>In battle conflict where there is no pleasant thing,</p>
+<p>Where creatures fear the god who sees the heavenly light,</p>
+<p>O Indra-Varuna, be there our advocates. 3, Earth’s ends appear enwrapt in dust, O Varuna</p>
+<p>And Indra; now the din has mounted to the sky;</p>
+<p>The onset of the warriors rolls close up to me:</p>
+<p>Come hither with your aid, O ye that hear my call. 4. O Varuna and Indra, Bheda ye attacked</p>
+<p>With weapons irresistibly, and helped Sudas.</p>
+<p>Ye heard his fighters’ prayers when they called to you:</p>
+<p>Then was the Trtsus’ priestly service justified. 5. My foes’ malignities, O Indra- Varuna,</p>
+<p>My enemies’ assaults press me on every side.</p>
+<p>Since ye control the property of friend and foe,</p>
+<p>Do ye then favour us on war’s decisive day. 6. Both sides in battle-conflicts call upon you two,</p>
+<p>O Indra-Varuna, intent on gaining wealth,</p>
+<p>Where once ye helped Sudas with all his Trtsu host,</p>
+<p>When by the ten kings’ hostile force hard pressed in fight. 7. Ten kings allied, who worshipped not, did not prevail</p>
+<p>Against Sudas in war, O Indra-Varuna;</p>
+<p>The lauds of heroes sitting at the feast came true:</p>
+<p>The gods were at their invocations on their side. 8 Ye gave Sudas hémmed in on every side your aid,</p>
+<p>When ten kings fought against him, Indra-Varuna,</p>
+<p>Where filled with thought the Trtsus, wearing braided hair</p>
+<p>And clad in white, with homage and devotion prayed, 9. The one in battle-conflicts slays the demon foes,</p>
+<p>The other evermore his sacred statutes guards.</p>
+<p>We call on you with well-turned hymns, O might:</p>
+<p>ones:</p>
+<p>To us, O Indra-Varuna, protection grant. 10. May Indra, Mitra, Varuna and Aryaman,</p>
+<p>To us fair fame and great, far-reaching shelter grant</p>
+<p>We think of the unfailing light of Aditi,</p>
+<p>Who loves the law, and of the call of Savitar.</p>
+<p>PARJANYA</p>
+<p>Parjanya is a subordinate deity in the Ai gveda, being invoked in three hymns only. He is a rain-god. The name often means “ rain-cloud,’’ but generally represent: its personification. It is often alluded to as an udder, pail, or a water-skin. Parjanya is frequently spoken o: as a bull that quickens the plants and the earth. The shedding of rain is his most prominent characteristic: he flies around with a watery car and loosens the water: skin, shedding rain-water as our divine father; he is then associated with thunder and lightning. He isin ¢ special degree a nourisher of vegetation, and also a producer of animal fertility. He is several times called a father. He is once said to be the son of heaven, an¢ his wife is by implication the earth.</p>
+<p>XVIII. PARJANYA Vv, 33. METRE: 1.5-8, 10 TRISTUBEH :;</p>
+<p>2-4 JaGatl; 9 ANUSTUBH. 1. Invoke the mighty god with songs of welcome;</p>
+<p>Parjanya praise: with homage seek to win him.</p>
+<p>He, roaring like a bull, with streams that quicken,</p>
+<p>A seed to germinate in plants deposits. 2. The trees he shatters and he smites the demon host</p>
+<p>The whole world trembles at his mighty weapon’s stroke,</p>
+<p>The guiltless man himself flees from the potent god,</p>
+<p>When miscreants Parjanya with his thunder strikes. . Like charioteer his horses lashing with a whip, The god makes manifest his messengers of rain. From far away the roaring of the lion sounds, What time Parjanya veils the firmament with rain. . The winds blow forth; to earth the quivering lightnings fall, The plants shoot up; with moisture streams the realm of light. For all the world abundant nourishment is born, When by Parjanya Earth is fertilized with seed. . O thou at whose behest the earth bows downward, O thou at whose behest hoofed creatures quiver, At whose behest by plants all shapes are taken: As such, Parjanya, grant to us strong shelter. The rain of heaven bestow, O Maruts, on us, Of your strong steed pour forth the streams abundant. With this thy thundering roar do thou come hither, And shed the waters as our heavenly father. With roar and thunder now the germ deposit, Fly round us with thy water-bearing chariot. Turn well thy water-skin unloosened downward, Make, with the waters, heights and hollows level. Draw the great bucket up and pour it downward, And let the liberated streams flow forward. On all sides drench both heaven and earth with fatness ;: Let there be for the cows fair pools for drinking. . When, O Parjanya, roaring loud, Thou slay’st with thunder wicked men, This universe rejoices then, And everything that is on earth. Thou hast shed rain; pray now withhold it wholly; Thou hast made passable all desert places. To serve as food thou hast made plants to flourish: And hast received the gratitude of creatures.</p>
+<p>RUDRA</p>
+<p>Rudra is invoked alone in only three entire hymns His hand, his arms, and his limbs are mentioned, an he is described as having beautiful lips and braided hair He is brown in colour and shines like the radiant sun being arrayed in golden ornaments and wearing glorious necklace. He drives in a car; he holds th thunderbolt in his arm, and discharges his lightnin; shaft from the sky; but he is usually armed with bow and arrows.</p>
+<p>Rudra is often associated with the Maruts, whose father he is. He is fierce and destructive like a terrible beast, being called a bull and the ruddy boar of heaven. He is unsurpassed in might, young and unaging, a lor¢ and father of the world. By his rule and universe dominion he is aware of the doings of men and gods. He is bountiful, easily invoked and auspicious. But he is usually malevolent; for the hymns addressed to him chiefly express fear of his terrible shafts and deprecation of his wrath. He is implored not to slay or injure, in his anger, his worshippers and their belongings, but to avert his great malignity and his cow-slaying, man-slaying bolt from them. But he is not purely maleficent like ademon. He not only preserves from calamity, but bestows blessings. His healing powers are often mentioned. He has a thousand remedies and is the greatest of physicians. The phenomenon underlying Rudra’s nature is not quite clear; but it was probably the storm, not pure and simple, but in its baleful aspect as manifested in the destructive agency of lightning. His healing and beneficent powers would then have been founded partly on the fertilizing and purifying action of the thunderstorm, and partly on the negative action of sparing those whom he might slay. Thus the deprecations of his wrath led to the application to him of the euphemistic epithet, Siva, ‘‘ Auspicious,” the regular name of Rudra’s historical successor in post- Vedic mythology.</p>
+<p>XIX. RUDRA Il, 33. METRE: TrRISTUBH Let thy goodwill, O father of the Maruts, Light on us: part us not from Sitirya’s vision. In mercy may the hero spare our horses: May we, O Rudra, have abundant offspring. By thy most wholesome remedies, O Rudra, Thy gifts, I would attain a hundred autumns. Drive far away from us distress and hatred, Drive far away, wide-scattered, all diseases. . Of what is born thou art the chief in glory, Armed with the thunder, mightiest of the mighty. Transport us to the farther shore of trouble In safety; frustrate all attacks of mischief. . May we not anger thee with homage, Rudra, Nor with il-praises, nor joint invocation. Raise up, O Buil, with remedies our heroes: I hear of thee as best of all physicians. With invocations and oblations summoned Rudra I would appease with my laudations: May he, soft-hearted, easily appealed to, Brown-hued, fair-lipped, not to his wrath subject us, The bull, escorted by the Maruts, gladdens Me who invokes, with his most forceful vigour. I, sound, would reach, as in the heat, a shelter: Rudra’s good will I would desire to capture. Where is that gracious hand of thine, O Rudra, That is so full of remedies and coolness? As the remover of all god-sent damage, Do thou, O Bull, now show compassion towards me. Forth for the brown and whitish bull I utter A mighty panegyric of the mighty. I will adore the radiant god with homage. We praise the terrifying name of Rudra. He, mighty, brown-hued, multiform, has decked out His stalwart limbs with jewels bright and golden,</p>
+<p>21 MPAPY</p>
+<p>From Rudra, this great universe’s ruler,</p>
+<p>Let not be severed his divine dominion. 10. Worthy, thou carriest thy bow and arrows,</p>
+<p>Worthy, thine honouréd and all-hued necklace</p>
+<p>Worthy, thou wieldest all this mighty power.</p>
+<p>Naught that exists is mightier than thou art. 11, Praise him the famed, who sits upon the car-seat</p>
+<p>The young, the fierce, like a dread beast, a slayer.</p>
+<p>When praised, be gracious, Rudra, to the singer:</p>
+<p>Let thy darts pass us and lay low another. 12. I bow down like a son before his father,</p>
+<p>Who with good will comes nigh to him, O Rudra.</p>
+<p>I praise the true lord, of much wealth the giver:</p>
+<p>To us thou grantest remedies when lauded. 13. Those remedies of yours, the pure, O Maruts, ©</p>
+<p>That are most wholesome, mighty ones, and potent,</p>
+<p>That Manu chose in ancient days, our Father:</p>
+<p>Those I desire, and Rudra’s balm and blessing. 14. May Rudra’s missile turn aside and pass us,</p>
+<p>May the fierce Rudra’s great ill-will go by us.</p>
+<p>Relax thy rigid bow to save our patrons;</p>
+<p>Spare, O thou god of bounty, child and grandchild, 15. So brown-hued, mighty Rudra, widely famous,</p>
+<p>Here to our invocations be attentive,</p>
+<p>As not, O god, to rise in wrath and slay us.</p>
+<p>May we speak Ioud with heroes in the synod.</p>
+<p>MARUTS</p>
+<p>The Maruts, or Storm-gods, are prominent deities in the Aigveda, being invoked in 33 hymns alone, and in 9 others in association with other gods (Indra, Agni, Ptsan). They form a group, being mentioned in the plural only, Their number is stated as thrice seven or thrice sixty. They are the sons of Rudra and Prsni {who probably represents the mottled storm-cloud). But they are also said to have been generated by Vayu, god of wind, or to be the sons of heaven, or even to be self-born. They are brothers of equal age, having the same birthplace and abode. The goddess Rodasi is always connected with them as riding on their car. She seems to have been regarded as their bride.</p>
+<p>The brilliance of the Maruts is characteristic, and they are very frequently associated with lightning. They have spears of lightning and wear golden helmets. They are armed with golden axes, but sometimes with bows and arrows, like their father Rudra. They wear golden mantles, and golden ornaments, garlands, armlets and anklets. Their cars gleam with lightning, being drawn by steeds (generally feminine) that are ruddy, tawny, or spotted.</p>
+<p>The noise made by the Maruts, often mentioned, is thunder and the roaring of the winds. They cause the mountains to quake and the two worlds to tremble; they shatter trees and, like wild elephants, devour the forests. They are often called singers: they sing a song; they are the singers of heaven; for Indra, when he slew the dragon, they sang a song and pressed Soma. Their song, though primarily representing the sound of the winds, is also conceived as a hymn of praise. Thus they come to be compared with priests and are even addressed as such.</p>
+<p>One of the main activities of the Maruts is to shed rain: they cover the eye of the sun with rain; they create darkness with the cloud when they shed rain; they cause the celestial pail and the streams of the mountains to pour. The waters shed by them are often clearly connected with the thunderstorm. Their rain is often figuratively called milk, ghee, or honey. They avert heat, but also dispel darkness, produce light, and prepare a path for the sun.</p>
+<p>More generally the Maruts are described as young and unaging, dustless, mighty, fierce, terrible like lions, but also playful like children or calves,</p>
+<p>Owing to their connexion with the thunderstorm, the Maruts are constantly associated with Indra as his friends and allies, who increase his strength and his prowess with their songs, prayers, and hymns, and generally assist him in his fight with Vrtra. Indra, in fact, accomplishes all his celestial feats in their company. But sometimes the Maruts accomplish these same feats alone,</p>
+<p>When they are not associated with Indra, the Maruts occasionally exhibit the maleficent traits of their father Rudra. Hence they are implored to ward off their lightning from their worshippers and not to let their ill-will] reach them, and are besought to avert their arrow and the stone which they hurl, their lightning, and their cow- and man-slaying bolt. But, like their father Rudra, they are also supplicated to bring healing remedies. These remedies appear to be the waters, for the Maruts bestow medicine by raining.</p>
+<p>The evidence of the Aigveda shows that the Maruts are storm-gods. Etymologically the word may mean either the ‘‘ Shiners’’ or the ‘‘ Crushers.”</p>
+<p>XX. MARUTS Vil, 7. Metre: GAyatri. 1. When, Maruts, now for you the sage</p>
+<p>Pours out the threefold Soma draught,</p>
+<p>Ye shine forth on the mountain heights. 2. Whenever, bright ones, growing strong,</p>
+<p>You have decided on your course,</p>
+<p>The mountains bend and bow themselves. 3. Loud roaring with the winds, the sons</p>
+<p>Of PrSni raise themselves aloft</p>
+<p>They have milked out the swelling draught. 4. The Maruts scatter mist abroad,</p>
+<p>They make the mountain ridges quake,</p>
+<p>When with the winds they go their way. 5. When mountains bow before your march,</p>
+<p>And rivers, too, before your rule,</p>
+<p>Before your mighty, roaring blast: 6, On you we call by night for aid</p>
+<p>On you we call aloud by day,</p>
+<p>On you while sacrifice proceeds. They rise, of ruddy hue and bright, Upon their courses with a roar, Across the ridges of the sky. . With power they shoot a ray of light So that the sun may run his course; They with their beams spread far and wide. Accept, O Maruts, this my song, Rbhuksans, this my hymn of praise, Accept ye now this call of mine. The dappled cows have milked three lakes, Mead for the wielder of the bolt, Out of the spring, the water-cask. O Maruts, pray come here to us, Whenever, seeking your good will, We call you hither from the sky. For, Rudras and Rbhuksans, ye, O bounteous ones, are in our house And wise when ye enjoy the draught. From heaven, Maruts, bring to us Abundant wealth distilling joy, With plenteous food all-nourishing. When you, as if from mountain tops, Have, bright ones, willed to take your way, You in the drops distilled rejoice. The mortal with his prayers should ask The favour and goodwill of that Great host of theirs invincible. They who, like sparks, with showers of rain, Blow onward through both heaven and earth, And milk the spring that never fails: The sons of Préni rise aloft, With chariots and with rattling sounds, With rushing winds and songs of praise. For riches, let us surely win Your help that aided Turvasga, Yadu, Kanva, who gained great wealth. Like butter swelling, may these draughts, Accompanied by Kanva’s hymns, Increase your strength, ye bounteous ones. Where, bounteous Maruts, do ye now Rejoice, for whom the straw is spread, What Brahman priest is serving you? For ye, for whom the straw is spread, Do not, as once ye did for praise, Rejoice our sacrificers’ ranks. Together they have brought both worlds, The mighty waters, and the sun, And, joint by joint, the thunderboit,. They joint by joint have Vrtra rent, And rent the gloomy mountain clouds, Performing an heroic feat. . They reinforced the mighty strength And skill of Trita as he fought, And Indra in the Vrtra-fray. Celestial, lightnings in their hands, They wear gold helmets on their heads; For glory, bright, they deck themselves. When eagerly from far ye came Nigh to the cavern of the bull, With fear, like Heaven, he roared aloud. Brought by your golden-footed steeds Come hither, O ye gods, to us, To take from us our Sacrifice, When the red leader in their car The spotted deer directs, the bright Gods go: may they the waters free. When will ye with your favours come, O Maruts, hither to the sage, The suppliant who calls you thus? How is it now ? Who are your friends, Since ye left Indra in the lurch ? Who in your friendship counts to-day ? &#36;2. I praise, O Kanvas, Agni with</p>
+<p>The Maruts holding in their hands</p>
+<p>The bolt and wearing swords of gold. 33. I would draw sure for welfare new</p>
+<p>The mighty gods adorable</p>
+<p>All hither with their splendid spoil. 34. The very hills before them sink,</p>
+<p>Deeming themselves but side-ravines;</p>
+<p>The very mountains bow down low. 35. Their steeds that have a transverse course,</p>
+<p>Convey them flying through the air,</p>
+<p>To him that lauds them giving strength. 36. The ancient Agni has been born</p>
+<p>With brilliance like the shining sun;</p>
+<p>They with their beams spread far and wide.</p>
+<p>VATA</p>
+<p>The god of Wind is invoked by the two names of Vayu and Vata, both derived from the root z, ‘‘to blow.” The former is addressed in one whole hymn and parts of others, the latter in two short hymns. Both names are sometimes used in the same verse, but Vayu is more often the god, Vata the element. In keeping with the latter distinction, Vayu is often associated with the anthropomorphic Indra as a dual divinity, while Vata is similarly coupled with Parjanya, whose connexion with the thunderstorm is more vivid and realistic than that of Indra. Different sets of epithets are applied to these two wind-gods. Vayu has a shining car drawn by a team or by a pair of ruddy steeds. He is fond of Soma, and is its protector. He grants fame, offspring and wealth; he disperses foes and protects the weak. Vata is the breath of the gods; like Rudra he wafts healing and prolongs life, for he has the treasure of immortality in his house. He is chiefly mentioned in connexion with the thunderstorm, and his noise is often referred to. He produces ruddy lights and makes the dawns to shine. His swiftness often supplies a comparison for the speed of the gods or of mythical steeds.</p>
+<p>XXI. VATA X, 168. Mestre: TRISTUBH. 1. Of Vata’s car I now will praise the greatness</p>
+<p>Renging it speeds along; its noise is thunder.</p>
+<p>Touching the sky it flies, creating lightnings;</p>
+<p>Scattering dust it traverses earth’s ridges, 2. The hosts of Vata onward speed together</p>
+<p>They haste to him as women to a concourse.</p>
+<p>The god with them upon the same car mounted,</p>
+<p>The king of all this universe speeds onward. 3. In air, along his pathways speeding onward,</p>
+<p>Never on any day he tarries resting.</p>
+<p>The first-born order-loving friend of waters:</p>
+<p>Where was he born, and whence has he arisen ? 4. Of gods the breath, and of the world the offspring,</p>
+<p>This god according to his liking wanders.</p>
+<p>His sound is heard, his form is never looked on:</p>
+<p>That Vata let us worship with oblation.</p>
+<p>APAS: WATERS</p>
+<p>The waters, which are invoked in four entire hymns, as well as in a few detached stanzas, are personified only to the extent of being thought of as mothers, young wives and goddesses, bestowing boons and coming to the sacrifice. They follow the path of the gods. They flow in a channel dug out with his bolt by Indra, whose ordinances they never infringe. The sea is their goal. But they are also celestial; for their abode is with the gods, in the seat of Mitra-Varuna, beside the sun. King Varuna moves in their midst, looking down on the truth and falsehood of men. As mothers they produce not only Agni (p. 73), but all that is fixed or moves. They purify and carry away defilement. They also cleanse from moral guilt—from the sins of violence, cursing and lying. They further bestow remedies, health, strength, long life, wealth and immortality. Their favour is often invoked, and they are invited to receive the Soma libation, seated on the sacrificial grass.</p>
+<p>The waters are often associated with honey: their milk mixed with honey is produced in the sky, gladdens the gods, and became the drink of Indra (p. 43), giving him heroic strength. Here the celestial waters seem to be identified with the heavenly Soma. Elsewhere the waters used in preparing the terrestrial Soma seem to be meant. Thus they appear, bearing ghee and honey, in accord with the priests that bring well-pressed Soma for Indra. Soma delights in them as a young man in lovely maidens. He approaches them as a lover; before him, the youth, they, the maidens, bow down.</p>
+<p>The deification of the waters is pre-Vedic, for they are invoked in the Avesta also.</p>
+<p>XXII. WATERS VII, 49, METRE: TRISTUBH. 1. With ocean for their chief they flow unresting;</p>
+<p>From the aérial flood they hasten cleansing;</p>
+<p>For whom the mighty Indra’s bolt cut channels,</p>
+<p>Here may those waters, goddesses, preserve me. 2. Waters that come from heaven or run in channels</p>
+<p>Dug out, or flow spontaneously by nature,</p>
+<p>That, clear and pure, have as their goal the ocean:</p>
+<p>Here may those waters, goddesses, preserve me. 3. In midst of whom king Varuna is moving,</p>
+<p>And looking down surveys men’s truth and falsehood</p>
+<p>Who, clear and purifying, drip with sweetness</p>
+<p>Here may those waters, goddesses, preserve me. 4. In whom king Varuna, in whom, too, Soma,</p>
+<p>In whom the All-gods drink exalted vigour;</p>
+<p>Into whom Agni, friend of all, has entered:</p>
+<p>Here may those waters, goddesses, preserve me.</p>
+<p>APAM NAPAT</p>
+<p>Apam Napat, the Son of Waters, is invoked in one entire hymn and is often incidentally mentioned elsewhere. He is youthful and brilliant, shining without fuel in the waters that surround and nourish him. Clothed with lightning he is of golden aspect, shining with undimmed splendour in the highest place. He is borne by steeds swift as thought. In the last stanza of the following hymn he is inyoked as Agni, who, moreover, is called Apim Napat in an Agni hymn; the epithet, ‘‘swiftly-speeding,”’ is further applied to these two deities exclusively, though they are otherwise sometimes distinguished. Apam Napat thus appears to represent the lightning form of Agni hidden in the cloud. For Agni is not only directly called Apam Napat, but also described as the ‘‘ embryo of the waters’; the third form of Agni is, moreover, said to be kindled in the waters.</p>
+<p>This god is an inheritance from pre-Indian mythology, for in the Avesta Apam Napat is a spirit of the waters who lives in their depths, surrounded by females and often invoked with them, who drives with swift steeds, and is associated with brilliance in the depth of the ocean.</p>
+<p>XXIII. SON OF WATERS Il, 35. Metre: TRISTUBH. 1, Desiring gain this eloquence [ utter:</p>
+<p>May the streams’ son accept my songs with gladness,</p>
+<p>Will he, the Son of Waters, of swift impulse,</p>
+<p>Perchance reward them well? He will enjoy them, 2. Now from our hearts we would this hymn well-fashioned</p>
+<p>Address to him: perchance he will regard it.</p>
+<p>The noble Son of Waters, by the greatness</p>
+<p>Of rule divine, all creatures has created. 3. Some flow together, some approach the ocean;</p>
+<p>The rivers thus fill up the common cistern, And him the pure, the shining Son of Waters, The waters pure on all sides have surrounded. . The waters, youthful maidens, never smiling, Making him bright, encompass him the youthful, He with clear flames, free-handedly upon us, Unfed with wood, shines decked with ghee in waters. Three dames divine to him the god, the dauntless, Wish eagerly to offer food for nurture. He seems to seek their breasts within the waters: He drinks the milk of them that first are mothers. The birthplace of this steed is earth and heaven, Our patrons do thon guard from harm and malice. Him not to be forgotten, far off dwelling In cloud-built forts, foes shall not reach nor falsehoods. . He in whose house is a productive milch-cow Increasing vital force, fares on good nurture. The Waters’ Son, expanding in the waters, Shines forth upon the pious, granting riches. Who in the waters, with celestial brightness, Shines widely forth, eternal, law-abiding, Of him as branches every plant and creature Do propagate themselves with all their offspring. Their son has mounted the lap of the prostrate, Standing erect and clothed around with lightning, And bearing on with them his highest greatness, The swift streams, golden-coloured, fow around him. He is of golden form, of golden aspect, This Son of Waters is of golden colour. And him who from a golden birthplace issues, Those that give gold present with food when seated. That countenance of him, thet name belovéd Of him, the Waters’ Son, increase in secret. Whom thus the maidens ali together kindle, Of him, the golden-hued, the food is butter. 12. Then him the nearest friend of many mortals</p>
+<p>We serve with sacrifices, gifts, obeisance.</p>
+<p>I make his back to shine, with shavings feed him;</p>
+<p>I nourish him with food, with stanzas laud him. 13. He, as a bull, in them that germ engendered;</p>
+<p>He, as their infant, sucks their breasts; they kiss him.</p>
+<p>He, Son of Waters, of unfading colour,</p>
+<p>Here works as with the body of another: 14, While he is dwelling in this highest station,</p>
+<p>For ever shining with undimmed effulgence,</p>
+<p>The waters bringing ghee to feed their offspring,</p>
+<p>Themselves, the swift ones, with their robes fly round him, 15. I have bestowed safe dwelling on our people,</p>
+<p>A well-wrought hymn, too, Agni, on our patrons:</p>
+<p>All that is favoured by the gods is blesséd.</p>
+<p>May we speak loud, with heroes, in the synod.</p>
+<p>PRTHIVI: BARTH</p>
+<p>The following hymn is the only one in the Rigveda to Prthivi, Earth, though she is often celebrated with Dyaus, Heaven, conjointly (¢.¢. p. 67), as a dual divinity. There is alsoa long and beautiful hymn addressed to Prthivi in the Afhkarvaveda. The personification is but slight, as the attributes of the goddess are chiefly those of the physical earth, Ina funeral hymn she is spoken of as ‘‘ Kindly mother Earth,’’ and when mentioned with Dyaus she frequently receives the epithet of ‘‘Mother.’” The name means “ The broad one,’’ being derived, as indicated in the Rigveda itself, from the root prath, “To extend.”</p>
+<p>XXIV. EARTH V, 84. METRE : ANUSTUBH.</p>
+<p>1. Thou bearest truly, Prthivi,</p>
+<p>The burden of the mountains’ weight;</p>
+<p>With might, O thou of many streams,</p>
+<p>Thou quickenest, potent one, the soil,</p>
+<p>2. With flowers of speech our songs of praise</p>
+<p>Resound to thee, far-spreading one,</p>
+<p>Who sendest forth the swelling cloud,</p>
+<p>O bright one, like propelling speed;</p>
+<p>3. Who, steadfast, holdest with thy might,</p>
+<p>The forest-trees upon the ground,</p>
+<p>When, from the lightning of thy cloud,</p>
+<p>The rain-floods of the sky pour duwn,</p>
+<p>DYAVA-PRTHIVI</p>
+<p>Heaven and Earth are the most frequently named pair in the Rigveda. They are so closely associated that, while they are invoked as a couple in six hymns, Dyaus, Heaven, is never addressed alone in any hymn, and Prthivi, Earth, in only one of three stanzas (p. 66). The two deities are quite co-ordinate, while in most of the other couples, one of the two greatly predominates. Thus they probably represent the prototype of the class of dual divinities in the Rigveda.</p>
+<p>They are parents besides being separately addressed as “father” and ‘‘ mother.’ They have made and sustain all creatures, being also the parents of the gods. One of them is called a prolific bull, the other a varigated cow. They never grow old. Great and fat-extended they are broad and vast abodes. They grant food and wealth, bestowing fame and dominion. They are wise and promote righteousness. As parents they guard creatures and protect from disgrace and misfortune. They are sufficiently personified to be called leaders of the sacrifice and to be thought of as seating themselves around the offering ; but they never attained to a living personification or importance in worship.</p>
+<p>XXV. HEAVEN AND EARTH I, 185. Mutrre : TRISTUBE. 1. Which of the two is earlier, which the later ?</p>
+<p>How were they born, ye sages, who discerns it ?</p>
+<p>They by themselves support ail things existing.</p>
+<p>As with a wheel the day and night roll onward, The two support, though moving not and footless, Abundant offspring having feet and moving. O Heaven and Earth, from dreadful darkness save us, Like your own son held in his parents’ bosom. I crave of Aditi the gift, the matchless, Bencficent, illustrious, and honoured: O ye two worlds, procure that for the singer. O Heaven and Earth, from dreadful darkness save . May we be near to both the worlds who suffer No care, parents of gods, who aid with favour. Both are divine, with days and nights alternate. O Heaven and Earth from dreadful darkness save . Maidens uniting, with adjoining Hmits, Twin sisters, resting in their parents’ bosom, They kiss, combined, the universe’s centre. O Heaven and Earth, from dreadful darkness save Devoutly I the two seats wide and lofty, The parents of the gods, invoke with fervour, Who, fair of aspect, grant us life immortal. O Heaven and Earth, from dreadful darkness save Them wide and broad and great, whose bounds are distant, Who, beautiful and fain to help, grant blessings I at this sacrifice invoke with homage. © Heaven and Earth, from dreadful darkness save us. lf ever we have any sin committed Against the gods, or friend, or house’s chieftain, Of that may this our hymn be expiation. O Heaven and Earth, from dreadful darkness save us. May both, as objects of men’s praises, bless me; May both attend me with their help and favour,</p>
+<p>Give much to men more liberal than the godless.</p>
+<p>We would be strong, ye gods, enjoying nurture. 10, This truth have I now uttered first with wisdom</p>
+<p>To Heaven and Earth that every one may hear it.</p>
+<p>Protect me from disgrace and peril; guard me</p>
+<p>As Father and as Mother with your succour. 11, May this my prayer come true, O Earth and Heaven,</p>
+<p>With which I here address you, Father, Mother.</p>
+<p>Be nearest of the gods to us with favours:</p>
+<p>May we find food and home with flowing water.</p>
+<p>AGNI</p>
+<p>Agni and Soma are the two great ritual deities of the Rigveda, Judged by the number of hymns addressed to him, Agni is second in importance to Indra (p. 43) only, being invoked in at least 200. His anthropomorphism is only rudimentary, being connected chiefly with the sacrificial aspect of fire. He is butter-backed, flame-haired, has a tawny beard, sharp jaws, and gojden teeth. His tongue, with which the gods eat the oblation, is often mentioned. With a burning head he faces in all directions.</p>
+<p>Agni is compared with various animals: he resembles a bellowing bull, and sharpens his horns; when born he is often called a calf; when kindled he is like a horse that brings the gods, and is yoked to convey the sacrifice to them. He is also a divine bird; he is the eagle of the sky ; as dwelling in the waters he is like a goose ; he is winged and takes possession of the wood, as a bird perches on a tree.</p>
+<p>Wood or ghee is his food, melted butter his drink, and he is nourished three times a day. He is the mouth by which the gods eat the sacrifice; and his flames are spoons with which he besprinkles the gods; he is also asked to consume the offerings himself.</p>
+<p>Agni’s brightness is much dwelt on: he shines like the sun ; his lustre is like the rays of the dawn and the sun, and resembles the lightnings of the rain-cloud. He shines even at night, and dispels the darkness with his beams. On the other hand, his path is black when he invades the forests and shaves the earth as a barber a beard. His flames are like roaring waves, and his sound is like the thunder of heaven. His red smoke rises up to the firmament; like the erector of a post he supports the sky with his smoke. ‘' Smoke-bannered”’ is his frequent and exclusive epithet. He has a shining, golden, lightning car, drawn by two or more ruddy or tawny steeds. He is the charioteer of sacrifice, and with his steeds he brings the gods on his car. Agni is the child of Heaven, and is often called the son of Heaven and Earth. He is also the offspring of the waters. Indra is called Agni’s twin brother, and is more closely associated with him than any other god.</p>
+<p>The mythology of Agni, apart from his sacrificial activity, is mostly concerned with his various births, forms and abodes. Mention is often made of his daily production from the two kindling sticks, which are his parents. From the dry wood Agni is born: as soon as born the child devours his parents. The ten fingers of the kindler are called the ten maidens. Owing to the force needed to kindle him, he is spoken of as the “‘ Son of Strength.” Being produced every morning, he is young ; at the same time no sacrificer is older than he: for he conducted the first sacrifice. Secondly, Agni’s origin in the aerial waters is often referred to: he is an embryo of the waters; he is kindled in the waters; he is a bull that has grown in the lap of the waters. As “‘ Son of Waters” (p. 64) he has become a separate deity. He is also sometimes conceived as latent in terrestrial waters. This notion of Agni in the waters is a prominent one in the Aigveda, Thirdly, a celestial origin of Agni is often mentioned: he is born in the highest heaven, and was brought down from heaven by Matarigvan, the Indian Prometheus; and the acquisition of fire by man is regarded as a gift of the gods as well as a production of Matarigvan. The Sun is, moreover, regarded as a form of Agni. Thus Ayni is the light of heaven in the bright sky ; he was born on the other side of the air, and sees all things; he is born as the sun rising in the morning. Hence Agni comes to have a triple character: his births are three, or threefold; the gods made him threefold; he is threefold light ; he has three heads, three bodies, three stations. The threefold nature of Agni is clearly recognised in the Rigveda, and represents the earliest Indian trinity.</p>
+<p>The universe being also regarded as consisting of the two divisions of heaven and earth, Agni is said to have two origins, and indeed is the only god described as “having two births.’”’ As kindled in numerous dwellings, Agni is said to have many births.</p>
+<p>He is more closely associated with human Hfe than any other deity, being the only god called ‘Lord of the house '’ and constantly spoken of as a guest in human dwellings. He is an immortal who has taken up his abode among mortals. Thus he comes to be termed the nearest kinsman of man. He is oftenest described as a father, sometimes also as a brother, or even as a son of his worshippers. He both takes the offerings of men to the gods and brings the gods to the sacrifice. He is thus characteristically a messenger appointed by gods and by men to be an “‘ oblation-bearer.”’</p>
+<p>As the centre of the sacrifice Agni comes to be celebrated as the divine counterpart of the earthly priesthood. Hence he is often called ‘' priest,” ** domestic priest,” and, more often than by any other name, ‘‘invoking priest’’ (Aotav), less often “‘ officiating priest’’ and “praying priest.’’ His priesthood is the most salient feature of his character: he is, in fact, the great priest as Indra is the great warrior.</p>
+<p>Agni's wisdom is often dwelt upon: as knowing all the details of sacrifice, he is wise and omniscient, being exclusively called ‘‘knower of all created beings.’’ He is a great benefactor of his worshippers, bestowing on them all kinds of boons, especially domestic welfare, offspring, and general prosperity. His greatness is often celebrated, being once even said to surpass that of the other gods. His cosmic and creative powers are also frequently praised,</p>
+<p>From the ordinary sacrificial Agni, who conveys the offering, is distinguished his ‘‘ corpse-devouring’”’ form, that burns the body on the funeral pyre. Another function of Agni is to burn and dispel evil] spirits and hostile magic.</p>
+<p>The sacrificial fire was already in the Indo-Iranian period the centre of a developed ritual, being personified and worshipped as a mighty, wise and beneficent god. It seems to have been an Indo-European institution also, since the Greeks and Romans, as well as the Indians and Iranians, had the custom of offering gifts to the gods in fire. But whether it was already personified in that remote period is a matter of conjecture.</p>
+<p>XXVI, AGNI i, MetTre: Givyatri.</p>
+<p>1. Agnil praise, the household priest,</p>
+<p>God, minister of sacrifice,</p>
+<p>Invoker, best bestowing wealth,</p>
+<p>2. Agni is worthy to be praised,</p>
+<p>By present as by seers of old:</p>
+<p>May he to us conduct the gods.</p>
+<p>3. Through Agni may we riches gain,</p>
+<p>And day by day prosperity</p>
+<p>Replete with fame and manly sons.</p>
+<p>4. The worship and the sacrifice,</p>
+<p>Guarded by thee on every side,</p>
+<p>Go straight, O Agni, to the gods.</p>
+<p>5. May Agni, the invoker, wise</p>
+<p>And true, of most resplendent fame,</p>
+<p>The god, come hither with the gods.</p>
+<p>6. Whatever good thou wilt bestow,</p>
+<p>O Agni, on the pious man,</p>
+<p>That gift comes true, O Angiras.</p>
+<p>7. To thee, O Agni, day by day,</p>
+<p>O thou illuminer of gloom,</p>
+<p>With thought we, bearing homage, come:</p>
+<p>8, To thee the lord of sacrifice,</p>
+<p>The radiant guardian of the Law,</p>
+<p>That growest in thine own abode.</p>
+<p>9. So, like a father to his son,</p>
+<p>Be easy of approach to us;</p>
+<p>Agni, for weal abide with us.</p>
+<p>XXVII. AGNI I, 143. MBTRE: JaGaTI; 8 TRISTUBH. A mightier, newer hymn to Agni I present; My words and song to him, the son of strength,</p>
+<p>T bring, Who, offspring of the waters, with bright gods sat down, As regular and dear invoker, on the earth. . As soon as he was in the highest heaven born, To Matarigvan Agni manifest became; As he was kindled, by his might and majesty His brilliant light illuminated Heaven and Earth. His flames that grow not old, the beams of Agni’s fire, Whose aspect, countenance, and sheen are beautiful, With mighty radiance undulate and shine afar, Like glistening rivers’ flow: they slumber not nor age. . The god, all-knowing Agni, whom the Bhrgus brought With might to earth’s navel, the centre of the world. Him stimulate with songs within his own abode, Who rules, sole sovereign, over wealth, like</p>
+<p>Varuna. Who like the Maruts’ roar, or like a dart discharged, Or like the heavenly bolt can never be restrained Agni, the god, with pointed fangs consumes and chews; He, as a warrior his foes, lays low the woods. . Will Agni be a glad receiver of our praise? Will he, the bright one, with bright goods grant our desire ? Will he incite, inspire our thoughts to gain their ends? Him of the radiant face now with this song I laud. . Who kindles Agni, butter-faced, that draws aloft Your sacrifice, he strives to win him as a friend. When kindled as a shining banner at our rites, May he uplift our radiant-coloured hymn of praise. Incessantly with guards unceasing, Agni, That are auspicious and strong, protect us. With guards that slumber not, unfailing, watchful, Preserve, O helper, all our children safely.</p>
+<p>XXVIII. AGNI VI, 6. Metre: TRISTUBH. The man who seeks success and aid approaches The son of strength, with feast and newest worship. He rends the wood and has a blackened pathway, The brightly radiant and divine invoker. The shining thunderer who dwells in lustre, With his unaging, roaring flames, most youthful, Refulgent Agni, frequently recurring, Goes after many spacious woods and chews them. . Thy flames when driven by the wind, O Agni, Disperse, O pure one, pure in a] directions; And thy divine Navagvas, most destructive, Lay low the woods and devastate them boldly. Thy steeds, the bright, the pure, O radiant Agni, Let loose speed on and shave the ground beneath them. Thy whirling flame then widely shines refulgent, The highest ridges of earth’s surface reaching. . When the bull’s tongue darts forward like the missile Discharged by him who fights the cows to capture, Like hero's onset is the flame of Agni: Resistless, dreadful, he consumes the forests. 6. Thou with the sunbeams of the great impeller,</p>
+<p>Hast boldly overspread the earthly spaces.</p>
+<p>So with thy mighty powers drive off all terrors;</p>
+<p>Attack our rivals and burn down our foemen. 7. Give us, O splendid one of splendid lordship,</p>
+<p>Wealth giving splendour, splendid, life-imparting.</p>
+<p>Bestow bright wealth and vast with many heroes,</p>
+<p>Bright god, with thy bright flames, upon the singer.</p>
+<p>BRHASPATI</p>
+<p>Brhaspati is invoked in eleven entire hymns, and in two others conjointly with Indra. His name also appears in the less frequent form of Brahmanas pati, Lord of Prayer, the dowblets alternating in the same hymn. He is described as sharp-horned and blue-backed, golden-hued and ruddy. He is armed with bow and arrows, and wields a goldenhatchetoranironaxe. His car, drawn by ruddy steeds, slays the goblins, bursts open the cow stalls, and wins the light. He is called the father of the gods, and, like Agni, is both a domestic (purohita) anda praying priest (trahman). Without him, the generator of all prayers, sacrifice does not succeed. His song goes to heaven, and he is associated with singers. He is sometimes identified with Agni, from whom he is, however, much more often distinguished. He is often invoked with Indra, some of whose epithets, such as ‘‘wielder of the bolt’’ and *‘ bountiful,” are transferred to him. He is thusdrawn into the Indra myth of the release of the cows. Accompanied by his singing host, he rends Vala with a roar, and drives out the cows. In so doing he dispels the darkness and finds the light.</p>
+<p>He helps and protects the pious man, prolonging life and removing disease.</p>
+<p>The Lord of Prayer seems originally to have represented an aspect of Agni as a divine priest presiding over devotion, an aspect which had already attained an independent character by the beginning of the Rigvedic period. As the divine érahman priest he seems to have been the prototype of Brahmi, the chief of the later Hindu trinity.</p>
+<p>XXIX. BRHASPATI 50. METRE: 'TRISTUBA ; 10 JaGaryi. Brhaspati, in his three seats with thunder Who mightily has propped apart earth’s limits, Him of the charming tongue, the ancient sages, Inspired and deeply thinking, placed before them. . Brhaspati, come from the farthest distance They, cherishing the rite, for thee are seated. For thee streams, pressed with stones, and flowing channels, Distil on all sides mead in great abundance. Brhaspati when first he was engendered From mighty lustre in the highest heaven, Seven-mouthed and high-born, with his voice of thunder And seven rays asunder blew the darkness, He with his loudly praising throng of singers Burst open the enclosing cave with thunder. Brhaspati then drove out, loudly roaring, The ruddy kine that sweeten the oblation, Him, mighty friend of all the gods, the father, Serve we with sacrifices, gifts, obeisance. With goodly offspring and a throng of heroes, Brhaspati, we weuld be lords of riches. . That king indeed by his heroic prowess And energy defeats all hostile forces, Who keeps Brhaspati well nourished, Honours and tauds him as the first partaker. . He truly in his house dwells well-established, To him the sacred food affords abundance, To him his subjects with free will pay homage, If from this king the priest receives precedence. He unresisted ever wins the riches Of his own people and surrounding foemen.</p>
+<p>The king who to the priest desiring favour</p>
+<p>Gives liberty, receives the gods protection. 10. Brhaspati and Indra, ye of mighty wealth,</p>
+<p>Drink Soma here, tejoicing at this sacrifice.</p>
+<p>May these invigorating drops now enter you:</p>
+<p>Bestow on us great wealth and sons exclusively. 11. Brhaspati and Indra, make us prosper,</p>
+<p>Let that benevolence of yours be with us,</p>
+<p>Arouse rewards and give our prayers fulfilment,</p>
+<p>The enmities of foes and rivals weaken.</p>
+<p>SOMA</p>
+<p>As the Soma sacrifice forms the centre of the ritual of the Rigveda, this is one of the most prominent deities, coming next in importance to Agni, as indicated by the number of hymns (120) addressed to him. His anthropomorphism is little developed, because the plant and its juice are constantly present to the mind and the vision of the poet.</p>
+<p>Soma has sharp and terrible weapons, which he grasps in his hand; he wields a bow and a thousandpointed shaft. He has a celestial car drawn by a team like Vayu’s; he is also said to ride on the same car as Indra; and he is the best of charioteers. He is associated as a dual divinity in about half a dozen hymns with Indra, Agni, Ptisan and Rudra. He is sometimes attended by the Maruts, Indra’s close allies. He comes to the sacrifice to receive the offerings, and seats himself on the sacred grass.</p>
+<p>The intoxicating Soma juice is often called ‘‘ mead” (madku), but more often the “drop” (indu). Its colour is brown, ruddy, or more usually tawny. The whole of the ninth book of the Rigveda consists of incantations chanted over the tangible Soma, while its stalks are being pounded by the pressing stoaes, and the juice, passing through the strainer of sheep's wool, flows into wooden vats, in which it is offered to the gods on the sacred grass. These processes are overlaid with confused and mystical imagery, endlessly varied, The filtered Soma is mixed with water as well as milk, by which it is sweetened. Soma’s connexion with the waters is expressed in many ways. He is the drop that grows in the waters; he is the embryo of the waters or their child; they are his mothers or his sisters; he is lord and king of streams; he produces waters and causes heaven and earth to rain. The sound of the flowing juice is often expressed by verbs meaning to roar, bellow, or even thunder. He is therefore frequently called a bull among the cows (representing the waters). He is, moreover, swift, being often compared with a steed, sometimes with a bird flying to the wood. His yellow colour suggests his brilliance, the physical aspect of Soma on which the poets dwell most frequently. He is then often compared with or associated with the sun.</p>
+<p>The exhilarating effect of Soma caused it to be regarded as a drink bestowing immortal life, and to be called the draught of immortality (amria). All the gods drink Soma; they drank it to gain immortality ; it confers immortality not only on the gods, but on men. It also has healing powers, making the blind to see and the lame to walk. As stimulating the voice, Soma is called ‘‘ Lord of Speech.”” He awakens eager thought: he ts a generator of hymns, a leader of poets, a seer among priests. His wisdom is hence much Gwelt on: he is a wise seer, and knows the races of the gods.</p>
+<p>The exhilarating powers of Soma are most emphasized in connection with Indra, whom it stimulates for the fight with Vrtra in innumerable ways. Through this association Indra’s warlike exploits come to be attributed to Soma himself: he is a victor unconquered in fight, born for battle ; as a warrior he wins ali kinds of wealth for his worshippers.</p>
+<p>Soma is in several passages said to grow or dwell on the mountains, but his true origin and abode are thought to be in heaven. Soma is the child of heaven, is the milk of heaven, and is purified in heaven; he is the lord of heaven; he occupies heaven, and his place isthe highestheaven. Thence he was brought to earth; the myth embodying this belief is that of the eagle that brings Soma to Indra.</p>
+<p>Being the most important of herbs, Soma is said to have been born as the lord of plants, whose king he is; he is the lord of the wood, and has generated all plants.</p>
+<p>In a few of the latest hymns of the Aigveda Soma begins to be mystically identified with the moon; in the Atharvaveda Soma several times means the moon; and in the Brahmanas this identification has already become a commonplace.</p>
+<p>The preparation and the offering of Soma (the Avestan Haoma) were already an important feature in Indo-Iranian worship. In both the Azgveda and the Avesta it is said that the Soma stalks were pressed, that its juice was yellow, and was mixed with milk; in both Soma grows on the mountains, though its mythical home is in heaven, whence it comes down to earth; in both Soma has become a mighty god and is called a king; in both there are many other identical mythological traits.</p>
+<p>It is possible that the belief in an intoxicating divine beverage, the home of which was in heaven, goes back to the Indo-European period; if so, it must have been regarded as a kind of honey-mead (Sanskrit médhu, Greek péév, Anglo-Saxon medu).</p>
+<p>The name of Soma means ‘ pressed juice,’’ being derived from sz (avestan Aw), ‘‘to press.”</p>
+<p>The following hymn does not touch upon the processes of the production of Soma, but dwells on the inspiring, life-giving, remedial, protective, and beneficial powers of the god.</p>
+<p>XXX. SOMA VHI, 48. METRE: Trisfusa; 5 JacarTi. J. I have partaken wisely of the sweet food</p>
+<p>That stirs good thoughts, best banisher of trouble,</p>
+<p>The food round which all deities and mortals,</p>
+<p>Calling it honey-mead, co]lect together, Thou shalt be Aditi when thou hast entered Within, appeaser of celestial anger, May'st thou, O drop, enjoying Indra’s friendship, Like willing mare the car, to wealth advance us. We have drunk Soma and become immortal; We have attained the light the gods discovered. What can hostility now do against us? And what, immortal god, the spite of mortals ? Be cheering to our heart when drunk, O Indu, Kindly, like father to his son, O Soma. Like friend for friend, far-famed one, wisely Prolong our years that we may live, O Soma. These glorious, freedom-giving drops, when drunk by me, Have knit my joints together as do thongs a car. May these protect me now from fracturing a limb. And may they ever keep me from disease remote. Like fire produced by friction, make me brilliant; Do thou illumine us and make us richer; For then I seem in thy carouse, O Soma, Enriched. Now enter us for real welfare. Of this thy juice pressed out with mind devoted, We would partake as of paternal riches. Prolong the years of life for us, King Soma, As Sirya lengthens out the days of spring-time. King Soma, gracious be to us for welfare: We are thy devotees; of that be mindful. O Indu, might and anger rise against us: Hand us not over to our foeman’s mercies, Thou, as the guardian of our body, Soma, Surveying men, in every limb hast settled. If we perchance infringed, O god, thy statutes, As our good friend for greater wealth be gracious. I would accompany the friend, the wholesome, Who, Lord of Bays, imbibed, would never hurt me, I come to Indra to prolong our life-time, That we may relish Soma placed within us,</p>
+<p>Away have fled those ailments and diseases;</p>
+<p>The powers of darkness have been all affrighted.</p>
+<p>With mighty strength in us has Soma mounted:</p>
+<p>We have arrived where men prolong existence.</p>
+<p>The drop drunk deeply in our hearts, O Fathers,</p>
+<p>Us mortals that immortal god has entered.</p>
+<p>That Soma we would worship with oblation;</p>
+<p>We would be in his mercy and good graces.</p>
+<p>Uniting with the Fathers thou, O Soma,</p>
+<p>Hast over Heaven and Earth thyself extended.</p>
+<p>So, Indu, we would serve thee with oblation:</p>
+<p>Thus we would be the lords of ample riches.</p>
+<p>Do ye, protecting gods, speak in our favour,</p>
+<p>Let neither sleep nor idle talk subdue us;</p>
+<p>May we, for evermore, beloved of Soma,</p>
+<p>Endowed with hero sons, address the synod.</p>
+<p>Thou, Soma, givest strength to us on all sides.</p>
+<p>Light-finder, watching men, within us enter.</p>
+<p>Do thou, O Indu, with thine aids accordant,</p>
+<p>Behind for ever and before protect us.</p>
+<p>ARANYANI</p>
+<p>The following is the only hymn of the Rigveda in which Aranyani, the goddess of the Forest, is invoked. Here the various sounds heard in her dark solitudes atnightfall are weirdly described.</p>
+<p>XXXI. ARANYANT X, 146. MsTrReE: ANUSTUBH.</p>
+<p>1. O forest nymph, O forest nymph,</p>
+<p>Thou seemest to have Iost thy way:</p>
+<p>Why dost not for the village ask ?</p>
+<p>Has fear, perchance, now entered thee ?</p>
+<p>2. When to the owl’s loud-sounding hoot</p>
+<p>The parrot makes an answering cry,</p>
+<p>And hops, as to the cymbal’s clash,</p>
+<p>Then Aranyani heaves with joy.</p>
+<p>3. Sounds as of cows that graze are heard,</p>
+<p>A dwelling house appears to loom,</p>
+<p>And Aranyani, forest nymph,</p>
+<p>Creaks like a cart at eventide.</p>
+<p>4. Here some one calls his cow to him,</p>
+<p>Another there is felling wood:</p>
+<p>Who in the forest bides at eve</p>
+<p>Thinks to himself, ‘‘ I heard a ery.”</p>
+<p>5. Never does Aranyani hurt,</p>
+<p>Unless one goes too near to her;</p>
+<p>When she has eaten of sweet fruit,</p>
+<p>At her own will she goes to rest,</p>
+<p>6. Sweet-scented, redolent of balm,</p>
+<p>Replete with food, though tilling not,</p>
+<p>Mother of beasts, the forest nymph,</p>
+<p>Her I have magnified with praise.</p>
+<p>WEDDING HYMN</p>
+<p>Among the hymns not directly addressed to the gods, but rather coming within the sphere of social life, is the wedding hymn. As, however, social usages were dominated by religion, the poem has a religious and mythological colouring. It is of great length, consisting of 47 stanzas, and lacking poetical unity. It contains groups of stanzas relating to the marriage ceremonial loosely strung together. The following stanzas have been selected from it as the most suitable for translation in this volume. The poem begins (1-5) with mystical identification of the celestial Soma with the moon; then follow (6-17) stanzas relating to the wedding of Soma, the moon, with the Sun-maiden, Sirya. The sun and moon are next described as an inseparable pair (18-19).</p>
+<p>XXXII. WEDDING HYMN X, 85. Merre: 18, 44, Jacati;</p>
+<p>19, 26, 27, 36, TRISTUBH;</p>
+<p>31, 32, 38, 42, 47, GAvatRI. 18. These two speed on with mystic power alternately;</p>
+<p>Like playful children they go round the sacrifice.</p>
+<p>One of the two surveys the whole created world;</p>
+<p>The other, seasons meting out, is born again. 19, Ever anew, being born again, he rises;</p>
+<p>He goes before the dawns as daylight’s token.</p>
+<p>He, coming, to the gods their share apportions</p>
+<p>The moon draws out the span of man’s existexce. Blessings are then invoked on the wedding procession, and good wishes expressed for the future of the newlymarried couple (20-33): 26. Let Piisan fead thee home, thy hand well grasping,</p>
+<p>And let the ASvins on their chariot drive thee.</p>
+<p>Go to thy home that thou may'st be its mistress,</p>
+<p>And with authority address the synod. 27. May fortune here with offspring be thy portion,</p>
+<p>In this abode be of thine household watchful.</p>
+<p>And with thine husband here be thou united;</p>
+<p>And till old age do ye address the synod. 31. The ailments, coming from her kin,</p>
+<p>That her bright wedding throng pursue,</p>
+<p>These may the holy gods drive back,</p>
+<p>Towards the place from which they came. 32, May those who lie in wait around</p>
+<p>Their path, not find the bridal pair;</p>
+<p>May these by easy roads escape</p>
+<p>The peril; may their foes disperse.</p>
+<p>The two next stanzas (34-35), which contain some obscure references to the bridal garments, are followed by six others (36-41) pronounced at the wedding rite, which is again brought into relation with the marriage of Sirya. The bridegroom here first addresses the bride, and then Agni, as the god of the nuptial fire, is invoked: 36. I grasp thy hand that I may gain good fortune,</p>
+<p>That thou may’st reach old age with meas husband.</p>
+<p>Aryaman, Bhaga, Savitar, Puramdhi,</p>
+<p>The gods, give thee to me for life domestic. 38. For thee they first drove Strya home</p>
+<p>Together with the wedding throng:</p>
+<p>O Agni, to her spouse give back</p>
+<p>His wife, and to her offspring grant.</p>
+<p>The concluding stanzas (42-47) are benedictions pronounced on the newly-wedded pair, after the arrival of the bride at her future home: 42, Abide ye here; be not disjoined;</p>
+<p>Complete life’s full allotted span,</p>
+<p>Frolicking with sons and grandsons,</p>
+<p>Rejoicing in your own abode. 44, Free from the evil eye, thy husband hurting not,</p>
+<p>Kind to our beasts, be friendly, full of energy;</p>
+<p>Bear heroes, love the gods, and live in happiness;</p>
+<p>Bring welfare to our bipeds and our quadrupeds. 47, May all the gods unite our hearts,</p>
+<p>And may the Waters them entwine;</p>
+<p>May Matarigvan and Dhatar,</p>
+<p>May Destri them together join.</p>
+<p>FUNERAL HYMNS</p>
+<p>The following two hymns belong to the group of five (x, 14-18) dealing with death and the future life. From these we learn that, though burial was also practised, cremation was the normal method of disposing of the dead, and formed the basis of the mythology relating to the future life. Agni conyeys the corpse to the other world, the Fathers, and the gods. He is besought to preserve the body intact, and to burn the goat that is sacrificed as his portion. The way to the heavenly world is by a distant path, on which Savitar conducts and Piisan protects the dead, Before the pyre is lighted, the wife of the dead man, having lain beside him, arises, and his bow is taken from his hand. This indicates that in earlier times his widow and his weapons were burnt with the body of the husband. Passing along the path trodden by the Fathers, the spirit of the deceased goes to the realm of light, and meets the Fathers who revel with Yama in the highest heaven.</p>
+<p>Here, united with a glorious body, hé enters upon a life of bliss which is free from imperfections and bodily frailties, in which all desires are fulfilled, and which is passed among the gods, especially the two kings, Yama and Varuna.</p>
+<p>XXXUI. THE WAY TO YAMA’S REALM X, 14.</p>
+<p>METRE: TRISTUBH ; 13-14 ANUSTUBH; 15 Bruati,</p>
+<p>Him who has past along the mighty ridges,</p>
+<p>And has spied out the path for many travellers,</p>
+<p>Vivasvant’s son, the gatherer of people,</p>
+<p>Yama, the king, do thou present with offering.</p>
+<p>. For us has Yama first found out the pathway</p>
+<p>This pasture never can be taken from us.</p>
+<p>To where have passed away our former fathers,</p>
+<p>The later born by their own paths have travelled.</p>
+<p>. Upon this sacred grass sit down, O Yama,</p>
+<p>Uniting with the Angiras, our fathers.</p>
+<p>Let spells recited by the sages bring thee;</p>
+<p>Do thou, O king, rejoice in this oblation.</p>
+<p>. Come hither with the Angiras, the holy:</p>
+<p>Here with Viriipa’s sons, O Yama revel,</p>
+<p>Vivasvant I invoke, who is thy father,</p>
+<p>When at this rite upon the straw he’s seated.</p>
+<p>The Atgiras, our fathers, the Navagvas,</p>
+<p>The Bhrgus and Atharvans, Soma-loving</p>
+<p>May we abide for ever in the favour</p>
+<p>And the good graces of those holy sages.</p>
+<p>Depart, depart, along those ancient pathways,</p>
+<p>On which have passed away our former fathers:</p>
+<p>There thon shalt see rejoicing in libations</p>
+<p>The two kings, Varuna the god and Yama.</p>
+<p>Unite thou with the Fathers and with Yama,</p>
+<p>With thy good works’ reward in highest heaven,</p>
+<p>To home return, all imperfection leaving.</p>
+<p>Unite with thine own body, full of vigour. 9, Begone, depart from here, disperse and scatter</p>
+<p>For him the Fathers have prepared this dwelling.</p>
+<p>Yama bestows on him this place to rest in,</p>
+<p>A place by waters, days and nights distinguished. 10. Run on thy path straight forward, past the two dogs,</p>
+<p>The sons of Sarama, four-eyed and brindled.</p>
+<p>Draw near thereafter to the bounteous Fathers,</p>
+<p>Who revel on in company with Yama, 11. O King, to those two this dead man deliver,</p>
+<p>The two that are thy guardian dogs, O Yama,</p>
+<p>Four-eyed, observing men, the pathway watching.</p>
+<p>Bestow upon the dead man health and welfare. 12, Broad-nosed and brown the messengers of Yama,</p>
+<p>Greedy of lives they rove among the people.</p>
+<p>May they give back to us a life propitious</p>
+<p>Here and to-day, that we may see the sunlight. 13. For Yama press the Some juice,</p>
+<p>To Yama offering present.</p>
+<p>To Yama goes the sacrifice,</p>
+<p>Announced by Agni, well-prepared, 14. To Yama offering rich in ghee</p>
+<p>Present forthwith, and forward step.</p>
+<p>Let him direct us to the gods,</p>
+<p>That we may live a life prolonged. 15, To Yama as a King present</p>
+<p>Oblation very honey-sweet.</p>
+<p>This homage is for seers of old,</p>
+<p>The ancient makers of the path.</p>
+<p>XXXIV. FUNERAL PRAYER X, 18. Marre: TRISTUBH; 11 PRASTARAPANETI;</p>
+<p>13 JaGcati. 1. Depart, O Death, along the farthest pathway,</p>
+<p>Which is thine own, not that by mortals trodden.</p>
+<p>I speak to thee that hast both eyes and hearing:</p>
+<p>Do not our offspring injure nor our heroes. Since ye have come, the trace of death effacing, Till future days prolonging your existence With offspring and with riches thriving greatly, Do ye, O pious men, be pure and holy. These living men have from the dead been parted; Our calling of the gods is now auspicious. We have come near, prepared for dance and laughter, Till future days prolonging our existence. For those that live do I set up this limit, May now no other one this goal encounter. May they exist a hundred ample autumns By this stone may they death remove far from them. As days in order follow one another, As seasons duly alternate with seasons, And as the later ne’er forsakes the earlier, So settle thou the lives of these, Ordainer. Do ye attain long life, old age selecting, As many as you are combined in order. May Tvastar, well-disposed, the skilled creator, Produce forthwith long life for your existence. These women here, non-widows, with good husbands, Let them provide themselves with fat and butter, Tearless and free from care, well-decked with jewels, Let first these wives ascend the place of mourning. Arise, come to the world of life, O woman; Thou liest here by one whose breath has left him. Come: thou hast entered upon the wifehood Of this thy lord who takes thy hand and woos thee. From the dead hand I take the bow he wielded, To win for us dominion, might, and glory. Thou there, we here, rich in heroic offspring, Will vanquish all assaults of every foeman. 10. Approach the bosom of the earth, the mother,</p>
+<p>This earth, the far-extending, most propitious;</p>
+<p>Young, soft as wool to bounteous givers, may she</p>
+<p>Preserve thee from the Jap of dissolution. 11, Wide open, earth, O press not heavily on him;</p>
+<p>Be easy of approach to him, a refuge safe;</p>
+<p>As with a robe a mother hides</p>
+<p>Her son, so shroud this man, O earth. 12. Now opening wide may here the earth stand steadfast,</p>
+<p>May here a thousand columns rise to prop her;</p>
+<p>May here those mansions ever drip with butter,</p>
+<p>And here be always shelter to protect him. 13. For thee I now prop up the earth around thee here;</p>
+<p>In lowering this clod may I receive no harm.</p>
+<p>May the Fathers hold up for thee this column,</p>
+<p>And Yama here provide for thee fit mansions,</p>
+<p>THE GAMBLER</p>
+<p>The following is one of a small group among the secular hymns which have a didactic character. It is the comment of a gambler, who, unable to resist the fascination of the dice, deplores the ruin he has brought on himself and his household. The dice consisted of the nuts of a large tree, called Viéhtdaka, still used for this purpose in India.</p>
+<p>XX¥XV. THE GAMBLER X, 34. Metre: Trigstusy ; 7 Jacar!. 1. On high trees boro and in a windy region</p>
+<p>The danglers, rolling on the diceboard, cheer me.</p>
+<p>Like Soma draught from Mijavant’s great mountain,</p>
+<p>The rousing nut Vibhidaka has pleased me. 2. She wrangles not with me nor is she angry:</p>
+<p>To me and comrades she was ever kindly.</p>
+<p>For dice that only luckless throws effected</p>
+<p>I’ve driven away from home a wife devoted. Her mother hates me, she herself rejects me: For one in such distress there is no pity. I find a gambling man is no more useful Than is an aged horse that’s in the market. Others embrace the wife of him whose chattels The eager dice have striven hard to capture; And father, mother, brothers say about him: ‘*We know him not; lead him away a captive.” When to myself I think, “I’ll not go with them, I'll stay behind my friends that go to gamble,”’ And those brown nuts, thrown down, have raised their voices, f go, like wench, straight to the place of meeting. . To the assembly hall the gambler sallies, And asking, ‘‘Shall I win?’ he quakes and trembies. And then the dice run counter to his wishes, Giving the lucky throw to his opponent. The dice attract the gambler, but deceive and wound, Both paining men at play and causing them to pain. Like boys they offer first and then take back their gifts; With honey sweet to gamblers by their magic charm. . Their throng in triple fifties plays nntrammelled, Like Savitar the god whose laws are constant. They yield not to the wrath of even the mighty A king himself on them bestows obeisance. Downward they roll, then swifty springing upward, They overcome the man with hands, though handless. Cast on the board like magic bits of charcoal, Though cold themselves, they burn the heart to ashes. Grieved is the gambler’s wife by him abandoned, Grieved, too, his mother as he aimless wanders. Indebted, fearing, he desiring money At night approaches other people’s houses. It pains the gambler when he sees a woman Another’s wife, and their well-ordered household. He yokes those brown steeds early in the morning, And when the fire is low sinks down a beggar. To him who’s general of your mighty forces, As king becomes the chief of your battalions, I hold my fingers ten extended forward: ‘* No money I withhold, this truth I tell thee.’’ Play not with dice, but cultivate thy tillage, Enjoy thy riches, deeming them abundant. There are thy cows, there is thy wife, O Gambler: This counsel Savitar the noble gives me. Make friends with us, we pray, to us be gracious; Do not bewitch us forcibly with magic; Let now your enmity, your anger slumber Let others be in brownies’ toils entangled.</p>
+<p>THE PURSUIT OF GAIN The following hymn, originally a popular poem, has by means of a refrain (here omitted) been drawn into the Soma cult. It describes with mild humour how men seek wealth in various ways.</p>
+<p>XXXVI. THE PURSUIT OF GAIN 122, METRE: ANUSTUBH. Various indeed are our concerns, And men’s vocations manifold: The carpenter and leech desire A break; the priest a Soma rite. The smith, with dry wood on his hearth, With wings of birds to fan the fire, With anvil and with glowing flames, Desires a patron rich in gold. . A poet I: my dad’s a leech, Mama the upper millstone turns: With various aims we strive for wealth, As if we followed after kine.</p>
+<p>SPEECH This hymn deals with wise, sacred speech as that of the Veda and of Brahmins, not that of men in general.</p>
+<p>XXXVI. HYMN TO SPEECH X, 71. Mgrre: TRISTUBH ; 9 JAGATI. When seers, Brhaspati, in early ages, Assigning names, of speech the first sounds uttered, Then was revealed their best unsoiled possession That hidden in their hearts with love they cherished. . Where wise men fashion speech with understanding And sift it, as with sieves the corn is winnowed, There friends may learn to know each other’s friendship: Upon their speech is set the stamp of beauty. The track of speech with sacrifice they followed, And found it in the midst of sages lurking; They took and scattered it in many places: The seven singers chanted it in chorus. . And many a one, though seeing, does not grasp it, While others, though they hear, have no cognition. But speech to many a one surrenders freely, As wife, fair-robed and willing, to her husband. They say that many 2 man has grown in friendship Both stiff and stout: they send him not to contests, He with illusion unprolific wanders The speech he’s learnt yields neither fruit nor blossom. Whoever his devoted friend abandons, In speech for him there’s no participation, And what he hears, he hears without perception; For such a man knows not the path of virtue. Though having eyes and ears alike, companions Appear unequal in their mental quickness. Some are like lakes that reach to mouth or armpits, While others seem like shallow ponds for bathing. When, having in their hearts gained mental quickness, The Brahmins sacrifice as friends together, Then many a one is left behind in knowledge, While others stride in front with prayers effective. . Those men who do not hurry here and there with zeal, Who are not Brahmins nor press out the Soma juice, They having gained, to no good end, the power of speech, As unproductive workers weave their web in vain. All friends rejoice when their companion famous Returns from the assembly hall a victor. He drives away reproach and wins them nurture He is sent out as fitted for the contest. The one sits putting forth rich bloom of stanzas; Another sings a song in skilful metres; A third as Brahmin states the laws of being; A fourth metes out the sacrifice’s measure.</p>
+<p>XXXVIII. IN PRAISE OF CHARITY X, 117. Merre: TRISTUBH; 1-2 Jacarf. The gods inflict not hunger as a means to kill: Death frequently befalls even satiated men. The charitable giver’s wealth melts not away; The niggard never finds a man to pity him. Who, of abundant food possessed, makes hard his heart Towards a needy and decrepit suppliant Whom once he courted, come to pray to him for bread A man like this as well finds none to pity him. . He is the liberal man who helps the beggar That, craving food, emaciated wanders, And coming to his aid, when asked to succour, Immediately makes him a friend hereafter. He is no friend who gives not of his substance To his devoted, intimate companion:</p>
+<p>This friend should turn from him—here is no haven—</p>
+<p>And seek a stranger elsewhere as a helper. 5. The wealthier man should give unto the needy,</p>
+<p>Considering the course of life hereafter;</p>
+<p>For riches are like chariot wheels revolving</p>
+<p>Now to one man they come, now to another. 6. The foolish man from food has no advantage;</p>
+<p>Tn truth I say: it is but his undoing;</p>
+<p>No friend he ever fosters, no companion:</p>
+<p>He eats alone, and he alone is guilty. 7. The plough that cleaves the soil produces nurture;</p>
+<p>He that bestirs his feet completes his journey.</p>
+<p>The speaking Brahmin earns more than the silent;</p>
+<p>A friend who gives is better than the niggard. 8. The one-foot’ strides more swiftly than the biped ;?</p>
+<p>The biped goes beyond him who has three feet.°</p>
+<p>The quadruped* comes at the call of bipeds,</p>
+<p>And watches near where groups of five are gathered. 9. Two hands though equal make not what is equal;</p>
+<p>No sister cows yield milk in equal measure;</p>
+<p>Unequal is the strength even of twin children;</p>
+<p>The gifts of even kinsmen are unequal.</p>
+<p>SARAMA AND THE PANIS</p>
+<p>The following hymn is a good specimen of a mythical dialogue, of which type there are several examples in the Rigveda. It belongs to the myth of the capture by Indra of the cows of the Panis, demons who keep herds of cattle in a cave far away beyond the Rasa, a mythical river. It is a colloquy in alternate stanzas between the Panis and Sarama, Indra’s female messenger, who tracks the cows and asks for them in Indra’s name, but is mocked by the demons. The final stanza is spoken by the poet, who, repeating the last words of t The Sun. * Man. * Old man with a staff. * Dog. Saramé, apostrophises the Panis to abandon the cows because they are destined to be captured. In the last two lines he indicates that the capture was effected by Indra’s ally, Brhaspati (p. 75), in association with Soma, who stimulates to such deeds, and with the pressing stones by which Soma is produced.</p>
+<p>XXXIX. SARAMA AND THE PANIS X, 108. Mutre: TRISTUBH.</p>
+<p>With what desire has Sarama come hither ?</p>
+<p>For weary is the way and far the distance.</p>
+<p>What was for us the message, what her roaming?</p>
+<p>How didst thou pass across the Rasa’s waters ?</p>
+<p>I come sent out as messenger by Indra,</p>
+<p>© Panis, searching round for your great treasures.</p>
+<p>In feat that I should leap across, she helped me:</p>
+<p>I traversed thus the waters of the Rasa.</p>
+<p>What, Sarama, is Indra like, as envoy</p>
+<p>For whom thou comest from the farthest distance?</p>
+<p>Let him come here: we will make him our comrade.</p>
+<p>So let him be the herdsman of our cattle.</p>
+<p>I know he can’t be harmed, but injures others,</p>
+<p>He as whose envoy from afar I come here.</p>
+<p>Deep-flowing streams cannot conceal his body:</p>
+<p>By Indra slain, ye shall lie prostrate, Panis.</p>
+<p>. Those cows for which, O Sarama, thou soughtest,</p>
+<p>Around the ends of heaven flying, fair one:</p>
+<p>Who them to thee would leave without resistance?</p>
+<p>And sharp indeed our weapons are in conflict.</p>
+<p>Though these your words can not be fought with missiles,</p>
+<p>Nor those mis-shapen bodies pierced by arrows,</p>
+<p>Nor yet the road be forced, to reach your stronghold</p>
+<p>Brhaspati will never spare you, Panis.</p>
+<p>. This treasure, Sarama, on rock is founded,</p>
+<p>Replete with goods, and cows, and horses.</p>
+<p>The Panis here, its stout protectors, guard it:</p>
+<p>In vain thou comest to a fort unyielding. 8. Hither will come the seers inspired with Soma,</p>
+<p>Ayasya, Atgirases, and Navagvas:</p>
+<p>They will appropriate this stall of cattle.</p>
+<p>The Panis then shall all these boasts relinquish. 9. And since, O Saram2, thus by compulsion</p>
+<p>Divine coerced, thou hast come hither to us:</p>
+<p>We will make thee our sister: pray return not;</p>
+<p>We will give thee a share of kine, thou fair one. 10. I know not what’s a brother or a sister:</p>
+<p>The fierce Angirases and Indra know it.</p>
+<p>They seemed to me, when came here, right eager</p>
+<p>For kine: from hence go far away, ye Panis. 11. Go, Panis, to the distance far: the cattle</p>
+<p>Shall issue, breaking rightly from their prison.</p>
+<p>Brhaspati, the pressing stones, and Soma,</p>
+<p>And priestly sages found them in concealment.</p>
+<p>FROG HYMN</p>
+<p>The following hymn, intended as a rain-producing spell, is a panegyric of frogs, which are compared during the drought to heated sacrificial vessels, and are described as raising their voices together at the commencement of the rains, like Brahmin pupils repeating the lessons of their teacher.</p>
+<p>XL. FROGS VII, 103. Metre: TRISTUBH; 1 ANUSTUBR. 1. Resting in silence for a year,</p>
+<p>Like Brahmins practising a vow,</p>
+<p>The frogs have lifted up their voices,</p>
+<p>Excited by Parjanya’s call. 2. When heavenly waters have poured down pon them</p>
+<p>Resting in pools, like dried up leather buckets,</p>
+<p>The croakings of the frogs resound together,</p>
+<p>Like noise of cows with calves in concert lowing. . When showers have streamed around them, eager, thirsty, Upon the advent of the rainy season, With joyful croak the one draws near the other Who greets him, as a son comes near his father. The one of them the other hails with welcome, When in the flow of waters they have revelled; When rained upon the frogs become exultant, He that is Spotty joins his voice to Tawny’s. When one repeats the utterance of the other, As those who learn the lessons of their teacher, All this is like concordant recitation, As eloquent ye prate upon the waters. One lows like cows, one like a goat is bleating; This one is Spotty, one of them is Tawny. Bearing a common name they’re many-coloured, They variously adorn their voice in speaking. As Brahmins at the mighty Soma offering Sit round the large and brimming vessel talking; So throng ye all around the pool to hallow This annual day that, frogs, begins the rain-time. These Soma-pressing Brahmins raise their voices And offer their recurrent year’s devotion; And these Adhvaryu priests with kettles sweating Come forth to view, and none of them are hidden. The twelve months’ god-sent order they have guarded, And never do these men infringe the season, When in the year the rainy time commences, Those who were heated milk-pots gain deliverance. Both Lowing Cow and Bleating Goat have given, Spotty and Tawny, too, have given us riches. The frogs give kine by hundreds; they for press- ' ings Of Soma thousandfold, prolong existence,</p>
+<p><em>Scan pages 14–103 of the <a href="https://www.indianculture.gov.in/rare-books/title=Hymns_from_the_Rigveda/nid=2545666">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="text.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. Text">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. Text
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
