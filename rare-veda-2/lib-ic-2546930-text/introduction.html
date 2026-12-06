@@ -1,0 +1,548 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-2546930-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="fifth-kanda.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=d51875de55"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Books of the East Vol. XLI : The Satapatha- Brahmana, Part III (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="fifth-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIFTH KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-kanda-fifth-adhyaya-first-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. FIFTH KANDA, FIFTH ADHYAYA. FIRST BRAHMANA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SIXTH KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SECOND BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SEVENTH KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-brahmana-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SECOND BRAHMANA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THIRD BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-brahmana-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SECOND BRAHMANA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="corrections.html" class="md-nav__link">
+<span class="md-ellipsis">
+CORRECTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="for-the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOR THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>THE first of the three KA4sdas contained in the present volume continues the dogmatic discussion of the different forms of Soma-sacrifice, in connection with which two important ceremonies, the Vagapeya and Ragasfya, are considered. From a ritualistic point of view, there is a tadical difference between these two ceremonies. The Ragastya, or ‘inauguration of a king,’ strictly speaking, is not a Soma-sacrifice, but rather a complex religious ceremony which includes, amongst other rites, the performance of a number of Soma-sacrifices of different kinds.) The Vagapeya, or ‘drink of strength’ (or, perhaps, ‘the racecup’), on the other hand, is recognised as one of the different forms (samesth4) which a single Soma-sacrifice may take. Asa matter of fact, however, this form hardly ever occurs, as most of the others constantly do, in connection with, and as a constituent element of, other ceremonies, but is almost exclusively performed as an independent sacrifice, The reason why this sacrifice has received a special treatment in the Brahmaza, between the Agnishfoma and the Ragastya, doubtless is that, unlike the other forms of Soma-sacrifice, it has some striking features of its own which stamp it, like the Ragasdya, as a political ceremony. According to certain ritualistic authorities}, indeed, the performance of the VAgapeya should be arranged in much the same way as that of the Ragasdya; that is, just as the central ceremony of the RAgasiya, viz. the Abhishezantya or consecration, is preceded and followed by certain other Soma-days, so the VAgapeya should be preceded and followed by exactly corresponding cere- Monies.<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">1</a></sup> The preceding Kanda was chiefly taken up with a detailed discussion of the simplest form of a complete Soma-sacrifice, the Agnishfoma, serving as the model for all other kinds of one-day (ekaha) Soma-sacrifices; and it also adverted incidentally to some of the special features of such of the rémaining fundamental forms of Soma-sacrifice ag are required for the performance of sacrificial periods of from two to twelve pressing-days—the so-called ahtna-sacrifices—as well as for the performance of the sacrificial sessions (sattra) lasting from twelve days upwards. As the discussion of the Va4gapeya presupposes a knowledge of several of those fundamental forms of Soma-sacrifice, it may not be out of place here briefly to recapitulate their characteristic features. The ek&amp;ha, or ‘one-day’ sacrifices, are those Soma-sacrifices which have a single pressing-day, consisting of three services (or pressings, savana)—the morning, midday, and third (or evening) services—at each of which certain cups of Soma-liquor are drawn, destined to be ultimately consumed by the priests and sacrificer, after libations to the respective deities have been duly made therefrom, At certain stated times during the performance, hymns (stotra) are chanted by the Udgatris; each of which is followed by an appropriate recitation (sastra) of Vedic hymns or detached verses, by the Hotv? priest or one of his assistants. An integral part of each Soma-sacrifice, moreover, is the animal sacrifice (pasubandhu); the number of victims varying according to the particular form of sacrifice adopted. In the exposition of the Agnishfoma, the animal offering actually described (part ii, p. 162 seq.) is that of a he-goat to Agni and Soma, intended to serve as the model for all other animal sacrifices. This description is inserted in the Brahmasa among the ceremonies of the day preceding the Soma-day; whilst, in the actual performance, the slaughtering of the victim, or victims, takes place during the morning service, and the meat-oblations are made during the evening service, of the pressing-day. The ritualistic works enumerate a considerable number of ‘ one-day’ sacrifices, all of them with special features of their own; most of these sacrifices are, however, merely modifications of one or other of the fundamental forms of ekahas. Of such forms or samsth4s—literally, ‘completions,’ being so called because the final chants or ceremonies are their most characteristic features—the ritual system recognises seven, viz. the Agnishfoma, Atyagnishfoma, Ukthya, Shodasin, Vagapeya}, Atiratra, and Aptoryama. The Agnishfoma, the simplest and most common form of Soma-sacrifice, requires the immolation of a single victim, a he-goat to Agni; and the chanting of twelve stotras, viz. the Bahish-pavam4na and four Agya-stotras at the morning service; the MAdhyandina-pavam4na and four Prishha-stotras at the midday service; and the Tritiya (or Arbhava)-pavam4na and the Agnishfoma-siman at the evening service. It is this last-named chant, then, that gives its name to this sacrifice which, indeed, is often explained as the ‘Agnishfoma-samsthadé kratu#%” or the sacrifice concluding with ‘Agni’s praise.’ The term ‘s4man,’ in its narrow technical sense, means a choral melody, a hymn-tune, without reference to the words set thereto. Not unfrequently, however, it has to be taken in the wider sense of a chanted verse or hymn (triplet), a chorale; but, though the distinction is evidently of some importance for the ritual, it is not always easy to determine the particular sense in which the term is meant to be applied, viz. whether a specified s4man is intended to include the original text set to the respective tune, or whether some other verses to which that tune has been adapted are intended. In the case of the Agnish‘oma-sAman, however, the word ‘s&amp;4man’ cannot be taken in its narrow acceptation, but the term has to be understood in the sense of ‘a hymn chanted in praise of Agni’ The words commonly used for this chant, are the first two verses of Rig-veda S. VI, 48, a hymn indeed<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">2</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">3</a></sup> admirably adapted for the purpose of singing Agni’s praises. For the first verse, beginning ‘ yag#4-yag#4 vo agnaye,’ the chief tune-book, the Gramageya-gana, has preserved four different tunes, all of which are ascribed to the Xsshi Bharadvaga: one of them has, however, come to be generally accepted as the Yag#ayagaiya-tune car’ éfoxyjv, and has been made use of for this and numerous other triplets’; whilst the other tunes seem to have met with little favour, not one of them being represented in the triplets arranged for chanting in stotras, as given in the Wha and Uhya-ganas. Neither the Yagdyag#iya-tune, nor its original text, is however a fixed item in the chanting of the Agnishfoma-siman. Thus, for the first two verses of Rig-veda VI, 48, the V4gapeya-sacrifice? substitutes verses nine and ten of the same hymn, and these are chanted, not to the Yagyi4yagviya, but to the V4ravantfya-tune, originally composed for, and named after, Rig-veda I, 27,1 (S. V. I, 173 ed. Calc. I; p. 121) ‘asvam na tva varavantam.’ The Ukthya-sacrifice requires the slaughtering of a second victim, a he-goat to Indra and Agni; and to the twelve chants of the Agnishtoma it adds three more, the so-called Uktha-stotras, each of which is again followed by an Uktha-sastra recited by one of the Hotrakas, or assistants of the Hotr#. As the evening service of the Agnishfoma had only two sastras, both recited by the Hotrs, the addition of the three sastras of the Hotrakas would, in this respect, equalize the evening to the morning and midday savanas. The word ‘uktha’ is explained by later lexicographers either as a synonym of ‘sdman,’ or as a kind of saman*; but it is not unlikely that that meaning of the word was directly derived from this, the most common, use of the word in the term ‘uktha-stotra.. The etymology of the word‘, at all events, would point to the t Each Saman-tune is usually chanted thrice, either each time on ® special verse of its own, or so that, by certain repetitions of words, two verses are made to suffico for the thrice-repeated tune.<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">4</a></sup><sup id="fnref:p17-2"><a class="footnote-ref" href="#fn:p17-2">5</a></sup><sup id="fnref:p17-3"><a class="footnote-ref" href="#fn:p17-3">6</a></sup> meaning ‘verse, hymn,’ rather than to that of ‘tune’ or ‘chant;’ but, be that as it may, the word is certainly used in the former sense in the term ‘mahad-uktha,’ the name of the ‘great recitation’ of a thousand brshati verses}, being the Hotrs's sastra in response to the Mahavrata-stotra at the last but one day of the Gavam-ayana. And, besides, at the Agnish/oma a special ‘ukthya’ cup of Soma-juice is drawn both at the morning and midday pressings, but not at the evening savana. This cup, which is eventually shared by the three principal Hotrakas between them, is evidently intended as their reward for the recitation of their ‘ukthas.’ At the Ukthya-sacrifice, as might have been expected, the same cup is likewise drawn at the evening service. Though it may be taken for granted, therefore, that ‘uktha’ was an older term for ‘sastra, it still seems somewhat strange that this term should have been applied specially to the additional sastras and stotras of the Ukthya-sacrifice. Could it be that the name of the additional Ukthya-cup, as a distinctive feature of this sacrifice, suggested the name for the sastras and stotras with which that cup was connected, or have we rather to look for some such reason as Ait. Br. VI, 13 might seem to indicate? This passage contains a discussion regarding the different status of the Hotrakas who have ukthas of their own, and those who have not; and it then proceeds to consider the difference that exists between the two first and the third savanas of the Agnish‘oma in respect of the Hotrakas’ ukthas. It is clear that here also, the term ‘uktha’ can hardly be taken otherwise than as referring to ‘bethad vates’ in Rig-veda VII, 96, x in the technical sense of Brshat-tune, as 1s done by Prof. Hillebrandt, in his interesting esasy, ‘Die Sonnwendfeste in Alt-Indien,’ p. 29, merely because it is used there in connection with Indra; whilst he himself is doubtful as to whether it should be taken in the same sense in TIE, to, § where it occurs in connection with Agni. Though the Brahatsaman is no doubt frequently referred to Indra, and the Rathantara to Agni, the couplets ordinarily chanted to them (Rig-veda VI, 46, 1-2 and VIE, 32, 22, 23) are both of them addressed to Indra. Both tanes are, however, applied to verses addressed to all manner of deities.<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">7</a></sup><sup id="fnref:p18-2"><a class="footnote-ref" href="#fn:p18-2">8</a></sup> the sastras—though, no doubt, the stotra is sometimes said to belong to the priest who recites the sastra in response to it—and this paragraph of the Brahmama reads almost like the echo of an old discussion as to whether or not there should be recitations for the Hotrakas at the evening service of a complete Soma-sacrifice. If, in this way, the question of ‘uktha or no uktha’ had become a sort of catchword for ritualistic controversy, one could understand how the term came ultimately to be applied to the three additional stotras and sastras. Not unfrequently, the Ukthya is treated merely as a redundant Agnishfoma, as an ‘ Agnishfoma# soktha4,’ or AgnishZoma with the Ukthas'. Considering, however, that the term Agnishfoma, properly speaking, belongs only to a Soma-sacrifice which ends with the Agnishéoma (siman), and that the addition of the Uktha-stotras also involves considerable modifications in the form of most of the preceding chants, a new term such as Ukthya, based on the completing and characteristic chants of this form of sacrifice, was decidedly more convenient. In regard to the composition of the preceding stotras, with the exception of the Madhyandina-pavamfna and the Agnishfoma-s4man, the Ukthya, indeed, may be said to constitute a parallel form of Sacrifice beside the AgnishZoma ’, the succeeding samsthés following the model of either the one or the other of these two paraliel forms. The Shodasin-sacrifice requires, as a third victim, the<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">9</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">10</a></sup> immolation of a ram to Indra; and one additional chant, the shodasi-stotra, with ita attendant sastra and Soma-cup. The most natural explanation of the name is the one supplied, in the first place, by Ait. Br. IV, 1 (as interpreted by Sdyawa)}—viz, the sacrifice which has sixteen, or a sixteenth, stotra. But, as the name applies not only to the sacrifice but also to the stotra and sastra, the Brahmasa further justifies the name by the peculiar composition of the shodasi-sastra in which the number sixteen prevails *. Very probably, however, the name may have belonged to the sacrifice long before the sastra, for symbolic reasons, had assumed the peculiar form it now presents.</p>
+<p>In this summary of the characteristic features of the forms of Soma-sacrifice presupposed by the Vagapeya, no mention has yet been made of the Atyagnish/oma, or redundant Agnishfoma, which usually occupies the second place in the list of samsthis. This form of sacrifice is indeed very little used, and there can be little doubt that it was introduced into the system, as Professor Weber suggests, merely for the sake of bringing up the Somasamsth4s to the sacred number of seven. This sacrifice is obtained by the addition of the shodasi-stotra to the twelve chants of the Agnishfoma, as well as of the special Soma-cup and sacrificial victim for Indra, connected with that chant. It may thus be considered as a short form of the Shodasin-sacrifice (though without the full complement of stotras implied in that name), which might have suited the views of such ritualists as held the sastras of the Hotrakas at the evening service to be superfluous ®. The distinctive feature of the AtirAtra-sacrifice, as the name itself indicates, is an ‘overnight’ performance of chants and recitations, consisting of three rounds of four stotras and sastras each. At the end of each round This is also the explanation of the term given by Séyassa in his commentary on Tasdya Br. XII, 13, 1.<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">11</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">12</a></sup> (paryaya) libations are offered, followed by the inevitable potations of Soma-liquor. That the performance, indeed, partook largely of the character of a regular. nocturnal carousal, may be gathered from the fact, specially mentioned in the Aitareya Brahmama, that each of the Hotr?’s offering-formulas is to contain the three words—‘ andhas,’ Somaplant (or liquor), ‘pa,’ to drink, and ‘mada,’ intoxication. Accordingly, one of the formulas used is Rig-veda II, 19, 1 apdyy asy4szndhaso madaya, ‘there has been drunk (by Indra, or by us) of this juice for intoxication.’ The twelve stotras, each of which is chanted to a different tune, are followed up, at daybreak, by the Sandhi-stotra, or twilightchant, consisting of six verses (SAma-veda S. II, 99-104) chanted to the Rathantara-tune. This chant is succeeded by the Hotr?'s recitation of the Asvina-sastra, a modification of the ordinary ‘pratar-anuvaka,’ or morning-litany, by which the pressing-day of a Soma-sacrifice is ushered in’. The Atiratra also requires a special victim, viz. a he-goat offered to Sarasvati, the goddess of speech. As regards the ceremonies preceding the night-performance, there is again a difference of opinion among ritualists as to whether the shodasi-stotra, with its attendant rites, is, or is not, a necessary element of the Atirétra®. Some authorities 5, accordingly, distinctly recognise two different kinds of Atiratra,—one with, and the other without, the shodasin. In KatyAyana’s Sitra, there is no allusion to any difference of opinion on this point, but, in specifying the victims required at the different Soma-sacrifices, he merely remarks {IX, 8, 5) that, ‘ At the Atiratra there is a fourth victim to Sarasvati.’ This would certainly seem to imply that there are also to be the three preceding victims, including the one to Indra peculiar to the Shodasin, Asvalayana (V, 12, 1) also refers incidentally to the shodasin as part of the<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">13</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">14</a></sup><sup id="fnref:p21-3"><a class="footnote-ref" href="#fn:p21-3">15</a></sup> Atiratra, though it is not quite clear from the text of the sitra whether it is meant to be a necessary or only an optional feature of that sacrifice. The Aitareya Brahmaza (IV, 6), on the other hand, in treating of the AtirAtra, entera on a discussion with the view of showing that the night-performance of that sacrifice is in every respect equal to the preceding day-performance; and accordingly, as the three services of the day-performance include fifteen chants and recitations (viz. the twelve of the Agnishfoma, and the three Ukthas), so, during the night, the three rounds of in all twelve stotras, together with the sandhi-stotra, here counted as three stotras (triplets), make up the requisite fifteen chants. This Brahmana, then, does not recognise the shodasin as part of the Atirdtra, and, indeed, the manuals of the Atiratra chants which I have consulted make no mention of the shodasi-stotra, though it is distinctly mentioned there among the chants of the Vagapeya and the Aptory4ma. The passage in the Aitareya, just referred to, also seems to raise the question as to whether the Atiratra is really an ekdha, or whether it is not rather an ahina-sacrifice. On this point also the authorities seem to differ; whilst most writers take the Atiratra, and the analogous Aptory4ma, to be ‘one-day’ sacrifices, the Tandya Brahmana (XX) and L&amp;ty. IX, 5, 6 class them along with the Ahinas!; and they may indeed be regarded as intermediate links between the two classes of Soma-sacrifice, inasmuch as, in a continued sacrificial performance, the final recitations of these sacrifices take the place of the opening ceremony of the next day’s performance. Such, for instance, is the case in the performance of the Atiratra as the opening day of the Dvddasdha, or twelve days’ period of sacrifice; whilst in the performance of the twelfth and concluding day, which is likewise an Atiratra, the concluding ceremonies of the latter might be considered in<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">16</a></sup> a manner superabundant. It is probably in this sense that Laty. {IX, 5, 4) calls the overnight performance of the last day of an ahina (e.g. the Dvadasaha) the yag#apuékha, or tail of the sacrifice, which is to fall beyond the month for which, from the time of the initiation, the ahina is to last.</p>
+<p>The Aptory4ma-sacrifice represents an amplified form of the Atiratra. It requires the shodasi-stotra and the ceremonies connected with it as a necessary element of its performance ; whilst its distinctive feature consists in four additional (atirikta-) stotras and sastras, chanted and recited after the Asvina-sastra, the concluding recitation of the Atiratra. These four chants are arranged in such a manner that each successive stotra is chanted to a different tune, and in a more advanced form of composition, from the trivrzt (nine-versed) up to the ekavismsa (twenty-one-versed) stoma. In the liturgical manuals, the Aptoryama, moreover, performs the function of serving as the model for a sacrificial performance with all the ‘prishzkas}/ Though this mode of chanting has been repeatedly referred to in the translation and notes, a few additional remarks on this subject may not be out of place here. When performed in its ‘ prishzka’ form, the stotra is so arranged that a certain siman (or chanted triplet) is enclosed, as the ‘garbha’ (embryo), within some other sAman which, as its ‘ prishtka’ (i.e. back, or flanks), is chanted a number of times before and after the verses of the central siman. The tunes most commonly used for forming the enclosing samans of a Présh#Aa-stotra are the Rathantara and Bréhat; and along with these, four others are singled out to make up the six Prish‘#a-samans kar’ éfox7fr, viz. the Vairfpa (with the text Sama-veda II, 212-13), Vairaga (II, 277-9), S4kvara? (chanted on the Mahandmni verses,<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">17</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">18</a></sup> Aitar. Ar. IV), and Raivata’ simans, These six simans are employed during the six days’ sacrificial period called Prishthya-shadaha, in such a way that one of them, in the order in which they are here enumerated, is used for the first, or Hotv#’s, Prishtka-stotra on the successive days of that period. In that case, however, these stotras are not performed in the proper ‘prish#ka’ form 4, i.e. they have no other saman inserted within them, but they are treated like any other triplet according to the particular stoma, or mode of composition, prescribed for them. But, on the other hand, in the Aptory4ma, when performed ‘with all the Prishzhas,’ not only are a number of stotras chanted in the proper ‘prishtia’ form, but the ‘prish/#a’ element asserts itself in yet another way, viz. by the appearance of ali the six ‘Prisht#a-simans’ in the course of the performance of the different stotras, in this way :—the Rathantara-tune forms the middlemost of the seven triplets of which the Madhyandina-pavamina is composed; with that text, but with the Mah4namnf verses (ed. Bibl. Ind, II, p. 371). The Tasaya Br. XIII, 4 (and comm.), gives minute directions as to the particular pidas of the first three Mahfnfimatf triplets which are singled out ae of a sikvara (potent) nature, and are supposed to form the three stotriyA verses of the sikvara-siman, consisting of seven, six, and five pidas respectively. The asikvara pidas are, however, likewise chanted in their respective places, as is also the additional tenth verse, the five pfidas of which are treated as mere supple mentary (or ‘ filling in”) matter,<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">19</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">20</a></sup> the Brihat forms the ‘garbha,’ or enclosed sAman, of the Agnishfoma-siman'!; the Vairfipa the ‘garbha’ of the third, the Vairaga that of the first, the SAkvara that of the second, and the Raivata that of the fourth, Prishziastotra. It is doubtless this feature which gives to certain Soma-days the name of ‘sarvaprishfka,’ or one performed with all the (six) Prishéas. Then, as regards the particular stotras that are chanted in the proper ‘ pr#shtia’ form, these include not only the four so-called Prisht/a-stotras of the midday service, but also the four Agya-stotras of the morning service, as well as the Agnish‘oma-siman and the three Uktha-stotras of the evening service,—— in short, all the first fifteen stotras with the exception of the three Pavam4na-stotras. Of the stotras which succeed the Ukthas, on the other hand—viz. the Shodasin, the twelve chants of the three night-rounds, the Sandhi-stotra, and the four Atirikta-stotras—not one is performed in the ‘prishtka’ form. How often the several verses of the ‘prishtka-siman,’ and those of the ‘garbha’ are to be chanted, of course depends, in each case, not only on the particular stoma which has to be performed, but also on the particular mode (vishéuti) prescribed, or selected, for the stoma. Thus, while all the four Agya-stotras are chanted in the pa#éadasa, or fifteen-versed-stoma; the four Prishzka-stotras are to be performed in the ekavimsa {of twenty-one verses), the éaturvimsa (of twenty-four verses), the datuskatvarimsa (of forty-four verses), and the ash/ahatvarisnsa (of forty-eight verses) respectively. Now whenever, as in the case of the pa#​#adasa and the ekavismsa~- stomas, the number of verses is divisible by three, one third of the total number of verses is usually assigned to each of the three parts of the stotra, and distributed over the respective (three or sometimes four) verses of that siman *.<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">21</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">22</a></sup> To illustrate this tripartite composition, the Hotri’s Prishzha-stotra, performed in the twenty-one-versed stoma, may be taken as an example. For the ‘prish¢Aa, the manuals give the Brshat-saman, on its original text (S4maveda II, 159, 160, ‘tv4m id dhi havamahe,’ arranged so as to form three verses), though the Rathantara may be used instead’. For the ‘garbha,’ or enclosed sAman, on the other hand, the Vair4ga-sdman (with its original text, S. V. II, 277-9, ‘piba somam indra mandatu tv4’) is to be used, a most elaborate tune?, with long sets of stobhas, or musica] ejaculations, inserted in the text. Of the twenty-one verses, of which the stoma consists, seven verses would thus fall to the share of the ‘garbha,’ and seven verses to that of the ‘ prish¢Aa,’ as chanted before and after the ‘garbha.’ Thus, in accordance with the formuta set forth in p. xxii, note 2, the three verses (a, b, c) of the Brihat would be chanted in the form aaa-bbb-c; then the verses of the Vairaza-siman (as ‘ garbha’} in the form a-bbb-cce; and finally again the Bréhat in the form aaa-b-cee. Stotras, the total number of verses of which is not divisible by three, of course require a slightly different distribution. Thus, of the third Prishzka-stotra, the stoma of which consists of forty-four verses, the two parts of the ‘ prisht#a’ obtain fifteen verses each, whilst the ‘garbha’ has only fourteen verses for its share, The Vagapeya, the last of the seven forms of a complete Somas-sacrifice, occupies an independent position beside the Atirétra and Aptoryama, whose special features it does not share. Like them, it starts from the Shodasin, to the characteristic (sixteenth) chant (and recitation) of which it adds one more stotra, the Vagapeya-s4man, chanted to the Brzhat-tune, in the Saptadasa (seventeen-versed) stoma, and followed by the recitation of the Vagapeyasastra, The Saptadasa-stoma, indeed, is so characteristic of this sacrifice that—as has been set forth at p. 8 note ckavimsa is performed may be represented by the formula aaa-bbb-c ; a~bbbccc; sea-b-cec, making together twenty-one veraes.<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">23</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">24</a></sup> below—all the preceding chants, from the Bahishpavamana onward, are remodelled in accordance with it. Besides, over and above the three victims of the Shodasin-sacrifice, the Vagapeya requires, not only a fourth one, sacred to Sarasvati, the goddess of speech, but also a set of seventeen victims for Pragdpati, the god of creatures and procreation. As regards other rites peculiar to the Vagapeya, the most interesting, doubtless, is the chariot-race in which the sacrificer, who must be either of the royal or of the priestly order, is allowed to carry off the palm, and from which this sacrifice perhaps derives its name. Professor Hillebrandt?, indeed, would claim for this feature of the sacrifice the character of a relic of an old national festival, a kind of Indian Olympic games; and though there is perhaps hardly sufficient evidence to bear out this conjecture, it cannot at least be denied that this feature has a certain popular look about it. Somewhat peculiar are the relations between the Vagapeya and the R4gasiya on the one hand, and between the Vagapeya and the Brihaspatisava on the other. In the first chapter of the fifth book, the author of this part of our Brahmasza is at some pains to impress the fact that the Vagapeya is a ceremony of superior value and import to the Ragasfiya ; and hence Katy4yana (XV, £, 1~2) has two rules to the effect that the Ragasfiya may be performed by a king who has not yet performed the V4gapeya. These authorities would thus seem to consider the drinking of the Vagapeya-cup a more than sufficient equivalent for the Ragasiya, or inauguration of a king; they do not, however, say that the R4gasiya must be performed prior to the Vagapeya, but only maintain that the Vagapeya cannot be performed after the Ragashya. The Ragasdya, according to the Brahmaaa, confers on the sacrificer royal dignity (ragya), and the V4gapeya paramount sovereignty (simragya). It might almost seem as if the relatively loose positions here assigned to the Ragasfya were entirely owing to the fact that it is a purely Kshatriya ceremony to which the<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">25</a></sup> Brahmana has no right, whilst the Vagapeya may be performed by Brahmazas as well as Kshatriyas. But on whatever grounds this appreciation of the two ceremonies may be based, it certainly goes right in the face of the rule laid down by Asvalayana (IX, 9, 19) that, ‘after performing the V4gapeya, a king may perform the Ragasfya, and a Brahmana the Brthaspatisava.’ With this rule would seem to accord the relative value assigned to the two ceremonies in the Taittirtya Samhita (V, 6, 2,1) and Brahmasa (II, 7, 6, 1), according to which the Vagapeya is a ‘ samrA/sava,’ or consecration to the dignity of a paramount sovereign, while the Ragastya is called a ‘varuzasava,’ i.e., according to Sayana, a consecration to the universal sway wielded by Varuna. In much the same sense we have doubtless to understand the rule in which Latyayana defines the object of the Vagapeya (VIII, 11, 1), viz. ‘Whomsoever the Brahmamas and kings {or nobles) may place at their head, let him perform the Vagapeya.’ All these authorities, with the exception of the Satapatha-Brahmamva and K4tydyana, are thus agreed in making the Vagapeya a preliminary ceremony, performed by a Brahmana who is raised to the dignity of a Purchita, or head-priest (so to speak, a minister of worship, and court-priest), or by a king who is elected paramount sovereign by a number of petty ragas; this sacrifice being in due time followed by the respective installation and consecration ceremony, viz. the Brthaspatisava, in the case of the Purohita ; and the Ragasfiya, in that of the king. In regard to the Brshaspatisava, which these authorities place on an equality with the R4gastya, our Brahmama finds itself in a somewhat awkward position, and it gets out of its difficulty (V, 2, 1,19) by simply identifying the Brzhaspatisava with the Vagapeya, and making the Vagapeya itself to be ‘the consecration of Bréhaspati ;° and Katydyana (XIV, 1, 2) compromises matters by combining the two ceremonies in this way that he who performs the Vagapeya is to perform the Brshaspatisava for a fortnight before and after the Vagapeya.<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">26</a></sup> The Ragasfya, or inauguration of a king, is a complex ceremony which, according to the Srauta-sfitras, consists of along succession of sacrificial performances, spread over a period of upwards of two years. It includes seven distinct Soma-sacrifices, viz. 1,the Pavitra,an Agnishéoma serving as the opening sacrifice, and followed, after an interval of a year (during which the seasonal sacrifices have to be performed), by 2, the AbhisheZantya, an Ukthya-sacrifice, being the consecration(or anointing)ceremony. Then follows 3, the Dasapeya, or ‘drink of ten,’ an Agnishfoma, so-called because ten priests take part in drinking the Soma-liquor contained in each of the ten cups. After another year’s interval, during which monthly ‘offerings to the beams (i.e. the months)’ are made, takes place 4, the Kesavapaniya, or hair-cutting ceremony, an Atiratra-sacrifice; followed, after a month or fortnight, by 5, and 6, the Vyush/éi-dvirdtra, or two nights’ ceremony of the dawning, consisting of an Agnishfoma and an Atiratra; and finally 7, the Kshatra-dhriti, or ‘the wielding of the (royal) power, an Agnish‘oma performed a month later. The round of ceremonies concludes with the Sautramayi, an ishéi the object of which is to make amends for any excess committed in the consumption of Soma-liquor. The fifth book completes the dogmatic discussion of the ordinary circle of sacrifices, some less common, or altogether obsolete, ceremonies, such as the Asvamedha (horsesacrifice), Purushamedha (human sacrifice), Sarvamedha (sacrifice for universal rule), being dealt with, by way of supplement, in the thirteenth book. With the sixth Kanda, we enter on the detailed explanation of the Agniéayana, or building of the fire-altar, a very solemn ceremony which would seem originally to have stood apart from, if not in actual opposition to, the ordinary sacrificial system, but which, in the end, apparently by some ecclesiastical compromise, was added<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">27</a></sup> on to the Soma ritual as an important, though not indispensable, element of it. The avowed object of this ceremony is the super-exaltation of Agni, the Fire, who, in the elaborate cosmogenic legend with which this section begins, is identified with PragApati, the lord of Generation, and the source of life in the world. As the present volume contains, however, only a portion of the Agnif#ayana ritual, any further remarks on this subject may be reserved for a future occasion. Since the time when this volume went to press, the literature of the Soma myth has been enriched by the appearance of an important book, the first volume of Professor A. Hillebrandt’s Vedische Mythologie, dealing with Soma and cognate gods. As it is impossible for me here to enter into a detailed discussion of the numerous points raised in the work, I must content myself for the present with the remark that I believe Professor Hillebrandt to have fully established the main point of his position, viz. the identity of Soma with the Moon in early Vedic mythology.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0031.jpg" alt="Page 31 of the scan: a picture, a plate or a page with little text." loading="lazy" width="521" height="884">
+<figcaption><strong>Scan page 31.</strong> Page 31 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 14–31 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Sacred_Books_of_the_East_Vol._XLI_:_The_Sat.../nid=2546930">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p14-1">
+<p>See Katy. Sy. XIV, 1, 73 Laty. Se. VIET, 11, 7-11.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>In this enumeration the Vagapeya is often placed between ibe Atiritra end Aptoryiima ; e.g. Lay. V, 4, 24.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>Thus on Sat. Br. V, 1, 3, Agneyam agnishfoma flabhate, Styawa remarks, ‘agnif stfyatexsminn ity egnishfomo nima sima, tasmin vishayabhite Agneyam flabhate, ctena pasunizsmin vigepeyesgnishfomasamsthans kratum evinush/Aitavin bhavati.’ In IV, 3, 4, 9 seq., also, the term ‘ agnishfome’ would seem to apply to the final chant rather than to the whole sacrifice.&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>So also does the Aguishfut ckfha, cf, Tandya Br. XVII, 5, 7.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-2">
+<p>SAyana, to Sat. Br. IV, 3, 3, 2, explains it by ‘stotra;” but see IV, 2, 3, 6-9 where it undoubtedly refers to the recited verses [Skt.] not to the siman.&#160;<a class="footnote-backref" href="#fnref:p17-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-3">
+<p>Vis, from root ‘vas’ io speak. “I tannot see the necessity for taking&#160;<a class="footnote-backref" href="#fnref:p17-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>See Catalogue of Sanskrit [Skt.] of the India Office, No. 434. In Kaush. Br. XI, 8, ‘sadasy ukthini sasyante,” also, the word has undoubtedly the sense of sastre, or (recited) hymn, In part i, p. 346, note 3 of this translation read&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-2">
+<p>great recitation or sastra,’ instead of ‘ great chant.’&#160;<a class="footnote-backref" href="#fnref:p18-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>See, for instance, Tandyn Br. XX, 1, 1.&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>Perhaps the most characteristic point of difference between these two forms fo which the fundamental stotras are chanted is the first (or Hotrs’s) Prsahtha gotra at the midday service. Whilst the Agnishfoma here requires the Rachantara-tone chanted on the text, Sima-veda S. [Skt.] 30, 37; the Ukthya, on the other hand, requires the text, S. V. IL, 159, 160, chanted to the Bréhat-tune. Professor Hillebrandt, 1.c, p. 23, bas, indeed, tried to show that these two tunes play an important part in early India in connection with the celebration of the solstices. A similar altermatidn of simans to that of the Hot?’s Prishthastotra obtains at the third, or BréhmiawishAamsin’s [Skt.] ; the Naudbasa-siman (II, 35, 36) being used at the Agnisbfoma, and the Syaita-stman at the Ukthya-sacrifice. As regards the second (or Maitrfiveruma’s) and fourth (or Abkhiyika's) Prisht4e-stotras, on the other hand, the same siman—viz. the Viimadevyn (II, [Skt.] and Kéleya (II, 37, 38) respectively—is used both at athe Agnishsoma and Ukthya,&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>See this translation, part fi, p. 402, note 1,&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>See part li, p. 402, note 2, where it is stated that the tenth and last day of the Dasariitra is an Atyagnishéome day, called Avivikya, i.e. one on which there should be no dispute or quarrel.</p>
+<p>[40] b&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>See part ii, p. s26seq. On the present occasion the Pritur-anavike is, however, to consist of as many verses as, counting their syllables, would make up a thousand brvhatt-verses (of thirty-six syllables each), The three sections of the ordinary morning-litany from the body of the [Skt.] which concludes, after sunrise, with verses eddressed to Sfirya, the san.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>Cf. Laty. Sr. VII, 1, 16; IX, 5, 23 with commentary,&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-3">
+<p>Notably Tamdya Br. XX, 1, 2 seq;&#160;<a class="footnote-backref" href="#fnref:p21-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>The Aitareya Braibmawa (VI, 18) in discussing the so-called sampfta hymns inserted in continued performances, with the view of establishing a symbolic connection between the several days, curiously explains the term ‘ahfas,’ not from 'abas’ day, but as meaning ‘not defective, where nothing is left out’ (a-hina),&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>From Asvalayana’s rule (IX, 11, 4), ‘If they chant in forming the garbha (te. in the ‘ prish#4a ‘ form), let him (the Hots# or Hotraka) recite in the same way the stotriyas and anurfipas,' it seems, however, clear that the Aptoryiims may also be performed without the Prishthas.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>The original text of the Sikvara-siman is stated (by Sdyasa on Aitar. Br. IV, 13; Mabfdhera on Vag. S. X, 14, &amp;c.) to be Sama-veda II, 1151-3, ‘pro shy asnai puroratham,’ but the Sima-veda Ginas do aot seem to give the tune&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>That is, the Varavanttya-tune adapted to the ‘Revatt’ verses. The Varavantfye-tune is named after its original text, Rig-veda J, 37, 1, ‘usvass na ty viravantam’ (Same-veda, ed. Bibl Ind. J, p. 122), When used as one of the Prishtfia-simans it is not, however, this, its original text, that is chanted to it, but the verses Rig-veda I, 30, [Skt.] ‘revattr nad sadhamida’ (Sdma-veda II, 434-6, ed. vol. iv, p. 56), whence the tune, as adapted to this triplet, is usually called Reivata, The Raivata-siman, thus, is a signal instance of the use of the term ‘siman’ in the sense of a chanted verse or triplet.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>The statement, in part ii, p. 403 note (and repeated in the present part, p. 6, note 2), that, while the [Skt.] of the Abhiplava-shadeha are performed in the ordinary (Agnishfoma) way, the Prishe4ya-shadaha requires their performance in the proper Prishv‘a form, is not correct. In both kinds of shadaha, the Prishffa-stotras are performed in the ordinary way (viz. In the Agnishfoma or Ukthya way, see p. 4 note); but while, in the Abhiplava, the Rathantera and Brzhat simans are used for the Hotry’s Prishéde-stotra on alternate daya, the PrishsAya-shadaha requires a different PrishsAa-siman on each of the six days. The two kinds of shadahas also differ entirely in regard to the sequence of stomas prescribed for the performance of the stotras.&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>Either the Rathentara or the Brihat also forms the * pr#shrAa,’ or enclosing siman, of the frst Prish/Aa-stotra.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>Whenever the stotra is not performed in the ‘ prishza’ form, but consists of a single sfman or triplet, the repetitions required to make up the number of verses implied in the respective stoma, are distributed over the three verses of the siman in such a way that the whole siman is chanted thrice, each time with various repetitions of the single verses, The usual form in which the&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>Asval. Sr. IX, 3, 4-5.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>It is given somewhat imperfectly in the ed. Bibl. Ind. V, p. 397.&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Vedische Mythologie, p. 247.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>Cf, Sthkh. Sr, XV, 13, 4, ‘for it in Varnsa whom they consecrate.’&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>The Brabmana (V, [Skt.] 2, 2), however, would rather seem to dispense with this interval by combining the twelve oblations so as to form two sets of six each.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="fifth-kanda.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. FIFTH KANDA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. FIFTH KANDA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

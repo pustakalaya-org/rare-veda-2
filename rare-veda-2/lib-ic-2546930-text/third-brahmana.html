@@ -1,0 +1,797 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-2546930-text/third-brahmana.html">
+<link rel="prev" href="second-brahmana-2.html">
+<link rel="next" href="second-brahmana-3.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=d51875de55"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. THIRD BRAHMANA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-third-brahmana" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. THIRD BRAHMANA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Books of the East Vol. XLI : The Satapatha- Brahmana, Part III (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIFTH KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-kanda-fifth-adhyaya-first-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. FIFTH KANDA, FIFTH ADHYAYA. FIRST BRAHMANA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SIXTH KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SECOND BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SEVENTH KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-brahmana-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SECOND BRAHMANA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. THIRD BRAHMANA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="third-brahmana.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. THIRD BRAHMANA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-third-brahmana" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 THIRD BRAHMANA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="second-brahmana-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SECOND BRAHMANA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="corrections.html" class="md-nav__link">
+<span class="md-ellipsis">
+CORRECTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="for-the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOR THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-third-brahmana" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 THIRD BRAHMANA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-third-brahmana">Chapter 8: THIRD BRAHMANA<a class="headerlink" href="#chapter-8-third-brahmana" title="Permanent link">&para;</a></h1>
+<h2 id="81-third-brahmana">8.1 THIRD BRAHMANA<a class="headerlink" href="#81-third-brahmana" title="Permanent link">&para;</a></h2>
+<p>1. He then places a bunch of darbha (kusa) grass (poa cynosuroides) on (the middle of the altar-site); for the gods then placed plants thereon, and in like manner does the Sacrificer now place plants thereon.</p>
+<p>2, And, again, why he places a bunch of grass thereon ;—-when he (Agni) is built up, he is born, and he is born here for all (kinds of) food ; but these darbha plants (contain) both kinds of food, for they are both water and plants, Now the waters which, loathing Vvttra, rose up on the dry land forming bushes, became those grasses !,—inasmuch as they rose forming bushes (d+zbh), they are (called) darbha-grasses. These darbha-grasses, then, are the water (which remained) pure, and meet for sacrifice, when Vritra flowed towards it; and inasmuch as they are darbha-grasses, they are plants: by both kinds of food he thus gratifies him (Agni).</p>
+<p>3. [He places it] at the meeting of the furrows, for the meeting of furrows is speech (the mouth) 3, and the furrows (channels) are the vital airs; and this is their place of meeting; and in the mouth food is put for the vital airs. In the middle (he places the bunch), whereby he puts it into the very<sup id="fnref:p363-1"><a class="footnote-ref" href="#fn:p363-1">1</a></sup><sup id="fnref:p363-2"><a class="footnote-ref" href="#fn:p363-2">2</a></sup> middle of him; silently (he does so), for what is silent is undefined, and the undefined is everything; with everything he thus puts food into him.</p>
+<p>4. He then offers thereon when he (Agni) is built, he is born, and he is born here for all (kinds of) food; but that ghee is the life-sap (essence) of this universe, for it is the life-sap of both the waters and plants: he thus gratifies him by the life-sap of this universe. And as far as the life-sap extends, so far extends the body: he thus gratifies him by this universe, With (ghee) taken in five (ladlings, he offers),—the fire-altar consists of five layers, five seasons are a year, and the year is Agni: as great as Ayni is, as great as is his measure, with so much food he thus gratifies him.</p>
+<p>5. And, again, why he offers thereon ;—when in the beginning the Aishis, the vital airs', put together this Agni, they gained for themselves that fore-share? in him; hence they are the fore-sharers. Thus when he offers on (the grass-bush) he thereby gratifies those Rishis, the vital airs, who gained for themselves the fore-share in him (Agni). With fivefold-taken ghee (he offers): the significance of this has been explained.</p>
+<p>6. And, again, why he offers thereon ;—whatever forms, whatever modes of chanting, whatever preshéha (stotras), whatever metres he is now going to bestow on Agni, for them he prepares this fore-share, and it is them he thereby gratifies. With<sup id="fnref:p364-1"><a class="footnote-ref" href="#fn:p364-1">3</a></sup><sup id="fnref:p364-2"><a class="footnote-ref" href="#fn:p364-2">4</a></sup> fivefold-taken ghee (he offers): the significance: of this has been explained.</p>
+<p>7. And, again, why he offers thereon ;—at that time the gods were afraid, thinking, ‘Long indeed is this performance: we hope the Rakshas, the fiends, will not smite here this (Agni) of ours!’ They saw this preliminary conclusion! of this performance, and brought that whole (Agni) to completion even at that (point), and built him up then; and in like manner this (Sacrificer) brings that whole (Agni) to completion even at this (point), and builds him now.</p>
+<p>8, [Vag. S, XII, 74] ‘The year,’ this is a layer {of bricks);—‘together with the dark half-months,’ this is a layer of earth ;—the Dawn,’ this is a layer (of bricks) ;—‘ together with the ruddy (cows),’ this is a layer of earth ;—‘the two Asvins,’ this is a layer (of bricks); ‘together with their wonderful deeds,’ this is a layer of earth ;— ‘the Sun,’ this is a layer (of bricks) ;—‘ together with the dappled horse,’ this is a layer of earth ;— ‘ (Agni) Vaisvanara, this is a layer (of bricks) ;— ‘together with 14,’ this is a layer of earth ;—~ ‘with ghee,’ this is a layer (of bricks) ;—‘Sv4-,’ this is a layer of earth ;—‘h4!’ this is a layer (of bricks).</p>
+<p>9. There are thirteen utterings,—thirteen months are a year; thirteen in number are the layers of bricks and earth of the fire-altar: as great as Agni is, as great as is his measure, so great he thus builds him up. With butter he sacrifices—butter is the<sup id="fnref:p365-1"><a class="footnote-ref" href="#fn:p365-1">5</a></sup> same as Agni: it is Agni he thus builds up. With fivefold-taken (butter he offers),—the altar consists of five layers,—five seasons are a year, and the year is Agni: as great as Agni is, as great as is his measure, so great he thus builds him up. He offers raising (the spoon) upwards: he thus builds Agni upwards by means of the layers (of the altar).</p>
+<p>FourtH BRAHMANA.</p>
+<p>1. He then pours out jarfuls of water,—for the gods then said, ‘ Meditate ye (fetay)!’ whereby they doubtless meant to say, ‘Seek ye a layer (éitim)!’ Whilst meditating they saw the rain to be a (suitable) layer, and put it on that (altar-site); and in like manner does this (Sacrificer) now put it thereon.</p>
+<p>2. Jarfuls of water are (poured out); for rain is water: it is rain he thereby bestows on it. With an udumbara jar (he pours them on): the significance of this has been told ;—with a four-cornered one ;—four quarters there are: from all quarters he thus bestows rain thereon.</p>
+<p>3. Three jarfuls he pours out each time ',—threefold is Agni: as great as Agni is, as great as is his measure, with so much he thus bestows rain thereon.</p>
+<p>4. Twelve jarfuls of water he pours on the ploughed ground,—twelve months are a year, and the year is Agni: as great as Agni is, as great as is his measure, by so much he thus bestows rain thereon.</p>
+<p>5. On the ploughed ground he pours (water), whence it rains for (the benefit of) the ploughed land. Now were he only to pour it on the ploughed ground, and not on the unploughed, it would only rain for the ploughed land, not for the unploughed. And were he only to pour it on the unploughed ground, and not on the ploughed, it would only rain for the unploughed land, and not for the ploughed, He pours it both on the ploughed, and the unploughed, ground; whence it rains both for the ploughed, and the unploughed, ground.</p>
+<p>6. Three (jarfuls)! he pours both on the ploughed, and on the unploughed, ground ;—threefold is Agni as great as Agni is, as great as is his measure, with so much he thus bestows rain thereon.</p>
+<p>7. And, again, why he pours out jarfuls of water; —at that time the gods, being about to put him (Agni-Pragapati) together, in the first place put water into him; and in like manner does this one now, being about to put him together, in the first place put water into him.</p>
+<p>8. Three jarfuls he pours out each time,—threefold is Agni: as large as Agni is, as large as is his measure, by so much he thus puts water into him.</p>
+<p>9. Twelve jarfuls he pours on the ploughed ground,—twelve months are a year, and the year is Agni: as great as Agni is, as great as is his measure, by so much he thus puts water into him.</p>
+<p>10, On the ploughed ground he pours it: he thereby puts water into the vital airs. But were he to pour (water) only on the ploughed ground, and<sup id="fnref:p367-1"><a class="footnote-ref" href="#fn:p367-1">6</a></sup> not on the unploughed, there would be water only in (the channels of) the vital airs, and not in the other (parts of the) body. And were he to pour (water) only on the unploughed ground, and not on the ploughed, there would be water only in (the other parts of) the body, and not in the vital airs. He pours it both on the ploughed, and the unploughed, ground, whence there is water here both in (the channels of) the vital airs and in the body.</p>
+<p>11. Three (jarfuls) he pours both on the ploughed, and on the unploughed, ground ;—threefold is Agni: as great as Agni is, as great as is his measure, with so much he thus puts water into him.</p>
+<p>12, Fifteen jarfuls of water he pours out,—fifteenfold is the thunderbolt: by that fifteenfold thunderbolt of his he thus drives away all evil.</p>
+<p>13. He then sows all (kinds of) herb (-seed) ;—for the gods then said, ‘Meditate ye!’ whereby doubtless they meant to say, ‘Seek ye a layer!’ whilst meditating, they saw food to be a (suitable) layer, and put that on (or, into) him (Agni); and in like manner does this one now put it into him.</p>
+<p>14. It is (seed) of all herbs,—all herbs means all food ; he thus puts all (kinds of) food into him. Let him omit one of those kinds of food, and not eat thereof as long as he lives. By means of the udumbara jar (he sows the seed): the significance of this has been explained ;—with a four-cornered one,— there are four quarters: from all quarters he thus puts food into him (Agni). He sows it with anush/ubh (verses),—the Anush¢ubh (metre) is speech, and by means of speech (the mouth’) food is eaten.<sup id="fnref:p368-1"><a class="footnote-ref" href="#fn:p368-1">7</a></sup></p>
+<p>15. With three verses he sows each time 1,——threefold is Agni: as great as Agni is, as great as is his measure, with so much he thus puts food into him.</p>
+<p>16. With twelve verses he sows on the ploughed ground,—twelve months are a year, and the year is Agni: as great as Agni is, as great as is his measure, with so much he thus puts food into him.</p>
+<p>17. On the ploughed ground he sows, whence food ripens on ploughed ground. Were he to sow only on the ploughed ground, and not on the unploughed, food would only ripen on ploughed ground, not on unploughed; and were he to sow only on unploughed ground, and not on ploughed ground, food would only ripen on unploughed ground, and not on ploughed ground. He sows on both the ploughed, and the unploughed, ground: hence food ripens both on ploughed, and on unploughed, ground,</p>
+<p>18. With three (verses) he sows both on the ploughed, and on the unploughed, ground,—threefold is Agni: as great as Agni is, as great as is his measure, by so much he thus puts food into him.</p>
+<p>19. And, again, why he sows all (kinds of) herb (-seed),—the gods at that time, being about to put him (Agni-Pragapati) together, in the first place healed him by healing medicine; and in like manner does this one now, being about to put him together, first heal him with healing medicine.</p>
+<p>20. It is (seed) of all herbs ;—all herbs is the<sup id="fnref:p369-1"><a class="footnote-ref" href="#fn:p369-1">8</a></sup> same as all (kinds of) medicine: by all (kinds of) healing medicine he thus heals him.</p>
+<p>21. With three verses he sows each time,—threefold is Agni: as great as Agni is, as great as is his measure, with so much he thus heals him.</p>
+<p>22, With twelve verses he sows on the ploughed ground,—twelve months are a year, and the year is Agni: as great as Agni is, as great as is his measure, with so much he thus heals him.</p>
+<p>23. On the ploughed ground he sows: he thereby heals the vital airs. And were he to sow only on the ploughed ground, and not on the unploughed, he would only heal the vital airs, and not the other (parts of the) body; and were he to sow only on the unploughed, and not on the ploughed, ground, he would only heal the body, and not the vital airs: he sows both on the ploughed, and on the unploughed, ground; and thus he heals both the vital airs and the body.</p>
+<p>24. With three (verses) he sows both on the ploughed, and on the unploughed, ground,—threefold is Agni: as great as Agni is, as great as is his measure, with so much he thus heals him.</p>
+<p>25. Fifteen jarfuls of water he pours out, and with fifteen verses he sows,—that makes thirty,— the Virég (metre) consists of thirty syllables, and the Virdg (the far-shining, or far-ruling) is the whole food: the whole food he thus puts into him,</p>
+<p>26. [He sows, with Vag. S. XII, 75 seq.; R#kS. X, 97) ‘ The herbs first grown three ages before the gods',—the gods doubtless are the seasons,<sup id="fnref:p370-1"><a class="footnote-ref" href="#fn:p370-1">9</a></sup> and from them those (herbs) used to grow thrice, in spring, in the rainy season, and in the autumn ;— ‘of the brown ones will I ponder,—the brown one, doubtless, is Soma, and the herbs are related to Soma, and the Purusha (Pragdpati) is related to herbs? ;—‘ the hundred powers, —inasmuch as he here lives a hundred (years), and has a hundred merits, and a hundred energies, there are in him those hundred powers ;—‘ and seven, —he thereby speaks of those seven vital airs in the head.</p>
+<p>27. ‘Yours, O Mother, are a hundred powers, and yours a thousand growths,—inasmuch as {the plants) here are shooting out a hundredfold, and a thousandfold :—' Ye of a hundred virtues, render ye free from sickness this one of mine!’ that is, him whom I am now healing.</p>
+<p>28, These (verses) * have one and the same exthe gods before the three ages ;’—but is there any other example of ‘pura’ with the accusative? The author of the Brihmaza, on the other hand, takes ‘ triyugam pur4’ as adverbs independent of each other,—‘ formerly at three periods.’<sup id="fnref:p371-1"><a class="footnote-ref" href="#fn:p371-1">10</a></sup><sup id="fnref:p371-2"><a class="footnote-ref" href="#fn:p371-2">11</a></sup> planation with regard to this (Agni-Pragapati),— how he may heal him, and preserve him. They are anush/ubh verses,—the Anush¢ubh is speech, and speech is all healing medicine: by means of all healing medicine he thus heals him.</p>
+<p>29. Now, then, regarding the defined and the undefined (ceremonies) ;—with prayer he yokes two oxen, silently the others; with prayer he ploughs four furrows, silently the others; silently he puts on the grass-bush, with prayer he makes a libation thereon; silently he pours out the jarfuls of water, with prayer he sows.</p>
+<p>30. This Agni is Pragdpati, and Pragapati is both the defined and the undefined, the limited and the unlimited. Now whatever he does with prayer thereby he restores that form of his which is defined, limited ; and whatever he does silently, thereby he restores that form of his which is undefined, unlimited—-verily, whosoever, knowing this, performs thus, restores this whole and complete Pragdpati. The outer forms are defined, and the inner ones are undefined; and Agni is the same as an animal: hence the outer forms of the animal are defined, and the inner ones undefined.</p>
+<p>Tuirp ApuyAya, First BrAnMana.</p>
+<p>1. Built is the Garhapatya, unbuilt the Ahavantya; he then buys the king (Soma): the Garhapatya being this (terrestrial) world, the Ahavantya the sky, and Soma he that blows yonder, he thus places him (Vayu, the wind) between these two worlds; and hence he blows between these two worlds.</p>
+<p>2. And as to why he buys the king when the Garhapatya is built, and the Ahavantya unbuilt,— Agni is the body, and Soma the vital air: he thus places the vital air in the middle of the body, and hence that vital air is in the middle of the body.</p>
+<p>3. And, again, why he buys the king when the GArhapatya is built, and the Ahavantya unbuilt— Agni is the body, and Soma is the life-sap: he thus supplies the body with life-sap, and hence this body (of ours) is supplied with life-sap from end to end.</p>
+<p>4. Having bought the king, and driven him about, he then takes out the material for the guest-meal. With the Havishkv#t of that (ceremony) he releases speech. And in this way’ he interlinks the performance of the (Soma) sacrifice and the performance of the fire (altar) for the purpose of unity of performance, thinking, ‘ Uniform shall be this performance |’</p>
+<p>5. And, again, why he interlinks them,—Agni (the fire-altar) is the body, and the (Soma) sacrifice is the vital air: he thus places the vital air in the midst of the body, and hence that vital air is in the middle of the body.</p>
+<p>6. And, again, why he interlinks them,—Agni is the body, and the (Soma) sacrifice is the vital sap: he thus supplies the body with vital sap, and hence this body is supplied with vital sap from end to end. He then returns to the site of the Ahavantya.</p>
+<p>7. Now some sweep with the pal&amp;sa branch on both occasions}, saying, ‘Surely, on both occasions he builds (an altar).’ Let him, however, not do so; for by (building) the Garhapatya he settles, and by the Ahavantya he rises upwards: therefore let him not do so.</p>
+<p>8. And only on the Garhapatya (site) he throws saline soil, not on the Ahavantya; for the GArhapatya is this (terrestrial) world, and saline soil means cattle: he thus bestows cattle on this world, whence there are cattle in this world.</p>
+<p>g. And only on the Ahavantya (site) he places a lotus leaf, not on the Garhapatya; for the lotus leaf means water, and the Ahavantya the sky: he thus places the waters (vapours) in the sky. On both he<sup id="fnref:p374-1"><a class="footnote-ref" href="#fn:p374-1">12</a></sup> scatters sand; for sand means seed, and in both (fire-altars) fashioning (of Agni) takes place: ‘May he be fashioned from out of that seed!’ thus he thinks,</p>
+<p>10. He scatters it with two different formulas; for the Garhapatya is the world of men, and the Ahavantya is the world of the gods, and different indeed are the divine and the human. With the longer formula he scatters it on the Ahavantya, and with the shorter one on the G&amp;rhapatya, for longer is the life of the gods, and shorter the life of men. On the Garhapatya he scatters the sand before (the setting up of) the enclosing-stones ; for sand is seed ‘ May these be fashioned from out of that seed !’ thus he thinks.</p>
+<p>11. As to this they say, ‘If the enclosing-stones are the womb, and the sand is seed, and the sand is strown on the Garhapatya before (the setting up of) the enclosing-stones, how, then, is that seed of his not shed aside, (but) is received (by the womb)?’ Well, the saline soil is the amnion, and inasmuch as he strews first the saline soil, that seed of his is not shed aside, but is received by that amnion. He now addresses the enclosing-stones on the Ahavantya: the meaning of this has been explained4. He then scatters sand: sand being seed, that seed of his is not shed aside, but is received also by that womb.</p>
+<p>12. And only on the Ahavantya he strokes it (even) with two (verses) containing (the verb) ‘to grow %,’ not on the Garhapatya; for the Garhapatya is this (terrestrial) world, and the Ahavantya is the heavenly world; and this Sacrificer, being indeed</p>
+<p>1 VIL, 3,1, 14. * See paragraphs 45, 46. born in this world, is really intended to be born in the heavenly world: when he strokes (the sand) even on the Ahavantya with two (verses) containing (the verb) ‘to grow, and not on the Garhapatya, he causes him to be born in the heavenly world.</p>
+<p>13. He now puts clod-bricks thereon!,—that fire-altar is these worlds, and the clod-bricks are the regions: he thus places the regions into these worlds; whence there are those regions in these worlds.</p>
+<p>14. He takes them from outside the (site of the) fire-altar ; for those regions which are in these worlds are already possessed by him (Agni); and he now bestows on him those regions which are beyond these worlds.</p>
+<p>15. From outside the Vedi (he takes them) ;—the Vedi being this (earth), and those regions which are on this (earth) being already possessed by him, he now bestows on him those regions which are beyond this (earth).</p>
+<p>16. And, again, why he puts clod-bricks thereon,— when Pragfpati was disjointed, his vital sap flowed over all the regions (or, in all directions) ; and when the gods restored him * they, by means of these clod-bricks, put into him that vital sap; and in like manner does this one now put that vital sap into him.</p>
+<p>17. He takes them from outside (the site of) the fire-altar ; for the vital sap which is in these worlds is already possessed by him (Agni), and he now puts<sup id="fnref:p376-1"><a class="footnote-ref" href="#fn:p376-1">13</a></sup><sup id="fnref:p376-2"><a class="footnote-ref" href="#fn:p376-2">14</a></sup> into him that vital sap which flowed away beyond these worlds".</p>
+<p>18. From outside the Vedi (he takes them),—the Vedi being this (earth), and that vital sap which is in this (terrestrial) world being already possessed by him, he now puts into him the vital sap which flowed beyond this (earth).</p>
+<p>19. He takes them with the sacrificial (wooden) sword,-—the sword is a thunderbolt, and the thunderbolt means force, and this (earth) means wealth: by force he thus obtains wealth.</p>
+<p>20, From the front side he brings one, with (Vag. S. XII, 102), ‘May he not injure me who is the begetter of the Earth!’—the begetter of the Earth doubtless is Pragdpati (the lord of creatures and generation): thus, ‘May Pragadpati not injure me !’—'Or he of true ordinances who hath pervaded the sky, that is, ‘Or he of true ordinances who has created the sky;’—‘Or he who first begat the shining waters,—the shining waters doubtless are the men: thus, ‘he who first created men;’—'To the god Ka (who?) let us do homage by offering!’ Ka doubtless is Pragdpati, thus, ‘ To him let us do homage by offering!’ Having brought it he puts it on the body (of the altar-site) inside the enclosing-stones: he thereby puts into him (Agni) what vital sap had flowed away from him in the eastern direction, and also the eastern region itself he bestows upon him.</p>
+<p>21. Then (he fetches a clod) from the south, with (Vag. S. XII, 103), ‘Turn hither, O Earth, with<sup id="fnref:p377-1"><a class="footnote-ref" href="#fn:p377-1">15</a></sup> sacrifice, with milk!’ as the text, so the meaning; —Agni, sent forth, hath mounted thy skin;’ whatsoever is on this (earth) that is her skin; and that (skin) Agni mounts, when sent forth, when blazing forth. Having brought it he puts it on the body (of the altar) inside the junction of the (right) wing (and the body): he thereby puts into him (Agni) what vital sap had flowed from him in the southern direction, and also the southern region itself he bestows upon him.</p>
+<p>22. Then from behind (he fetches one, with Vag. S. XII, 104),‘O Agni, what in thee is pure, what brilliant, what clean, what meet for sacrifice,’—Agni doubtless is this (earth): of her he says this ;—‘that do we bring to the gods,’ that is, ‘ that we bring for this divine work.’ Having brought it he puts it on the body (of the altar) inside the junction of the tail (and the body): he thereby puts into him what vital sap had flowed away from him in the western direction, and also the western region itself he bestows upon him. Let him not take it exactly from the back (west) lest he should take the vital sap from the path of the sacrifice: he takes it from about there’.</p>
+<p>23. Then from the north, with (Vag. S. XII, 105), ‘Sap and strength have I taken from here®,— that is, ‘Sap and strength I take from here ;’—‘the womb of sacred law,’ the sacred law doubtless is the truth: thus, ‘the womb of the truth;’—‘the stream of the mighty,’ the mighty (buffalo, or<sup id="fnref:p378-1"><a class="footnote-ref" href="#fn:p378-1">16</a></sup> mahisha) doubtless is Agni, for he, being born here great (mahat), animated everything ;—‘May it accrue to me in the cows, in the bodies,—the body is the self: thus, ‘May it accrue to me both in the cows and in (my own) self ;"—' I leave behind decline, weakness, sickness!’ therewith he spreads the sand (by stroking): he thereby consigns to that (northern) region whatever decline, weakness, and sickness there is; whence hungry people (live) in that region, Having brought that (clod), he puts it on the body (of the altar) on the middle of the junction of the (left) wing (and the body): he thereby puts into him (Agni) what vital sap flowed away in the northerly direction ; and also the northern region itself he bestows upon him.</p>
+<p>24. These same (clods) are the regions ; he places them on all sides : he thus places the regions on all sides ; whence the regions are on every side. [He places the clods so] as to face each other from every side: he thereby places the regions to face each other from every side, and hence the regions face each other from every side. He places them separately, ‘settles'’ them separately, and separately pronounces the Stidadchas upon them; for separate from each other are the regions. Standing he places them, for the regions, as it were, stand ; and stronger, indeed, one is whilst standing.</p>
+<p>25. These same (clods) are bricks having special prayers (yagushmatt*}: on the body (of the altar) he places them, not on the wings and tail; for bricks having special prayers are placed on the body, not on the wings or tail.</p>
+<p>1 See p. 301, note 3. * See p. 1g3, note 1.</p>
+<p>26. As to this they say, ‘How do these (clod-bricks) come to be put on as baked, as heated (burnt) ones?’ Well, these (clods) are vital sap, and the vital sap (blood) is naturally-heated ; and, moreover, whatever comes in contact with Agni Vaisvanara, even thereby comes to be put on as baked, as heated.</p>
+<p>27. He then throws up the Uttara-vedi? (high-altar),—the Vedi is this (earth), the Uttara-vedi the sky, and the clod-bricks are the regions: thus when he puts on the clod-bricks between (the preparation of) the Vedi and (that of) the Uttara-vedi, he thereby places the regions between these two worlds; whence the regions are between these two worlds. He makes it either a yoke long on each side, or forty feet—whichever way he pleases. He then throws sand thereon: the meaning of this has been explained.</p>
+<p>28. He throws it on the Uttara-vedi ;—the Uttaravedi is the womb: he thus infuses seed into the womb; and the seed which is infused into the womb becomes generative. He covers the whole body (of the altar) with that (sand): he thus puts seed into the whole body*; whence the seed is produced from the whole body.</p>
+<p>29. [He throws it on the high-altar, with Vag. S, XH, 106-111; Rzk S. X, 140] ‘Thine, O Agni, is glory and vigour, —his glory (sravas) and vigour doubtless is the smoke, for that announces (sravaya) him in yonder world,—‘mighty shine forth the<sup id="fnref:p380-1"><a class="footnote-ref" href="#fn:p380-1">17</a></sup><sup id="fnref:p380-2"><a class="footnote-ref" href="#fn:p380-2">18</a></sup> flames, O rich-beamed one!’ that is, ‘the flames of (thee), the mighty one, shine forth, O thou, abounding in wealth!’—‘ With might, O wide-rayed one (thou bestowest) strength, worthy of song,’ might is power : thus, ‘ By (thy) power, O wide-rayed one, (thou givest) food worthy of song;'-—‘bestowest thou upon the worship, O sage!’ worship doubtless is the Sacrificer: thus,‘ Upon the worship thou bestowest, O sage!’</p>
+<p>30. ‘Pure-flamed, bright-flamed, for pure-flamed and bright-flamed he (Agni) is; ‘full-flamed, didst thou burst forth with light,’ that is, ‘ full-flamed shonest thou forth with light ;’—‘running about as their son thou helpest the two mothers,’ for as their son he does help the two mothers ;—‘thou fillest both spheres, the two spheres doubtless are these two, heaven and earth, and these two he indeed fills—with smoke yonder (sky), with rain this (earth).</p>
+<p>31. ‘Child of strength, knower of beings, in benedictions,’ that is, ‘child of strength, knower of beings, in praises,—‘delight thou, kindly in thoughts,’ that is, ‘shine thou, kindly in thoughts ;’ -—‘in thee have they brought together multiform nourishments,’ that is, ‘in thee have they brought together many-formed nourishments ; ’—‘ of wondrous help are the fair-born,’ as the text, so the meaning.</p>
+<p>32. ‘Ruling, O Agni, spread thou by beings’ ——the beings are men: thus, ‘Shining, O Agni, spread thyself by men!’—‘riches amongst us, O immortal!’ that is, ‘ bestowing wealth upon us, O immortal !’—‘Of beautiful form, shinest thou’— for he indeed shines, of beautiful form ;—‘ thou “fillest (us with) profitable! wisdom;’ that is, ‘thou fillest (us with) perennial wisdom.’</p>
+<p>33. ‘Him, the wise arranger of the cult,/— the cult is the sacrifice: thus, ‘him, the wise pre-parer of the sacrifice;’—‘ruling over great wealth, that is, ‘ruling in great wealth ;’-—‘the bestowal of good things,—prosperous, mighty (mah) nourishment, —that is, ‘the bestowal of good things; prosperous, ample {mahat) nourishment,’ — ‘givest thou, and profitable substance, that is, ‘givest thou, and perennial substance.’</p>
+<p>34. ‘[Thee,] the righteous, that is, ‘the truthful ;’—‘the mighty,’ the mighty (or buffalo) doubtless is Agni ;—‘ the all-remarkable,’ for he (Agni) is indeed remarkable to all ;—‘(thee), Agni, men have placed foremost for happiness,’ happiness doubtless is the sacrifice, and for the sacrifice they indeed place him foremost ;—-‘ thee, the hearer, the far-ruling, divine one, with song the human tribes;’ that is, ‘thee who hearest, thee, the far-ruling god, we men invoke.’</p>
+<p>35. Now this hymn of six verses is that same Agni Vaisvdnara; and it is in order to make a beginning (in the building of the altar) that that sand is scattered,—he thereby pours into it Agni Vaisvanara as seed ;—(he does so) with a six-versed hymn: six seasons are a year and the year is Vaisvanara (belonging to all men).</p>
+<p>36. As to this they say, ‘ If the seed is said to be seed what is its seed characteristic ?’—Let him say, ‘white ;’ for seed is white ;—or ‘speckled,’ for seed is, as it were, speckled.<sup id="fnref:p382-1"><a class="footnote-ref" href="#fn:p382-1">19</a></sup></p>
+<p>37. As to this they say, ‘As seed is moist, and he scatters dry sand, how does it become moist for him, after the manner of seed?’ Well, the metres are vital sap, and vital sap is moist; and inasmuch as he scatters that (sand) with metres, it is thus that it becomes moist for him, after the manner of seed.</p>
+<p>38. As to this they say, ‘ How does it come to be put on for him by means of the day and the night ?’ Well, day and night are two, and there are two (kinds of) seed, the white and the black: as black and white it is thus put on for him by means of the day and the night.</p>
+<p>39. As to this they say, ‘ How does that (sand), put on by the days and nights, become complete (or perfect) for him, neither deficient, nor superabundant ?’ Well, endless are the days and nights, and endless is the sand: it is thus that, put on by the days and nights, it becomes complete for him, neither deficient, nor superabundant. ‘ And wherefrom (is obtained) the oceanic (Samudriya?) metre?’ The ocean is endless, and the sand is endless; that is the oceanic metre.</p>
+<p>40. As to this they say, ‘How is that (sand) of his put on separately with different prayers?’ Well, prayer is thought; this thought, prayer, comes to be equal to the whole sand?: and thus that (sand) of his comes to be put on separately with different prayers,</p>
+<p>41. As to this they say, ‘ How does that (sand) of his come to be put on by all the metres ?’— Inasmuch as he scatters it with that hymn of six verses; for as many syllables as there are in the<sup id="fnref:p383-1"><a class="footnote-ref" href="#fn:p383-1">20</a></sup><sup id="fnref:p383-2"><a class="footnote-ref" href="#fn:p383-2">21</a></sup> seven metres, so many syllables there are in that hymn of six verses}: thus that (sand) of his comes to be put on by all the metres.</p>
+<p>42. And as to why he scatters sand,—that Agni (fire-altar) is Pragdpati, and Pragdpati is the whole Brahman. Now that sand is (put) in (the place of) the lost part of the Brahman; and that part of it which has not been lost is this fire-altar which is now being built: thus when he scatters sand he restores to him that lost part of the Brahman. That (sand which) he scatters is unnumbered, unlimited; for who knows how great is that lost part of the Brahman? And verily he who, knowing this, scatters sand, restores the whole, complete Prag4pati.</p>
+<p>43. As to this they say, ‘What is the number of these unnumbered sand grains?’ Let him say, ‘Two;’ for there are two kinds of sand, the white and the black; or Jet him say, ‘Seven hundred and twenty, for so many days and nights there are in the year; or ‘Two hundred and fifty-two,’ for so many syllables there are in that hymn of six verses; or ‘ Twenty-five, for seed is twenty-fivefold *.</p>
+<p>44. This same (sand represents) bricks with special prayers: he places it on the body (of the altar), not<sup id="fnref:p384-1"><a class="footnote-ref" href="#fn:p384-1">22</a></sup><sup id="fnref:p384-2"><a class="footnote-ref" href="#fn:p384-2">23</a></sup> on the wings and tail; for bricks with special prayers are placed on the body, not on the wings and tail. He does not ‘settle’ it, lest he should stop the seed, and generation.</p>
+<p>45. He then strokes it (the sand) even by means of two verses containing the verb ‘to grow:’ he thereby causes that infused seed to grow, whence the seed infused into the womb grows ;—with two (verses) relating to Soma (he strokes the sand); for Soma is breath: he thus puts breath into the seed; whence the infused seed becomes possessed of breath. But, indeed, were it to come forth without breath it would become putrid; and this indeed is the Sddadohas?! in this case; for Soma is breath, and the Sfidadohas is breath.</p>
+<p>46. [Vag. S. XII, 112, 113; Ack S.I, 91, 16, 18] ‘Grow thou! let manly power gather in thee from all sides, O Soma!’ manly power doubtless is seed; thus, ‘Grow thou! let seed gather in thee from every side, O Soma!'—‘ Be thou in the gathering of strength!’ in food doubtless is strength ; thus, ‘be thou in the gathering of food !’— ‘Let the drinks, let the forces gather in thee!’ —drink doubtless means vital sap, and in food are forces: thus, ‘let vital sap, let food gather itself in thee!’—‘and manly powers in thee, the overcomer of enemies;’ that is, ‘and seed in thee, the overcomer of evil ;'—‘ growing, O Soma, for the sake of immortality, he thereby lays immortality into the generative power, whence generative power is immortal;—‘gain thou the highest glory in the heavens!’ his highest glory<sup id="fnref:p385-1"><a class="footnote-ref" href="#fn:p385-1">24</a></sup> in the heavens doubtless is the moon, for that one causes him to be celebrated in yonder world’. With two (verses) he makes him grow, a gayatrt and a trishéubh one,—the significance of this has been explained.</p>
+<p>47. Now then the (mystic) correspondence,—four clod-bricks he puts on; with a six-versed (hymn) he scatters (the sand); with two (verses) he makes (the seed) grow; that makes twelve,—twelve months are a year, and the year is Agni: as great as Agni is, as great as is his measure, so great does this become.</p>
+<p>Szconp BrAHMana.</p>
+<p>1. Having smoothed (the sand) down with the two verses containing (the verb) ‘to grow, and returned (to the hall) he proceeds with the guest offering. Having performed the guest offering, he proceeds with the Pravargya and the Upasad?*. Having performed the Pravargya and the Upasad, they appease that (first) layer on the (red ox-)skin. And as to why on a skin: for the obtainment of the forms, the skin being outward form ;—on the hairy side: for the obtainment of the forms, hair being outward form ;—on a ruddy (skin): for the obtainment of all forms, all forms (colours being contained) in the ruddy ;—on (the skin) of an ox: for the obtainment of Agni’s forms, the ox being the same as Agni; —on (the skin spread) with the neck towards the east, for that (tends) godward.<sup id="fnref:p386-1"><a class="footnote-ref" href="#fn:p386-1">25</a></sup><sup id="fnref:p386-2"><a class="footnote-ref" href="#fn:p386-2">26</a></sup></p>
+<p>2. He spreads it in front of the GArhapatya, on the Vedi, with the hairy side upwards, and the neck towards the east: thereon they appease that layer. Now he sprinkles (the bricks);—when he sprinkles, he thereby makes it pure, sacrificially clean ;—with clarified butter (he sprinkles), for that is pure, sacrificially clean; and also with the view of its being unsurpassed’, for no other sacrificial food is sprinkled with ghee;—silently {he sprinkles), for what is (done) silently is undefined, and the undefined is everything: by means of everything he thus makes it pure, and sacrificially clean; and also with the view of its being unsurpassed, for no other sacrificial food is sprinkled silently.</p>
+<p>3. And, again, why he sprinkles,—this (layer of bricks) is sacrificial food, and as such he bastes it ?; for whatever sacrificial food is buttered, and basted, that is palatable and sacrificially clean. With ghee (he bastes it), for sacrificial food is basted with ghee; silently (he does so), for silently sacrificial food is basted ;—by means of stalks of Kusa grass, for these are pure, and sacrificially clean ;—by means of the tops, for the top is sacred to the gods.</p>
+<p>4. As to this they say, ‘When he sprinkles only the first layer, how does that whole fire-altar of his come to be sprinkled, how does it come to be led forward on the skin, and how led forward by the horse #?’ Inasmuch as in this (layer) he (symbolically)* sprinkles the bricks of all the jayers; and<sup id="fnref:p387-1"><a class="footnote-ref" href="#fn:p387-1">27</a></sup><sup id="fnref:p387-2"><a class="footnote-ref" href="#fn:p387-2">28</a></sup><sup id="fnref:p387-3"><a class="footnote-ref" href="#fn:p387-3">29</a></sup><sup id="fnref:p387-4"><a class="footnote-ref" href="#fn:p387-4">30</a></sup> thus indeed that whole fire-altar of his comes to be sprinkled, and led forward on the skin, and led forward by the horse. They lift up this (first) layer’.</p>
+<p>5. He (the Adhvaryu) then says (to the Hotv4), ‘Recite to the fires being led forward!’ For at that time when the gods were setiing out to spread the sacrifice, the Rakshas, the fiends, sought to smite them, saying, ‘Ye shall not sacrifice! ye shall not spread the sacrifice!” Having made those fires, those bricks, to be sharp-edged thunderbolts, they hurled these at them, and laid them low thereby; and having laid them low, they spread that sacrifice in a place free from danger and devilry.</p>
+<p>6. Now, what the gods did is done here——even now those Rakshas are indeed smitten by the gods themselves ; and when he nevertheless does this, it is because he thinks, ‘I must do what the gods did.’ And so, having made those fires, those bricks, to be sharp-edged thunderbolts, he hurls them at whatever Rakshas, whatever evildoers there may be, and lays them low thereby; and having laid them low, he spreads the sacrifice in a place free from danger and devilry.</p>
+<p>7. And as to why (he recites) to the fires,-—it is because there are here many fires, to wit, those layers; and as to (his reciting) to them being led forward (pra-har), it is because he hurls (pra-har) them forward (as thunderbolts).<sup id="fnref:p388-1"><a class="footnote-ref" href="#fn:p388-1">31</a></sup></p>
+<p>8. Now some recite (V4g. S. XH, 50), ‘The Agnis Purtshyas, together with those of the streams,—a form of starting’, Let him not do so; let him recite g4yatri verses addressed to Agni, and relating to (objects of) desire: (V4g. S. XII, 115; Ak S, VIII, 11, 7), ‘Hither may Vatsa lead thy mind even from the highest seat, O Agni, with the song desirous of thee !'"—(Va4g. S. XII, 116; Atk S. VIII, 43, 18), ‘To thee, O Agni, best of Atigiras, all good homesteads have laid themselves out for (the obtainment of) their desire.’—({Vag. S. XII, 117), ‘Agni, the one all-ruler, shineth in the beloved homes, the (object of) desire of all that is and shall be.’</p>
+<p>g. Verses addressed to Agni he recites for the obtainment of Agni’s forms ;—and such as relate to desire, for the obtainment of his desires ;—GaAyatri ones,—Apni is Gayatra: as great as Agni is, as great as is his measure, with so much he thus pours him forth as seed ;—with three (verses),—Agni is threefold : as great as Agni is, as great as is his measure, with so much he thus pours him forth as seed. These (three), with the (first and last verses) recited thrice, amount to seven,—of seven layers consists the fire-altar*, seven seasons are a year, and the year is Agni: as great as Agni is, as great as is his measure, so great does this become. He recites in a low voice, for here in the sacrifice seed is (cast), and seed is cast silently. He (the Hots) marches reciting behind (the bricks carried by the attendants); he thus marches, defending the sacrifice by the metres from behind.</p>
+<p>1 See VII, 1, 1, 23. 4 See p. 249, note 3.</p>
+<p>10. And in front they lead a white horse, For at that time the gods were afraid lest the Rakshas, the fiends, should smite them here. They saw that thunderbolt, even yonder sun; for that horse is yonder sun: having driven off the Rakshas, the fiends, in front, by that thunderbolt, they obtained well-being in a place free from danger and devilry. They arrive at the (site of) the fire-altar; south of the tail {of the altar) they set down the layer (of bricks); from the north they make the horse step (on the site of the altar).</p>
+<p>11, They lead it eastward on the left (north) side of the altar, inside the enclosing-stones, whereby they ward off evil from the eastern region; then southward, whereby they ward off evil from the south; then westward, whereby they ward off evil from the western region; then northward, whereby they ward off evil from the northern region. Having thus warded off the Rakshas, the fiends, from all the regions, he sets it (the horse) free towards north-east: the significance of this has been explained.</p>
+<p>12. Whilst it goes westward he makes it smell (kiss) that layer (of bricks) ;—that horse is yonder sun, and those bricks are the same as all these creatures (on earth): thus even as he makes (the horse) smell, so yon sun kisses these creatures’. And hence, by Pragdpati’s power, every one now thinks, ‘I am!’ And as to why he makes it smell while going west-<sup id="fnref:p390-1"><a class="footnote-ref" href="#fn:p390-1">32</a></sup><sup id="fnref:p390-2"><a class="footnote-ref" href="#fn:p390-2">33</a></sup></p>
+<p>13. And, again, why he makes it smell! ;—that horse is yonder sun, and those naturally-perforated (bricks) are these worlds ; and even as he makes it smell, so yonder sun strings these worlds to himself onathread?. And as to that thread, the significance of that (will be explained) further on.</p>
+<p>14. And, again, why he makes it smell ;—Agni went away from the gods; he entered the water. The gods said to Pragapati, ‘Go thou in search of him : to thee, his own father, he will reveal himself’ He became a white horse, and went in search of him. He found him on a lotus leaf, having crept forth from the water. He eyed him, and he (Agni) scorched him: hence the white horse has, as it were, a scorched mouth*, and indeed is apt to become weak-eyed. He (Agni) thought he had hit and hurt him, and said to him, ‘I grant thee a boon!"</p>
+<p>15. He (Pragdpati) said, ‘Whoever shall seek thee in that form (of a white horse), shall find thee!’ And, accordingly, he who seeks him (Agni) in that form, finds him; and having found him, he then builds him up.</p>
+<p>16. It should be a white (horse), for that is a form of him (the sun) who burns yonder. If he cannot obtain a white one, one that is not white might do; but a horse it should be. If he cannot obtain a horse, even an ox might do, for the ox is of Agni’s nature, and Agni is the repeller of all evils,<sup id="fnref:p391-1"><a class="footnote-ref" href="#fn:p391-1">34</a></sup><sup id="fnref:p391-2"><a class="footnote-ref" href="#fn:p391-2">35</a></sup></p>
+<p>t7. Now, then, as to the mounting? (of the altar). Now some mount it from the front (east) towards the back, or from the back towards the front: let him not do so; for that Agni (the fire-altar) is an animal; and if one mounts an animal (ox) from the front towards the back, it strikes him with its horns; and if he mounts it from the back towards the front, it does so with its feet. Let him mount it only by the middle body*; for the animal which people mount by the (middle) body, carries them forward, and does not hurt them. From the left (north) side (he should mount it), for any animal which people mount they mount from the left side. By mounting the (body of the) altar from the left side, and performing the work connected with the Uttara-vedi, he takes hold of Agni in the (middle) body (or, into himself); and having taken Agni into his own self, he sings the ‘true hymn,’ He puts a lotus-leaf on (the altar); thereof further on.</p>
+<p>18. Now that horse they lead about when evening is closing in; for at that time the gods were afraid lest the Rakshas, the fiends, should there smite that (Agni, or altar) of theirs. They made that thunderbolt, to wit, yonder sun, his protector, for that horse is yonder sun; and in like manner does this one now make that thunderbolt his (Agni’s) protector. . 19. He leads it about towards the setting of the sun; for he {the sun) is manifestly his protector by day; and the Rakshas are the associates of the<sup id="fnref:p392-1"><a class="footnote-ref" href="#fn:p392-1">36</a></sup><sup id="fnref:p392-2"><a class="footnote-ref" href="#fn:p392-2">37</a></sup> night : for the night he thus makes that thunderbolt his protector. He leads it about on every side; on every side he thus makes that thunderbolt his protector. Thrice he leads it about: he thus makes that thunderbolt his (Agni’s) threefold protector. He then lets it loose towards north-west: the purport of this has been explained. It afterwards returns (to the sacrificial ground): the purport of this (will be explained) further on.</p>
+<p>THE BUILDING OF THE ALTAR.</p>
+<p>THE FIRST LAYER.</p>
+<p>Fourtu Apuydya. First BriuMana.</p>
+<p>1. Being about to build Agni (the fire-altar), he takes him up into his own self; for from out of his own self he causes him to be born, and wherefrom one is born, suchlike he becomes. Now were he to build up Agni without taking him up into his own self, he would beget man from man, mortal from mortal, one not freed from sin from one not freed from sin ; but when he builds up Agni after taking him up into his own self, he causes Agni to be born from Agni, the immortal from the immortal, the sinless from the sinless,</p>
+<p>2. He takes him in (by muttering, Vag. S. XIII, 1), ‘Within me 1 first take Agni,’ he thereby first takes Agni into his own self;—‘for increase of wealth, for healthy progeny, for vigorous manhood!’ and hereby he takes all blessings to himself;—‘and may the deities stand by me!’ and hereby he takes all the gods to himself; and thus he takes into his own self all that he is about to generate from his own self. Having taken Agni into his own self whilst standing, he builds him up sitting ;—-Agni is an animal: hence the animal, having received the foetus standing, gives birth after lying down.</p>
+<p>3. He now sings the Satya SAman! (true hymn). For the gods then said, ‘Let us make the truth (satya) his mouth (or beginning): thus we shall become the truth, truth will turn unto us, and true will become that wish of ours for which we are about to perform this rite!’</p>
+<p>4. They sang that ‘true hymn’ at the outset, and thus made the truth his (Agni’s) mouth; and they became the truth; the truth turned unto them, and true became that wish of theirs for which they performed this rite.</p>
+<p>5. And in like manner when the Sacrificer now, at the outset, sings the ‘true hymn,’ he thereby makes the truth his (Agni’s) mouth ; and he (himself) becomes the truth; and truth turns unto him ; and true becomes that wish of his for which he performs this rite.</p>
+<p>6. Now that truth is the same as the waters, for the waters are the truth. Hence they say, ' Whereby * the waters flow, that is a form of the truth.’ It is the waters indeed that were made first of this universe hence when the waters (rains) flow, then everything whatsoever exists is produced here.</p>
+<p>7. He then puts down a lotus-leaf (in the centre of<sup id="fnref:p394-1"><a class="footnote-ref" href="#fn:p394-1">38</a></sup><sup id="fnref:p394-2"><a class="footnote-ref" href="#fn:p394-2">39</a></sup> the altar-site);—the lotus-leafis a womb: he hereby puts a womb to it (for Agni to be born from).</p>
+<p>8, And, again, why he puts down a Iotus-leaf ;— the lotus means the waters, and this earth is a leaf thereof: even as the lotus-leaf here lies spread on the water, so this earth lies spread on the waters, Now this same earth is Agni’s womb, for Agni (the fire-altar) is this earth, since thereof the whole Agni is built up: it is this earth he thus lays down. He lays it down so as not to be separated from the truth: he thereby establishes this earth on the truth; —hence this earth is established on the truth; and hence the truth is this earth, for this earth is the most certain of these worlds, g. [He lays it down, with Vag. S. XIII, 2] ‘The waters’ back thou art, the womb of Agni,’ for this earth is indeed the back of the waters, and the womb of Agni;—‘around the swelling ocean,’ for the ocean indeed swells around this earth ;— ‘growing great on the lotus,’ that is, ‘ growing, flourish thou on the lotus;’—‘spread out with the extent, with the breadth, of the sky!’ with this he strokes along (the leaf),—for this Agni is yonder sun, and no other extent but that of the sky is able to contain him: he thus says (to the leaf), ‘Having become the sky, contain him!’ He lays it down with a Svardg verse, for self-rule (svar4gya) belongs to the waters. Having ‘settled’ it, he pronounces the Sidadohas‘ upon it: the significance of this has been explained.</p>
+<p>10, He then puts the gold plate* thereon. Now<sup id="fnref:p395-1"><a class="footnote-ref" href="#fn:p395-1">40</a></sup><sup id="fnref:p395-2"><a class="footnote-ref" href="#fn:p395-2">41</a></sup> this gold plate is yonder sun, for he shines over all the creatures here on earth ; and ‘ro#as’ (shine) they mystically call ‘rukma’ (gold plate), for the gods love the mystic: he thus lays down yonder sun (on the altar). It is golden, and round, with one and twenty knobs,—the significance of this has been explained. He puts it down with the knobs pointing downward ; for the knobs are his (the sun’s) rays, and his rays (shine) downwards.</p>
+<p>11. He puts it down on the lotus-leaf ;—the lotus-leaf is a womb: in the womb he thus places him (Agni).</p>
+<p>12. And, again, why he puts it on the lotus-leaf ;— the lotus-leaf is a foundation, for the lotus-leaf is this earth, and this earth is the foundation: he who is not settled on this earth, is unsettled even as one who is far away. Now by means of his rays that (sun) is settled on this earth: he thus settles him (Agni) on this earth, as his foundation.</p>
+<p>13. And, again, why he puts it on the lotus-leaf. When Indra had smitten Vitra, he, thinking that he had not laid him low, entered the waters. He said to them, ‘I am afraid: make ye a stronghold for me!’ Now what essence of the waters there was that they gathered upwards (on the surface), and made it a stronghold for him ; and because they made (kar) a stronghold (p(4) for him, therefore it is ‘ pashkara ;’ ‘pishkara’ being what is mystically called ‘ pushkara’ (lotus-leaf), for the gods love the mystic. Now when he puts it (the gold plate) on the lotus-leaf, he then establishes him (Agni) in that essence which the waters gathered together for him (Indra), and in that stronghold which they made for him.</p>
+<p>14. [He puts it down, with Vag. S. XIII, 3} ‘The Brahman first born in front;’ the Brahman doubtless is yonder sun, and he is born day by day in front (in the east)+—~‘from the summit! he, the longing, overspread the shining,’ the summit doubtless is the middle, the shining ones are these worlds, and the longing one is yonder sun,— he is the longing one inasmuch as he longed to be born; and in rising he overspreads‘ these (worlds) from the summit, from the middle ;—‘he (overspread) the nighest extents of the deep,’ his nighest extents of the deep doubtless are the regions, for he (the sun) does extend nigh to them ;—‘ the womb of the existent and of the non-existent did he overspread |’ the womb of the existent and of the non-existent doubtless are these worlds; for both what exists and what does not exist is born from these worlds. He puts it on with a trish¢ubh verse, for yonder (sun) is related to the Trish¢ubh*. Having ‘ settled ’ it, he pronounces the Siidadohas* verse upon it: the significance of this has been explained.</p>
+<p>15. He then Jays the (gold) man thereon,—he is Pragapati, he is Agni, he is the Sacrificer. He is made of gold, for gold is light, and fire is light; gold is immortality, and fire is immortality. It is a man (purusha), for Pragdpati is the Man.<sup id="fnref:p397-1"><a class="footnote-ref" href="#fn:p397-1">42</a></sup><sup id="fnref:p397-2"><a class="footnote-ref" href="#fn:p397-2">43</a></sup><sup id="fnref:p397-3"><a class="footnote-ref" href="#fn:p397-3">44</a></sup><sup id="fnref:p397-4"><a class="footnote-ref" href="#fn:p397-4">45</a></sup><sup id="fnref:p397-5"><a class="footnote-ref" href="#fn:p397-5">46</a></sup></p>
+<p>16, And, again, why he lays down the man, When Pragapati was relaxed, his pleasing form went out from within ; when it had gone out of him, the gods left him. When the gods restored him, they put that pleasing form into him, and the gods were pleased with that (form) of his; and inasmuch as the gods were pleased (ram) with that pleasing (ramya) form of his, it is called ‘ hiramya;’ ‘ hiramya’ being what is mystically called ‘hiramya’ (gold), for the gods love the mystic. And in like manner does this (Sacrificer) now put that pleasing form into him (Agni), and the gods are pleased with that (form) of his. But that pleasing form of his is the vital air: it is that vital air he thus puts into him,</p>
+<p>17, He lays him on the gold plate, for the gold plate is yonder sun: that same man who is in that (sun’s) disk, it is him he now lays down (on the altar).</p>
+<p>18. He lays him down on his back! ;—for the gods at that time said, ‘If we lay down these two? both looking hitherwards, they will burn up everything here ; and if (we lay) both so as to be turned away from here, they will give warmth only in the opposite direction; and if facing each other, then there will be light only between those two, and they will injure each other.’ They laid down the one so as to look hitherwards, and the other so as to look -away from here: that one (the sun), the gold disk, looking downwards, gives warmth by his rays, and<sup id="fnref:p398-1"><a class="footnote-ref" href="#fn:p398-1">47</a></sup><sup id="fnref:p398-2"><a class="footnote-ref" href="#fn:p398-2">48</a></sup> that man (tends) upward by his vital airs’. He lays him down (with the head) towards the east, for (with the head) towards the east this Agni (the fire-altar) is built up.</p>
+<p>19. [He lays him down, with Vag. S. XIII, 4; Rk S, X, 121, 1] ‘Hiraxyagarbha came first into existence,’ for that golden child did come first into existence ;—‘ born he was the one lord of being;’ for he indeed was born as the one lord of all this being ;—‘he upholdeth this earth and the sky,’ for he (the sun} does uphold both the sky and the earth;—‘to the god Ka let us do homage by offering!’ Ka (Who ?) is Pragapati: thus, ‘let us do homage to Him by offering!’</p>
+<p>20. [V4g. S. XIII, 5; Azk S, X, 17, 11] ‘The drop leaped along the earth and sky;’ the drop is yonder sun, and he leaps both to the sky and to the earth—thus (in rising) to that (sky), and thus {in setting) to this (earth) ;—‘along this seat, and that which was afore;’ that is, to this world, and to that one; or this (Ahavantya altar) which is now being built, and that (Garhapatya altar) which yonder was built before ;—‘ (the drop) moving along the common seat;’ for he (the sun) moves along that common seat;—‘the drop'l offer along the seven hotrds;’ the drop is yonder sun; and the seven hotras are the regions: he thus establishes yonder sun in the regions.</p>
+<p>21. With two (verses) he lays him down ;—two-footed is the Sacrificer, and the Sacrificer is Agni as great as Agni is, as great as is his measure, with so much he thus lays him down ;—-with two trishéubh<sup id="fnref:p399-1"><a class="footnote-ref" href="#fn:p399-1">49</a></sup> verses, for he (the sun) is related to the Trishéubh. Having ‘settled’ him, he pronounces the Sidadohas on him: the significance of this has been explained.</p>
+<p>22. He then sings a Saman. For the gods, having laid down that man, then saw him (looking) even suchlike as yonder dry plank.</p>
+<p>23. They said, ‘Think ye upon this, how we may put vigour into this man!’ They said, ‘Meditate ye (4etay)!’ whereby, doubtless, they meant to say, ‘Seek ye to build up (4itim ish)! seek ye how we shall put vigour into this man!’</p>
+<p>24. Whilst meditating, they saw this Saman, and sang it, and thereby put vigour into him; and in like manner does this (Sacrificer) thereby put it into him: he sings on the man, he puts vigour into the man ;— he sings on the bright one’, for Agni is all bright things. After he has laid him down, let him not walk round him in front, lest that Agni should injure him.</p>
+<p>25. He (the Sacrificer) then stands by (the gold man) worshipping him with the Sar pan4ma (serpentnamed) formulas. The serpents doubtless are these worlds, for these glide along (sarp) with everything here whatsoever there is; and Agni is no other than the self (body) of all the gods. They, the gods, having laid down (on the altar) that self of theirs, were afraid lest these worlds should glide away with that self of theirs.</p>
+<p>26. They saw those Sarpanama and worshipped with them; by these (verses) they stopped these worlds for him, and caused them to bend themselves; and because they caused them to bend (nam) them-<sup id="fnref:p400-1"><a class="footnote-ref" href="#fn:p400-1">50</a></sup> selves, therefore (the formulas are called) Serpan4ma. And in like manner does the Sacrificer, when he stands by worshipping with the Sarpanama formulas, stop these worlds for him, and cause these worlds to bend themselves ; and so they do not glide away with that self of his,</p>
+<p>27. And, again, why he stands by worshipping with the Sarpan4ma formulas ;—the serpents are these worlds, for whatever creeps (sarp), creeps in these worlds. Now when he worships with the Sarpanama formulas —whatever fiend there is in these worlds, whatever devourer, whatever ogress,—all that he thereby appeases.</p>
+<p>28. [V4g.S. XIII, 6-8] ‘Homage be to the serpents, whichever are on earth, and they that are in the air, and they that are in the sky, to those serpents be homage!’ whatever serpents there are in these three worlds to them he thereby does homage.</p>
+<p>29. ‘They that are the darts of demons, for some (of the serpents), sent by demons, bite ;— ‘and those on the trees, and those which lie in holes, to those serpents be homage!’ he thereby does homage to the serpents that lie both in trees, and in holes,</p>
+<p>30. ‘Or those that are in the luminous sphere of the sky; or those in the rays of the sun; those by which abode is made in the waters, to those serpents be homage!’ he hereby does homage to them wheresoever they are. He does so by ‘homage, homage,’ for homage is sacrifice (worship): by sacrifice, by homage, he thus worships them. Let him therefore not say ‘homage be to thee,’ to one not worthy of sacrifice, for it would be just as if he said ‘ sacrifice (or, worship) be to thee |’</p>
+<p>31. With three (formulas) he worships,—three are these worlds, and threefold, also, is Agni: as great as Agni is, as great as is his measure, by so much he thus stops these worlds (from moving); and by so much does he appease everything here. Standing he worships, for these worlds stand, as it were; and besides, while standing one is stronger.</p>
+<p>32. Thereupon, having sat down he offers on (the gold man) with fivefold-taken ghee,—the significance of this has been explained. On each side (of the fire he offers), moving round: he thus gratifies him (Agni) with food from all quarters.</p>
+<p>33. And, again, why he offers thereon. The gods, having laid down that body of theirs, now were afraid lest the Rakshas, the fiends, should smite that (body) of theirs. They saw those Rakshas-killing counter-charms 1,—{Vag. S. XIII, 9-13; Ark S. IV,<sup id="fnref:p402-1"><a class="footnote-ref" href="#fn:p402-1">51</a></sup> 4, 1-5), ‘Put forth thy power, like a broad army!’ slayers of Rakshas are the counter-charms having, by means of these counter-charms, repelled the Rakshas, the fiends, in every quarter, they (the gods) restored that body in a place free from danger and devilry; and in like manner this Sacrificer, having, by means of these counter-charms, repelled the Rakshas, the fiends, in every quarter, now restores that body (of Agni) in a place free from danger and devilry.</p>
+<p>34. He offers with ghee; for the ghee is a thunderbolt; by the thunderbolt he thus repels the Rakshas, the fiends ;— with fivefold-taken (ghee),— of five layers consists the fire-altar ; five seasons are a year, and the year is Agni: as great as Agni is, as great as is his measure, with so much he thus repels the Rakshas, the fiends ;—with (five) verses addressed to Agni, for the Rakshas-killing light is Agni: by Agni he thus repels the Rakshas, the fiends ;—with trish¢ubh verses,—the Trishfubh is a thunderbolt: by the thunderbolt he thus repels the Rakshas, the fiends. On each side (he offers) moving round: in every quarter he thus repels the Rakshas, the fiends.</p>
+<p>35. Behind the altar (he offers) while seated with his face towards the east; then on the left (north) side (looking) to the south ; then in front (looking) to the west; then going round behind, (he offers) on the right (south) side while sitting with his face towards the north. Thus (he moves) to the right, for<sup id="fnref:p403-1"><a class="footnote-ref" href="#fn:p403-1">52</a></sup> that (leads) to the gods, Thereupon, going back, (he offers) while sitting behind, with his face towards the east; and in this way that performance of his takes place towards the east.</p>
+<p>36. He then lays down two offering-spoons,—the offering-spoons are arms*: it is his arms he thus restores to him (Agni). And as to why offering-spoons (are laid down), it is because the arms are offering-spoons,— that bow] and the handle are two, for there are two of these arms. He lays them down at the (left and right) sides, for these arms (of ours) are at the sides.</p>
+<p>37- On the right (south) side he lays down one of karshmarya (gmelina arborea) wood. For at that time the gods were afraid lest the Rakshas, the fiends, should destroy their sacrifice from the south. They saw that Rakshas-killing tree, the Karshmarya: having by that tree repelled the Rakshas, the fiends, on the south, they spread that sacrifice in a place free from danger and devilry. And in like manner the Sacrificer, having by that tree repelled the Rakshas, the fiends, on the south, now spreads that sacrifice in a place free from danger and devilry. It (the spoon) is filled with ghee ;—the ghee is a thunderbolt: it is by the thunderbolt he thus repels the Rakshas, the fiends, on the south.</p>
+<p>38. On the left (north) side he then Jays down one of udumbara (ficus glomerata) wood; for the Udumbara means strength, life-sap: strength, life-sap he thus puts into him. It is filled with sour<sup id="fnref:p404-1"><a class="footnote-ref" href="#fn:p404-1">53</a></sup><sup id="fnref:p404-2"><a class="footnote-ref" href="#fn:p404-2">54</a></sup> curds,—sour curds are life-sap : it is life-sap he thus puts into him.</p>
+<p>39. And, again, why he lays down two offering-spoons. When Pragdpati was relaxed, Agni took his (Pragapati’s) fiery spirit, and carried it off to the south, and there stopped ; and because after carrying (karsh) it off he stopped (ud-ram), therefore the K4rshmarya (sprang up). And Indra took his (Pragapati’s) vigour and went away to the north : it became the Udumbara tree.</p>
+<p>40. He (Pragdpati) said to those two, ‘Come ye to me, and put back into me that (substance) of mine wherewith ye have gone off !’—‘ Well then, bestow thou ali food here on us two!’ they said Well then, join me, becoming these two arms of mine !'— ‘So be it!’ He bestowed all food on them, and they joined him, becoming those two arms of his: hence it is by the arms that food is made, and by means of the arms that it is eaten, for he (Pragapati) bestowed all food on the two arms.</p>
+<p>41. The karshmarya one he lays down on the right side, with (Vag. S. XIII, 13), ‘By Agni’s fiery spirit I settle thee !'"—that fiery spirit of his (Prag4pati’s) which Agni then took and carried off to the south, he now puts back into him.—‘Agni, the head, the summit of the sky, he, the Jord of the earth, animates the seeds of the waters, for Agni indeed is this (spoon). With a Gayatri verse (he performs),—Agni is Gayatra: as great as Agni is, as great as is his measure, with so much he thus lays down that (spoon). It is filled with ghee, for ghee belongs to Agni: with his own share, with his own life-sap he thus gratifies him.</p>
+<p>42. He then lays down the udumbara one on the left (north) side, with (Vag. S. XIII,14), ‘By Indra’s vigour I settle thee!’ that vigour of his (Pragapati’s) which Indra then took and went away to the north, he now puts back into him.—(Vag. S. XIII, 15; Ark S. X, 8, 6), ‘Thou hast become the leader of the sacrifice, and of the sphere to which thou tendest with propitious teams; the light-giving head hast thou lifted to the sky; thy tongue, O Agni, hast thou made the bearer of the offering ;’"—Indra indeed is this (spoon). And as to its being a verse addressed to Agni, it is because it is the performance of Agni (the fire-altar) ;—and a trish¢ubh one, because Indra is connected with the Trish¢ubh ; and Agni includes Indra and Agni: as great as Agni is, as great as is his measure, with so much he thus lays it down. Moreover, all the gods are Indra and Agni, and Agni belongs to all the deities: as great as Agni is, as great as is his measure, with so much he thus lays it down. It is filled with sour curds, for sour curds belong to Indra: with his own share, with his own life-sap he thus gratifies him.</p>
+<p>43. Indra and Agni indeed are those two arms of his (Pragapati’s): they join him with fiery spirit and vigour. Where he (the Sacrificer) touches (the ground with his arms), whilst viewing intently the gold man with his breast close to him’, there he<sup id="fnref:p406-1"><a class="footnote-ref" href="#fn:p406-1">55</a></sup> (the Adhvaryu) makes a mark and lays down those (spoons) ; for that is the place of those two (arms).</p>
+<p>44. Now some lay them down sideways (from south to north), saying, ‘Sideways run these two arms (of ours).’ Let him not do so, but let him lay them with the bowl towards the front (east), for this Agni (altar) is built with the head towards the front; and, besides, in this way the arms are stronger. Separately he lays them down, separately he ‘settles’ them, and separately he pronounces the Sddadohas verse on them; for separate are these two arms,</p>
+<p>45. As to this they say, ‘Let him make no arms to this (gold) man}, lest he should cause him to be redundant ; for these two spoons are (in lieu of) his arms,’ Let him nevertheless make (him with arms), for those two spoons are (merely) after the manner of the two arms. Moreover, those two (arms of Agni) are wings; and whatever forms, whatever stomas, whatever presh¢kas, whatever metres he will be applying to that fire-altar, that will be the perfection, that will be the growth of those two: let him therefore make arms to that (gold) man. on the other hand, explains—' Let the Adhvaryu lay down the two spoons close to the breast of the laid-down gold man. Having beheld {i.e. recognised)}—or, whilst beholding (?)—that man, whereever the laid-down pair of spoons reaches his breast there, having made 2 mark, let him lay down the two spoons: that part of the breast doubtless is the place of those two (spoons, or gods?) extolled as the arms.’ Perhaps the text of this comment is somewhat corrupt. The ceremony is apparently intended to symbolise the identification of the Sacrificer with the sacrificial man, or the sactifice iteelf. The Sacrificer lies down so as to rest on his fore-arms; the spoons being afterwards laid down on the marks left by the fore-arms (and naturally running in an easterly direction).—For Professor Weber's view, see p. 367, note x.<sup id="fnref:p407-1"><a class="footnote-ref" href="#fn:p407-1">56</a></sup> SeconD BrAnmana.</p>
+<p><em>Scan pages 363–407 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Sacred_Books_of_the_East_Vol._XLI_:_The_Sat.../nid=2546930">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p363-1">
+<p>The author here alludes to the legend given at I, 1, 3, 4-3,— Vritra lay enveloping all that space which extends between heaven and earth, and because he lay enveloping (vr?) ali that, he is called Vrira. Him Indra slew. Being slain, he flowed stinking in all directions towards the water; for in every direction lies the ocean, Now some of the water loathed him, it rose higher and higher and flowed over: hence (sprang) these kusa grasees,—they are indeed the water which was not putrified; but with the other water some {matter) has indeed become mixed when the putrid Vritra flowed into it.&#160;<a class="footnote-backref" href="#fnref:p363-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p363-2">
+<p>See p. 200, note 3.&#160;<a class="footnote-backref" href="#fnref:p363-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p364-1">
+<p>See VI, 1, 1, 1.&#160;<a class="footnote-backref" href="#fnref:p364-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p364-2">
+<p>Literally, a share in front, in the first place, i.e. a preferential share, or fore-taste. Being accented separately, ‘purastét’ here, however, forms no compound with ‘bh&ga;’ though it does in ‘purastidbhaga,’ fore-sharer. Cf. Taitt. 5. V, 6, 4, 2.&#160;<a class="footnote-backref" href="#fnref:p364-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-1">
+<p>Literally, a conclusion previously, or at the beginning of the periormance, ? On every four of the sixteen furrows, in the order in which they have been ploughed, he is to empty three jarfuls of water, making altogether twelve jars of water.&#160;<a class="footnote-backref" href="#fnref:p365-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p367-1">
+<p>These are additional three jarfuls poured over the whole Agnikshetra, or site of the altar,&#160;<a class="footnote-backref" href="#fnref:p367-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p368-1">
+<p>See p. 200, note 3.</p>
+<p>(4t] Z&#160;<a class="footnote-backref" href="#fnref:p368-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p369-1">
+<p>The sowing of the seed is done after the manner of the watering of the site, viz. so as to finish the sowing of every four furrows with thé completion of the muttering of three verses (Vag. S. XII, 45-86); whereupon the remaining seed is scattered over the whole site with additional three verses (87-89).&#160;<a class="footnote-backref" href="#fnref:p369-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-1">
+<p>Thus the St, Petersburg dictionary; while Professor Ludwig construes ‘triyugam pur’ together,—‘ the herbs first come from&#160;<a class="footnote-backref" href="#fnref:p370-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p371-1">
+<p>Or, consists of herbs.&#160;<a class="footnote-backref" href="#fnref:p371-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p371-2">
+<p>That is, the two verses just explained, as well as the remaining thirteen verses (V4. S. [Skt.] 77 seq.; ek 5. X, 97, 3 seq.), viz.:—</p>
+<p>3- Rejoice ye at the plants, the full-budded, abounding in shoots: like victorious mares, the herbs are eager to win (or, to save}.</p>
+<p>4. As plants, O divine mothers, I call upon you: horse, and cow, and raiment would I win, and thine own self, O [Skt.]</p>
+<p>5- On the Asvattha tree is your abode, on the Parma dwelling is made for you: possessed of cattle shall ye be, when ye save the Purusha,</p>
+<p>6. Wherein the herbs have met together, even as the nobles in the assembly, that prieat ia called physician, demon-killer, pain- Temover.</p>
+<p>4, The (herb) rich in horses, the one rich in Soma, the strengthening, most powerful,—all herbs have 1 found for healthfulness to him (the Purusha). 8. Forth rush the energies of the plants, like kine from the stable, cager to win wealth, eager to win wealth, O Purusha! 9. Strength-giving (ishkriti) is the name of your mother, hence ye are healing powers (nishkriti): winged furrows ye are; what ye make sick, ye heal. 10. All obstacles have they overcome, even as the thief the cowpen; the herbs have expelled whatever defect of the body there was. 11. When, to give strength, I take these herbs in my hand, the self of Yakshman (consumption) perishes, as from the clutches of the living (? i.e. from death, Ludw.). 1a. Whose every limb, whose every joint ye, O herbs, flow through, from him ye chase away (the demon) Yakshman,—mighty (he is) and, as it were, abiding in the core. 13. Fly forth, O Yakshman; together with the garrulous jay; vanish with the gliding of the wind, with the whirlwind (?) ! 14. May one of you help the other, may ye lend help to one another! Of one mind, help ye forward this word of mine! 1g. Those bearing fruit, and those without fruit, the flowerless and the flowering, urged forward by Bréhaspati, may they preserve us from trouble The Vag. S. also gives the remaining verses of the hymn, which are not, however, required on the present occasion. ? That is, in performing the various rites of the Soma-sacrifice, and at the same time doing all that is necessary for the building of the fire-altar, on which the Soma-offering itself is ultimately to be performed,&#160;<a class="footnote-backref" href="#fnref:p371-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p374-1">
+<p>Viz. in consecrating the site of the Ahavantya, as well as that of the Garbapatya altar (see VII, 1, 1, 1).&#160;<a class="footnote-backref" href="#fnref:p374-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p376-1">
+<p>He places a clod of earth on each end of the two ‘spines,’ that is to say, in the middle of each of the four sides of the square constituting the ‘ body’ of the altar-site.&#160;<a class="footnote-backref" href="#fnref:p376-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p376-2">
+<p>Or, when they put him together (by building the fire-altar).&#160;<a class="footnote-backref" href="#fnref:p376-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p377-1">
+<p>Viz. when these worlds were plunged into the water, see VI, 1, I, 12. ? Viz. from some place towards north-west from the middle of the western side of the body of the altar.&#160;<a class="footnote-backref" href="#fnref:p377-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p378-1">
+<p>Mahfdhara takes ‘adam’ here as the regular imperfect of ‘ad,’ T ate.&#160;<a class="footnote-backref" href="#fnref:p378-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p380-1">
+<p>See p. 325, note 6,&#160;<a class="footnote-backref" href="#fnref:p380-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p380-2">
+<p>That is to say, he first throws down sand on the Uttara-vedi, and then covers with it the whole of the body of the altar, so as to make it even with the Uttara-vedi,&#160;<a class="footnote-backref" href="#fnref:p380-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-1">
+<p>The author connects ‘sfnasi’ with ‘sandtana’ (old, perpetual).&#160;<a class="footnote-backref" href="#fnref:p382-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p383-1">
+<p>The exact purport of this term is not clear.&#160;<a class="footnote-backref" href="#fnref:p383-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p383-2">
+<p>SikatiA, sand, is plural, consisting as it does of a multiplicity of sand-grains,&#160;<a class="footnote-backref" href="#fnref:p383-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p384-1">
+<p>This is a somewhat Joose calculation. As a matter of fact, the seven principal metres, viz. Gayatri (24), Ushaih (28), Anush/ubh (32), Brehatt (36), Pankti (40), TrishAubb (44), Gagatt (48), contain together 252 syllables. The hymn recited in scattering the sand, on the other hand, consists of one Vish/frapankti (40), three Satobrzhatts (3 x40), the UparishAggyotis (? 40), and one Trishtubh (44), or together of 244 syllables. On similar cases of looseness in computing the syllables of metres, see p. 318, note I.&#160;<a class="footnote-backref" href="#fnref:p384-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p384-2">
+<p>Viz. inasmuch as it emanates from the body (paragraph 28), and the body consists of twenty-five parts—the trunk, the four limbs, and twenty fingers and toes. Cf. VI, 2, 1, 23, where, however, the trunk is not taken into account.</p>
+<p>far] Aa&#160;<a class="footnote-backref" href="#fnref:p384-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p385-1">
+<p>See p. 301, note 3.&#160;<a class="footnote-backref" href="#fnref:p385-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-1">
+<p>Sayama remarks,—The high glory, in the heaven, of Soma growing in the form of a creeper is said to be the moon: in yonder heavenly world that moon indeed, when being drunk (by the gods) in the form (?) of ambrosia, causes him, Soma, to be celebrated.&#160;<a class="footnote-backref" href="#fnref:p386-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-2">
+<p>See part ii, p. 104.&#160;<a class="footnote-backref" href="#fnref:p386-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p387-1">
+<p>Literally, for not surmounting.&#160;<a class="footnote-backref" href="#fnref:p387-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p387-2">
+<p>See part i, p. 192, note 1.&#160;<a class="footnote-backref" href="#fnref:p387-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p387-3">
+<p>On the leading forward of the fire, and laying it down on the foot-print of a horse, see II, 1, 4, 23 seq.&#160;<a class="footnote-backref" href="#fnref:p387-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p387-4">
+<p>According to Katy, XVII, 3, 18-19 some ritualists would seem to put the (yagushmaif) bricks of all the layers on the skin. But perhaps this is merely a wrong interpretation of this paseage of the Brahmava; though the three ‘ naturally-perforated ’ bricks are probably placed together.&#160;<a class="footnote-backref" href="#fnref:p387-4" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p388-1">
+<p>The Adhvaryu’s attendants take up the ox-skin with the bricks for the first layer lying on it,&#160;<a class="footnote-backref" href="#fnref:p388-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p390-1">
+<p>ward, it is because, whilst going (from east) to west, that (sun) kisses all these creatures.&#160;<a class="footnote-backref" href="#fnref:p390-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p390-2">
+<p>According to S&amp;yama, it is by his rays (identified with the vital airs of living beings) that the sun kisses (or puts himself in contact with) the creatures (and animates them) ; so that every one feels that he is ‘Jabdb4tmaka,’ or has obtained ‘a self,’ or life and being.&#160;<a class="footnote-backref" href="#fnref:p390-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-1">
+<p>That is, he passes a thread through them (as through pearls), fastened to himself. Regarding this Thread, or spiritual bond, holding together all sentient existences of the universe, see XIV, 6, 7, 2 seq.&#160;<a class="footnote-backref" href="#fnref:p391-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-2">
+<p>That is, according to Sdyawa, a reddish mouth.&#160;<a class="footnote-backref" href="#fnref:p391-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p392-1">
+<p>That is, as to the way in which the priests and sacrificer are to step on the body of the altar-site, when coming from outside.&#160;<a class="footnote-backref" href="#fnref:p392-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p392-2">
+<p>That is to say, from sideways as in getting on the saddle of a horse.&#160;<a class="footnote-backref" href="#fnref:p392-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p394-1">
+<p>? Probably Séma-y. S, 1, 99 (Ark S. I, 69, 4), ‘O Agni, lord of bovine food, child of strength, grant unto us, O knower of beings, great glory!’ See Weber, Ind. Stud. XII, p. 148, note 2.&#160;<a class="footnote-backref" href="#fnref:p394-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p394-2">
+<p>?0r, in that (or because, yena) the waters flow,—that is to say, the flowing of the waters (rain, &amp;c.) is a manifestation of eternal truth,&#160;<a class="footnote-backref" href="#fnref:p394-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p395-1">
+<p>See p. 301, note 3.&#160;<a class="footnote-backref" href="#fnref:p395-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p395-2">
+<p>Viz, the one the Sacrificer wore round his neck during the initiation period. See VI, 7, 1, 1 seq.&#160;<a class="footnote-backref" href="#fnref:p395-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-1">
+<p>} *Sfmatak’ would rather seem to mean ‘from the boundary line,’ but the author here takes ‘sfman* in the sense of (simanta)&#160;<a class="footnote-backref" href="#fnref:p397-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-2">
+<p>hair-line, parting of the hair, crown of the head (Scheitel).’&#160;<a class="footnote-backref" href="#fnref:p397-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-3">
+<p>In the Sanskrit participial {or gerundial) construction, the relation between the primary and secondary notions is usually the reverse of ours,—thus ‘he rises in overspreading.’&#160;<a class="footnote-backref" href="#fnref:p397-3" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-4">
+<p>It is usually with Indra that the Trishfubh metre is connectedsee part i, introduction, p. xviii ; Sat, Br. IX, 4, 3, 7 (cf. VIII, 5, 1, 10) —the Trishfubh being also the emblem of the nobility (III, 4, 1, 10),&#160;<a class="footnote-backref" href="#fnref:p397-4" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-5">
+<p>See p. 301, note 3.&#160;<a class="footnote-backref" href="#fnref:p397-5" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p398-1">
+<p>Professor Weber, Ind. Stud. XIII, p. 249, takes ‘utténam’ in the sense of ‘standing erect,’ with his face towards the east; but this surely must be a mistake.&#160;<a class="footnote-backref" href="#fnref:p398-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p398-2">
+<p>Viz, both the gold plate {the sun), which was laid down with the embossed or front side downwards, and the gold man.&#160;<a class="footnote-backref" href="#fnref:p398-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p399-1">
+<p>Cf. VI, 7, 1, x1, where it is said that the immortal part of the vital air of man streams out by upward breathings. Cf. p. 359, n. 1,&#160;<a class="footnote-backref" href="#fnref:p399-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-1">
+<p>That is, he sings the Xitra-saman, Sdma-v, I, 169 (Vag. 8. XXVII, 39), ‘With what favour will the bright one, the ever-growing friend, be with us; with what mightiest host?’</p>
+<p>[at] Bb&#160;<a class="footnote-backref" href="#fnref:p400-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p402-1">
+<p>See p. 53, note 2, In ithe present imstance, the sacrificial formulas themselves constitute these charms. The five verses, only the firet pfida of the first of which is given in the text, are as follows :-—</p>
+<p>1. Put forth thy power as {if it were} a broad host (or, net); go forth, like a mighty king with hus following, following up the swift host! An archer thou art: pierce the Rakshas with thy fieriest (darts).</p>
+<p>a. Swiltly fly thy whirling (darts): fiercely burning attack thou boldly! Unfettered, O Agni, with thy tongue pour forth on all sides winged flames and firebrands.</p>
+<p>3. Thou, the most rapid, send forth thy spies: be thou an undaunted protector to this people (from him) who planneth evil against us from afar or from near by; O Agni, let none dare to attack us without thy cognizance.</p>
+<p>4. Rise, O Agni, spread thyself out, and burn down the foes, O sharp-darted: whosoever hath done us injury, burn him down, O flaming one, like dry brushwood.</p>
+<p>Bb2&#160;<a class="footnote-backref" href="#fnref:p402-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p403-1">
+<p>Stand up, O Agni; strike out for our sake, and manifest thy divine powers! unstring the strong (arrows, or bows) of the goblins crush the enemies, be they kindred or strangers !&#160;<a class="footnote-backref" href="#fnref:p403-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-1">
+<p>The order in which he offers would thus be,—west, north, eact, (then going back along the north and west sides) south, west.&#160;<a class="footnote-backref" href="#fnref:p404-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-2">
+<p>They are indeed of an arm’s length, with bowls of the shape and size of the hand, see part 4, p. 67, note 2.&#160;<a class="footnote-backref" href="#fnref:p404-2" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p406-1">
+<p>There seems to be considerable difference of opinion between K&amp;tyfyana and Sayama regarding this point of the ceremonial. The gold man lies stretched out on his back with his head towards the east. According to Katy&amp;yana, XVII, 4, 10, he (the Sacrificer) is to lie down so as to cover the gold man, but without actually touching him with his breast, and at the extreme end of where the arms touch (the ground) he is to make two marks, where the spoons are then to be laid down with the bowl towards the east. Sdyana,&#160;<a class="footnote-backref" href="#fnref:p406-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p407-1">
+<p>That is to say, Let it be a gold statuette without arms.&#160;<a class="footnote-backref" href="#fnref:p407-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="second-brahmana-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. SECOND BRAHMANA (2)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. SECOND BRAHMANA (2)
+</div>
+</div>
+</a>
+<a href="second-brahmana-3.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. SECOND BRAHMANA (3)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. SECOND BRAHMANA (3)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
