@@ -1,0 +1,588 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-evyo-chandogyaupanishadsankarabhashyatranslation-rajendralalamitra-text/introduction.html">
+<link rel="prev" href="list-of-proper-names.html">
+<link rel="next" href="sankaras-introduction.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=48da8e47c0"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Chandogyaupanishadsankarabhashyatranslation (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliotheca-indica.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOTHECA INDICA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-proper-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF PROPER NAMES
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="sankaras-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+SANKARA’S INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chhandogya-upanishad-first-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHHANDOGYA UPANISHAD. FIRST CHAPTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND CHAPTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD CHAPTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH CHAPTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. FIFTH CHAPTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SIXTH CHAPTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SEVENTH CHAPTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. EIGHTH CHAPTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>Tue Vedas have been justly described as the most ancient monument of the Arian world; and as the only means toa , proper study of philology, they claim the highest consideration from the historian of the human tongue. In them alone we find the-first fruits of the Arian mind in its attempt “to rise from nature up to nature’s God,” and to unveil the mysteries of a future world. They constitute the storehouse of early Indian knowledge, and the only expositor of the hopes and fears, the desires and wants, and the feelings and aspirations, which impelled the first Arian colonists of India in their career through life. But the Vedas form not a homogeneous series of works, nor are they the productions of a single age. Differing in extent, character, contents and antiquity, the different portions have very different claims to consideration. To the antiquarian and scholar the Safihité portion of the Rig Veda will always appear the most interesting, but among the ancient Hindus, the SA4ma, though third in rank, was held in the highest veneration, and hence it is that Krishna, in the Bhagavat Gité, calls himself “The Sama among the Vedas.” It was likewise, at one time, supposed to be the most comprehensive of the four Vedas. According to the Mahébhérata, whose statement has been repeated by the Vishnu Puréna and the Mauktika Upanishad, it included no less than a thousand different S&amp;kh4s or schools. But one of the most ancient indices to the contents of the Vedas, the Charanavytha, notwithstanding its being the chief source whence the Mahabharata has borrowed its accounts of the Hindu scriptures and of the extent of the S4ma Veda, supplies the names of only seven Sékhas with their subdivisions. The rest, it says, were destroyed by Indra, owing to their having been recited on forbidden days.* Considering that the index in question was composed during the Sutra period of Vedic literature, when Bréhmanic learning had yet lost little of its grandeur and authority, it is difficult to conceive that so many different portions of the most pre- éminent of the Vedas could be so entirely lost as to leave not even their names behind. It would be much more reasonable, therefore, to suppose that the word ‘thousand’ was used to imply only a large extent, and not to indicate any precise. number. Such use of the term is not unknown in Sanskrit, and it would offer a much more reasonable solution of there being only so few Sékh4s extant of a once voluminous work. Of the seven Sakh4s alluded to in the Charanavytiha, the names vary in different MSS. Those quoted by Dr. Max Miiller, in his history of the Ancient Sanskrit Literature,t correspond very nearly with those in the codices of the Asiatic Society of Bengal, the Tattvabodhini Sabhé, and the Sanskrit College of Calcutta. According to them, the first Sakhé is named Réindyaniya; the second Sétyamurgiya, Sdétyamurgya, Sétyamurgrya or Sétyamudgala ; the third K4l4pa or Kélopa; the fourth Mahékélépa or Mahékélopa; the fifth Lf&amp;ngaléyana or L&ngala; the sixth, Sdrdtla, and the seventh Kauthuma. Of these the last or Kauthuma alone is subdivided, the names of the subdivisions being 1. Asurfyana, 2. VAatéyana, 3. Prdnjalidvaitabhrit, Prajvalanadvaitabhrit or Prénjvalidvainabhrit, 4. Pr&amp;chinayogya, and 5. Naigeya-Kauthuma.} In the MS. quoted by R&amp;j&amp; Radhékénta Deva, in the 5th volume of his Sabdakalpadruma (voce Veda) the names and the order of arrangement are given in a different way, and even<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">1</a></sup><sup id="fnref:p13-2"><a class="footnote-ref" href="#fn:p13-2">2</a></sup> the number of the subdivisions is greatly increased. According to it, the names of the divisions are 1. Asurfyana or Suréyana, 2. V&amp;rténtaveya, 3. Prénjala, 4. Rigvarnabheda, 5. Préchinjogya, 6. Jnfnajogya,* 7. Raéndyanfya; the subdivisions of the last being, 1. Sathya&amp;yaniya or Sarayaniya or Sathyamargya, 2. Sdtvala or Sétya-mudbhava, 3. Maudgala, 4. Khallala, 5. Mahfékhallala, 6. Langala, 7. Kauthuma, 8. Gautama, 9. Jaiminiya. Thus the R&amp;énfyanfya, which has no subdivision according to the first classification, is made to include nine branches, while the Kauthuma, which in the former has six subdivisions, appears itself only as a subdivision without any minor divisions of its own. Professor Miiller supposes this difference to be the result of Réjé Rédhék4nta’s MS. being corrupt. We find, however, from a commentary of the Index under noticet that it is due to causes other than the accidental corruption of a single manuscript: for the commentator first gives the seven divisions of the R4j4’s texts, dividing the last into nine subdivisions, and then supplies, as the opinion of a different set of writers, the seven divisions commencing with the R&amp;nfyaniya and ending with the Kauthuma, as given in Professor Miiller’s work. The subdivisions of the last school or that of the Kauthuma in this classification are six, viz. 1. Kauthuma, 2. Asurdéyana, 8. Vatdyana, 4. Pranjalidvainabhrit, 5. Prachinayogya, and 6. Naigameya; the Naigeya- Kauthuma of Professor Miiller being evidently here divided into two separate schools. The Vayu Purana has again a different arrangement. According to it the Sama Veda was first studied by Jaimini, from whom it descended successively to Sumanta and Sukarman. The last had two sons, Hiranyanébha alias Kausalya and Pushpinji or Paushyinji, each of whom established a different school, and their pupils were respectively known as the chanters of the Northern and the Eastern Sémas. Lokdkhshi, Ku- * Nayagya in the Sanskrit College MS. + Sanskrit College MS. thumi, Kushidi and Langali were the heads of the Eastern chanters, and founders of schools known by their names. A pupil of Hiranyanébhs, named Kriti, taught twenty-four Sékh4s to as many pupils, and they in their turn became the founders of many more. Sukarman alone taught a thousand disciples, each of whom became the founder of a different Sékhé, Besides them Randéyanfya, son of Lokdkhshi, founded a school, and his son Saumitri founded three. Parésara, son of Kuthumi, taught six Sékh4s and Séligotra, son of Léngali originated as many more. Thus the number of. Sékhés, according to the Vayu Purana, greatly exceeded a. thousand. But a thousand were destroyed by Indra, and a great many of the remainder followed their fate owing, it is said, to neglect of the usual rules of recitation.* According to the commentator of the Charspavyths three Sékh4s alone are now extant, of which the Kauthuma is current in Guzerat, the Jaiminiya in Karnftaka, and the Rénéyaniya in Mah4rdshtra. Manuscripts of these, however, have not yetcome under observation, and their peculiarities therefore remain to a great extent unknown to oriental scholars. Notwithstanding this extensive destruction of the Sakhds, in regard to the number of mantras still current, the Sima is more copious than the Yajur and the Atharva. Vedas, though not perhaps equal to the Rig. It has no less than six separate collections of hymns (Safihités) and eight of its rituals (Bréhmanas), besides several supplements of doubtful authenticity. The most important of the Safihités is the ChhAndasika, otherwise called the Archika ;t—a collection of hymns intended, . * Wilson’s Vishnu Purana, 282. + Stevenson’s Sdma Veda, London, 1842. Benfey’s ditto, Bonn, 1848. It is generally believed that the recension followed by these editors belongs to the Randyaniya Sikhdé, but a MS. obtained from a professional Kauthumi Bréhman at Benares for the Tattvabodhinf Sabhé, although it is described in the colophon as the Kauthumi Saiihité, corresponds letter for letter with the published work. for recitation during the Soma sacrifice. Most of these hymns are found in the Rig Safihité; hence it has been supposed that they have been appropriated from that collection. The extent of appropriation has been reckoned to be 585 hymns in the first, and 1225 in the second, of the two parts into which the work is divided. This would give a total of 1810, but as 249 hymns of the first part are repeated in the second, three are so cited twice, and nine exist twice in each part, the actual number of hymns common to the Rig and the Archika amounts to 1549, most of them being from the 8th and the 9th Mandalas. This identity of a great number of hymns in the two collections necessarily indicates that one of them must have borrowed much of its matter from the other, but it is difficult to determine which is the borrower and which the lender, for both have a number of hymns which have the appearance of the highest antiquity, while others are undoubtedly of comparatively a more modern growth.. The first part of the Archika is subdivided into six prap4thakas, each of which includes ten dasatis or decades of hymns, an arrangement which obtains likewise in the second part of the Satapatha Bréhmana, and in diverse other portions of the Vedas. The hymns are consecrated to the three deities, Agni, Soma and Indra, the first having for his share twelve decades, the second eleven, and the third thirty-seven. The latter er Uttara Archika includes rine prapdthakas, each of which is subdivided into two or three sections, and embraces a great many hymns of the first part, but arranged in groups of two or three hymns together. The principle of the arrangement is obscure, but it is evident that the object: was to bring together hymns of particular classes for particular ritual purposes. —.</p>
+<p>The second Safihité is called the Aranyaka Suithitd. It comprises © collection of hymns adapted for chanting in forests and deserted places, and embraces only five decades (dasatis) with an appendix entitled Mahénaémni. Several MSS. of this work have.come under my observation, but they were all corrupt, the dasatis including from seven to fourteen stanzas instead of ten as they should, according to their designation.* The next Safihité is the Grdmageyagdna, otherwise called the Veyagdna.t It belongs to a class of compositions which * As MSS, of the Sima Veda are rare, and many occur in fragments, the substance of this and the subsequent notes regarding those that havé come under my observation, might, it is hoped, prove of use. Of the Aranyaka Saiihité there are two MSS. in the Library of the Asiatic Society, of which one is in the pothi form without number, and the other bound in a 4to. vol. with several other fragments of the Sama Veda. MS. No. 27, I, 1} folia of 26 lines to the page. Beginning &lt;% Se 4 WUT</p>
+<p>II. Dasati. MATLUTCA:</p>
+<p>Ill. ,, ata aet wer quar</p>
+<p>IV. ,, wrereag</p>
+<p>Vv. «| 6T wrefe v79</p>
+<p>End wfqeget freee . Beginning of Mahénémni Wr feerawafaarang ! End of ditto rq tatfegar: - In an authentic MS. belonging to a Séma Vedi Pandit, this portion is described as a half prapéthaka of the Aranyaka Safihité, making the work to comprise 5} prapathakas, the dasatis being called prapa-_ thakas. + No. 24 of the Asiatic Society’s Library, 59 fi. folio, of 25 lines to the page, comprising 17 chapters. Beginning ra yya: @ wafaqacy II. —eagera aired IIL areal ewarrqed, fry Zar StAX Cre TeER! IV.—uferqeta cafes arfast i vgerafey ches V.i—ertanfa fe) weudit aresteg: fire eearganfae Viena! wiQarethes: 9c OR TA TI VIL— args! awseaiteg cafataa VILL. —areitaag Sifcqedtles: Gara StaaraT ¢ is peculiar to the S&amp;éma Veda, nothing similar to it being observable in the Rig, Yajur or the Atharva. Its congeners are the 4ranya Gdna* the Uhd Gdnat and the Uhya 1X.—areteraal %) aneifeg fay Galt eraray wicear ee fata! K.—Refss 1 ficafastaetess TH Sis! &lt;a eI XL. eeeang TRUTA GAT ay TUT ye aT!. XIL.— ara € 1 serafaferefars: ere STAT ABTET e TRH XI —aaq! wfwirat Gre t arene! arer area 8 Re aret</p>
+<p>RQe8 aM XIV.—arereey! warehcarah wal: Wherare a 1 WifewETe a! XV.— Send E1 fereuqed Sra: 1 waeR Br! wT RTT! XVIL—Ferht Ae wares) wat wife XVIL—are F 1 afaer fears: Crpareen Gar fara SRT Re TT End—wtegiacarar RIV aT) Gsaraar ¢ wis! * No. 423 A. of the Library of the Asiatic Society. This is the only MS. I have seen of this portion of the Sama Veda, and it is probably imperfect. It comprises 54 prapéthakas divided into half prapéthakas. The last half ends'without adverting to the No. of the prapdthaka : 86 pages fl. of 28 lines each. Beginning warag Tat ® WAT R RIM R 8 ate! first half 26, kandikés. II. 28, k. III. 82 ditto. IV. 22 ditto. V. 30 ditto. VI. 25 ditto. VII. 20 ditto. VIII. 20 ditto. IX. 22 ditto. X. 24 ditto. XI. 29 ditto. XII. 22 ditto. XIII. 5 ditto. Last line STK NTaTwT RR SAT LAITY s ST SCA Sar Rael + No. 428 B. Library of the Asiatic Society, incomplete, containing only 9 out of 23 prapéthakas of which the work is made of. The prapéthakas are divided into half prap&amp;thakas ; 69 pages fl. of 28 lines to the page. Beginning Wa WITH! Ga! Gigante fasrraarat:</p>
+<p>IL.—wife qaararet</p>
+<p>Iil—efefisret afear</p>
+<p>IV.—dafat FETS Taw ek TAT ee)</p>
+<p>V.—efirget ewaratt 8</p>
+<p>Vi.—wifvarg afcarwafe Gdna.* They are made up of hymns taken principally if not entirely from the Archika, but so transmogrified by “ prolonging the sounds of vowels and resolving diphthongs into two or more syllables, inserting likewise in many places other additional syllables, besides placing numerical marks for the management of the voice”’+ that at first sight they appear to be totally different. The first Gana is arranged in seventeen prapéthakas, and intended to be sung at sacrifices performed in towns ; the second has six prapéthakas, and has, as its name implies, the forest for its proper place of recitation. They belong to the Prior Archika, as the third and the fourth belong to the Posterior. The order of arrangement of the first two is laid down in the Arsheya Bréhmana, an Anukramani of the Sdéma, which from its antiquity has been ennobled by being reckoned among the Braéhmanas of that Veda.</p>
+<p>VIL—vwifaae ers wages BIT</p>
+<p>VIII.—&lt;fad! yare arererat 8 aX!</p>
+<p>1X.— Sra sremferes Warrat 1 End trewifaead sairarat 8 Se RB! * MS. without No. in six prapdthakas, pothi of 84 folia, 7 and sometimes 8 lines in each, about 7 inches long. The hymns are differently named the Vrihad Sima, Réthantara Séma, Vairupya Sama, Raivata Sama, Dirgha Sima, Réjana, Panchanidhana, Vamadevya, Swashirdmuka, &amp;c. &amp;c. with references to the tunes to which they are sung. Beginning of p. I. wrfiret WeaTaaTAT</p>
+<p>IL.—wercaagrafad weet!</p>
+<p>LIT. —osarser erat qerferare</p>
+<p>IV.—wfafiratfed ware! aitfwa:</p>
+<p>V.i—ewaararta) ve Wet carat!</p>
+<p>VI. ee rat Seare: SrEWTE</p>
+<p>End—ere RBC! STATE 1 TATRA TS TIAL!​<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">3</a></sup> ‘The hymns comprised in these Safihités have been variously arranged for ritual, rhythmic and recitative purposes. Maédhav&amp;chérya in his introduction to the Chhéndasiker* observes that all mantras are divisible into thirty-six species, five of which are appropriate to the Rig, and the rest to the Sama Veda. The divisions of the latter are technically called Prastiva, Udgitha, Pratihéra, Upadrava, Nidhana, Hifikéra, Pranava, Asasti, Srutisafikhyéna, Pralaya, Paridevana, Praisha, Anveshana, Srishti, Akhydna, and sixteen modes of singing. A second division is in twenty-six parts, each of which has a peculiar namet and is referred to a particular deity. A third division is fivefold, and that is the most common among the Chhandogas. It separates the hymns into Rigvytiha, 2. Stobha Sama, 3. Adimadhya-nidhana, 4, Padavibhiga, 5. Padastobhavibhaga. These several divisions apply equally to the hymns of the Archika as well as to those of the four G4nas, and are referrible more to musical considerations—to their adaptation to particular modes of recitation and singing—than to their nature or their contents. The gods appropriate to the hymns of the Séma are Agni, Indra, Prajépati, Soma, Varuna, Tvast4, Afigiy4, Pushé, Sarasvati and Indrfégni. But they do not claim the hymns in common; particular classes have their particular deities, and there are more than one modes of assigning to the divinities their especial hymns. Generally the hymns of the class Nidhana belong to Agni, those of Svara to Prajapati, and those of Adista and the Prastuta Séma to Indra. For the Vémadevya hymns any god would be appropriate: but if they happen to be in the Géyatri meter, they should belong * Asiatic Society’s MS. No. 424, Chhéndasika Vivarana : 82 folia of 25 lines to the page, bound in a 4to. Vol. N. character. Very corrupt. + 1. Ha-ukdra. 2. Ha-ikéra. 3. Athakéra. 4. Hakéra. 5. I-kdra. 6. Ukéra. 7. Ekéra. 8. Ohoiakéra. 9. Hifikéra. 10. Svara. 11. Ada. 12. Aniructa, 18—265, the thirteen Stobhas. 26. Hukéra, =~ to Agni. With regard to hymns other than these, the rule is that the divinity eulogized, is the presiding deity of the hymn which eulogizes him. The meters most appropriate to the Séma are described to be the Gayatri, the Vrihati, the Trishtubha, the Anustubh, the Jagati, the Sarkari, the Kakva and the Pajicti. Several others are occasionally met with, but are not held to be so appropriate, owing, no doubt, to their being less adapted than these to the musical meters which were held in the greatest favour by the chanters of this portion of the Vedas. . The Bréhmanas of the Sima Veda are generally much more interesting than its Safihitas. They dwell upon a variety of subjects which help to throw much light on the state of Hindu society at a very remote period of its history. Unlike the Br&amp;hmanas of the Yajur, which are mostly exegetic in their character, those ofthe S4ma adopt an independent course, and afford expositions of matters which have no necessary connexion with their hymnology. Their number, according to Kumfrila Bhatta and Séyana,* should be eight, including the Panchaviiis‘a, the Shadviiis’a, the Samavidhana, the Arsheya, the Devatadydya, the Upanishad, the Sanhitopanishad and the Vajisa. Manuscripts however are available of a larger number, which bear all the marks, such as they are, of SAma Bréhmanas, and some we have heard recited by Sama Vedi chanters who had from generations learnt them as portions of the Sékhas to which they belonged. These would indicate that the great commentators were not familiar with all the Séma works that were extant in their time, and yet their knowledge in such matters was great, and their dicta cannot be readily gainsaid on the authority of itinerant</p>
+<p>* War fe argeman: Se areata!</p>
+<p>wefdure fertd are: orafafadaqi</p>
+<p>Wied gaara waeafaera:</p>
+<p>_—- Sfearefrrgan dar werfeaifcanr: Séyana’s Commentary on the Sémavidhdna, apud Max Miiller, Rig Veda, Vol. I. p. xxvii. S4ma chanters, or even of manuscripts of moderate antiquity. It is impossibletherefore to determine which of the supernumeraries should be put down as apocryphal, and which as fragments of authentic works. . The most considerable of the Sima liturgy is the Tandya otherwise called the Praudha Bréhmana, which, from the number of chapters contained init, is likewise named the Paiichaviiiss Bréhmana. Its subject is an exposition of the ritual details of the Soma sacrifices, including the Ekéha, the Ahina and the Satras, by the performance of which heaven and other rewards are obtainable. These seem to have taken for their celebration, sometimes a single day and sometimes two, three, five or a dozen; while at others a hundred days or many years, were not thought too long for their completion. In connexion with these the work re, counts a variety of legends of great interest in regard to certain grand sacrifices performed on the banks of the Sarasvati and the Drisadvatf at a very remote period of antiquity, and gives us an insight into the ceremonials by which the aboriginal Indians were admitted into the pale of the Arians. It makes mention, likewise, of the Naimishia Rishis, of Para Atnara king of Kosala, of Trisadasya Purukutsa, of Nami prince of Videha, and of Kurukshetra and Yamuna. These, coupled with the absence in it of the names of Janaka, Kurupanchéla and the like, afford important evidence regarding the age when the work was composed and first recited. The name of Téndya in the White Yajur may be taken as further evidence under the same head.*</p>
+<p>* MS. No. 28 of the Asiatic Society fl. 153.</p>
+<p>Beginning Sry weal aT ST a ar ey wT Tea ay: Gra t</p>
+<p>II. p. fawwat fegerit o wereer i</p>
+<p>III. p. wear Reece o free S ereter '</p>
+<p>IV. p. Tat @t CATTATET</p>
+<p>V. p. Maa AQAA</p>
+<p>VI. p. senqfaecaraad seat Tae</p>
+<p>VIL. p. ca Seat ares The Shadvifisa Bréhmana is generally supposed to form, as its name implies, the concluding or rather a supplementary chapter to the preceding. It is, however, of much larger extent than the other chapters of the Pafichavifisa, and divided into prap4thakas and sections independent of its alleged relationship. Hence it is that Sdéyana has described it as an independent Bréhmana, although by assuming it to be so, the epithet, Shadvifisa (26), either as an ordinal or a cardinal number, becomes inapplicable. It gives the details partly of such ceremonies as are not to be found in the Pajichavifisa, and partly of ceremonies given in the latter, but in a manner quite different ; besides a variety of propitiatory and condemnatory ceremonies, which do not find a place in the Brélimanas of the Rig and the Yajur Vedas.* The fifth chapter of the work is peculiar. Its object is to lay</p>
+<p>VIII. p. qrercfratt are</p>
+<p>IX. p. Sat at saurafuiara</p>
+<p>X. p. wir vfuarefufa:</p>
+<p>XI. p. @rat gera afreee:</p>
+<p>XII. p. eatqrataan cafe SatqArs:</p>
+<p>XIII. p. aifauraagfafecatea|</p>
+<p>XIV. p. Wry SIeya aT Ca GAT:</p>
+<p>XV. p. waqag: UCa fraw</p>
+<p>XVI. p. senaferat cea QTate_</p>
+<p>XVIL. p. far 3 aa ara</p>
+<p>XVIII. p. srewrfqerat Sat:</p>
+<p>XIX. p. SBycrayrey qreara:</p>
+<p>XX. p. fremfeusara</p>
+<p>XXL. p. waraeaa: TwHe</p>
+<p>XXII. p. ves Tee: Was:</p>
+<p>XXIII. p. wfacra: weg: Wee:</p>
+<p>XXIV. p. watra @q: TyTeT!</p>
+<p>XXV. p. wfrcrragfawa siete</p>
+<p>End warafgarysia 3 tagratan<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">4</a></sup> down expiations for evil omens and portents, including a great number of physical phenomena, such as the fall of meteors ; upheaval, depression or quaking of the earth ; and the appearance of comets, rainbows and haloes. Some of the portents named are of avery fanciful character, such as the shaking of temples, laughing, weeping, winking, sweating, dancing and singing of idols; the appearance of shadows of the human trunk on the disk of the sun, and the emanation of smoke from the horns of cattle; while others are references to diseases and physical facts which to the observers of the time were either very rare or inexplicable. The fact of its having a separate name, the ddbhuta Bréhmana, shews that it is a distinct work, notwithstanding all the Manuscripts that have yet come under observation, making it the last chapter of the Shadvifisa. Séyana does not count ~ it as a separate work. It adverts, however, to names and ‘circumstances which clearly indicate that it was compiled ata much later time than the chapters which precede it. Next to it may be named the Sdémabidhdna Brdéhmana. It is a treatise on expiations and dch4ra or customs in three chapters, and, in the MS. of the Asiatic Society (No. 27 D.), occupies, only 9 folia of 26 lines to the page.* It has been commented upon by Sayana who calls it the third Bréhmana of the Sima Veda. The fourth in his list is the Rishi or Arsheya Bréhmana. Professor Weber does not wish to include it among the ritual works, inasmuch as itis devoted to an enumeration of Beginning Wi mywat TCHe AW ATT</p>
+<p>IL. p. serataCaTaaassary TATA</p>
+<p>ILI. p. arary ae Tat wafer</p>
+<p>IV. p. serafaadrarara</p>
+<p>V. p. waraisgarat weet</p>
+<p>End arefatasatse era maq! * Beginning WaIwal CTA GTSTa</p>
+<p>IL. p. St Ware: qnaataare a t</p>
+<p>IIL. p. Ware wary Werareet saras</p>
+<p>End ¥ are araqa waratta wars tar the Seers of the Séma Veda and, as such, should be reckoned emong the Anukramanis, or Indices. But Indian scholiasts i invariably take it as a Bréhmana. It is a short treatise of ie pages including only three and a half prapéthakas.* Similar to it in character, but apparently of a different date, is the Vaiisa Bréhmana,—or a genealogy of the Rishis of the third Veda, in a short chapter of a page and three quarters. It occurs as the _ last of the Bréhmanas in Sdyana’s list; but Professor Weber refuses it a place among the Bréhmanas for the same rea- © sons for which the Arsheya has been called an Anukrémani.t It is followed by a short treatise in one chapter onthe Vedic rishis under the title of Agni Brdhmana.t Its colophon calls it Devatddhydya, or the “chapter on gods,” which would indicate that the work had other chapters, on other subjects, but we have no means at command to ascertain if such were the case. In Séyana’s list it stands fifth, immediately after the Arsheya Brdédhmana, which there follows the SAmavidhana, ‘Next to it is another chapter which has for its subject the mode _ * MS. No. 27 O. 32 prapéthakas. The half (ardha) prapéthaka appears first, and the three full prapdthakas then followin order. It might be supposed that the halfis the first moiety of the 1st prapéthaka, but the Chhandogas reckon it separately ; 6, folia, fl. of 26 lines to the page. exe Beginning 3 P. wu werearisewt wate</p>
+<p>1. Sraarf Afe wressaretfer a1</p>
+<p>Il. wey FEva</p>
+<p>III. Wrarai awa =</p>
+<p>End waraqr at Weait BT<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">5</a></sup> of reading Upanishads. It is known by the name of Sanhitopanishad, and is the sixth in Sayanfs list.* Among a lot of manuscrpts some time ago made over to me by a learned Séma Vedi Bréhman, there are four other works which he assured me were portions of the third Veda, and as such he had studied them under his tutor. The first of these is entitled Hasti-shad Brdhmana or in short Hasti Bradhmana. It is comprised in a puthi of 102 folia of 7 lines each, the lines being about 6 inches long. The subject matter is arranged in four books or prap&amp;thakas, each of which is subdivided into brdhmanas, ardha prapdthakas, and kandikds. The first book includes 4 bréhmanas and 108 kandikés; the second, 4 bréhmanas and 105 kandikas ; the third, 2 brahmanas and 85 kandikés; and the fourth 2 bréhmanas and 101 kandikés. According to a different arrangement the work is divided into 5 Adhydyas, each having a definite number of kandikaés.t The second work is known by the name of Ushé Brahmana. In extent it is larger than the preceding, but is divided like it into prapéthakas and bréhmanas.t The third * No. 27 G. 1 folia of 26 lines to the page.</p>
+<p>Beginning wera: efearafawes Tears:</p>
+<p>End qawer wafe gtd ae ytd Gz) + Beginning of the I. p. eda] FaH WeTUTTaT</p>
+<p>Il. p. wa &lt;avivnreurfa 1</p>
+<p>IIL. p. warafd zytrear</p>
+<p>IV. p. quavenifa! car? gai cawaarguenfal</p>
+<p>End @regarrgauran: \~ MSS. without No. puthi, 246 folia of 6 lines to the page, each line five inches in length. The work is comprised in five prapéthakas as follow Beginning of I. p. Weal Ceay WSta! vers: faery!</p>
+<p>IL. p. STOTT SCS: STE</p>
+<p>TIT. p. wetat verwar wate</p>
+<p>IV. p. we TET WeTet wat wife is called Havyan Brdéhmana* and in extent and character is very. like the above as is also the last or Hkvdi Brdhmana.t They begin without the usual salutation to the Séma Veda, but</p>
+<p>V. p. wai afar frat</p>
+<p>End wf dratafiyareara arararangafa The first prapdthaka includes 4 bréhmanas and 110 kandikés ; the second, contains 4 brdhmanas and 908 kandikaés; the third, 7 bréhmanas and 114 kandikés, the fourth, 6 brahmanas and 100 kandikés, the fifth 6 brdhmanas and 102 kandikas. * MS. without No. puthi, 247 folia of 5 lines to the page, each line being 6 inches in length. Seven prapathakas, subdivided into Bréhmanas, of which the first, the second, the third and the fourth include 6 each; the fifth 5, the sixth 4, and the seventh 4: the number of kandikds being 121 in the first, 122 in the second, 128 in the third, 121 in the fourth, 121 in the fifth, 111 in the sixth and 114 in the seventh. Beginning of the I. p. AAATAG Sntcarenitoereal.</p>
+<p>II. p. wanfafeat xareg wires |;</p>
+<p>TIL. p. aatt WHEE.</p>
+<p>IV. p. THAT CHTATE wrarcfawy!</p>
+<p>V. p. aeasea: 1 canfsife forgjanrfirdfenfreera: '</p>
+<p>VI. p. aaaaen feaqiremraa|</p>
+<p>VIL. p. wee aTayeta</p>
+<p>End aqifzcaza Vaifaaratas se feresiq + MS. without No. puthi, 195 folia of 8 lines to the page, each line being about 4 inches in length. The work is'divided into Prapéthakas and Bréhmanas. The first prapéthaka has 6 bréhmanas and 114 kandikds, the second 8 bréhmanas and 103 kandikds, the third 5 brahmanas and 113 kandikds, the fourth 4 br4hmanas and 115 kandikds, the fifth 5 brdhmanas and 104 kandikés.</p>
+<p>I. p. begins with wat caeae duct</p>
+<p>II. p. 4Oer VaR qaTA Wee</p>
+<p>ILL. p. aa 3-gerrafa: ser: Sear</p>
+<p>IV. p. HOTA ALAA THAT</p>
+<p>V. p. werefant = azar a4 ay!</p>
+<p>End p. atat afea wageiter! have the ritualistic character of a Bréhmana composition, but how far they are portions of the Veda in question, in the absence of commentaries, we have no other authority than the assurance of our pandit. Although not Br&amp;hmanas by themselves, as parts of what once were such, the Araxyaka and the Kena Upanishad deserve notice in this place. The former is said to comprise only two short chapters, and the latter thirty-six stanzas divided into four sections. Of the former we have as yet seen no MS. and have every reason to doubt its existence. The Upanishad has passed - through several editions. According to Saiikara, it forms part of the Talavakéra Saékha, but as no notice of such a school appears in the Charanavytha, it must have long since ceased to exist. The last Bréhmana which we have to notice is the Ohhdndogya, and it is with a view to shew its position as a portion of the Séma Veda that the preceding pages have been indited. In extent it is much smaller than the Tandya and the other leading Bréhmanas, although in name it is pre-eminently the Brdéhmana of the reciters of the third Veda.* In Sé&amp;yané’s list it is called the Upanishad, though that title is due only to a portion of it. Manuscripts of the work are easily available, but as yet we have seen no commentary attached to the Bréhmana portion of any one of them. According to general acceptation, the work embraces ten chapters, of which the first two are reckoned to be the Bréhmana, and the rest is known under the name of Chhdndogya Upanishad. In their arrangement and style, the two portions differ greatly, and judged by them, they appear to be productions of very different ages, though both are evidently relics of pretty remote antiquity. Of the two chapters of the Chh4ndogya Bréhmana,t the first includes eight suctas on the ceremony of marriage, and the rites necessary to be observed at the birth of a child. The first * From Chhandoga, a chanter or reciter of Chhandas. + Beginning &amp; @aefaa: sqa ae Iga UNGTT WATE</p>
+<p>Do of II. p. a svat fafa wats te Fafa: 1 sucta is intended to be recited when offering an oblation to Agni on the occasion of a marriage, and its object is to pray for prosperity in behalf of the married couple. The second prays for long life, kind relatives, and numerous progeny. The third is the marriage pledge by which the contracting parties bind themselves to each other. Its spirit may be guessed from a single verse. In talking of the unanimity with which they will dwell, the bridegroom addresses his bride—‘‘ Whatever is thy heart the same shall be mine, and this my heart shall be thine.”* The fourth and the fifth invoke Agni, Véyu, Chandramas and Surya to bless the couple and ensure healthful progeny. The sixth is a mantra for offering an oblation on the birth of a child; and the seventh and the eighth are prayers for its being healthy, wealthy and powerful, not weak, poor and a mute, and to ensure a profusion of wealth and milch cows. The first sucta of the second chapter is addressed to the Earth, Agni and Indra, with a prayer for wealth, health and prosperity ; the second, third, fourth, fifth and sixth are mantras for offering oblations to cattle, the manes, Surya and divers dii minores. The seventh is a curse upon worms, insects, flies and other nuisances, and the last, the concluding mantra of the marriage ceremony, in which a general blessing is invoked for all concerned. The Upanishad portion bears no relation to this. It opensina tone very different from the eucharistic dulness of the preceding, and applies itself entirely to a consideration of the relation which man bears to his Maker and the great object of his adoration. In doing so, however, the Hindu scripturalist does not evince a spirit of despondency regarding evils to which human life is subject, such as characterise the writer of the Sdfikhya, or the founder of the Bauddha religion, who feels the evils of this world and seeks in his philosophy for their anti-</p>
+<p>* URAZ ETS AT ACT WRG TA afed Wea HA ATE WES A I dote, but a cool, rational desire to know what becomes of man after death, and how he is to secure the highest blessing hereafter, the result of the first impulse of the highest and the strongest feeling of our nature, viz. the religious feeling. This characteristic, which it owns in common with the other authentic Upanishads,* fully bears out the remark of Ritter that ‘in the first evolutions of philosophy it was a pure and innocent love of knowledge that impelled men to search and enquire,’ + and affords a convincing proof of its high antiquity. Its primitive simplicity and the unartistic turn of its anecdotes, likewise indicate, in a marked manner, the early age of its composition. Compared to some of the smaller Upanishads, it is most probably later, and no doubt it is long subsequent to the era of the Safihités. But judging from its style and character, its want of system and simplicity of ideas, it is unmistakeably more ancient than the Séfikhya, and considerably more so than the philosophy of Sékya. For the latter two presuppose an amount of intellectual culture which we look for in vain in the former, though it is the most systematic of all the Upanishads. In the present state of our information, however, regarding the Vedas, it is difficult, if not impossible, todetermine * positively the relative age of the different Upanishads. The brevity and fragmentary character of some of them, leave no hope that orientalists will ever be able satisfactorily to arrange them in a chronological order. The last chapter (6th) of the Vrihad Aranyaka contains an amplification of some of the anecdotes of the Chhaéndogya, and as such may be assumed to be of a later origin. Other Upanishads have likewise statements which they must have either borrowed from that or some common source—probably the traditions of the country —to which all are equally indebted. Indeed they suggest the idea that they are all productions of independent authors who * We here confine our remarks to the eleven Upanishads commented upon by Sajikara.<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">6</a></sup> taught their doctrines at different times and at great distances from each other, but with little consort or communication, and the similitude of their opinions and anecdotes is due more to the traditions whence they have derived their materials than to any extensive mutual aid. Professor Weber, to whom oriental scholars are largely indebted for his learned researches into Vaidik literature, thus juxtaposes the claims to priority of two of the largest of the Upanishads. He observes— . “This Bréhmana (the Chhdndogya) is distinguished most particularly by its rich collection of legends on the successive development of Brdéhminic theology, and is, for its ideas as well as for its place, time and persons, nearly identical with the Vrihad Aranyaka of the White Yajus. ‘Nevertheless the absence of the mention of the Naimis‘iya Rishis in the Vrihad Aranyaka, and especially in the White Yajus, might lead us to conclude that it is anterior to the Vrihad- Arany. Yet again from the absence of this allusion coupled with the circumstance that we find in it mention made of the Mahavrishas and the Gindhdaras, though undoubtedly but slightly, it can only be concluded that its origin is more or less occidental ; while we know the Vrihad Aranyakam appertains entirely to the eastern portion of Hin- _ dustan. On the other hand, the numerous fables* in which animals are made to figure and the mention of Mahid4sa Aitareya, induce us to regard the Chhaéndogya Upanishad as more modern than the Vrihad Aranyakam. With regard to another allusion, which by itself is of the greatest importance, it would be ticklish to hazard an opinion; it is that of Krishna Devakiputra who was instructed by Ghora Angirasa. The last in fact and next to him Krishna Angirasa, but without showing any relationship between them, are named in the Kausitaki Brihmana. If the last Krishna Angirasa be identical with Krishna Devakiputra, this mention may be taken rather as indicative of the priority of the Vrihad Aranyaka than otherwise. But in admitting this identity to be exact, we must attach some importance to<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">7</a></sup> the change which the name has here undergone: in the place of Angi. rasa he is named Devakiputra, a form of name for which we find no analogy in the Vedic writings except in the Vansas or the geneological tables of the Vrihad Aranyaka,* which on that account would certainly appertain to an epoch very recent. For the rest the importance of this mention for the understanding of the place which Krishna subsequently occupied is evident. Here he is an ardent student cf science belonging perhaps to the military caste, but (it is certain) he must have distinguished himself in some manner, although we have very little information on that point, as otherwise his subsequent elevation to the rank of a god, resulting from exterior circumstances, becomes inexplicable. “The contemporaneity of the Chhandogya with the Vrihad Aranyaka is shewn in general by the community of the names in the two works; Pravahana Jaivali, Ushasti S’akrayana, S’andilya, Satyakama Jabéla, Udddlaka Aruni, Svetaketu and Asvapati, as also the identity, generally complete, of its 7that book with corresponding passages in the Vrihad Aranyaka. ‘ But for the determination of the recent date of the Chhandogya Upanishad, that which is above all others the most important, is the rich literature which is enumerated at the commencement of the 9that book, and which consequently presupposes its existence. If again one were to take the 9th book as a sort of supplement (the names of Sanatkuméra and Skanda are no where else found in the Vedic literature, and Narada who is not named except in the 2nd part of the Aitareya Bréhmana) there remains nevertheless the allusion to Atharva Angirasa, as also to the Itihdsas and the Purdnas in the 5th book. Now, if we cannot for these last, as for the corresponding passages in the Vrihad Aranyaka, think that they refer in any case to the works which exist at present as Itihfsas and Puranas, we have at all events to take in under those names those works which preceded them, and which originated primarily from traditions<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">8</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">9</a></sup> and legends, (for they agree in part with the hymns of the Rig and in part with its liturgy) and then gradually enlarged their circle, and extended themselves to other circumstances of life, be it to the myths and traditions found originally placed in the Brdhmanas themselves or in the other exegetic writings of the Vedas, but which at the time of this passage of the Chhandogya had probably assumed an independent form, although the commentaries ordinarily attribute* these expressions to passages only of the Brahmanas themselves. The Mahébhdrat contains, particularly in the first book, some similar Itihdsas, likewise in prose, and yet those fragments which have been thus preserved to us correspond in their style as well as in their ideas with similar passages in the Brdéhmanas, but of avery recent epoch. At any rate the transition of these legends into epic poetry is thereby fully indicated, as well as by their slokas, gathas, &amp;c. already cited in the Bréhmanas themselves, and in other works, for instance in the Brihad-daivatam. - Jn the Chhandogya Upanishad we find cited, among other things, a case of law which is rare in the domains of the Vedas, that is to say of the penalty of death for theft (denied) corresponding entirely with the severe ordinances contained on the subject in the laws of Manu. The guilt or innocence is determined by an ordeal, the accused having to carry a red-hot hatchet in his hands ; a new analogy with the ordinances of Manu. We find also another point of contact with the state of civilisation of the time of Manu in a passage which exists also in the Vrihad Aranyaka i. e. a knowledge of the doctrine of ametempsychosis which is here presented to us, for the first time, in a sufficiently complete form, and which by itself ought to be considered in all cases as much more ancient. If the myth of the creation in the 5th book is entirely identical with what we find in the introduction to Manu, that portion or the whole ought perhaps to be regarded as a direct imitation throughout. In the 10th bookt which treats of the soul, its place in the body, and its state when it is quitting that place, _ * This is not true of Safikara, but of S&amp;yana, Harisvamin, Dvivedagangé in regard to similar passages of the Satapatha Brahmana and the Taittiriya Aranyaka. (True of Safikara too, vide Note, p. 116,—R. M.] + Eighth of the Upanishad.—R. M. that is to say in its way to the region of Brahma, there may be found several things interesting in connexion with similar passages in the Kausitaki Upanishad already cited, although not without some difference. Here is met, again for the first time in the circle of the Vedas, the name of R&amp;hu, which prove determinately the place, relatively modern, which the Chhéndogya Upanishad occupies.* This summary brings to a point almost all the evidences on the subject that may be found in the two works. We cannot, however, allow this opportunity to pass without expressing our dissent, with every deference to the opinion of the learned Professor, from the argument furnished by the allusion to the ordeal by fire, as we think it of very little importance in determining the age of the Chhandogya with reference to the Ménava Dharma Sastra. Ordeals as means for detecting theft imply a very primitive state of society, and such of them as are ordained in the laws of Manu must have been known in the country long before those laws were compiled into a code, for the Manava Dharma is a digest and not an original dispensation, and it cannot therefore follow that every allusion to facts and circumstances described in that code must necessarily imply the posteriority of the work in which such allusions are made. An attempt has lately been made to prove that some of the doctrines inculcated in the Chhandogya in common with the other Upanishads, are of Buddhist origin, and consequently the work itself is of a post-Buddhic era. But the argument used to establish this hypothesis, is founded on a petitio principii, very much like the one we have discussed above. It begins by assigning to Buddha what, as philosophic ideas,were probably well known long before they were adopted by the founder of Buddhism, and then argues the works in which they occur to be posterior to the system of Sékya Sifiha ; when the character of those very works indicates the assumption to be utterly un- * “ Histoire de la Littérature indienne par Weber, apud Sadous, pp. 145-150.” founded.* The Upanishads belong to an age of search and enquiry, the Nyéya to an age of systematization, the Saikhya to doubt following enquiry, and the Bauddha-philosophy to an epoch when doubt and disbelief, taking possession of men’s minds, dared at last to raise their head boldly against God himself. The hypothesis of the post Buddhist origin of the Upanishads would reverse this order, and begin with the infidelity of Sakya, to be followed by the doubt of Kapila, and then the enquiry of the Upanishads, adopted with almost a holy reverence for the authority of law and religion; or, in other words, the infancy of the mind to follow its manhood. There are no doubt similitudes in the doctrines current in the Hinduand the Buddhist works, but they do not at all militate against their being due to very different eras. They appear in the Upanishads as mere germs of philosophic thought, brought down from remote antiquity by tradition, with occasional alteration or amplification, but with no great attempt at method, arrangement or classification. In the Nydéya some of them are for the first time reduced to a system, which was followed by others, till at last the rage for philosophy led to the creation of a large number of schools and systems—theistic, atheistic, and pantheistic—which were brought to bear upon Sékya when he first entered upon philosophical enquiry. In the Lalita Vistara, the names of a great number of these are still extant, and they are there avowed to be of Brahminical origin, which leave no - doubt as to the existence of some of the Hindu Darsanas long before the advent of the Saugata reformer. A full discussion, however, of the subject in all its bearings require more space * Dr. Roer, argues the Katha Upanishad to be posterior to the<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">10</a></sup> than we propose to devote to this Introduction, and we must, therefore, here confine ourselves to a brief analysis of our text. It has been already observed that the Chh&amp;ndogya Bréhmana comprises ten prapéthakas or chapters, of which only the first two constitute the Bréhmana; hence it is that Safikara begins his commentary on the latter portion with the words “ The eight chapters beginning with Om, this letter, &amp;c. comprise the Chhéndogya Upanishad.’”’? The chapters are of unequal length, and include from thirteen to twenty-four sections or lessons (adhyéyas), so arranged that while some sections treat of a subject ima continuous strain, others are quite detached and unconnected. Thus the first twelve sections of the first chapter are devoted to the adoration of the Deity through a symbol—while the thirteenth has for its subject the similitude of certain musical particles with the universe. In the second chapter, the first twenty-two sections symbolise the creation in the Séma, while the twenty-third and the twenty-fourth have distinct subjects of their own. Subsequent chapters afford similar instances in abundance. The symbol recommended in the first chapter as the most appropriate, is the particle Om, otherwise called the ‘ Udgftha’ or the ‘ Pranava.’? It is described as “the quintessence of all essences, the supreme, the most adorable.” (C.I.s.1.) Itis the animating principle of the body (s. 2), the dispenser of heat (s. 3), superior to all ritual observances, (s. 4), the ordainer of all organic functions (s. 7), and the noblest portion of the pre-eminent of all the Vedas—the Sdma. (s. 6.) In establishing these attributes of Om, several anecdotes are narrated, in one of which (s. 8) a Kshetria takes © precedence of two Br&amp;hmans in explaining the subject of their discourse. Similar precedence is given to Kshetrias in sections 8rd and 11th of the fifth chapter, and in the Katha and the Vrihad Aranyaka Upanishads. Nor does this precedence appear to be accidental. Pravéhana king of Panchila (C. V.s. 3) goes the length of asserting that the knowledge of man’s lot hereafter was first attained by his own caste. In reply to a question from a Brahman he says, (C. V. s. 8), “ Since you have thus enquired, and inasmuch as no Brahman ever knew it before, of all people in the world the Kshetrias alone have the right of imparting instruction on this subject.” Considering that the Bréhmans have been the sole repositories of the sacred writings of the Hindus for considerably more than three thousand years, and the other castes were strictly forbidden to have any knowledge of them, except through the medium of priests, the existence of this verse, so prejudicial to the interest and dignity of the Brébmanic hierarchy, may be taken as an evidence of the highest importance in favour of the authenticity of the Chhéndogya Upanishad. For if any liberty had been taken, it is hard to suppose that the Brahmans would have spared a verse which ascribes the origin of the most important element of the Vedic theology, its dispensation of a future state, to their rivals the Kshetrias. It affords a proof, likewise, if any proof were needed in support of so generally received a proposition, that the theology of the Upanishads is an after-thought, independent of the Vedas, and attached to them simply to secure to it the prestige of those sacred writings. It is worthy of notice, ‘farther, that that theology is of non-Braéhmanic origin, and forced upon the Bréhmans by those whom they wanted to, and did, hold in mental thraldom. Although the subject of the first chapter is the adoration of Om, it nowhere confounds the symbol with the object symbolized. On the contrary, every precaution is taken to point ont the distinction, and throughout the book the most earnest appeals are made in favour of a rational understanding of, as opposed to a blind faith in, the attributes of the Divinity. Knowledge is its pole-star, and, while imprecations dire are denounced against those who neglect intelligently to examine the real purport of the scriptures, the unvarying assurance at the end of every chapter as well as at the end of most of the sections, is that every blessing under the sun attends him who understands the object of the Upanishads. As with Socrates, so in the Chhéndogya, the end of life is wisdom and intelligence; and therefore “all that is intellectual is precious, and all that is the contrary, despicable.” Thus in the fifth chapter of the Upanishad (s. 10), those who perform ceremonies after knowing their real purport, are declared fit to be translated to the region of Brahma, while those who perform them without such knowledge, are sent away through a darksome path to become ‘* the food of the gods.” Ushasti son of Chakra, addressing the chanters of the Vedas at a sacrifice, says: (C. I. s. 10.) * Should ye eulogize him whois the presiding deity of all praise without knowing his nature, your heads would surely be lopped off.” Aswapati (C. V.s. 12 et seq.) invokes similar imprecations against those who adore the sun, moon, Indra, &amp;c. as gods, and not as the manifestations of divine attributes. Again, (C. iv. s. 17) “ that sacrifice becomes efficacious of which the Brahm is conscient of all this,” (i. e. of the nature of ceremonies) ;— That sacrifice slopeth to the north of which the Brahm&amp; knoweth all this. Whenever any flaw happeneth in a ceremony, this knowledge of Brahm setteth every thing right.” ‘ He who is aware of this (the nature of the Universal Soul) seeing the Soul thus, thinking it thus, and knowing it thus, becomes (even in this life) one whose entire devotion is to the Soul, whose recreation is in the Soul, whose helpmate is the Soul, and whose felicity is the Soul. (In after life) he becomes self-resplendent. He is able to accomplish whatever he desires in all the regions of the universe. ‘hose who believe otherwise, having others for their masters, go to perishable regions. For them nothing is accomplished in any of the regions of the universe.” These and similar passages afford a curious parallel to the Socratic doctrine, “ that all virtue is one,—wisdom or intelligence,—and that no act performed without a clear insight into its nature and tendency is good ; or evil, if with that insight.”’* The knowledge extolled by the Upanishad is the knowledge “of the good, and of the reason which rules all and is over all—God.” It is the same with the wisdem of the Grecian philosopher, of which it is said— “*He (Socrates) also said that justice and every other virtue was Wisdom; for just acts and all whatever other things are done by virtue, are both beautiful and good. And that neither will those who know these things choose any thing else instead of them; nor will such as do not understand them be able to perform them, and even if they make the attempt, they fail. Thus the wise do things good and beautiful, and the unwise cannot, and if they try, they fail. Since therefore just acts and all other beautiful and good things are accomplished by virtue, it is manifest that justice and every other virtue is Wisdom.” + Analogies, often phonetic but more frequently fanciful, are generally used in this as well as in the subsequent chapters, in the place of arguments, and they give a most puerile air to the whole compesition. ' In the second chapter certain technical termst of the Sima Veda are represented as the type of the universe, and as such the emblems of the Divinity, and therefore worthy of adoration. They are evidently the names of the seven notes of the gamut, and as the hymns of the Veda in question are all intended for<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">11</a></sup><sup id="fnref:p39-2"><a class="footnote-ref" href="#fn:p39-2">12</a></sup> singing, the whole of that Veda is indicated by those terms. Preéminent above them is the syllable Om, and the chapter ends by declaring it to be the emblem of the universe and of the Deity. The third chapter opens with an allegorical description of the firmament as a bee-hive, the sun as honey, and the Vedic hymns as honey-makers. The honey is declared to be the food of the Vashus, the Rudras, the Adityas, the Maruts and other superhuman beings. The rewards which attend its enjoyment are likewise described at length. Those rewards are, however, evanescent and of a sensuous character, and therefore, forsaking them, the scripturalist turns to a Sun “ that, appearing above all, neither riseth nor setteth, but remaineth alone in the centre.” With reference to it he says, ‘“ Bear ye witness, O gods, that I may say nothing contradictory of that truthful Brahma.” (S. 11.) That sun is identical with that which is indicated by the Gdyatri—the Supreme Ruler of the universe. “It is verily the space which surroundeth mankind. That which surroundeth mankind is of a truth the space which existeth within mankind. That which existeth within mankind is of a truth the space which existeth within the heart. It is omnipresent and eternal.” As the supreme object of human adoration he should be approached “with a quiet and controlled mind,” and thus reflected upon: “ That which is nothing but mind, whose body is its life, whose figure is a mere glory, whose will is truth, whose soul is like space, (Ak4sa) which performeth all things and willeth all things, to which belong all sweet odours and grateful juices; which envelopes the whole of this world ; which neither speaketh nor respecteth any body, is the Soul within me; it is lighter than a corn ora barley, or a mustard or a canary seed, or the substance within it. Such a Soul is within me asis greater than the earth, and greater than the sky, and greater than the heaven, and greater than all these regions put together.” (s. 14.)</p>
+<p>The subsequent sections of the chapter are devoted to allegorical representations of the life of man as a fire sacrifice, _ and the vital functions as manifestations of the Deity. The whole of the fourth chapter is narrative. It recounts, first how one Jénasruti, the great grandson of Janasruti, obtained instruction on the attributes of the Deity, then a discourse between Saunaka, Abhipratérin and a hermit, and next an anecdote of Satyakéma, who, in course of tending his master’s flock, obtained instruction on the nature of Brahma from a bull, a sacrificial fire, the wind, andthe sun. Although a natural born son whose father. was unknown, and recognised by the contemptuous sobriquet of J&amp;béla from the designation of his mother Jabélé, he attained to great distinction as a teacher, and knower of Brahma, and his name and that of his son have been frequently quoted as authorities in the Upanishads. The last anecdote in the chapter is that of Upakosala (s. 10) who, while abiding as a Brahmachari, obtained from the sacrificial fires of his tutor Satyakama, and subsequently from the tutor himself, instruction on divinity. The sum of the instruction is comprised in the assurance that “ the being who is seen in the sun,”’ i. e. the animating principle of the sun, as well as that of the moon and lightning, is the God Supreme, and that those who know it so, are blessed. The next chapter opens with a parable of life and the organs of sense, with a view to establish the preéminence of the former. Speech, audition, vision and mind are made successively to forsake the body, which notwithstanding continues to thrive, as a dumb, a deaf, ora blind manor an infant. Life at last attempted “to depart, and in the very attempt, as a mighty charger, when whipped, plucks out from their places all the pegs to which its feet may be tied, it dislodged all the ergans of sense.” This obliged the senses to acknowledge its superiority, and it is accordingly described as “‘ the eldest and greatest.” The story is repeated by Satyakéma son of Jabalé, who takes the opportunity to teach his pupil Gosruti, the mode of offering oblations to life with a view to attain superior excellence. He is followed by Pravéhana king of Panchéla, a Kshetria, who explains to Uddélaka, a Brahmin saint, ‘“ where men rise to from this earth,” ‘ how they return,” ‘“ where the way to heaven (Deva Y&amp;na) and the upper regions (Pitri Yana) divides,” “‘ why the region where men rise to after death does not fill up,” and “ why the fluids of the fifth oblation are called Purusha.” Uddélaka, however, seems to benefit little by the instruction, and, when questioned by certain Bréhman saints ‘* great householders and knowers of the Vedas” as to ‘‘ which is our soul and which is Brahma,” evades their enquiry and takes them to a Kshetria king, Asvapati by name. The king receives his guests with becoming civility, and explains to them that the heaven, the sun, the winds, the sky, and the waters to which they severally offer their adorations, were but the glories of the “ Universal Soul which pervadeth the heaven and the earth, and is the principal object indicated by {the pronoun) I,” i. e. that essence in man which calls itself L* (Section 18.) This identification of the Universal and the human soul leads him on to identify it again with the five vital airs, scil. breath, the air diffused into the body, the flatus in the lower intestines, the air essential to digestion, and that which rises upwards towards the head, or in other words the sum total of existence. He goes on :—“ Verily of that all-pervading Soul, the heaven is the head, the sun is the eye, the wind is the breath, the sky is the trunk, the moon is the fundament, and the earth is the feet. The altar is His breast, * Hence it is that the knowledge of the Deity is called in the Upanishads dtmajndna “ knowledge of self,”—a curious parallel with the Delphic oracle “ Know thyself.” Plato has something similar. He says: “Absolute science is the pure self-consciousness of the reason—the conviction it has of itself—which assures to every special science its value and right import.” “Its object is the eternal truth—the unchangeable, unborn, imperishable—of which all<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">13</a></sup> the sacrificial grass constitutes the hair of His body, the household fire forms His heart, the ann&amp;éhéryapachana fire forms His mind, the Ahavaniya fire His face.” These instructions seem to suffice for the edification of Uddélaka, and he appears in the next chapter as a teacher of metaphysics in all its branches. His discourse, though short, is by far the most interesting in the whole range of the Upanishad. Ontology, cosmogony and theodicy are his subjects, and he treats them with consummate tact and talent, although not without some taint of the extravagant and fanciful analogies which so disfigure the lectures of his tutors. His style resembles that of the ancient schools of Greece, and his expressions often meet with their counterparts in the writings of Plato and his contemporaries. His great doctrine is that, at first God alone existed and that the creation is but an evolution of His will. His language, however, is involved. He says, addressing his son for whose edification the discourse is delivered, “‘ Before, O child, this (creation) was a mere state of being (sat), one only, without a second. Thereof verily others say, ‘ Before this was non-being, one alone, without a second, from that non-being proceeds the state of being.’ ‘‘ But of a truth, O child, how can that be? How can being proceed from non-being ? Before, O child, this was only being, one only, without a second.” The “state of being” (sat) here is evidently intended for the Deity, a something absolutely inexpressible and inconceivable, and may be compared to the to ov of the Grecian philosophers. The style of the argu-- ment, it will be seen, is very much the same as used in the discussion between Plato and the Eleate. Ritter in his summary of Plato’s arguments against the negative portion of the Eleatic dogma “ that all is one and there is no multiplicity,” says, “ the non-being neither is any thing, nor can be conceived, either as multiplicity or as unity :” “‘ This indeed is the great difficulty in the conception of non-being, that both he who denies and he who affirms its reality are driven to contradict themselves. For although it is inexpressible and inconceivable either as one or many, nevertheless, when speaking of it, it is unavoidable to attribute to it both being and multiplicitywhether we assert that the non-being is not, or that non-existent things can neither be expressed nor conceived.”* The language of Safikara is, in like cases, exactly similar. Talking of those who deny the existence of the Soul he says, “ the Buddhist doctrine of nothingness is likewise false, for the maintainer of the doctrine proves his own reality.” His remarks on the passage above quoted are also worthy of note.+ Creation is said to have proceeded from the will of this Being, or Sat, which subsequently entered the creation as its life to manifest itself in various names and forms. The order of creation is first heat, thence water, and thence aliment. This is not consonant with the order of the Taittiriyaka, in which air and space (akasa) are likewise included. Vy4sa, in the Ved4nta Sutras, maintains that there is no contradiction in this, inasmuch as the deficient authority is not restrictive, nor does it profess to be a complete enumeration. It would be foreign to our purpose to enter here into an examination of the question, or of the view taken by Sankara as to the propriety of the divine omniscient Deity, intelligently wishing to enter a created body, and the manner in which He made such entry. Suffice it to say that the passage above quoted forms one of the chief texts for the pantheistic disquisitions of the later Vedantists, although Uddélaka, instead of supposing with the Pantheists * Soph. p. 239, a. papev dé ye deiv, elwep GpOGs tus AéLet, pare ds ev, pyre ds wodXG. dropiLeww airo (sc. 76 yu) Gv) pydt ro wapdmav abrd KaAciv, ev TL yap 45y Kal Kara tavryv dv THY Tpospyow mposayopevouro. + In the Black Yajur Brahmana (Vol. IT. p. 923) there occurs a passage about Sat and Asat (being and non-being) which leaves no doubt of that philosophical dogma having been known to the Hindus ata very early period of their history when “beef eating” was held a meritorious deed. The passage runs thus: @Tearatgt Varery @warate “ when neither being nor non-being existed.” the absolute consubstantiality of God and nature,—of God and the whole universe being one and the same substance,*— makes the Deity create the universe first, and then shed on it as it were a ray of his light. His doctrine, in short, is not the absorption of the infinite into the finite—of God in nature,—but _ of the finite in the infinite—nature in God. It might be an exaggeration of theism, but not the pantheism which destroys the responsibility of man to his maker. Creation lives by its association with the reflection of the divinity. Separated from it, it dies. Hence it follows that a knowledge of that reflection, i.e. of one’s own soul is, by a figure of metonymy, equal to a knowledge of God himself. Uddalaka exerts his utmost to convince his son of the importance of this doctrine by a series of illustrations and experiments, and in the true spirit of the Delphic oracle ‘“‘ know thyself’ reiterates at the end of every section, ‘‘ That particle which is the soul of all this, is Truth ; it is the Universal Soul. O Swetaketu, thou art that.” Among the illustrations occurs a comparison of the human soul to rivers flowing towards the ocean, very similar to a passage in Hume. “These rivers, my child,’ says Uddalaka, “proceed from the Hast towards the West, thence from the ocean (they rise in the form of vapour and dropping again,) they flow towards the South, and merge into the ocean. Here as they do not remember what they were, even so all these created beings, having proceeded from the Truth, know not that they have issued therefrom.” According to Hume, “ the Divinity is a boundless ocean of bliss and glory. Human minds are smaller streams which, arising at first from this ocean, seek, still amid all their wanderings, to return to it, and to lose themselves in that immensity and perfection.” Tn another illustration, it is shewn that relationship is due<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">14</a></sup> to the soul and not to the body, for says Uddalaka, the very men who express the greatest anxiety for their relative during his illness, fail not, after death, to burn him on the funeral pyre.* The Seventh Chapter is devoted to a dialogue between Narada and Sanatkumfra, in which the latter explains, to the former, the attributes of God. Sanatkumféra opens the discourse by declaring a knowledge of the four Vedas, the Itih&amp;sas and Purdnas, grammar, rituals, physics, astronomy, the sciences cognate to the Vedas, the fine arts and the like, to be worthless, unaided by a knowledge of Brahma or the Divine Soul. He forsakes them in the spirit in which Socratest+ abandoned physical studies, or Aristippus the Cyrenaict gave up Mathematics. Such knowledge, he says, is nominal, a name only. Speech is greater than such name, and Mind greater than speech ;_ Will is greater than mind, and Sensitivity is greater still ; Reflection is higher than sensitivity and Knowledge is above it ; Power is greater than knowledge, and aliment, water, heat, space, memory and hope are successively greater ; and lastly above all stands Préna or Life, the greatest of all and worthy of the highest adoration. It should be approached with truth and zeal and faith and reverence, and viewed as an Immensity abiding in its own glory. ‘That Immensity extends from above; it extends from below ; it extends from behind ; it extends from before ; it extends from the South ; it extends from the North—of a truth it is all this.” It is the Soul of the Universe—it is God himself. The man who is conscient of this divinity “ confronts not death nor disease, nor doth he meet with pain and suffering.” This description of the Deity as immensity being liable to misapprehension, inasmuch as it might tend to the inference that the Deity is synonymous with space, the author of the Upanishad, in the last chapter, describes Him as beyond conception small, and situated within a minute chamber in the heart. But feeling that thereby he makes the Deity finite, ho<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">15</a></sup><sup id="fnref:p46-2"><a class="footnote-ref" href="#fn:p46-2">16</a></sup> immediately proclaims that, though minute, that Deity is the envelope of the whole creation. He next compares Him with a bridge, a fire sacrifice, and truth. His place in the heart and in the Brahmaloka high above all other regions, and the rewards of knowing him are next explained. An anecdote is then related of how Indra and Vairochana sought instruction of Prajépati, and the latter explained to them the nature of the Universal Soul. Indra represents enquiring intelligence, and Vairochana self-sufficiency. When they are told that the Soul:is that being which is perceived in one’s eye, or the reflection which one’s own self casts in water or a mirror, the latter goes away satisfied, and believes and acts under the impression that “self alone is adorable; in this world self alone should be served; by adoring and serving one’s self both this and the other world may be attained:”’ but the former seeks farther information. He is next told that ‘‘ that which enjoys ina dream, the feeling of being gratified by the attainment of a coveted object, is the soul,” and subsequently that ‘that in which retiring, the sleeper is completely at rest,” is the Soul. But they, too, fail to satisfy him, and he is at last taught that the Soul is immortal and unembodied, but that when it rests within a mortal body, it becomes “ subject to desirable and repulsive objects,” but when released from that body it becomes released from its amenities.* The work is brought to a close with a summing up of its instruction in the following words: ‘“ Having studied the Vedas in the house of a tutor, and having paid to the guru what is his due, one should dwell with his family in a healthy country, reading the Vedas, bringing up virtuous sons and pupils, devoting himself with all his senses to the Universal Soul, and destroying no created being. Having lived thus as long as life lasts he attains the Brahma-loka.”<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">17</a></sup> The Universal Soul, to which according to this Upanishad our highest adoration is due, has been variously named Atmd, Paramdtmd, Préna, Brahma, Para Brahma, Om, &amp;c. and we have transliterated and translated these terms at random without any fixed rule, for which we cannot but express our regret. Préna has been at different places translated into life, vital air, soul, &amp;c. and Brahma has been translated sometimes in the masculine and sometimes in the neuter gender. Our version too is, we feel, inelegant, owing, no doubt, as much to our own incapacity as to a desire to shew the nature of the text, by keeping as close to it as possible, and avoiding all freedom of expression or improvement of style at all likely to mar the sentiments, connexion and metaphors of the original. 1st November, 1861.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0049.jpg" alt="Page 49 of the scan: a picture, a plate or a page with little text." loading="lazy" width="573" height="949">
+<figcaption><strong>Scan page 49.</strong> Page 49 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 12–49 of the <a href="https://archive.org/details/evyo_chandogyaupanishadsankarabhashyatranslation-rajendralalamitra-1862-bibliotheca-i">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p13-1">
+<p>QamIaRarnne WaRTTAU awa [Skt.] Charanavytiha.&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-2">
+<p>Page 373. t The order of arrangement differs somewhat in different [Skt.]&#160;<a class="footnote-backref" href="#fnref:p13-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>Colebrooke’s Essays, p. 48..&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>MS. No. 27 E. of the Asiatic Society.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>MS. No. 27 H. of the e Library of the Asiatic Society. It begins with the words— Beginning @at Sqe Wat ANEW Ta Wyse</p>
+<p>Ends drararq waa (Xt Gare gC! t MS. No. 27 F. 1} folia of 26 lines to the page.. Beginning wrafex: senate: Sara [Skt.] ETT! 1.</p>
+<p>End ware aqatteter [Skt.]&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>History of Philosophy, vol. II. p. 43.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>Three in all; in the first (C. I. s. xii.) some dogs bark in prayer for food, in the 2nd, a goose flying over a king, warns his companions to beware of the king below, and in the third, a bull imparts instruction on Brahma.—R. M.&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Vide Panini IV. 1,159, and the names Sambhuputra and Réndyaniputra in the Séma Sutras, as also Katydyaniputra, Maitrdyaniputra, Vatriputra, etc., of the Buddhists.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>Fifth of the Upanishad.—R. M. t Seventh of the Upanishad.—R. M.&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Safikhya, because its innumeration of the order of emanations for the absolute spirit accords, to some extent, not entirely, with the order followed by the latter. The Katha has nothing of the scientific pre-cision of the Safikhya, and it would, therefore, be much more natural to suppose that the latter borrowed from the former.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>Ritter’s History of Philosophy, II. p. 69. ‘t “Edy St kal ryv Scxatootwnv Kal Trav ddAnv wacav dperyny codiar elvat. td. te yap Sika kai wévra doa, oper xpdrrerat Kadd Te Kal ayaba elvae kat ott dy rovs Tatra €idéras &amp;AXo avri Totrwr obdev mpoedéa an, odre [Skt.] ph emorapevous SivacGar mpdrrev, dAdAa Kai ey eyxepdow, duaprdvey. otrw kal 7a KaAd Te Kal dyad Tos pev copors mpdrrew, rods [Skt.] py co-gods ov SivagGa, [Skt.] Kai éav eyxepHow, Guaprdvev. érel obv rd re Sixata Kat Ta GANG, KaAd TE Kal dyaGG wavro. dpery mparrerat, Sprov elvar, Gre al } Suatoetvy Kol [Skt.] GAAy waca dperi) coogi. éor.. Xenophon, Memorabilia, iii. 5.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-2">
+<p>The terms Hiiikdra, Prastava, Adi, Udgitha, Pratihdra, Upadrava and Nidhana.&#160;<a class="footnote-backref" href="#fnref:p39-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>that can be said, is, that it is.’ The same as the sat or “ being” of our text.—Ritter, II. pp. 197-189.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>Pantheiste qui contendunt unicam esse substantiam cujus partes sunt omnia entia que existunt.</p>
+<p>Lacoudre, Instit. Philosoph. tom II. p. 120.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Vide passim Brihadéranyaka Upanishad. edit. Réer, p. 444.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-2">
+<p>Xenoph. Mem. I. 1, No. 11 sqq. IV. 7, No. 2 sqq. t De Legg. VI. p. 771.&#160;<a class="footnote-backref" href="#fnref:p46-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>The legend is given with some alteration in the last chapter of the Kaushitaki Upanishad.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="list-of-proper-names.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: LIST OF PROPER NAMES">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+LIST OF PROPER NAMES
+</div>
+</div>
+</a>
+<a href="sankaras-introduction.html" class="md-footer__link md-footer__link--next" aria-label="Next: SANKARA’S INTRODUCTION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+SANKARA’S INTRODUCTION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

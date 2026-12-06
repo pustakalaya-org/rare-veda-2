@@ -1,0 +1,480 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-dli-csl-3920-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="hymns-from-the-rigveda.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=48da8e47c0"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu scriptures (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-scriptures.html" class="md-nav__link">
+<span class="md-ellipsis">
+HINDU SCRIPTURES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="hymns-from-the-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. HYMNS FROM THE RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brihadaranvaka-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BRIHADARANVAKA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chhandogya-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHHANDOGYA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="katha-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. KATHA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="isa-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ISA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="svetasvatara-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SVETASVATARA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhagavadgita.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. BHAGAVADGITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glossary.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>Tur documents included in this volume have been chosen as representative of three successive stages in the history of ancient Hinduism. The fact that they date from so early a periodnone of them, probably, being as late as the beginning of the Christian era—must not suggest that they have only an anti-quarian interest. These Scriptures are among the main roots of the Hindu religion, which is alive and powerful in contemporary India, and indeed to them, with a single exception, is still attributed an authority equivalent to what is signified by the word ‘ revelation.’ The exception is the last document in the collection, the Bhagavadgita, which is the latest in time and, in consequence, possesses a less august authority. At the same time it is accorded a place practically on a level with the Upanishads, and is the Scripture that:exercises the widest and deepest influence in the India of to-day. The language in which all these books were originally composed and in which they are still chanted and studied 1s Sanscrit. The periods to which they belong cannot be determined with any certainty. They have come to us from the midst of a darkness which it is difficult to penetrate. The obscurity which surrounds the origin and early development of the religion of which these are the earliest written records has been increased in recent years by what the excavations at Harappa and Mohenjodaro have revealed. Its beginnings seem to recede farther and farther into the dark backward of time. At the same time the researches that have been pursued during the last hundred years into ‘this religion) and its sacred language have been immensely fruitful. From them may be said to have issued the sciences of comparative philology and of comparative religion. Certainly the documents included in this collection have a profound significance in the history of religious aspiration. They furnish evidence of the wrestlings of men’s minds with the problem of life and destiny through a period that must have covered at least 1,500 years. The three periods to which these Scriptures belong are separated in time by centuries, and each bears distinctive characteristics of the stage of reflection and xiii discovery which had then been reached. To the first period belong the Vedic Hymns, to the second the Upanishads, and to the third the Bhagavadgita.</p>
+<p>I. Toe Hymns or THE RIGVEDA Scholars in the West incline to suggest for the composition of the earliest of these hymns a date ranging between 1500 B.c. and 1200 B.c. Indian tradition, on the other hand, claims for them a much earlier antiquity. Any judgment on this matter has to be based entirely, it must be remembered, on internal evidence derived from the Hymns themselves, and is, in consequence, uncertain. It is, however, obvious that this literature is earlier than that of either Greece or Israel, and reveals a high level of civilization among those.who found in.it the expression of their worship. The view may be said still-tovhold the field that the Hymns represent the experiences of Aryan tribes as they establish themselves among hostile aborigines in the north-west of India. They are not primitive productions nor are the deities worshipped the creations of human terror. It may be said that the gods are in the main of the order that in Greek religion is termed Olympian. Just as the phallic stone-post was unsuitable to the dignity of Homer, and the Pelasgian Hermes, whose symbol that was, was on that account excluded from the Iliad, so the Aryans also turned away with scorn from the similar worships which they found among the dark-skinned ‘ dasas’ whom they subdued. ‘The Rigveda,’ Professor Berriedale Keith writes, ‘does not present us with any naive outpouring of the primitive religious consciousness, but with a state of belief which must have been the product of much priestly effort and the outcome of wholesale syncretism.’ Accordingly, while there are clinging to the skirts of the Rigveda elements belonging to lower conceptions, its worship is in the main directed to sky-gods, and the hymns which are gathered within it are of an aristocratic type and have been selected and approved by a priesthood.</p>
+<p>The collection comprises ten books and a total of 1,017 hymns. These grew into their present form, it is surmised, during a long period—perhaps eight centuries—and it is possible to see some indications of change and development when we consider the characteristics of the deities worshipped and the<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">1</a></sup> ideas that are associated with one god or another. We cannot do more than glance at one or two among these deities. The most popular god in the pantheon would seem to have been Indra, to whom more than one-fourth of the hymns are directed. He is a warrior god, boastful and gross, but a fit leader of tribes fighting their way through mountain storms and in the midst of enemies. He is hardly, however, a god such as would long satisfy the growing mind of this people, and in one hymn, included in this collection (p. 13), there is a suggestion that some had already begun to turn away from him and say, ‘ He is not.’ It is not surprising, therefore, to find that Indra has no future in India, while Iran goes farther and declares him, in the Avesta, to be a demon. The history of Varuna is strangely different. This is a god of the wide sky, who has a pre-eminence among the Vedic gods as, more than any other, identified with the moral-order as its guardian. It is agreed by scholars that he is to be identified with Ahura Mazda, the ‘ Wise Lord ’ of Zarathustra, one of the loftiest figures that men have ever worshipped ; but while he retained his moral eminence in Iran, in India he soon disappears altogether from sight. It is not Varuna, any more than Indra, that represents the true direction of the Indian religious mind. It was not an order of righteousness and the Guardian of that order that that mind was really seeking, nor could it find satisfaction in a god who has seemed to many to be more Semitic than Vedic. Not until the tenth book of the Rig, when we begin to exchange the too hot blood of Indra for symbols and abstractions, when the imperatives of the ethical order give place to ambiguous speculations as to the cosmic order and its meaning, are we aware that the Indian spirit is finding its natural element and the direction of its future travail. The name Veda signifies ‘ knowledge,’ and already it is becoming evident that the road by which these ancient sages will journey will be rather the road of those who seek to understand than the road of those who are ready to obey or to love. It is therefore to the hymns of the tenth book that we turn with deepest interest. Those from this book that have been included in the present selection give some indication of the questions that at that time began to occupy attention. The worshippers do not now approach the gods with prayers for cattle or saying, ‘ Promise us gifts, O Savitar.’ The questions they ask are, ‘ What god shall we adore with our oblation ?’ (x, 121, see p. 32). ‘ Who verily knows and who can here declare it, where it was born and whence comes this creation? The gods are later than this world’s production. Who knows, then, whence it first came into being ?’ (x, 129, see p. 37)- The hymn which has as its refrain the first of those questions was given by Max Miller the appropriate title, ‘To the Unknown God.’ The other hymn quoted, which is generally called ‘ The Hymn of Creation,’ might equally have borne that designation, seeing that it answers its own question in its final stanza, “Whose eye controls this world in highest heaven, he verily knows, or perhaps he knows not.’ The pale cast of thought lies over many of these late hymns, transforming the deities who had once been so full of elemental energy into shadows. ‘O Faith, endow us with belief,’ one cries, as though not Fear but Faith created the gods, while.‘ Speech’ and ‘the Wind’ seem to others to be fit symbols of that ultimate essence which they would fain discover. © The last words of the concluding hymn in this selection (p. 39) are appropriate to represent the aspirations of these Vedic seers, as they reach behind the powers of nature, seeking some final truth in which their minds can rest. Germ of the world, the deities’ vital spirit, this god moves ever as his will inclines him. His voice is heard, his shape is ever viewless. Let us adore this Wind with our oblation. The interest of these ancient hymns lies not so much in their poetical value, though their close contact with nature gives them at times a glow and rapture that are of the very stuff of poetry. It lies rather in the brave adventures, made so long ago and recorded here, of those who seek to discover the significance of our world and of man’s life within it. In one direction and another those ancient sages have sought answers to their questions, and in the selections that follow from later Scriptures, this pursuit and its discoveries are carried forward. India here sets out on a quest which she has never ceased to follow. What could ‘be more interesting than to watch these ancient corsairs of the spirit setting forth upon that quest and to listen, after so long a time, to what Max Miller calls ‘ the first word spoken by the Aryan man?’</p>
+<p>II. Tae UpanisHaps We pass to the next stage in this journey of the Indian spirit, and find ourselves breathing a very different air. The subject that engrosses the attention of the seers of the Upanishads is the same that moved the Vedic singers. Their questions are those that recur so often in the hymns with which the Rigveda ends, but the Vedic deities are no longer the centre of their hopes. Not the mountain passes only are left behind and forgotten; Indra and Rudra and the gifts that were once sought from them are forgotten also. It is in a spirit of irony that the words are used, ‘May the divine Varuna, Prajapati, Savitri bring us food 172 * Husband, wife, sons, wealth, cattle are not dear, that one may love them, but that one may love the Atman, therefore are they dear.’?. This new vision that has dawned upon them, that of the Atman, the Ultimate Self, and its. significance, has swallowed up all the gods and all the lesser gifts they bring to men. Now in the jungles of.a different India, one of wide spaces and slowly flowing, rivers, they. meditate on the essence of man within and the essence of the-world without until there dawns upon them what seems to them to be the final truth of their identity and, in consequence, of the way of escape. Much argument and much reflection must have preceded that discovery, for it comes to them with inward rapture as the supreme attainment, the crown of all their toil. The word ‘ Upanishad ’ is derived, we are told, from a root that means ‘to sit.’ These debates were sessions of those who, ‘ their hair grown white and having seen their son’s son,’ the duties of life accomplished, had gone forth from among their fellows to the quietude and release that the forest gave. And there, in ‘ the sessions of sweet, silent thought, ’ € all losses are restored and sorrows end.’ If Shakespeare’s first adjective is scarcely appropriate to this kind of thinking, his second is altogether so. There is much discussion in the Upanishads, but one is aware that sometimes between question and answer came long silences. The truth they are striving after is beyond speech and indeed beyond knowing. When questions arise that are of very grave consequence for man, their answers are not to be proclaimed aloud. Thus when it comes to the matter of man’s final destiny Yajnavalkya takes his pupil aside where no one else can hear. Hand in hand they whisper together, and ‘after that Jaratkdrava Artabhaga held<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">2</a></sup><sup id="fnref:p17-2"><a class="footnote-ref" href="#fn:p17-2">3</a></sup><sup id="fnref:p17-3"><a class="footnote-ref" href="#fn:p17-3">4</a></sup><sup id="fnref:p17-4"><a class="footnote-ref" href="#fn:p17-4">5</a></sup> they can be said to have discovered that these Scriptures are to be so greatly prized, but rather for the simplicity and earnestness with which great problems are approached. As Professor F. W. Thomas has recently pointed out, ‘ What gives to the Upanishads their unique quality and unfailing human appeal is an earnest sincerity of tone, as of friends conferring upon matters of deep concern.’ We have seen what were some of the perplexing questions to which already in the early Vedic period answers were being sought. Many centuries had passed since then. The Punjab has been left behind, and some of the most remarkable intuitions of these Scriptures seem to have had their origin as far east as Bihar. This 1s the centre, it will be remembered, from which Buddha’s teaching first issued, and it is generally agreed that the chief Upanishads—probably all or nearly all those included in the present collection—are earlier than the rise of Buddhism. Thus we may accept the view that these Upanishads are older then 500 B.c. It follows, if the judgment of Western scholars is well grounded, that a period of, perhaps, four centuries separates the theesophical speculations of these Scriptures from the baffled questionings with which the Rigveda ends. Cities have now arisen, taking the place of the uncertain and temporary locations of tribes fighting their way to the possession of a new land, and a stable civilization has come into being and has even begun to feel tired and grown old. By that time the questions that the Vedic poet had begun to ask had multiplied many times. We get a glimpse, in the early literature of Buddhism, of the, Babel of debate that then bewildered men. A Buddhist Scripture names sixty-three philosophical schools that are said to have existed in the days of Buddha. One cannot doubt that a similar condition of intellectual anarchy had prevailed for a considerable time before then. It was indeed a sense of the vanity of much of the speculation that was abroad that drove Buddha to break loose from it all and find a new and different way. He turned from the oversubtlety of much of these speculations as being unprofitable ‘the matter,’ he would say, ‘ does not tend to advantage, to the principle of the religious life.’ No doubt there were many charlatans among those who put on the robe of the mendicant and became wanderers and forest-dwellers. The Upanishads are themselves witnesses how foolish and how futile their<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">6</a></sup><sup id="fnref:p18-2"><a class="footnote-ref" href="#fn:p18-2">7</a></sup> thinking often was as well as sometimes so wise and so discerning. The name of these Scriptures itself comes to convey the significance of a mystery, a secret disclosure that—sometimes, it would appear, because it was so daring—must be revealed in forest solitudes and there only to a fit disciple. Such adventurous thinkers must inevitably have been in some cases in antagonism to the priestly classes and the priestly ritual. There are indications of this, though these should not be unduly stressed. There is one passage, for example, in the Chhandogya where this antagonism finds frank expression. A procession of dogs is described, marching like priests, each dog holding the tail of the dog in front, and crying, ‘ Om, let us eat ! Om, let us drink !’! The fact that non-Brahmans take part in these discussions as well as Brahmans may mean no more than that the period was one-of ‘widespread questioning and that there were sceptic kings as well as sceptic priests. At the same time there are no more daring speculations in all these Scriptures than those of two Brahmans, Yajnavalkya and the father of vetaketu. The main theme of the Upanishads, involved though it is in so much that is trivial and wholly irrelevant to it, centres round the two words, ‘brahman’ and ‘dtman.’ The crowning discovery that they have made is that these two are the same, that is to say, that the reality of the world without is identical with the reality of the self within. This is the final secret that solves all problems. On the way towards that attainment, many alternative suggestions are made and. rejected. One such, for example, is that food is brahman, and the conclusion, ‘ I am the eater of food,’ seems for a moment at Jeast to foreshadow the profounder discovery that was tocome. ‘ I overcome the world, I, endowed with golden light.’2 When the revelation has been more fully grasped and more worthily expressed, as by Uddalaka Aruni to his son, it can only be repeated again and again in rapture. ‘It is the True. It is the Self, and thou, O Svetaketu, art it”? ‘Iam brahman’ and ‘Thou art that’ are the two key-words of the Upanishad secret which unlock felicity. What is it that they attain by thismeans? There is no question but that shadows lay in that day upon life that made the<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">8</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">9</a></sup><sup id="fnref:p19-3"><a class="footnote-ref" href="#fn:p19-3">10</a></sup> desire to escape from it imperative. The vista of unending re-births (or, as the Brahmanas say, ‘re-deaths’), determined inevitably by the deeds men do, had caused thoughtful men to despair of existence and to desire to flee from it. This is the prospect that led Buddha himself later to pronounce existence itself to be misery. If then this secret, this ‘ upanishad,’ was a way of escape, how great was the relief. ‘He that knows it, after having become quiet, subdued, satisfied, patient, and collected, sees self in Self, sees all as Self.... This great, unborn Self, undecaying, undying, immortal, fearless, 1s indeed Brahman.’! It was as though they said, ‘Time ends, eternity’s begun.’ But what ‘eternity’ is this? Vajfavalkya’s wife Maitreyi, wishing to enquire further of her husband, asked him to tell her clearly of immortality...He replied,‘ That Self is to be described by No, No! »He-is incomprehensible, for he cannot be comprehended. . .... How, O beloved, should he know the Knower? Thus far goes immortality.’ These deep waters would seem to have been too deep for Maitreyi. ‘ Here, sir,’ she says, ‘thou hast landed me in utter bewilderment.’? The Indian thinker has reached a region, which, whether or not it be the region of the ultimately true, isa place where few can breathe and where the mystics themselves are dumb. ‘It is in truth unspeakable,’ says Plotinus, ‘for if you say anything of it you make it a particular thing.’ Whether or not to Yajfiavalkya brahman was conceived as having some shadowy personality, whether, indeed, we should write the name with a capital letter or not, one cannot say with confidence, and Indian interpreters of the Upanishads have on this question always been divided. The coming together of religious longings and philosophical speculations gives to these writings, as to those of such a kindred spirit as Plotinus, that “ troubled intensity,’ as it has been called, in which, more than in any positive results they reach, consist their value and their attraction. The last three Upanishads included in the present collection are probably the latest in date, and may be placed between 500 and 400 B.c. In them the Self is no longer such a purely impersonal goal as had dismayed Maitreyi. Both the Mundaka and the Katha describe the means by which the soul is prepared<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">11</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">12</a></sup> to ‘ see the majesty of the Self’ as a moral discipline, and even declare that ‘ he whom the Self chooses, by him the Self can be gained.’ 1 With these Upanishads we approach the standpoint of the next Scripture with which this selection appropriately closes, since it furnishes a notable attempt to bring together some of the varying streams that have flowed down to it through the centuries and to give them a new power and a new direction.</p>
+<p>III. Tue BaacavapDcira When we turn to this Scripture, we find ourselves in what is unmistakably a new religious milieu. Its relation with the ancient tradition is maintained through the fact that always behind it looms the Vedic deity Vishnu. But the fact that with Vishnu has come to be associated the, doctrine of ‘ avatars’ or descents has made it possible for various newer and more popular worships to be linked up with him and to share in his prestige. One of these was associated with a hero-god called Krishna, who had drawn to himself many followers and who evoked from them a fervent devotion which was known as ‘ bhakti.’ Thus, while other Vedic deities were fading from the scene, these worships obtained for Vishnu new vigour and a wider range of influence. In this way there were brought together within Vaishnavismeach strengthening the other—two movements superficially so diverse as that which centred round the human personality of the warrior Krishna and that which was concerned with the lonely speculations of the forest-sages, One of the products of this confluence of various religious streams was the Bhagavadgita. At some time, probably in or about the second century before the beginning of the Christian era, the genius of an individual or, perhaps, the successive insights of several individuals, succeeded in producing in this document a remarkable eirenicon. The Indian religious spirit and the Indian syncretistic genius united to create what has proved through the centuries a spring of living religious emotion. To those who study this poem from outside, as the foreign student does, it scarcely reveals its entire secret. It certainly seems probable that more than one hand has been at work on its production in its present form, and that that explains why, while its teaching is undoubtedly theistic, its theism must be<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">13</a></sup> described as half-hearted. It is a garland of many-coloured beauties rather than a well-knit harmony of truth. The value of the Gita is accordingly to be estimated, not by the inconsistencies of its theory, but by the experiences of good that well up in it, testifying to springs that reach down deeper than theory. Among these experiences, central to them all, and giving the whole message its value, is bhakti. The word signifies something new, perhaps, in respect of the authority with which it was then uttered, but something which must have had a long history in many hearts in India. The word has been interpreted by one of the greatest of modern ‘ bhaktas,’ who was also a great Sanscrit scholar, Sir Ramkrishna Bhandarkar, as ‘loving faith, and it is, something that has proved itself a precious element in living religion far beyond the bounds of India. According to Ramanuja, one of the great system-builders of a later century, the Gita ends with the words of Krishna (xviii, 66) which sum up the whole lesson of bhakti: ‘Surrendering all the laws, come for refuge to me alone. I will deliver thee from all sins; grieve not.’ ‘The laws’ comprise all that religious custom and tradition might require, sacrifice and works and yogic practice. These ways of attainment have been transcended. ‘ Whatever be thy work, thine eating, thy sacrifice, thy gift, thy mortification, make thou it an offering to me, O son of Kunti’ (ix, 27). With ‘ loving faith ’ in this central position, a new orientation was given to the religion, and the range of its appeal was greatly widened. Thus it became democratic as the older Brahmanism could hardiy be. The door of hope was not, indeed, opened to all humanity, but it is a great advance to find the Gita declaring that ‘ even they that be born of sin,’ that is, women and the two lowest classes of the ‘ sacred order,’ Vaiéyas and Siidras, may by devotion to Krishna ‘ come to the supreme path’ (ix, 32). And further—a transformation recognized as full of significance by the Hindu of to-day—‘ action’ (karma) ceases to be something always to be shunned as an inevitable means of bondage. Deeds done in the spirit of devotion, ‘ action that is free from desire,’ service, we may say, that is rendered for unselfish ends, no longer enchains, but on the contrary sets men free. ‘ Casting off all thy works upon me,’ Krishna can say to Arjuna, even on the battlefield, ‘ put away thy fever and fight.’ This is a summons that has found many echoes in the heart of the Indian of to-day. It is from the governing conception of bhakti that the new life and power of the Gita issue forth. When we turn to consider who it is to whom this warmth of devotion is to be directed, it may well seem strange to us that the Krishna who claims it and who is so wise a teacher of religious truth appears elsewhere in the Mahabharata, of which this poem is a part, as a far from estimable character, as one indeed who is more of a Ulysses than a Nestor. It may also appear incongruous to us that such a message should be conveyed by a charioteer on a battle-field, and should have for its immediate aim the encouragement of a warrior to slay his kinsmen. But perhaps what seems to the Occidental most startling is the theophany that is granted to Arjuna in Lesson XI. Some scholars would resolve the difficulty by separating this section and the opening passage of the poem, in which Arjuna is.urged to fight, from the rest as the product of an earlier and cruder religion. Perhaps, however, one has to take into account the religious forms that Hinduism has inherited and believe that this is what appears ‘ numinous ’ to it. ‘Looking upon thy mighty form,’ says Arjuna, ‘ of many mouths and eyes... the worlds and I quake’ (xi, 23). Archbishop Séderblom’s comment deserves our attention. ‘The Vedic gods,’ he says, ‘have become harmless. This god has a property which is essential to religion. . He can terrify.’ The central teaching of the poem is a bhakti theism directed to a god who has ‘ descended ’ to human level, but who possesses at the same time a form of terror. There is other teaching as well which is not easy to harmonize with this. There is what is called in Dr. Barnett’s translation the School of the Count (Samkhya), which can dispense with a personal deity, and there is the School of the Rule (Yoga) which is theistic. The former seeks by knowledge that end of deliverance from rebirth which engrosses all Indian religion; the latter seeks it by ascetic practice. In neither of them has the worship of a personal god the place that it has in bhakti, to which in the poem they are definitely reckoned as inferior. By both these ways men may journey to ‘ extinction in Brahma’ (v. 24). Between that goal and what Krishna calls ‘ coming to me,’ there seems to be a deep gulf of difference, and yet to Indian readers the contradictions may not present a difficulty. This aspect of the poem may be stated in the words of Dr. Surendra Das Gupta, the Principal of the Sanscrit College, Calcutta. ‘Sometimes,’ he writes,<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">14</a></sup> “in the same passage, and sometimes in passages of the same context the Gita takes a pantheistic view, reverting in the same breath to a transcendental view, or to a theistic view, and thus seeming to imply that no contradiction was felt in the different aspects of God as preserver and controller of the world, as the substance of the world, life and soul, and as the transcendent substratum underlying them all.’! From the time of its first appearance down through the centuries until to-day, this poem has exercised a remarkable influence. It holds a place alongside of the Upanishads as one of the great sources of the later theological constructions, and every system-builder had to prove his work to be in agreement with the Gita’s message. In Sanscrit and in the vernaculars it has been repeatedly expounded and translated, and it has deeply affected Buddhism as well.as Hinduism. Even more remarkable is the evidence of the renewal of its power over men that we find in modern India, Whatever the reasons that may account for this—and one of them certainly is that the Gita preaches a gospel of action and promises deliverance, in consequence, from the baneful tradition of inaction—the facts are unmistakable and significant. Some of the most distinguished figures in the Indian political field have actually published expositions of its teaching. ‘ The central sum of the whole system of the Gita,’ writes one of these, Lala Lajpat Rai, ‘is the truth that everyone must do his own duty, be true to his own Dharma, at any risk and at any sacrifice.’ ? By all of them this Scripture is exalted as containing a message for their people such as, they believe, the present time urgently demands, what another political leader, Bal Gangadhar Tilak, calls Energism. They hear in it a summons to action. We may well accept the judgment of Dr. Barnett: ‘ If the greatness of a book be measured by its power<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">15</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">16</a></sup><sup id="fnref:p24-3"><a class="footnote-ref" href="#fn:p24-3">17</a></sup></p>
+<p><em>Scan pages 13–24 of the <a href="https://archive.org/details/dli.csl.3920">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p14-1">
+<p>Cambridge History of India, 1, 103.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>his peace.’ It is not for the systems that they build or for the truths that&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-2">
+<p>Chhandogya Upanishad, I, xii, 5.&#160;<a class="footnote-backref" href="#fnref:p17-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-3">
+<p>Brihaddranyaka Upanishad, rv, v, 6 ff. See pp. 99 f.&#160;<a class="footnote-backref" href="#fnref:p17-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-4">
+<p>Brihadéranyaka Upanishad, Ill, ii, 13. See p. 71.&#160;<a class="footnote-backref" href="#fnref:p17-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>The Legacy of India, p.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-2">
+<p>Majjima Nikaya, retin “31.&#160;<a class="footnote-backref" href="#fnref:p18-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>Chhandogya Upanishad, I, xii, 4-5. See p. 127.&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>Tatttiriya Upanishad, III, x, 6.&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-3">
+<p>Chhandogya Upanishad, V1, viii ff.&#160;<a class="footnote-backref" href="#fnref:p19-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>Brihaddranyaka Upanishad, IV, iv, 23-25. See p. 99.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>Brihaddranyaka Upanishad, IV, v. See p. ror.&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Kajha Upanishad, I, ii, 20, 23, 24 (see pp. 199-200), and Mundgaka Upanishad, 111, ii, 3, 4.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>The Living God, p. 118. over the souls of men, then assuredly the Gita is a great book.’ # N. Macnicor. 1938.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>Indian Idealism, p. 59.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>The Message of the Gita, p. 33.&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-3">
+<p>Bhagavadgita or The Lord’s Song. Translated by L. D. Barnett (The Temple Classics), p. 79.&#160;<a class="footnote-backref" href="#fnref:p24-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="hymns-from-the-rigveda.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. HYMNS FROM THE RIGVEDA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. HYMNS FROM THE RIGVEDA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

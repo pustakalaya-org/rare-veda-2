@@ -1,0 +1,674 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-beginningshindu00lanmgoog-text/text.html">
+<link rel="prev" href="an-address.html">
+<link rel="next" href="../lib-brahmanastudyon00grisgoog-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=48da8e47c0"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Text - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#the-beginnings-of-hindu-pantheism" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Text
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Beginnings of Hindu Pantheism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-address.html" class="md-nav__link">
+<span class="md-ellipsis">
+An Address
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Text
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="text.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-beginnings-of-hindu-pantheism" class="md-nav__link">
+<span class="md-ellipsis">
+THE BEGINNINGS OF HINDU PANTHEISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-beginnings-of-hindu-pantheism" class="md-nav__link">
+<span class="md-ellipsis">
+THE BEGINNINGS OF HINDU PANTHEISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-text">Chapter 1: Text<a class="headerlink" href="#chapter-1-text" title="Permanent link">&para;</a></h1>
+<h2 id="the-beginnings-of-hindu-pantheism">THE BEGINNINGS OF HINDU PANTHEISM<a class="headerlink" href="#the-beginnings-of-hindu-pantheism" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 6–6 of the <a href="https://archive.org/details/beginningshindu00lanmgoog">original scan</a>.</em></p>
+<h2 id="11-text">1.1 Text<a class="headerlink" href="#11-text" title="Permanent link">&para;</a></h2>
+<p>THE BEGINNINGS OF HINDU PANTHEISM. MEMBERS OF THE ASSOCIATION: ie is twenty-one years ago this month that the convention assembled at Poughkeepsie which organized the American Philological Association. We may congratulate ourselves, accordingly, that we as a society are no longer minors, — that we have now attained our majority. Our youth has been vigorous and fruitful. That we should praise the men who have made it so, is not fitting; for most of them, happily, are still living. Their activity and devotion to the interests of the Association are witnessed by a stately row of published volumes of Transactions, — the twentieth of which, along with an index of contributors and an index of subjects covering the whole series, was issued last March. The prospects for our continued fruitfulness and vigor were never brighter. We should be, and I believe that we are, conscious of our manhood and power, of the importance and dignity of our calling. The duty which the scholar as a citizen owes to the state is one of the most frequent themes of the day; but the duties which we owe to society and the body politic as philologists and public teachers may also well engage for a moment our reflection at this beginning of our new year. We stand here as the representatives of one of those “ useless things ” which it is the true province of a university to teach. Our labors, be they never so faithful, will not avail one whit to lessen the cost of carrying a barrel of flour from Minneapolis to New York, or to diminish by the hundredth of a cent the price of a yard of cloth at Fall River. Now not for a moment do we underrate the vast intellectual force involved in the great economies of spinning and weaving, or of railway administration ; and yet we boldly maintain the true usefulness of our useless discipline. For is not ours the ministry of teaching men,—by holding up to them the noblest ideals of virtue and of patriotism, the fairest works of poet and of artist, and the truest and loftiest conceptions of God and of our relations to the world about us, —of teaching men, I say, to love better things? Or else, of what avail is the cheaper bread or clothing, except as giving the man who is hurried and hustled along by the materialism of the age a little more time to cultivate his nobler self by some actual experience in enjoying the ideal and the useless, — in short, a little more time to learn that the “ useful” is useful only in so far as it enables us to attain unto the useless. To us students of philology belongs the privilege of renewing in our experience some of the best thought and feeling of the past. As regards success in turning that to account for our fellows, there is one condition that 1 would fain mention; it is, that we keep ourselves in touch, in living, active sympathy, with the life and thought of to-day. No longer may the scholar be a cloistered recluse. He must mingle with men. He must be quick to see the possibilities which the material progress of mankind offers him for the promotion of his science. He must be up and away, to Olympia or to Delphi, to the Nile Delta or to Mesopotamia, or to the ends of the earth, to explore and to dig, to collect seals and clay tablets, coins and inscriptions, manuscripts and printed books, — in short, whatever material may yield back the treasures of the past. He must study the land and people with his own eyes and mind. He must know of the best recent progress of the graphic arts, in order that he may aid the diffusion of knowledge effectively, no less than its advancement. He must understand the course of current events, in order that a lesson of the past may be applied with telling force to a fault or a problem of to-day. And above all, he must have that discriminating recognition of interest and of character which tells him what to teach and to whom to teach it, and that sympathy which engenders the spirit of docility in the taught. The dictionaries tell us that the word “scholar” goes back to the Greek oyod7, “ spare time, leisure, especially for learned pursuits.” No true-hearted American scholar supposes that this leisure is his for mere selfish acquisition of knowledge. Such treasures are barren, and hoarded in vain. It is only as he puts them to the service of his day and generation that his acquisitions of knowledge beget in the scholar himself wisdom and culture and character, — the end of all learning. But if we do well on this occasion to magnify our office as American philologists, let us not forget that even since the founding of this Association the duties and responsibilities of philologists, of whatever nation, have been greatly widened. Philology aims to unfold to us the whole intellectual life of a people as that life is manifested in its language and literature, its art, its antiquities, its religion. As such, philology is a historical discipline; but it must now be regarded as also a philosophical discipline, for it seeks not only to reproduce the great phases of that life, but also to trace their genetic relations and the causal connections between them. It thus becomes, in fact, one chapter in the great book of the History of Evolution. In this light, its driest and meanest results gain new significance and dignity. No language, no literature, no antiquity can be dead to us so long as we can see the living, acting forces which are ever at work shaping its growth. I suppose there are few of us who have not been oppressed by the vastness, the many-sidedness, of philology ; by a feeling of hopeless inability to get a commanding grasp of the science as a whole; by a sense that what we do accomplish is after all so painful and fragmentary as to be almost in vain, — is, in the words of Goethe’s Pylades, —</p>
+<p>Voll Mth’ und eitel Stiicdwerf. May not the contemplation of this noblest aspect of philology —as a study of human evolution — console and help us, take us each out of his self-centred isolation of purpose and action, and co-ordinate the work of each individual with that of the many who precede and follow him, so that his own life-work seems to him no longer a broken fragment lost among countless other lost and broken fragments, but rather a well-jointed part — small, indeed, perhaps — but fitting perfectly into its place in the one grand structure of human elevation, of human ennoblement. LADIES AND GENTLEMEN: It is to a study of evolution, of the genesis of a form of religion, that your attention is asked this evening. My theme is The Beginnings of Hindu Pantheism. The materials for its study are the Upanishads, — brief Sanskrit treatises of the Hindu mystics of perhaps the sixth century before Christ. The Upanishads teach the absolute identity of man and God, of the individual soul and the Supreme Spirit, and declare that only by the recognition of its true nature can the soul be released from its attachment to the world-illusion, and from the consequent round of transmigrations. Our subject involves the consideration of the religion of the Upanishads rather than of their philosophy, of their practical rather than of their theoretical aspects. He who would discourse upon the religion of Israel has a theme that needs no apology when it asks our attention. The history of that religion is inseparably connected with the beginnings of our own. To the Semites we owe the contribution of the most important single factor in the civilization of the world. Quite different is it with the Hindus. Leaving out of account the Extreme Orient, India has had no grand part in the history of world-civilization. It is true, the primitive Hindus are a branch of the same great Aryan family to which we also by right of birth belong; but so far as their influence upon our life and thought, or of ours upon them, is concerned, the Hindus might almost as well have lived on the planet Jupiter as on the banks of the Indus and the Ganges. But, once more, supposing that they had lived on the planet Jupiter, and that we here, earth-dwellers in this the nineteenth century, had in some wondrous wise got knowledge of the history of their life and thought, and had learned that they in their isolation had, like us, realized and tried to solve the mystery of existence, — would not our interest be heightened to most eager curiosity ? And yet, barring Jupiter, this is the case. Centuries ago their tranquil sages grappled with the problems of existence and of evil, “their young men saw Visions, and their old men dreamed dreams.” Rude and incoherent were these ‘words of the wise and their dark sayings,” but containing withal a few great thoughts, — thoughts which were taken up by the Hindu thinkers of later times and elaborated into philosophical systems, and of which, even in their crude and unsystematic forms, there are striking counterparts in Occidental philosophy. But the human interest of the Upanishads lies not alone in the analogies and the contrasts which they present when compared with Occidental speculation ; they have a great intrinsic interest for the student of one of the most important phases of evolution, inasmuch as they are the reflex of a most wonderful period in the history of India, —the period, namely, in which the sturdy, life-loving Vedic Aryans are being transformed into quietistic, pessimistic Hindus. Let me set forth more clearly who and what the people were among whom the Upanishads originated, and explain briefly the place of these works in the literature of India. The early Aryan tribes immigrant into the northwest of India were, in blood and language, of the same primitive stock from which we ourselves are sprung ; they were the easternmost members of the Indo-European or Aryan family, — that primeval group of clans which included the progenitors of the Persian, Greek, Italic, Celtic, Germanic, and Slavic tribes. They have left us a record of their character and religion in the hymns of the Veda, —the oldest recorded documents of our branch of the human race. The Vedic Aryans were pastoral clans, vigorous from open-air life in a comparatively vigorous climate. They evidently enjoyed life; for they beseech their gods for length of days and numerous children as the greatest blessings. Their wealth lay in their herds and fields. Raids upon neighboring clans fostered a warlike spirit in them; and their religious instincts were strongly developed by the intensity of action of the forces of Nature which is peculiar to the tropical and subtropical zones. The burst of the monsoon, which ushers in the rainy season in India, is a spectacular drama which defies all human mimicry. Small wonder that the Vedic Aryans conceived the crash and din of the aerial commotion as a battle of god Indra with the dragon, and the forked lightnings as the thunderbolts with which he was smiting the demon of drought and famine. And so it was with the other elemental forces: all were anthropomorphized. The wind, the sun, the fire, the waters, — each was the manifestation of a divine personality whose anger was to be appeased and whose favor was to be sought. The relations of deity and worshipper are often on a simple give-and-take basis. The gods accept the cakes of rice and the oblations of butter, and give in return rain and food, health and wealth, children and cattle. Lofty spiritual aspiration, flights of the poetic mythologizing fancy, —these are not wholly absent; but of them there is rather disappointingly little. The elements that should inform the Vedic religion with life are not strong enough to insure its vitality. The simple rites of worship, which were at first conducted by the patriarchal head of a family or clan, fell into the hands of a caste of priests, whose interest it was to develop these rites into a system so complex and minute that only they, the trained sacrificers by profession, could perform them, — to secure, in short, a monopoly of the sacerdotal functions and offices. The nature-religion of the Vedas has been transformed into a rigid, soul-deadening ritualism. This is the second phase in the history of Indian life; and we name it Brahmanism, after the caste of Brahmans, who in priestly robes lorded it over their fellows for centuries. It need hardly be said that this transformation could not and did not take place without a great change in the character of the Vedic Aryans; it was, in fact, the most palpable manifestation of that change. And this change of character in turn was conditioned by a most important change of environment. The tribes which perhaps a couple of thousand years before Christ had dwelt in the extreme northwest of India, or even beyond its borders, have advanced southeastward across the basin of the Indus and into the valleys of the Ganges and Jumna. Burning sunshine, torrid winds, sultry rainy seasons, — these tell, in the course of generations, no less on the moral than on the physical fibre of a race. If we look at the descendants of the Vedic tribes, say in the sixth pre-Christian century, we must write Ichabod. Their exuberant love of life has vanished. ~Nay, more, life is a burden. And worse still, it is a burden from which even death itself provides no escape. The belief in the transmigration of souls, the metempsychosis, has become ingrained in the Hindu character. It is not a dogma of the learned only, it is an established conviction among the lowest and meanest. Even the birds and animals in the quaint beast-fables are represented as believing in it, and as attributing their misfortunes to their sins in a former existence. There is not a trace of this belief in the Veda proper; but the later litera ture is saturated with it. The Greeks, as is well known, had the doctrine; but their national temper was too happy to allow it to influence their life and character appreciably. To the Hindu, on the other hand, the misery of the prospect of life after life and death after death was a reality so terrible as to pervade the whole current of his thought and action. The ancient, or pre-classical, literature of India may be comprehended, for the purposes of this discussion, under two heads, — the Vedic hymns, and the Brahmanas. Of the hymns we have spoken. They contain the prayers and praises offered by a simple people to their gods, and, as the oldest records of Indo-European antiquity, furnish most important material for the study of ethnic religions. With the supersession of the nature-religion of the Vedas by Brahmanism came the writings called Brahmanas. They belong to the oldest Indo-European prose extant. They are theological and mystical disquisitions upon the ritualism into which religion had degenerated. The sacrifice had become the one all-engrossing object of religious and literary activity. Its importance, legends concerning its efficacy, the esoteric significance of each act of its endless, dreary details, — these matters fill the great tomes called Brahmanas. Above all, we find in them the most extravagant symbolism. About the sacrifice the Brahman has spun a flimsy web of mystery, and in each of its elements and events he sees a hidden meaning. The blessings which these priestly scriptures hold out as a reward for ritualistic observances are chiefly temporal. Thus, to the prescriptions for the morning and evening oblations in the sacred fire it is added that one should offer sesamum oil who desires personal beauty ; porridge, if he desire children ; rice-broth, if he desire to get possession of a village ; water, if he desire long life; and so on. The means and ends of such a system are not lofty ; and therefore it could not in the long run make its appeal to the noble. For there were noble souls left in degenerate India, — men who had been brought up in the priestly schools, had been taught the wisdom of the ancients, and had seen its vanity. These were the promoters of the great religious awakenings of about 500 B. c., of Buddhism, Jainism, the Brahmanic revival, — the men who felt moved to show to India a “* more excellent way.” I have said “ awakenings: ” Buddhism, the greatest of them, was only one of many dissenting movements; and none of them, any more than the Protestant Reformation in Europe, was the work of one man. Under the Brahmanic dispensation there were four orders, or stages, in the well-rounded life: a man became in turn, first, a pupil; then, a householder ; thirdly, a forest-hermit; and lastly, an ascetic. Now the forest-hermit life and asceticism are the outward manifestations of the transition from the ritualism of the Brahmanas to the religion of the Upanishads. The active Vedic Aryan had looked “outward, and not in.” His Hindu descendants were quietists, to whom life seemed not well worth living. What wonder that they should look inward, and not out? Hermit-life fosters the habits of meditation and introspection, and these led naturally to theosophic speculation. And hence we find in the later Brahmanas passages of speculative content appropriate for the use of these &amp;AdSc01, or Forest-hermits, and called Aranyakas (1. e. *‘ Forest-treatises””) and Upanishads. The more important of these passages have been treated as separate works and dignified with separate names ; but it must be remembered that the older Upanishads are in fact integral portions of the Brahmanas. Ten or a dozen of these Upanishads ! have become famous classics of the Indian literature,<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">1</a></sup> and are constantly cited as authoritative texts of holy scripture by the writers of the later systematic philosophical treatises. Of the date of the older Upanishads we judge chiefly by the general aspect of their contents as compared with what precedes and what follows in the development of Indian thought. And by this criterion they must be referred to about the same epoch as the rise of Buddhism and Jainism, — say about five hundred years before Christ. There is no abrupt break in the course of development from the old Brahman religion to that of the Upanishads. The men who saw a new light felt that they were “ not come to destroy, but to fulfil.” Saint Paul says of himself, “ Circumcised the eighth day, of the stock of Israel, of the tribe of Benjamin, a Hebrew of the Hebrews.” So these old Brahman prophets: they wore the sacred cord, —a symbol no less significant than circumcision; they were born to an intense pride of family and clan; they were, as “ touching the righteousness which is in the law, blameless.” But they felt that something must be added to the works of the law; and this something was not, as in the Christian antithesis, faith, but rather knowledge. Ramatirtha’s introduction to the Maitri Upanishad is interesting as the attempt of an Indian schoolman “to establish,” as he says, “ the connection between the earlier (or Brahmana) and the later (or Upanishad) portions of the Veda,” that is, to reconcile the ancient ritualism with the new gnosis. ‘ Although,” says Ramatirtha, “in the preceding portion of the Veda, consisting of four books, many ceremonies, morning and evening oblations, and so forth, have been enjoined, and described as producing their higher or lower fruit, still these do not result in the attainment of man’s highest object ; for they all aim at fruit which is to be produced, and whatever can be produced of Bohtlingk. But a good critical text of all the old Upanishads, conveniently assembled in one volume, with a philologically accurate translation and various useful appendices, is still one of the pressing needs of Indology. is transient, according to the law, ‘ Whatever is capable of being made is temporal.’ For thus saith the scripture” — and the schoolman quotes from the famous controversy between Yajnavalkya and the wise woman Gargi, recounted in the Brhad Aranyaka — “for thus saith the scripture: ‘ Whosoever in this world, without the knowledge of the imperishable, maketh oblations, giveth alms, and practiseth austerities, even for many thousand years,—for him it all comes to an end.’” Now the Upanishad, resumes Ramatirtha, intends to show to the man who desires an object which is in its own nature eternal, the means for the accomplishment of his object. One whose internal organ is filled with the impressions of countless objects which have been experienced in the endless succession of past births, is led by his subjection to these impressions to continued activity; his mind is still set on external objects, and it is impossible to turn him back suddenly from his external pursuits. The Brahmana, therefore, at first teaches him outward ceremonies only as a means of preparation for the struggle for a loftier aim. These ceremonies, performed without any desire for selfish results, are intended to distract the mind from worldly pursuits; to develop passionlessness and self-restraint, and extinguish all desire save that for final emancipation; to effect a clear discrimination between things temporal and things eternal ; to prepare a man for the knowledge of the real nature of the individual soul, and so lead him to the knowledge of the Supreme Soul, in which knowledge abideth perfect peace. — Thus far Ramatirtha. By historical development, as we have seen, ritualism had no such purpose as this. Indeed, even the Upanishads themselves, in their earliest portions, cannot claim so lofty a purpose ; for we find, as the rewards for a certain mystical knowledge, a full term of life (reckoned at one hundred years), abundance of children and of cattle and of fame. It may help us to understand the beginnings of Hindu pantheism if we devote here a few moments to a brief sketch of the life of the Brahmans. Megasthenes, the ambassador of Seleukos Nikator at the court of Sandrakottos about 300 B. c., observes that even from the time of conception in the womb they are under the care of wise men. And indeed there are holy rites for every stage of the Brahman’s existence, from before his birth till after death. The most important of all the twelve sacraments are his investiture with the sacred cord at the hands of his Veda-teacher, and his marriage. The investiture is the symbol of his spiritual regeneration, and hence those who receive it are called the twice-born. The ceremony is described at length in the books. We may picture to ourselves the teacher. He is an aged Brahman. His youth has been passed in hearing the sacred word, and he is in possession of supernatural power before which great and lowly alike tremble; for the curse of a wrathful Brahman never fails. Solemnly, with the laying on of hands, he addresses the novice with words from the Rigveda. And in response the student performs the first act of his spiritually new life: he places in utter silence a piece of wood upon the sacred fire. Then, taught by the elder, he pronounces line by line the Savitri, which for some strange reason has come to be the most celebrated and oft-repeated of all the ten thousand stanzas of the Rigveda, —</p>
+<p>Of Savitar, the heavenly,</p>
+<p>That longed-for glory may we win !</p>
+<p>And may himself inspire our prayers. Then the teacher lays his hand with the fingers upwards upon the student’s heart with the words, —</p>
+<p>In subjection to me thy heart I put.</p>
+<p>Let thy thinking follow my thinking.</p>
+<p>In my word rejoice thou with all thy soul. Such is his introduction to the first order, the order of student. Truly, if this is a spiritual re-birth, what is it to be spiritually still-born? “ Let thy thinking follow my thinking.” Herein lies the fatal weakness of the system. The girdle is tied around him. He takes his staff, and no matter how rich or how powerful his family, he starts out to beg his food. Modestly and courteously, with refinement of etiquette, he begs it morning and evening. Morning and evening he tends the sacred fire. Under the vow of poverty, chastity, and obedience he devotes himself to the study of the Veda. The course for learning the four Vedas is forty-eight years, or the half of that, or the quarter, “or” — as the books quaintly say — “ until he has learned them ; for life is uncertain.” A Brahman is born laden with three debts, says an ancient book. He owes Veda-study to the sages; to the gods he owes sacrifices ; and to the spirits of the blessed dead, a son. The first he pays in his long years of pupilage ; to absolve the second and third he must needs be a householder. And accordingly marriage is a duty, and is the most important of all the sacraments except investiture; for without a son he has no one to keep up the cultus of his departed ancestors, —a most direful misfortune. Having passed through the orders of student and householder, the Brahman becomes a forest-hermit. In this order he is clad in a dress made of bark or skin, feeds on wild roots and fruits, is chaste, meek, cleanly, and silent save when he recites the Veda. The hermit differs from the ascetic in that the hermit may take his wife and children and one sacred fire with him to the forest, build a hut, and maintain his fire and the morning and evening oblation ; and also in that he seeks for heaven. The last and highest of the four orders was that of the ascetic, or, as he was otherwise called, the pious mendicant, the beggar, or the wanderer. He sought for something higher than heaven, — for the path that leads to the cessation of re-births. Without a house, without a home, without a fire, clean-shaven, naked, or wearing at most a clout or an old rag or a cast-off garment, chaste, silent save with great ascetics and teachers of the Upanishads, begging, or receiving in his alms-bowl what is given without his asking, and only just enough to sustain life, harming no sentient being, sleeping by night at the root of a tree, he should wander, wander about, caring neither for this world nor for heaven. The life of these ascetics made a striking impression upon Alexander the Great and his Greek invaders. Full of curiosity, the youthful world-conqueror sent Onesikritos to talk with the sages. And as one of them saw him coming with mantle and hat and boots, he laughed at him, and bade him strip himself and lie naked on the stones to listen, if he would hear his teaching. The ascetic, reproved by a companion for discourtesy to the Greek, proceeds to show him that the best doctrine is that which removes not only sorrow but also joy, from the soul. Megasthenes, too, tells us of these sombre sages. ‘ They converse very much about death. They believe that this life is as it were only a completion of one’s conception in the womb, and that death for the wise man is in reality a birth to the only true and happy life. Therefore they exercise themselves with much preparation to be ready to die. They teach that nothing which happens to a man is good or evil in itself; for otherwise, some would not grieve and. others rejoice at the same occurrence, as they do, led by dream-like illusions ; nor would the same occurrence which makes a man grieve at one time make the same man rejoice at another. In many things they agree with the Greeks; for they affirm that the world is created and perishable, and that it has the shape of a sphere, and that the god who created and rules it pervades it completely. And concerning seed, the soul, and much else, they make statements in accord with those of the Greeks, but weaving into them also, like Plato himself, fables about the immortality of the soul and the like.” Such were the men, the struggles of whose inner life are reflected in the Upanishads. The doctrines of these treatises cannot be combined into a coherent philosophical system; they are too disconnected, contradictory, and disorderly. Indeed, as M. Barth says, they are addressed more to man as man than to man as thinker. Vigorous and great and noble thoughts pervade them, but they are thoughts overrun with a parasitic growth of fantastic allegory. They are fairly to be called religious rather than philosophical, because their speculations never lose sight of their one great practical end,—the liberation of the soul. ‘Were the soul fixed upon the Supreme Spirit so as it is fixed upon the things of sense, who would not be loosed from his bonds?” says the Maitri. And the same Upanishad goes on to describe the soul in bondage : — The results of its works in a former existence are no more to be stayed than the waves of a mighty river. The coming of death can no more be kept back than can the tide of the ocean. The unillumined soul is crippled, as it were, by the fetters of good and evil consequences with which it is bound; bereft of liberty like a prisoner in his cell ; beset by many a fear, like one who stands before his judge; intoxicated with delusions like one intoxicated with wine; driven hither and yonder by sin like one possessed ; bitten by the things of sense like one bitten by a huge serpent; blinded by passion like the darkness of midnight ; full of illusion like magic; full of false apparitions like a dream; pithless as the inside of the stem of a banana-tree; changing its dress every moment like an actor; falsely fair as a painted wall. How shall the soul be loosed from this bondage? Our deeds —</p>
+<p>‘¢ Follow us from afar,</p>
+<p>And what we have been makes us what we are.’’ How shall it be rescued from the eddying vortex of transmigration in which it is whirled about by its deeds? The answer of the Upanishads is, “ By the recognition of its true nature.” By its true nature it is absolutely identical with the supreme and all-pervading Spirit of the Universe. There is, in an ancient Vedic hymn used in the ritual of cremation and burial, a verse addressed to the departed ‘“‘ Let thine eye go to the sun; thy breath to the wind.” It is perhaps the oldest text involving the idea of the microcosm and macrocosm. Each element in man comes from some element in nature with which it has most affinity, and thereto it returns at dissolution. These affinities are worked out with much detail in the Upanishad: “In case the dead man’s voice goes to the fire, his breath to the wind, his eye to the sun, his mind to the moon, his hearing to space, his body to the earth, the hair of his body to the plants, the hair of his head to the trees, and his blood to the waters, what becomes then of the man?” The affinity of the eye and the sun is universally palpable. Thus Plato says: “‘ Most like to the sun, methinks, is the eye, of all the organs of sense.” Not less so is that of the breath and the wind. Now no less than five of the old Upanishads contain a ‘‘ Dialogue of the Vital Powers,”’ which has a curious likeness to the old Roman fable of the “ Belly and the Members,” and is not without interest in this connection. It is as follows: — The vital powers strove among themselves for the pre-eminence, saying each, I am better than the rest, I am better than the rest. The vital powers went unto Father Prajapati and spake: Exalted one! which of us is the best? He answered them: That one at whose departure the body seems to feel the worst, that is the best one of you. The voice departed. After it had been away for a year, it came back and said: How have ye been able to live without me?— Like mutes that speak not, breathing with the breath, seeing with the eye, hearing with the ear, thinking with the mind. Thus lived we. — So the voice entered in again. The eye departed. After it had been away-for a year, it came back and said: How have ye been able to live without me?— Like the blind that see not, breathing with the breath, speaking with the voice, hearing with the ear, thinking with the mind. Thus lived we.— So the eye entered in again. The ear departed. After it had been away for a year, it came back and said: How have ye been able to live without me? — Like the deaf that hear not, breathing with the breath, speaking with the voice, seeing with the eye, thinking with the mind. Thus lived we.— So the ear entered in again. The mind departed. After it had been away fora year, it came back and said: How have ye been able to live without me?— Like fools without mind, breathing with the breath, speaking with the voice, seeing with the eye, hearing with the ear. Thus lived we. — So the mind entered in again., Now as the breath was on the point of departing, —just as a proud steed from the Indus would pull and tear the pegs of his tether, so it pulled and tore the other vital powers. Together spake they all to the breath and said: Exalted one! Thou art the best of us. Without thee we cannot live! Depart not. This fable appears to contain in its oldest and simplest form the recognition of the supremacy of the vital principle called breath, prana, or Gtman, upon which even the organ of thought or the manas depends. The dtman is the central point in the human personality, — the vague, hidden, underlying power which is the necessary condition of all human activity. I have said that symbolism and mystery were run mad in the Brahmanas. The sacrifice is a symbol of man, — in short, it 7s man. The morning oblation is a type of the first twenty-four years of his life, because it is offered with the accompaniment of the Savitri, a stanza of the Rigveda which consists of twenty-four syllables. The midday oblation corresponds to the next forty-four years of his life, for it is offered with a trishtubh, or stanza of forty-four syllables. The evening oblation answers to the next forty-eight years<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">2</a></sup> of his life, because offered with a jayati, or stanza of forty-eight syllables. And this precious wisdom, the knowledge of this symbolism, has a magic, a god-compelling power. Mahidasa Aitareya, who had this knowledge, lived one hundred and sixteen years; and he who fathoms it shall live one hundred and sixteen years., Or again: The light within a man is a symbol of —in short it 7s — the light which lightens beyond the heaven, on the summit of everything, on the summit of all, in the highest world, above which there are no higher worlds. When one feels warmth in touching the body, then one sees this light. When one, covering his ears, notices as it were a gentle noise or humming like that of a burning fire, then one hears it. One should worship it as the seen and the heard. Him men shall gladly see, and of him men shall hear who hath this knowledge. For the Vedic period it was sufficient to seek the elemental counterpart of the breath of life in the wind that bloweth. For the Hindu mystic this was not enough. His dreamy speculations have invested the Atman, the vital breath, with potencies and attributes which pervade the whole being of man, Granted that it must have a counterpart in the macrocosm, and the first great step of Hindu pantheism is taken. For that counterpart must hold the same relation to the universe that the Atman does to man. It can be nought else than the principle which informs the universe with life, which —as they told Megasthenes — pervades it completely. In this atmosphere of mystic symbolism everything is not only that which it 7, but also that which it signifies. So lost is the Brahman in these esoteric vagaries that to him the line of demarcation between is and signifies becomes almost wholly obliterated. If the Atman in man is the type and symbol of the supreme Atman, then it is that supreme Atman, and pantheism is an accomplished fact. But we may not suppose that the sages of the Upanishads conceived the doctrine of the absolute identity of the soul with the All-Soul so rigorously as it appears in the system of the Vedanta. On the contrary, many of the earliest texts about the Supreme Atman present a naively anthropomorphic picture of him. He is more like a primeval titanic man than agod. ‘Inthe beginning was the Atman. He looked around and saw nought else than himself. He feared. Then he thought: Since there exists nought else than myself, of what am I afraid? Then vanished his fear.” But we need not wonder at the grossness of their attempts to describe the indescribable. Rather must we sympathize with the simple pathos of their search after the unsearchable, of the questions that will out, whether they be answerable or not. “Teach me, exalted one. With these words Narada presented himself reverently before Sanatkumara. He answered: Present thyself before me with that which thou knowest already. Then will I teach thee further. Narada said: I study, exalted one, the Rigveda, the Yajurveda, the Samaveda, the Atharvaveda as the fourth and the Itihasa and Purana as the fifth Veda; further, the Veda of the Vedas, the Pitrya Ragi, the Daiva Nidhi, the Vakovakya, the Ekayana, the lore of the gods, of the priests, of the ghosts, of the warriors, of the stars, of the serpents, and of the genii. This, exalted one, I study. ‘“‘ Nevertheless, exalted one, I know only the sacred texts, not the Spirit. For I have heard from men like the exalted one that he who knoweth the Spirit crosseth over the stream of sorrow. Yet do I sorrow, exalted one. So let the exalted one bring me across to the farther bank of the stream of sorrow.” — One may almost fancy one’s self in the studychamber of Faust. And here, on the other hand, is a pendant to the picture. Cvetaketu was of the stock of Aruni. To him spake his father: Qvetaketu, take up thy life as a student. No one in our family, for lack of sacred study, is ever a Brahman in name only. —So at twelve years of age he betook him to the teacher. At twenty-four he had been over all the Vedas, and returned home conceited, puffed up, and thinking himself learned. To him spake his father: Since thou, my son, art so conceited and puffed up, and thinkest thyself so learned, thou hast doubtless asked and got the teaching by which the unheard becomes heard, the unthought becomes thought, the unknown becomes known. — Of what sort is that teaching, reverend sir? — And his father proceeds to expound the hidden doctrines. Such are the questions. And the answers are given in allegories which illustrate one aspect and another of the Atman. The all-pervasiveness of the yet invisible Atman is thus illustrated to Qvetaketu by his father: Put this salt into water, and present thyself before me to-morrow morning. The son did so. Then spake his father: Bring me the lump of salt which thou didst put last evening in the water. He felt for it, but found it not; it seemed to have vanished. Sip from this side of the vessel. How is it?—It tastes salt.—Sip from the middle. How is it? —Salt.—Sip from yonder side. How is it? — Salt. — Here thou seest not the reality, and yet it is therein. Or again: This my spirit or self within my heart is smaller than a grain of rice, or a barley-corn, or a grain of mustard-seed ; smaller than a grain of millet, or even than a husked grain of millet. It is greater than the earth, greater than the sky, greater than heaven, greater than all the worlds. In it all works, all wishes, all odors and savors are comprehended ; it embraces the universe; it speaks not; it is indifferent. This is my spirit within my heart; it is Brahman. Thereunto, when I go hence, shall I attain. Thus said the sage Qandilya. “Verily thou art a God that hidest thyself,’ we read in Isaiah. And time and again we see these ancient sages eee answering their young questioners in similar tones. “ This is the spirit of whom they say, ‘ Not, Not.’ As incomprehensible, it is not comprehended. As indestructible, it is not destroyed.” The great practical aim of all this teaching is, as was said before, to lead to the realization of the true unity of the soul and the Supreme Soul, — and this by exterminating in the soul all desires and activity, root and branch. Although the soul may still, for a little while, keep on acting, it is only as when the wheel of the potter keeps on revolving after the workman has ceased to turn it. As water runs over the leaf of a lotus without wetting it, so these acts no longer affect the soul. It is liberated; and death can only do away what no longer exists for the emancipated soul, the last false semblance of a difference between it and the Supreme. The doctrine of the absolute unity finds perhaps its most cad: striking expression in Sanskrit in the Katha Upanishad ; but nowhere, neither in Sanskrit nor in English, has it been presented with more vigor, truthfulness, and beauty of form than by Emerson in his famous lines paraphrasing the Sanskrit passage. They are conceived as if uttered by the All-pervading Spirit : —<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">3</a></sup></p>
+<p>The strong gods pine for my abode,</p>
+<p>And pine in vain the sacred Seven;</p>
+<p>But thou, meek lover of the good !</p>
+<p>Find me, and turn thy back on heaven. What a prospect, dark and void, — this Supreme Spirit, before whom all human endeavor, all noble ambition, all hope, all love, is blighted! What a contrast, a relief, when we turn from this to the teachings of the gentle Nazarene !</p>
+<p>Sal RETURN CIRCULATION DEPARTMENT TOm=p 202 Main Library LOAN PERIOD 1 [2 3 HOME USE<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">4</a></sup> U. C. BERKELEY LIBRARIES CO4¥b7b2874</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0028.jpg" alt="Page 28 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 28.</strong> Page 28 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0029.jpg" alt="Page 29 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 29.</strong> Page 29 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0030.jpg" alt="Page 30 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 30.</strong> Page 30 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0031.jpg" alt="Page 31 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 31.</strong> Page 31 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0032.jpg" alt="Page 32 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 32.</strong> Page 32 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0033.jpg" alt="Page 33 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 33.</strong> Page 33 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0034.jpg" alt="Page 34 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 34.</strong> Page 34 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0035.jpg" alt="Page 35 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 35.</strong> Page 35 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0036.jpg" alt="Page 36 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 36.</strong> Page 36 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0037.jpg" alt="Page 37 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 37.</strong> Page 37 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0038.jpg" alt="Page 38 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 38.</strong> Page 38 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0039.jpg" alt="Page 39 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 39.</strong> Page 39 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0040.jpg" alt="Page 40 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 40.</strong> Page 40 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0041.jpg" alt="Page 41 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 41.</strong> Page 41 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0042.jpg" alt="Page 42 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 42.</strong> Page 42 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0043.jpg" alt="Page 43 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 43.</strong> Page 43 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0044.jpg" alt="Page 44 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 44.</strong> Page 44 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0045.jpg" alt="Page 45 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 45.</strong> Page 45 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0046.jpg" alt="Page 46 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 46.</strong> Page 46 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0047.jpg" alt="Page 47 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 47.</strong> Page 47 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0048.jpg" alt="Page 48 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 48.</strong> Page 48 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0049.jpg" alt="Page 49 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 49.</strong> Page 49 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0050.jpg" alt="Page 50 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 50.</strong> Page 50 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0051.jpg" alt="Page 51 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 51.</strong> Page 51 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0052.jpg" alt="Page 52 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 52.</strong> Page 52 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0053.jpg" alt="Page 53 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 53.</strong> Page 53 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0054.jpg" alt="Page 54 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 54.</strong> Page 54 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0055.jpg" alt="Page 55 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 55.</strong> Page 55 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0056.jpg" alt="Page 56 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 56.</strong> Page 56 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0057.jpg" alt="Page 57 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 57.</strong> Page 57 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0058.jpg" alt="Page 58 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 58.</strong> Page 58 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0059.jpg" alt="Page 59 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 59.</strong> Page 59 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0060.jpg" alt="Page 60 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 60.</strong> Page 60 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0061.jpg" alt="Page 61 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 61.</strong> Page 61 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0062.jpg" alt="Page 62 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 62.</strong> Page 62 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0063.jpg" alt="Page 63 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 63.</strong> Page 63 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0064.jpg" alt="Page 64 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 64.</strong> Page 64 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0065.jpg" alt="Page 65 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 65.</strong> Page 65 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0066.jpg" alt="Page 66 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 66.</strong> Page 66 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0067.jpg" alt="Page 67 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 67.</strong> Page 67 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0068.jpg" alt="Page 68 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 68.</strong> Page 68 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0069.jpg" alt="Page 69 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 69.</strong> Page 69 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0070.jpg" alt="Page 70 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 70.</strong> Page 70 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0071.jpg" alt="Page 71 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 71.</strong> Page 71 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0072.jpg" alt="Page 72 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 72.</strong> Page 72 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0073.jpg" alt="Page 73 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 73.</strong> Page 73 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0074.jpg" alt="Page 74 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 74.</strong> Page 74 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0075.jpg" alt="Page 75 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 75.</strong> Page 75 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0076.jpg" alt="Page 76 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 76.</strong> Page 76 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0077.jpg" alt="Page 77 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 77.</strong> Page 77 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0078.jpg" alt="Page 78 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 78.</strong> Page 78 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0079.jpg" alt="Page 79 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 79.</strong> Page 79 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0080.jpg" alt="Page 80 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 80.</strong> Page 80 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0081.jpg" alt="Page 81 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 81.</strong> Page 81 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0082.jpg" alt="Page 82 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 82.</strong> Page 82 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0083.jpg" alt="Page 83 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 83.</strong> Page 83 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0084.jpg" alt="Page 84 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 84.</strong> Page 84 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0085.jpg" alt="Page 85 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 85.</strong> Page 85 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0086.jpg" alt="Page 86 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 86.</strong> Page 86 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0087.jpg" alt="Page 87 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 87.</strong> Page 87 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0088.jpg" alt="Page 88 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 88.</strong> Page 88 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0089.jpg" alt="Page 89 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 89.</strong> Page 89 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0090.jpg" alt="Page 90 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 90.</strong> Page 90 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0091.jpg" alt="Page 91 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 91.</strong> Page 91 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0092.jpg" alt="Page 92 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 92.</strong> Page 92 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0094.jpg" alt="Page 94 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 94.</strong> Page 94 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0095.jpg" alt="Page 95 of the scan: a picture, a plate or a page with little text." loading="lazy" width="729" height="1047">
+<figcaption><strong>Scan page 95.</strong> Page 95 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 6–95 of the <a href="https://archive.org/details/beginningshindu00lanmgoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p14-1">
+<p>In the same general style as the genuine Upanishads, have been written others which would swell the number to one or two hundred. The most important old Upanishads are the Brhad Aranyaka Upanishad, or Upanishad of the Great Forest Treatise, the Chandogya Upanishad, and the Katha Upanishad. The first two have just been edited and translated by the master hand&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>And therefore, it is added, the senses are called neither voices nor eyes nor ears nor minds, but pranas (literally “breaths”: Ihave rendered it by “ vital powers”), for the breath pervades them all.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>If the red slayer think he slays, Or if the slain think he is slain, They know not well the subtle ways I Keep, and pass, and turn again. Far or forgot to me is near, Shadow and sunlight are the same, The vanished gods to me appear, And one to me are shame and fame. They reckon ill who leave me out; When me they fly, I am the wings; I am the doubter and the doubt, And I the hymn the Brahmin sings.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>és) 6 ALL [Skt.] MAY BE [Skt.] AFTER 7 [Skt.] Renewals and Recharges may be made 4 days prior to the due date. Books may be Renewed by calling 642-3405</p>
+<p>DUE AS STAMPED BELOW SENT ON ILL JUL 29 1996 U. C. BERKELEY JUL 16 2000]</p>
+<p>UNIVERSITY OF CALIFORNIA, BERKELEY FORM NO. DD6 BERKELEY, CA 94720&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="an-address.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: An Address">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+An Address
+</div>
+</div>
+</a>
+<a href="../lib-brahmanastudyon00grisgoog-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

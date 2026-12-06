@@ -1,0 +1,646 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-dli-csl-3920-text/hymns-from-the-rigveda.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="brihadaranvaka-upanishad.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=48da8e47c0"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. HYMNS FROM THE RIGVEDA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#part-i" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. HYMNS FROM THE RIGVEDA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu scriptures (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-scriptures.html" class="md-nav__link">
+<span class="md-ellipsis">
+HINDU SCRIPTURES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. HYMNS FROM THE RIGVEDA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="hymns-from-the-rigveda.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. HYMNS FROM THE RIGVEDA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#part-i" class="md-nav__link">
+<span class="md-ellipsis">
+PART I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-hymns-from-the-rigveda" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 HYMNS FROM THE RIGVEDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="brihadaranvaka-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BRIHADARANVAKA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chhandogya-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHHANDOGYA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="katha-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. KATHA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="isa-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ISA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="svetasvatara-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SVETASVATARA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhagavadgita.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. BHAGAVADGITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glossary.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#part-i" class="md-nav__link">
+<span class="md-ellipsis">
+PART I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-hymns-from-the-rigveda" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 HYMNS FROM THE RIGVEDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-hymns-from-the-rigveda">Chapter 1: HYMNS FROM THE RIGVEDA<a class="headerlink" href="#chapter-1-hymns-from-the-rigveda" title="Permanent link">&para;</a></h1>
+<h2 id="part-i">PART I<a class="headerlink" href="#part-i" title="Permanent link">&para;</a></h2>
+<p>PART 1</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0025.jpg" alt="Page 25 of the scan: a picture, a plate or a page with little text." loading="lazy" width="495" height="770">
+<figcaption><strong>Scan page 25.</strong> Page 25 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0026.jpg" alt="Page 26 of the scan: a picture, a plate or a page with little text." loading="lazy" width="495" height="770">
+<figcaption><strong>Scan page 26.</strong> Page 26 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 25–26 of the <a href="https://archive.org/details/dli.csl.3920">original scan</a>.</em></p>
+<h2 id="11-hymns-from-the-rigveda">1.1 HYMNS FROM THE RIGVEDA<a class="headerlink" href="#11-hymns-from-the-rigveda" title="Permanent link">&para;</a></h2>
+<p>i. To AGNI . IT taup Agni,! the chosen priest, god, minister of sacrifice, The hotar, lavishest of wealth. . Worthy is Agni to be praised by living as by ancient seers He shall bring hitherward the gods. . Through Agni man obtaineth wealth, yea, plenty, waxing day by day, Most rich in heroes, glorious. . Agni, the perfect sacrifice which thou encompassest about Verily goeth to the gods. . May Agni, sapient-minded priest, truthful, most gloriously great, The god, come hither with the gods. . Whatever blessing, Agni, thou wilt grant unto thy worshipper, That, Angiras, is indeed thy truth. . To thee, dispeller of the night, O Agni, day by day with prayer Bringing thee reverence, we come; . Ruler of sacrifices, guard of law eternal, radiant one, Increasing in thine own abode. . Be to us easy of approach, even as a father to his son; Agni, be with us for our weal.<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">1</a></sup> I. 25. To VaRUNA . WHATEVER law of thine, O god, O Varuna,!as we are men, Day after day we violate, . Give us not as a prey to death, to be destroyed by thee in wrath, To thy fierce anger when displeased. . To gain thy mercy, Varuna, with hymns we bind thy heart, as binds The charioteer his tethered_horse. . They flee from me dispirited, bent only on obtaining wealth, As to their nests the birds of air. . When shall we bring, to be appeased, the hero, lord of warrior might, Him, the far-seeing Varuna ? . This—this with joy they both? accept in common: never do they fail The ever-faithful worshipper. . He knows the path of birds that fly through heaven, and, sovran of the sea, He knows the ships that are thereon. . True to his holy law, he knows the twelve moons with their progeny; He knows the moon of later birth. . He knows the pathway of the wind, the spreading, high, and mighty wind; He knows the gods who dwell above. Varuna, true to holy law, sits down among his people ; he, Most wise, sits there to govern all.<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">2</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">3</a></sup> From thence perceiving, he beholds all wondrous things, both what hath been And what hereafter will be done. May that Aditya, very wise, make fair paths for us all our days; May he prolong our lives for us. Varuna, wearing golden mail, hath clad him in a shining robe; His spies are seated round about. The god whom enemies threaten not, nor those who tyrannize o’er men, Nor those whose minds are bent-on wrong. He who gives glory to mankind, not glory that is incomplete, To our own bodies giving it. Vearning for the wide-seeing one, my thoughts move onward unto him As kine unto their pastures move. Once more together let us speak, because my meath? is brought ; priest-like Thou eatest what is dear to thee. Now saw I him whom all may see; I saw his car above the earth; He hath accepted these my songs. Varuna, hear this call of mine: be gracious unto us this day, Longing for help I cry to thee. Thou, O wise god, art lord of all, thou art the king of earth and heaven; Hear, as thou goest on thy way. Release us from the upper bond, untie the bond between, and loose The bonds below, that I may live.<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">4</a></sup> I. 32. To InpRa 1. I witt declare the manly deeds of Indra, the first that he achieved, the thunder-wielder.</p>
+<p>He slew the dragon, then disclosed the waters, and cleft the channels of the mountain torrents. 2. He slew the dragon lying on the mountain: his heavenly bolt of thunder Tvashtar fashioned.</p>
+<p>Like lowing kine in rapid flow descending, the waters glided downward to the ocean. 3. Impetuous as a bull, -he chose the-soma, and in three sacred beakers drank the juices.</p>
+<p>Maghavan grasped the thunder for his weapon, and smote to death this firstborn of the dragons. 4. When, Indra, thou hadst slain the dragon’s firstborn, and overcome the charms of the enchanters,</p>
+<p>Then, giving life to Sun and Dawn and Heaven, thou foundest not one foe to stand against. thee. 5. Indra, with his own great and deadly thunder, smote into pieces Vritra, worst of Vritras. As trunks of trees, what time the axe hath felled them low on the earth, so lies the prostrate dragon. 6. He, like a mad, weak warrior, challenged Indra, the great, impetuous, many-slaying hero, He, brooking not the clashing of the weapons, crushed—</p>
+<p>Indra’s foe—the shattered forts in falling. +. Footless and handless still, he challenged Indra, who smote him with his bolt between the shoulders. Emasculate yet claiming manly vigour, thus Vritra lay with scattered limbs dissevered.<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">5</a></sup> . There, as he lies like a bank-bursting river, the waters taking courage flow above him. The dragon lies beneath the feet of torrents which Vritra with his greatness had encompassed. . Then humbled was the strength of Vritra’s mother: Indra hath cast his deadly bolt against her. The mother was above, the son was under, and like a cow beside her calf lay Danu. Rolled in the midst of never-ceasing currents flowing without a rest for ever onward, The waters bear off Vritra’s nameless body : the foe of Indra sank to during darkness. Guarded by Ahi stood the thralls of Dasas, the waters stayed like kine held by the robber. But he, when he had smitten Vritra, opened the cave wherein the floods had been imprisoned. A horse’s tail wast thou when he, O Indra, smote on thy bolt; thou, god without a second, Thou has won back the kine, hast won the soma ; thou hast let loose to flow the seven rivers. Nothing availed him lightning, nothing thunder, hailstorm of mist which he had spread around him When Indra and the dragon strove in battle, Maghavan gained the victory for ever. Whom sawest thou to avenge the dragon, Indra, that fear possessed thy heart when thou hadst slain him; That, like a hawk affrighted through the regions, thou crossedst nine-and-ninety flowing rivers ? Indra is king of all that moves and moves not, of creatures tame and horned, the thunder-wielder. Over ail living men he rules as sovran, containing all as spokes within the felly. I. 50. To Strva (THE Sun) His bright rays bear him up aloft, the god who knoweth all that lives, Surya, that all may look on him. . The constellations pass away, like thieves, together with their beams, Before the all-beholding Sun. . His herald rays are seen afar refulgent o’er the world of men, Like flames of fire that burn-and blaze. . Swift and ail beautiful art thou, O'Sirya, maker of the light, Iiluming all the radiant realm. . Thou goest to the hosts of gods, thou comest hither to mankind, Hither alli light to behold. With that same eye of thine wherewith thou lookest, brilliant</p>
+<p>Varuna, Upon the busy race of-men, . Traversing sky and wide, mid-air, thou metest with thy beams our days, Sun, seeing all things that have birth. . Seven bay steeds harnessed to thy car bear thee, O thou far-seeing one, God, Stirya with the radiant hair. . Sirya hath yoked the pure bright seven, the daughters of the car; with these, His own dear team, he goeth forth. Looking upon the loftier light above the darkness, we have come To Surya, god among the gods, the light that is most excellent.</p>
+<p>TO SURYA (THE SUN) 9 Rising this day, O rich in friends, ascending to the loftier heaven, Sirya, remove my heart’s disease, take from me this my yellow hue. Te parrots and to starlings let us give away my yellowness Or this my yellowness let us transfer to haritala trees. With all his conquering vigour, this Aditya hath gone up on igh Giving my foe into mine hand: let me not be my foeman’s prey. I, 113. To, Dawn Tus light is come, amid all lights the fairest ; born is the brilliant, far-extending brightness, Night, sent away for Savitar’s* uprising, hath yielded up a birthplace for the morning, . The fair, the bright is come with her white offspring ; to her the dark one hath resigned her dwelling. Akin, immortal, following each other, changing their colours, both the heavens move onward. . Common, unending is the sisters’ pathway : taught by the gods, alternately they travel. Fair-formed, of different hues and yet one-minded, Night and Dawn clash not, neither do they tarry. . Bright leader of glad sounds, our eyes behold her : splendid in hue she hath unclosed the portals. She, stirring up the world, hath shown us riches ;: Dawn hath awakened every living creature. . Rich Dawn, she sets afoot the coiled-up sleeper, one sor enjoyment, one for wealth or worship,. Those who saw little for extended vision: all living creatures hath the Dawn awakened.<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">6</a></sup> One to high sway, one to exalted glory, one to pursue his gain and one his labour; All to regard their different vocations, all moving creatures hath the Dawn awakened. . We see her there, the child of heaven, apparent, the young maid, flushing in her shining raiment. Thou sovran lady of all earthly treasure, flush on us here, auspicious Dawn, this morning. . She, first of endless morns to come hereafter, follows the path of morns that have departed. Dawn, at her rising, urges forth the living : him who is dead she wakes not from his slumber. . As thou, Dawn, hast caused Agni tobe kindled, and with the sun’s eye hast revealed creation, And hast awakened men to offer worship, thou hast performed, for gods, a noble service. How long a time, and they shall be together.—Dawns that have shone and dawns to shine hereafter ?} She yearns for former dawns with eager longing, and goes forth gladly shining with the others. Gone are the men who in the days before us looked on the rising of the earlier morning. We, we the living, now behold her brightness, and they come nigh who shall hereafter see her. Foe-chaser, born of Law, the law’s protectress, joy-giver, waker of all pleasant voices, Auspicious, bringing food for gods’ enjoyment, shine on us here, most bright, O Dawn, this morning. From days eternal hath Dawn shone, the goddess, and shows this light to-day, endowed with riches. So will she shine on days to come ; immortal she moves on in her own strength, undecaying.<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">7</a></sup></p>
+<p>TO DAWN iI In the sky’s borders hath she shone in spendour : the goddess hath thrown off the veil of darkness. Awakening the world with purple horses, on her well-harnessed chariot Dawn approaches. Bringing all life-sustaining blessings with her, showing herself, she sends forth brilliant lustre. Last of the countless mornings that have vanished, first of bright morns to come hath Dawn arisen. Arise! the breath, the life, again hath reached us: darkness hath passed away, and light approacheth. She for the sun hath left a path to travel: we have arrived where men prolong existence. Singing the praises of refulgent mornings with his hymn’s web, the priest, the poet, rises. Shine then to-day, rich maid, on him who lauds thee, shine down on us the gift of life and offspring. Dawns giving sons all heroes, kine and horses, shining upon the man who brings oblations — These let the soma-presser gain when ending his glad songs louder than the voice of Vayu. Mother of gods, Aditi’s form of glory, ensign of sacrifice, shine forth exalted. Rise up, bestowing praise on our devotion: all-bounteous, make us chief among the people. Whatever splendid wealth the dawns bring with them to bless the man who offers praise and worship, Even that may Mitra, Varuna vouchsafe us. and Aditi and Sindhu, earth and heaven. I. 154. To VISHNU 1. I wit declare the mighty deeds of Vishnu, of him who measured out the earthly regions, Who propped the highest place of congregation,? thrice setting down his footstep, widely striding. . For this his mighty deed is Vishnu lauded, like some wild beast, dread, prowling, mountain roaming; He within whose three wide-extended paces all living creatures have their habitation. . Let the hymn hit itself-as strength to, Vishnu, the bull, farstriding, dwelling on the mountains, Him who alone with triple step hath measured this common dwelling-place, long, far extended, . Him whose three places that are filled with sweetness, imperishable, joy as it may list them, Who verily alone upholds the threefold, the earth, the heaven, and all living creatures. May I attain to that his well-loved mansion where men devoted to the gods are happy. For there springs, close akin to the wide-strider, the well of meath in Vishnu’s highest footstep. . Fain would we go unto your dwelling-places where there are many horned and nimble oxen, For mightily, there, shineth down upon us the widelystriding Bull’s sublimest mansion.<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">8</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">9</a></sup></p>
+<p>Vil II, 12. To INDRA 1. He who, just born, chief god of lofty spirit by power and might became the gods’ protector, Before whose breath through greatness of his valour the two worlds trembled, he, O men, is Indra. 2. He who fixed fast and firm the earth that staggered, and set at rest the agitated mountains, Who measured out the air’s wide middle region and gave the heaven support, he, men, is Indra. 3. Who slew the dragon, freed the seven rivers, and drove the kine forth from thé cave of Vala; Begat the fire between two stones, the spoiler in warrior’s battle, he, O men, is Indra. 4. By whom this universe was made to tremble, who chased away the humbled brood, of demons, Who, like a gambler gathering his winnings, seized the foe’s riches, he, O men, is Indra. 5. Of whom, the terrible, they ask, Where is he? or verily they say of him, He is not. He sweeps away, like birds, the foe’s possessions. Have faith in him, for he, O men, is Indra. 6. Stirrer to action of the poor and lowly, of priest, of suppliant who sings his praises;</p>
+<p>Who, fair-faced, favours him who presses soma with stones made ready, he, O men, is Indra. 7. He under whose supreme control are horses, all chariots, and the villages, and cattle; He who gave being to the sun and morning, who leads the waters, he, O men, is Indra. 8. To whom two armies cry in close encounter, both enemies the stronger and the weaker; Whom two invoke upon one chariot mounted, each for himself, he, O ye men, is Indra. 9. Without whose help our people never conquer; whom, battling, they invoke to give them succour;</p>
+<p>He of whom ail this world is but the copy, who shakes things moveless, he, O men, is Indra. io. He who hath smitten, ere they knew their danger, with his hurled weapon many grievous sinners;</p>
+<p>Who pardons not his boldness who provokes him, who slays the Dasyu, he, O men, is Indra. 11, He who discovered in the fortieth autumn Sambara as he dwelt among the mountains;</p>
+<p>Who slew the dragon putting forth his vigour, the demon lying there, he, men, is Indra. 12. Who with seven guiding reins, the bull, the mighty, set free the seven great floods to flow at pleasure;</p>
+<p>Who, thunder-armed, rent Rauhina in pieces when scaling heaven, he, O ye men, is Indra. 13. Even the heaven and earth bow down before him, before his very breath the mountains tremble.</p>
+<p>Known as the soma-drinker, armed with thunder, who wields the bolt, he, O yeymen, is Indra. 14. Who aids with favour him who pours the soma and him who brews it, sacrificer, singer,</p>
+<p>Whom prayer exalts, and pouring forth of soma, and this our gift, he, O ye men, is Indra. xs. Thou verily art fierce and true who sendest strength to the man who brews and pours libation.</p>
+<p>So may we evermore, thy friends, O Indra, speak loudly to the synod with our heroes.</p>
+<p>VIIT iH, 25. To BRAHMANASPATI! x. He, lighting up the flame, shall conquer enemies: strong shall he be who offers prayer and brings his gift.</p>
+<p>He with his seed spreads forth beyond another’s seed, whomever Brahmanaspati takes for his friend.<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">10</a></sup> 2. With heroes he shall overcome his hero foes, and spread his wealth by kine: wise by himself is he. His children and his children’s children grow in strength, whomever Brahmanaspati takes for his friend. 3. He, mighty like a raving river’s billowy flood, as a bull conquers oxen, overcomes with strength. Like Agni’s blazing rush he may not be restrained, whomever</p>
+<p>Brahmanaspati takes for his friend. 4. For him the floods of heaven flow never-failing down : first with the heroes he goes forth to war for kine. He slays in unabated vigour with great might, whomever</p>
+<p>Brahmanaspati takes for his friend. 5. All roaring rivers pour their waters down for him, and many a flawless shelter hath been granted him. Blest with the happiness of gods he prospers well, whomever</p>
+<p>Brahmanaspati takes for his friend. 11, 28. To VaRUNA 1. Tuts laud of the self-radiant wise Aditya! shall be supreme o’er all that is in greatness.</p>
+<p>I beg renown of Varuna the mighty, the god exceeding kind to him who worships. 2. Having extolled thee, Varuna, with thoughtful care may we have high fortune in thy service.</p>
+<p>Singing thy praises like the fires at coming, day after day, of mornings rich in cattle. 3. May we be in thy keeping, O thou leader, wide ruling Varuna,</p>
+<p>Lord of many heroes.</p>
+<p>O sons of Aditi, for ever faithful, pardon us, gods, admit us to your friendship. 4. He made them flow, the Aditya, the sustainer : the rivers run by Varuna’s commandment. These feel no weariness, nor cease from flowing: swift have<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">11</a></sup> . Loose me from sin as from a band that binds me: may we swell, Varuna, thy spring of order. Let not my thread, while I weave song, be severed, nor my work’s sum, before the time, be shattered. . Far from me, Varuna, remove all danger: accept me graciously, thou holy sovran. Cast off, like cords that hold a calf, my troubles: I am not even mine eyelid’s lord without thee. . Strike us not, Varuna, with those dread weapons which,</p>
+<p>Asura, at thy bidding wound the sinner. Let us not pass away from light to exile. Scatter, that we may live, the men who hate us. . O mighty Varuna, now and hereafter, even as of old, will we speak forth our,worship. For in thyself, invincible god, thy statutes ne’er to be moved are fixed as on a mountain. . Move far from me what sins I have committed: let me not suffer, King, for guilt of others. Full many a morn remains to dawn upon us: in these, O</p>
+<p>Varuna, while we live direct us. O king, whoever, be he friend or kinsman, hath threatened me affrighted in my slumber— If any wolf or robber fain would harm us, therefrom, O</p>
+<p>Varuna, give thou us protection. May I not live, O Varuna, to witness my wealthy, liberal, dear friend’s destitution. King, may I never lack well-ordered riches. Loud may we speak with heroes in assembly. 62. To INDRA AND OTHERS! - Your well-known prompt activities aforetime needed no impulse from your faithful servant. Where, Indra-Varuna, is now that glory wherewith ye brought support to those who loved you ? . This man, most diligent, seeking after riches, incessantly invokes you for your favour. Accordant, Indra-Varuna, with Maruts, with heaven and earth, hear ye mine invocation. . O Indra-Varuna, ours be this treasure, ours be wealth,</p>
+<p>Maruts, with full store of heroes. May the Varitris with their shelter aid us, and Bharati and</p>
+<p>Hotra with the mornings. . Be pleased with our oblations, thou loved of all gods, Brihaspati: Give wealth to him who brings thee gifts. . At sacrifices, with your,hymns worship the pure Brihaspati—</p>
+<p>I pray for power which none may bend— . The bull of men, whom none deceive, the wearer of each shape at will, Brihaspati most excellent. . Divine, resplendent Pishan, this our newest hymn of eulogy By us is chanted forth to thee. . Accept with favour this my song, be gracious to the earnest thought, Even as a bridegroom to, his, bride. . May he who sees all living things, sees them together at a glance— May he, may Pishan be our help. May we attain that excellent glory of Savitar the god: So may he stimulate our prayers.! With understanding, earnestly, of Savitar the god we crave Our portion of prosperity.<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">12</a></sup> 12. Men, singers worship Savitar the god with hymn and holy rites,</p>
+<p>Urged by the impulse of their thoughts. 13. Soma, who gives success, goes forth, goes to the gatheringplace of gods,</p>
+<p>To seat him at the seat of Law. 14. To us and to our cattle may Soma give salutary food,</p>
+<p>To biped and to quadruped. 15. May Soma, strengthening our power of life, and conquering our foes,</p>
+<p>In our assembly take his seat, 16. May Mitra-Varuna, sapient pair,*bedew our pasturage with oil</p>
+<p>With meath the regions of the air. 17. Far-ruling, joyful when adored, ye reign through majesty of might,</p>
+<p>With pure laws everlastingly. 18. Lauded by Jamadagni’s song, sit in the place of holy Law:</p>
+<p>Drink soma, ye who strengthen Law. v. 85. To VARUNA 1. Srvc forth a hymn sublime and solemn, grateful to glorious</p>
+<p>Varuna, imperial ruler,</p>
+<p>Who hath struck out, like one who slays the victim, earth as a skin to spread in front of Strya. 2. In the tree-tops the air he hath extended, put milk in kine and vigorous speed in horses,</p>
+<p>Set intellect in hearts, fire in the waters, Siirya in heaven and</p>
+<p>Soma on the mountain. 3. Varuna lets the big cask, opening downward, flow through the heaven and earth and air’s mid-region.</p>
+<p>Therewith the universe’s sovran waters earth as the shower of rain bedews the barley. . When Varuna is fain for milk, he moistens the sky, the land, and earth to her foundation. Then straight the mountains clothe them in the raincloud: the heroes, putting forth their vigour, loose them. . I will declare this mighty deed of magic, of glorious Varuna, the lord immortal, Who, standing in the firmament, hath meted the earth out with the sun as with a measure. . None, verily, hath ever let or hindered this the most wise god’s mighty deed of magic, Whereby with all their flood, the lucid rivers fill not one sea wherein they pour their waters. . If we have sinned against. the man who loves us, have ever wronged a brother; friend, or comrade, The neighbour ever with us, or a stranger, O Varuna, remove from us the trespass. . If we, as gamesters cheat at play, have cheated, done wrong unwittingly or sinned of purpose, Cast all these sins away like loosened fetters, and, Varuna, let us be thine own beloved. VIt. 49. To THE WATERS Forts from the middle of the flood the Waters—their chief the sea—flow cleansing, never sleeping. Indra, the bull, the thunderer, dug their channels ; here let those Waters, goddesses, protect me. . Waters which come from heaven, or those that wander dug from the earth, or flowing free by nature, Bright, purifying, speeding to the ocean; here let those</p>
+<p>Waters, goddesses, protect me. . Those amid whom goes Varuna the sovran, he who discriminates men’s truth and falsehood— Distilling meath, the bright, the purifying; here let those</p>
+<p>Waters, goddesses, protect me. 4. They from whom Varuna the king, and Soma, and all the deities drink strength and vigour, They into whom Vaigvanara Agni entered ; here let those</p>
+<p>Waters, goddesses, protect me.</p>
+<p>XIII Vil. 77. To Dawn 1. Sue hath shone brightly like a youthful woman, stirring to motion every living creature. Agni hath come to feed_on mortals’ fuel. She hath made light and chased away the darkness. 2. Turned to this all, far-spreading, she hath risen and shone in brightness with white robes about her.</p>
+<p>She hath beamed forth lovely with golden colours, mother of kine, guide of the days she bringeth. 3. Bearing the gods’ own eye, auspicious lady, leading her courser white and fair to look on,</p>
+<p>Distinguished by her beams, Dawn. shines apparent, come forth to all the world with wondrous treasure. 4. Draw nigh with wealth and dawn away the foeman: prepare for us wide pasture free from danger.</p>
+<p>Drive away those who hate us, bring us riches: pour bounty, opulent lady, on the singer. 5. Send thy most excellent beams to shine and light us, giving us lengthened days, O Dawn, O goddess,</p>
+<p>Granting us food, thou who hast all things precious, and bounty rich in chariots, kine, and horses. 6. O Ushas, nobly-born, daughter of heaven, whom the Vasishthas with their hymns make mighty,</p>
+<p>Bestow thou on us vast and glorious riches. Preserve us evermore, ye gods, with blessings.</p>
+<p>XIV vir, 88. To VAaRUNA 1. PRESENT to Varuna thine hymn, Vasishtha, bright, most delightful to the bounteous giver, Who bringeth on to us the Bull,! the lofty, the holy, laden with a thousand treasures. 2. And now, as I am come before his presence, I take the face of</p>
+<p>Varuna for Agni’s.</p>
+<p>So might he bring—lord also of the darkness—the light in heaven that I may see its-beauty ! 3. When Varuna and I embark together and urge our boat into the midst of ocean, We, when we ride o’er ridges of the waters, will swing within that swing and there be happy.? 4. Varuna placed Vasishtha in the vessel, and deftly with his might made him a Rishi.</p>
+<p>When days shone bright, the sage made him a singer, while the heavens broadened and the dawns were lengthened. 5. What hath become of those our ancient friendships, when without enmity we walked together ?</p>
+<p>I, Varuna, thou glorious lord, have entered thy lofty home, thine house with thousand portals. 6. If he, thy true ally, hath sinned against thee, still, Varuna, he is the friend thou lovedst.</p>
+<p>Let us not, Living One, as sinners, know thee: give shelter, as a sage, to him who lauds thee.<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">13</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">14</a></sup> 7. While we abide in these fixed habitations, and from the lap of Aditi win favour, May Varuna untie the bond that binds us. Preserve us, evermore, ye gods, with blessings. VIII. 41. To VARUNA 1. To make this Varuna come forth, sing thou a song unto the band of Maruts wiser than thyself— This Varuna who guardeth well the thoughts of men like herds of kine. Let all the others die away. 2. Him altogether praise I with the song and hymns our fathers sang, and with Nabhaka’s eulogies—</p>
+<p>Him dwelling at the rivers’ source, surrounded by his sisters seven. 3. The night he hath encompassed, and stablished the morns with magic art: visible over all is he. His dear ones, following his law, have prospered the three dawns for him. 4. He, visible o’er all the earth, stablished the quarters of the sky:</p>
+<p>He measured out the eastern place, that is the fold of Varuna like a strong herdsman is the god. 5. He who supports the worlds of life, he who well knows the hidden names mysterious of the morning beams, He cherishes much wisdom, sage, as heaven brings forth each varied form, 6. In whom all wisdom centres, as the nave is set within the wheel.</p>
+<p>Haste ye to honour Trita, as kine haste to gather in the fold, even as they muster steeds to yoke. 7. He wraps these regions as a robe; he contemplates the tribes of gods and all the works of mortal men.</p>
+<p>Before the home of Varuna all the gods follow his decree. . He is an ocean far-removed, yet through the heaven to him ascends the worship which these realms possess. With his bright foot he overthrew their magic, and went up to heaven, . Ruler, whose bright, far-seeing rays, pervading all three earths, have filled the three superior realms of heaven. Firm is the seat of Varuna: over the seven he rules as king. Who, after his decree, o’erspread the dark ones with a robe of light; Who measured out the ancient seat, who pillared both the worlds apart as the unborn supported heaven. Let all the others die away.</p>
+<p>XVI 15. To SoMA PAVAMANA . THRouGH the fine fingers, with the song, this hero comes with rapid cars, Going to Indra’s special place. . In holy thought he ponders much for the great worship of the gods, Where the immortals have their seat. . Like a good horse is he led out, when on the path that shines with light The mettled steeds exert their strength. . He brandishes his horns on high, and whets them, bull who leads the herd, Doing with might heroic deeds. . He moves, a vigorous steed, adorned with beauteous rays of shining gold, Becoming sovran of the streams.<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">15</a></sup> 6. He, over places rough to pass, bringing rich treasures closely packed,</p>
+<p>Descends into the reservoirs. 7. Men beautify him in the vats, him worthy to be beautified,</p>
+<p>Him who brings forth abundant food. 8. Him, even him, the fingers ten and the seven songs make beautiful,</p>
+<p>Well-weaponed, best of gladdeners.</p>
+<p>XVII xX. 15. To THE FaTHERS (FUNERAL Hymn) x. May they ascend, the lowest; highest, midmost, the fathers who deserve a share of soma.</p>
+<p>May they who have attained the life of spirits, gentle and righteous, aid us when we call them. 2. Now let us pay this homage to the Fathers, to those who passed of old and those who followed,</p>
+<p>Those who have rested in the earthly region, and those who dwell among the mighty races. 3. I have attained the gracious-minded Fathers, I have gained son and progeny from Vishnu.</p>
+<p>They who enjoy pressed juices with oblation, seated on sacred grass, come oftenest hither. 4. Fathers who sit on sacred grass, come, help us: these offer-</p>
+<p>‘ings have we made for you ; accept them.</p>
+<p>So come to us with most auspicious favour, and give us health and strength without a trouble. 5. May they, the Fathers, worthy of the soma, invited to their favourite oblations</p>
+<p>Laid on the sacred grass, come nigh and listen: may they be gracious unto us and bless us. TO THE FATHERS (FUNERAL HYMN) 25 . Bowing your bended knees and seated southward, accept this sacrifice of ours with favour. Punish us not for any sin, O Fathers, which we through human frailty have committed. . Lapped in the bosom of the purple mornings, give riches to the man who brings oblations. Grant to your sons a portion of that treasure, and, present, give them energy, ye Fathers. . Our ancient Fathers who deserve the soma, who came, most noble, to our soma banquet— With these let Yama, yearning with the yearning, rejoicing eat our offerings at his pleasure. . Come to us, Agni, with the gracious Fathers who dwell in glowing light, the very Kavyas, Who thirsted ’mid the gods, who hasten hither, oblationwinners, theme of singers’ praises. Come, Agni, come with countless ancient Fathers, dwellers in light, primeval, God-adorers, Eaters and drinkers of oblations, truthful, who travel with the deities and Indra. Fathers whom Agni’s flames have tasted, come ye nigh: ye kindly leaders, take ye each your proper place. Eat sacrificial food presented on the grass : grant riches with a multitude of hero sons. . Thou, Agni Jatavedas, when entreated, didst bear the offerings which thou madest fragrant, And give them to the Fathers who did eat them with Svadha.</p>
+<p>Eat, thou god, the gifts we bring thee. Thou, Jatavedas, knowest well the number of Fathers who are here and who are absent, Of Fathers whom we know and whom we know not: accept the sacrifice well-prepared with portions. They who, consumed by fire or not cremated, joy in their offering in the midst of heaven— Grant them, O sovran lord, the world of spirits and their own body, as thy pleasure wills it.</p>
+<p>&#36;712</p>
+<p>XVIII . 81. To ViSVAKARMAN }! . He who sate down as Hotar-priest, the Rishi, our father, offering up all things existing— He, seeking through his wish a great possession, came among men on earth as archetypal. . What was the place whereon he took his station ? What was it that supported him? How was it ? Whence Visvakarman, seeing all, producing the earth, with mighty power disclosed-the:heavens. . He who hath eyes on all sides round about him, a mouth on all sides, arms and feet on all sides, He, the sole god, producing earth and heaven, weldeth them, with his arms as wings, together. . What was the tree, what wood in sooth produced it, from which they fashioned out the earth and heaven ? Ye thoughtful men inquire within your spirit whereon he stood when he established all things. . Thine highest, lowest, sacrificial natures and these thy midmost here, O ViSvakarman, Teach thou thy friends at sacrifice, O Blessed, and come thyself, exalted, to our worship. . Bring thou thyself, exalted with oblation, O Visvakarman, earth and heaven to worship. Let other men around us live in folly: here let us have a rich and liberal patron. . Let us invoke to-day, to aid our labour, the lord of speech, the thought-swift Visvakarman. May he hear kindly all our invocations who gives all bliss for aid, whose works are righteous.<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">16</a></sup></p>
+<p>XIX . 82. To VISVAKARMAN . Tue father of the eye, the wise in spirit, created both these worlds submerged in fatness. Then when the eastern ends were firmly fastened, the heavens and the earth were far extended. . Mighty in mind and power is ViSvakarman, maker, disposer, and most lofty presence. Their offerings joy in-rich juice where they value one, only one, beyond the seven Rishis. . Father who made us, he who, as disposer, knoweth all races and all things existing, Even he alone, the deities’ name-giver-—-him other beings seek for information. . To him in sacrifice they offered treasures—Rishis of old, in numerous troops, as singers, Who, in the distant, near, and lower region, made ready all these things that have existence. . That which is earlier than this earth and heaven, before the</p>
+<p>Asuras and gods had being— What was the germ primeval which the waters received where all the gods were seen together ? . The waters, they received that germ primeval wherein the gods were gathered all together.. It rested set upon the unborn’s navel, that one wherein abide all things existing. . Ye will not find him who produced these creatures: another thing hath risen up among you. Enwrapt in misty cloud, with lips that stammer, hymnchanters wander and are discontented. X. go. Tse PurusHa StUKra (HYMN oF Man) 1. A THOUSAND heads hath Purusha,! a thousand eyes, a thousand feet. On every side pervading earth he fills a space ten fingers wide. 2. This Purusha is all that yet hath been and all that is to be, The lord of immortality which waxes greater still by food. 3. So mighty is his greatness; yea, greater than this is</p>
+<p>Purusha. All creatures are one-fourth of him, three-fourths eternal life in heaven. . With three-fourths Purusha went up: one-fourth of him again was here. Thence he strode out to every side over what eats not and what eats. . From him Viraj was born; again Purusha from Virdj was born.</p>
+<p>As soon as he was born he spread eastward and westward o’er the earth. . When gods prepared the sacrifice with Purusha as their offering,</p>
+<p>Its oil was spring; the holy gift was autumn; summer was the wood. . They balmed as victim on the grass Purusha born in earliest time.</p>
+<p>With him the deities and all Sadhyas and Rishis sacrificed.<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">17</a></sup> From that great general sacrifice the dripping fat was gathered up. He formed the creatures of the air, and animals both wild and tame. . From that great general sacrifice Richas and Sama-hymns were born: Therefrom were spells and charms produced; the Yajus had its birth from it. From it were horses born, from it all cattle with two rows of teeth: From it were generated kine, from it the goats and sheep were born. When they divided. Purusha, how many portions did they make ? What do they call his mouth, his arms? What do they call his thighs and feet ? The Brahman was his mouth, of both his arms was the Rajanya made. His thighs became the VaiSya, from his feet the Sidra was produced. The moon was gendered from his mind, and from his eye the sun had birth; Indra and Agni from his mouth were born, and Vayu from his breath. Forth from his navel came mid-air; the sky was fashioned from his head; Earth from his feet, and from his ear the regions. Thus they formed the worlds. Seven fencing-sticks had he, thrice seven layers of fuel were prepared, When the gods, offering sacrifice, bound, as their victim, Purusha. Gods, sacrificing, sacrificed the victim: these were the earliest holy ordinances. The mighty ones attained the height of heaven, there where the Sadhyas, gods of old, are dwelling.</p>
+<p>XXI . 117. To LIBERALITY . THE gods have not ordained hunger to be our death: even to the well-fed man comes death in varied shape. The riches of the liberal never waste away, while he who will not give finds none to comfort him. . The man with food in store who, when the needy comes in miserable case begging for bread to eat,; Hardens his heart against him—even when of old he did him service—finds not one to comfort him. . Bounteous is he who’gives unto'the beggar who comes to him in want of food and feeble. Success attends him in the shout of battle. He makes a friend of him in future troubles. . No friend is he who to his friend and comrade who comes imploring food, will offer nothing. Let him depart—no home is that to rest in—and rather seek a stranger to support him. . Let the rich satisfy the poor implorer, and bend his eye upon a longer pathway. Riches come now to one, now to another, and like the wheels of cars are ever-rolling. . The foolish man wins food with fruitless labour: that food</p>
+<p>—I speak the truth—shall be his ruin. He feeds no trusty friend, no man to love him. All guilt is he who eats with no partaker. . The ploughshares ploughing makes the food that feeds us, and with its feet cuts through the path it follows, Better the speaking than the silent Brahman: the liberal friend outvalues him who gives not. . He with one foot hath far outrun the biped, and the two-footed catches the three-footed. Four-footed creatures come when bipeds call them, and stand and look where five are met together. g. The hands are both alike: their labour differs. The yield of sister milch-kine is unequal. Twins even differ in their strength and vigour: two, even kinsmen, differ in their bounty.</p>
+<p>XXII X. 119. To InpRa Tuts, even this was my resolve, to win a cow, to win a steed: Have I not drunk of soma-juice ? . Like violent gusts of wind the draughts that I have drunk have lifted me: Have I not drunk of soma-juice ? . The draughts I drank have borne nie up, as fleet-foot horses draw a car: Have I not drunk of soma-juice ? . The hymn hath reached’ me, like a cow who lows to meet her darling calf: Have I not drunk of soma-juice ? . As a wright bends a chariot-seat, so round my heart I bend the hymn: Have I not drunk of soma-juice ? . Not as a mote within the eye count the five tribes of men with me: Have I not drunk of soma-juice ? . The heavens and earth themselves have not grown equal to one half of me: Have I not drunk of soma-juice ? . Tin my grandeur have surpassed the heavens and all this spacious earth: Have I not drunk of soma-juice ? . Aha! this spacious earth will I deposit either here or there: Have I not drunk of soma-juice ? In one short moment will I smite the earth in fury here or there: Have I not drunk of soma-juice ? One of my flanks is in the sky ; I let the other trail below: Have I not drunk of soma-juice ? I, greatest of the mighty ones, am lifted to the firmament: Have I not drunk of soma-juice ? J seek the worshipper’s abode; oblation-bearer to the gods: Have I not drunk of soma-juice ?</p>
+<p>XXII X. 121. To, PRAJAPATI In the beginning rose Hiranyagarbha,! born only lord of all created beings. He fixed and holdeth up this earth and heaven. What god shall we adore with our oblation ? . Giver of vital breath, of power and vigour, he whose commandments all the gods acknowledge: The lord of death, whose shade is life immortal. What god shall we adore withyour oblation ? . Who by his grandeur hath become sole ruler of all the moving world that breathes and slumbers: He who is lord of men and lord of cattle. What god shall we adore with our oblation ? . His, through his might, are these snow-covered mountains, and men call sea and Rasa ® his possession: His arms are these, his are these heavenly regions. What god shall we adore with our oblation ?<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">18</a></sup><sup id="fnref:p56-2"><a class="footnote-ref" href="#fn:p56-2">19</a></sup></p>
+<p>TO PRAJAPATI 33 5. By him the heavens are strong and earth is stedfast, by him light’s realm and sky-vault are supported: By him the regions in mid-air were measured. What god shall we adore with our oblation ? 6. To him, supported by his help, two armies embattled look with trembling in their spirit, When over them the risen sun is shining. What god shall we adore with our oblation ? 7. What time the mighty waters came, containing the universal germ, producing Agni,</p>
+<p>Thence sprang the gods’ one spirit into being. What god shall we adore with our oblation ? 8. He in his might surveyed-the-floods containing productive force and generating worship.</p>
+<p>He is the god of gods,.and none beside him. What god shall we adore with our oblation ? g. Ne’er may he harm us who is earth’s begetter, nor he whose laws are sure, the heavens’ creator,</p>
+<p>He who brought forth the great and lucid waters. What god shall we adore with our oblation ? to. Prajdpati! thou only comprehendest all these created things, and none beside thee.</p>
+<p>Grant us our hearts’ desire when we invoke thee: may we have store of riches in possession.</p>
+<p>XXIV X. 124. To AGNI AND OTHERS 1. Come to this sacrifice of ours,t O Agni, threefold, with seven threads and five divisions.</p>
+<p>Be our oblation-bearer and preceder: thou hast lain long enough in during darkness. 2. I comea god foreseeing from the godless to immortality by</p>
+<p>+ secret pathways.”</p>
+<p>While I, ungracious one, desert the gracious, leave mine own friends and seek the kin of strangers.<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">20</a></sup> 3. I, looking to the guest of other lineage, have founded many a rule of law and order. I bid farewell to the great god, the father, and, for neglect, obtain my share of worship. . I tarried many a year within this altar: I leave the father, for my choice is Indra. Away pass Agni, Varuna, and Soma. Rule ever changes:</p>
+<p>this I come to favour. 5. These Asuras have lost their powers of magic.!. But thou, O</p>
+<p>Varuna, if thou dost love me, O king, discerning truth and right from falsehood, come and be lord and ruler of my kingdom. 6. Here is the light of heaven, here all is lovely ; here there is radiance, here is air’s wide region, Let us two slaughter Vritra,? Forth, O Soma! Thou art oblation: we therewith will serve thee. 4. The sage hath fixed his form by wisdom in the heavens:</p>
+<p>Varuna with no violence let the waters flow. Like women-folk, the floods that bring prosperity have caught his hue and colour as-they gleamed and shone. 8. These wait upon his loftiest power/and vigour: he dwells in these who triumph in their godhead; And they, like people who elect their ruler, have in abhorrence turned away from Vritra. g. They call him swan, the abhorrent floods’ companion, moving in friendship with celestial waters.</p>
+<p>The poets in their thought have looked on Indra swiftly approaching when Anushtup calls him.<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">21</a></sup><sup id="fnref:p58-2"><a class="footnote-ref" href="#fn:p58-2">22</a></sup></p>
+<p>XXV . 125. To SPEECH . I TRAVEL with the Rudras and the Vasus, with the Adityas and all-gods I wander.* I hold aloft both Varuna and Mitra, Indra and Agni, and the Pair of Aévins. . I cherish and sustain high-swelling Soma, and Tvashtar I support, Pishan, and Bhaga. I load with wealth the zealous sacrificer who pours the juice and offers his oblation. . Tam the queen, the gatherer-up of treasures, most thoughtful, first of those who merit worship: Thus gods have stablished me in many places with many homes to enter and abide in. . Through me alone all eat the food that feeds them—each man who sees, breathes, hears the word outspoken. They know it not, but yet they dwell beside me. Hear, one and all, the truth as I declare it. . I, verily, myself announce and utter the word that gods and men alike shall welcome. J make the man I love exceeding mighty, make him a sage, a Rishi, and a Brahman. . I bind the bow for Rudra that his arrow may strike and slay the hater of devotion. I rouse and order battle for the people, and I have penetrated earth and heaven. . On the world’s summit I bring forth the father: my home is in the waters, in the ocean. Thence I extend o’er all existing creatures, and touch even yonder heaven with my forehead. . I breathe a strong breath like the wind and tempest, the while I hold together all existence. Beyond this wide earth and beyond the heavens I have become so mighty in my grandeur.<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">23</a></sup></p>
+<p>XXVI . 127. To Nicut . Wrru all her eyes the goddess Night looks forth approaching many a spot: She hath put all her glories on. . Immortal, she hath filled the waste, the goddess hath filled height and depth: She conquers darkness with her light. . The goddess as she comes hath set the Dawn her sister in her place: And then the darkness vanishes. . So favour us this night, O thou whose pathways we have visited As birds their nest upon the tree. . The villagers have sought their homes, and all that walks and all that flies, Even the falcons fain for prey. . Keep off the she-wolf and the wolf; O Urmya, keep the thief away: Easy be thou for us to pass. . Clearly hath she come nigh to me who decks the dark with richest hues: O morning, cancel it like debts. . These have I brought to thee like kine. O Night, thou child of heaven, accept This laud as for a conqueror.</p>
+<p>XXVIT . 129. THE SonG or CREATION . THEN was not non-existent nor existent: there was no realm of air, no sky beyond it. What covered in, and where? and what gave shelter?</p>
+<p>Was water there, unfathomed depth of water ?</p>
+<p>THE SONG OF CREATION 37 . Death was not then, nor was there aught immortal: no sign was there, the day’s and night’s divider. That one thing, breathless, breathed by its own nature:</p>
+<p>apart from it was nothing whatsoever. . Darkness there was: at first concealed in darkness, this All was indiscriminated chaos. All that existed then was void and formless: by the great power of warmth was born that unit. . Thereafter rose desire in the beginning, Desire, the primal seed and germ of spirit. Sages who searched with their heart’s thought discovered the existent’s kinship in the non-existent. . Transversely was their severing line extended: what was above it then, and what below it ? There were begetters, there were mighty forces, free action here and energy up yonder. . Who verily knows and who can here declare it, whence it was born and whence comes this creation ? The gods are later than this world’s production. Who knows, then, whence it first came into being ? . He, the first origin of this creation, whether he formed it all or did not form it, Whose eye controls this world’ in highest heaven, he verily knows it, or perhaps he knows not.</p>
+<p>XXVII . 5%. To FaitH . By faith is Agni kindled, through faith is oblation offered up. We celebrate with praises faith upon the height of happiness. . Bless thou the man who gives, O Faith; Faith, bless the man who fain would give. Bless thou the liberal worshippers; bless thou the word that I have said. 3. Even as the deities maintained faith in the mighty Asuras,? So make this uttered wish of mine true for the liberal worshippers. 4. Guarded by Vayu, gods and men who sacrifice draw near to faith.</p>
+<p>Man winneth faith by yearnings of the heart, and opulence by faith. 5. Faith in the early morning, Faith at noonday will we invocate,</p>
+<p>Faith at the setting of the sun. O Faith, endow us with belief.</p>
+<p>XXIX X. 154. FUNERAL Hymn x. For some is soma purified, some sit by sacrificial oil:</p>
+<p>To those for whom the meath flows forth, even to those let him depart. 2. Invincible through fervour,’ those whom fervour hath advanced to heaven,</p>
+<p>Who showed great fervour in their lives—even to those let him depart. 3. The heroes who contend in-war and boldly cast their lives away</p>
+<p>Or who give guerdon thousandfold—even to those let him depart. 4. Yea, the first followers of Law, law’s pure and holy strengtheners</p>
+<p>The fathers, Yama, fervour-moved—even to those let him depart. 5. Skilled in a thousand ways and means, the sages who protect the sun,</p>
+<p>The Rishis, Yama, fervour-moved—even to those let him depart.<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">24</a></sup><sup id="fnref:p62-2"><a class="footnote-ref" href="#fn:p62-2">25</a></sup></p>
+<p>XXX . 168. To VAyvu . O THE Wind’s chariot, O its power and glory! Crashing it goes and hath a voice of thunder. It makes the regions red and touches heaven, and as it moves the dust of earth is scattered. . Along the traces of the Wind they hurry, they come to him as dames to an assembly. Borne on his car with these for his attendants, the god speeds forth, the universe’s monarch. . Travelling on the paths of air’s mid-region, no single day doth he take rest.or. slumber. Holy and earliest-born, friend of the waters, where did he spring and from what region came he ? . Germ of the world, the deities’ vital spirit, this god moves ever as his will inclines him. His voice is heard, his shape is ever viewless. Let us adore this Wind with our oblation,</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0064.jpg" alt="Page 64 of the scan: a picture, a plate or a page with little text." loading="lazy" width="495" height="770">
+<figcaption><strong>Scan page 64.</strong> Page 64 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 27–64 of the <a href="https://archive.org/details/dli.csl.3920">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p27-1">
+<p>The deity to whom this hymn is addressed is Agni, the god of fire, the most prominent, next to Indra, of the deities of the Rigveda. Agni is the messenger and mediator between earth and heaven, announcing to the gods the hymns, and conveying to them the oblations of their worshippers, inviting them with the sound of his crackling flames and bringing them down to the place of sacrifice.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>Varuna is king of the air and of the sea, the latter r being often regarded as identical with the former. See Introduction, p.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>Varena and Mitra, They are both Adityas, sons Sof Aditi.&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>My meath: or honey (mddhi), the libation of soma-juice.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>‘In this we have an ample elucidation of the original purport of the legend of Indra slaying Vritra.... Vyritra is nothing more than the accumulation of vapour, condensed or figuratively shut up in, or obstructed by, a cloud. Indra, with his thunderbolt, or atmospheric or electrical influence, divides the aggregated mass, and vent is given to the rain which then descends upon the earth’ (Wilson).&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>Savitar; the sun.</p>
+<p>B* oad&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>The meaning appears to be: How long have we to live ? When will all our future dawns be with those that have passed away ? Wilson, following Sayana, translates: ‘ For how long a period is it that the dawns have risen ? For how long a period will they rise ?’&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>That which distinguishes Vishnu from the other Vedic deities is chiefly his striding over the heavens, which he is said to do in three paces, explained as denoting the threefold manifestation of light in the form of fire, lightning, and the sun, or as designating the three daily stations of the sun, in his rising, culminating, and setting.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>The highest place of congregation: heaven, where the gods are assembled.&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>Brahmanaspait: alternating with Brihaspati, the deity in whom the action of the worshipper upon the gods is personified. A comparatively recent god, as the representative of the hierarchy, he is gradually encroaching on the jurisdiction of Indra, the warrior god of the Kshatriyas, claiming his achievements as his own and assuming his attributes. they flown like birds in air around us.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>This laud: the poet magnifies the importance of the worship which he offers to the Aditya Varuna, the great king over all, the god of natural, peaceful, moral order as contrasted with Indra, the god of battles. The hymn consists of six trichas or triplets, the deities of which are severally (1) Indra and Varuna, (2) Brihaspati, (3) Piishan, (4) Savitar, Soma, (6) Mitra and Varuna.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>This stanza is the Savitri, the Gayatri par excellence, ‘ the celebrated verse of the Vedas which forms part of the daily devotions of the Brahmans and was first made known to English readers by Sir W. Jones’s translation of a paraphrastic interpretation; he renders it, Let us adore the supremacy of that divine sun, the god-head, who illuminates all, from whom all proceed, to whom all must return, whom we invoke to direct our understandings aright in our progress towards his holy seat.’&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>The Bull: the sun.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>The kernel of the hymn lies in verses 3-6. The singer believes that he has been forsaken by his helper Varuna; with anguish he remembers his communion with the god in former times. In a vision he sees himself translated into Varuna’s realm, he goes sailing with the god, is called to be Rishi or holy singer to the god, and isin his palace with him. Now, Varuna has withdrawn his favour, yet let him have mercy on his singer, and not punish him so grievously for his sin. The hymn perhaps originally closed with verse 6.’-—Prof. von Roth’s note in the Siebenzig Lieder, translated by Prof. Peterson.&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>Nearly all the hymns of Book IX are addressed to the deified soma-juice, or to Soma, or Indu, the moon, who, as containing the celestial nectar, the drink of the gods, is identified with the soma-plant and its exhilarating juice. As the moon-god pours down his ambrosial rain through the sieve of heaven, he is addressed and worshipped as Pavamana (self-purifying), represented by the soma-juice as it undergoes purification by flowing through the wool which is used as a filter or strainer.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>Viévakarman is represented in this hymn as the universal father and generator, the creator of all things and architect of the worlds.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>Purusha, embodied spirit, or man personified and regarded as the soul and original source of the universe, the personal and life-giving principle in all animated beings, is said to have a thousand, that is innumerable, heads, eyes, and feet, as being one with all created life. A space ten fingers wide: the region of the heart of man, wherein the soul was supposed to reside. Although as the universal soul he pervades the universe, as the individual soul he is enclosed in a space of narrow dimensions.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>Hivanyagarbha: literally ‘the gold-germ’; ‘source of golden-light’; the Sun-god, ‘as the great power of the universe, from which all other powers and existences, divine and earthly, are derived, a conception which is the nearest approach to the later mystical conception of Brahma, the creator of the world.’—-Wallis.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-2">
+<p>Rasa, the mythical river of the firmament.&#160;<a class="footnote-backref" href="#fnref:p56-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>Indra speaks, 2Agai speaks. He has left Varuna, originally the supreme deity whose power was waning, and associated himself with Indra, who has superseded that god. From the godless: from Varuna, who in the decline of his supremacy has neglected Agni and sacrifice.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>Indra speaks. These Asuras: Agni, Varuna, and Soma. Come and be lord: Indra offers Varuna spiritual and moral sovereignty as compensation for his loss of general supremacy.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-2">
+<p>Let us two: the exhortation is addressed by Indra toSoma. Vrtira: regarded as in league with Varuna, the fiendish enemy in the shape of aruna,&#160;<a class="footnote-backref" href="#fnref:p58-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>Speech is personified, the Word, the first creation and representative of spirit, and the means of communication between men and gods.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>Asuras: the primeval Aryan gods, Dyaus, Varuna, and some others, who were venerated by Indra and other Indo-Aryan deities of a later creation.&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-2">
+<p>Fervour: tdpas: literally, warmth, heat; religious fervour, asceticism, austetity, self-denial, and abstracted meditation,&#160;<a class="footnote-backref" href="#fnref:p62-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="brihadaranvaka-upanishad.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. BRIHADARANVAKA UPANISHAD">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. BRIHADARANVAKA UPANISHAD
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

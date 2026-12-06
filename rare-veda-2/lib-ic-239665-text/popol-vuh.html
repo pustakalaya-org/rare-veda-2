@@ -1,0 +1,550 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-239665-text/popol-vuh.html">
+<link rel="prev" href="the-works-of-confucius.html">
+<link rel="next" href="semitic-monotheism.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=48da8e47c0"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. POPOL VUH - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151-popol-vuh" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. POPOL VUH
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Chips from a German Workshop (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chips-from-a-german-workshop.html" class="md-nav__link">
+<span class="md-ellipsis">
+CHIPS FROM A GERMAN WORKSHOP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-on-the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE ON THE VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="christ-and-other-masters.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHRIST AND OTHER MASTERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-zend-avesta.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE ZEND-AVESTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aitareya-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE AITAREYA-BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="study-of-the-zend-avesta-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. STUDY OF THE ZEND-AVESTA IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="progress-of-zend-scholarship.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PROGRESS OF ZEND SCHOLARSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="genesis-and-the-zend-avesta.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. GENESIS AND THE ZEND-AVESTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-modern-parsis.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE MODERN PARSIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhist-pilgrims.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. BUDDHIST PILGRIMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-meaning-of-nirvana.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE MEANING OF NIRVANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chinese-translations-of-sanskrit-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHINESE TRANSLATIONS OF SANSKRIT TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-works-of-confucius.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE WORKS OF CONFUCIUS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. POPOL VUH
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="popol-vuh.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. POPOL VUH
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-popol-vuh" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 POPOL VUH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="semitic-monotheism.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SEMITIC MONOTHEISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-popol-vuh" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 POPOL VUH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15-popol-vuh">Chapter 15: POPOL VUH<a class="headerlink" href="#chapter-15-popol-vuh" title="Permanent link">&para;</a></h1>
+<h2 id="151-popol-vuh">15.1 POPOL VUH<a class="headerlink" href="#151-popol-vuh" title="Permanent link">&para;</a></h2>
+<p>be the original text of the sacred writings of the Indians of Central America,-will be received by most people with a sceptical smile. The Aztec children who were shown all over Europe as descendants of a race to whom, before the Spanish conquest, divine honours were paid by the natives of Mexico, and who turned out to be unfortunate creatures that had been tampered with by heartless speculators, are still fresh in the memory of most people; and the ‘Livre des Sauvages’,’ lately published by the Abbé Domenech, under the auspices of Count Walewsky, has somewhat lowered the dignity of American studies in general. Still, those who laugh at the ‘ Manuscrit Pictographique Américain’ discovered by the French Abbé in the library of the French Arsénal, and edited by him with so much care as a precious relic of the old Red-skins of North America, ought not to<sup id="fnref:p350-1"><a class="footnote-ref" href="#fn:p350-1">1</a></sup><sup id="fnref:p350-2"><a class="footnote-ref" href="#fn:p350-2">2</a></sup> forget that there would be nothing at all surprising in the existence of such a MS., containing genuine pictographic writing of the Red Indians. The German critic of Abbé Domenech, M. Petzholdt?, assumes much too triumphant an air in announcing his discovery that the ‘Manuscrit Pictographique’ was the work of a German boy in the backwoods of America. He ought to have acknowledged that the Abbé himself had pointed out the German scrawls on some of the pages of his MS.; that he had read the names of Anna and Maria; and that he never claimed any great antiquity for the book. in question. Indeed, though M. Petzholdt tells us very confidently that the whole book is the work of a naughty, nasty, and profane little boy, the son of German settlers in the backwoods of America, we doubt whether anybody who takes the trouble to look through all the pages will consider this view as at all satisfactory, or even. as more probable than that of the French Abbé. We know what boys are capable of in pictographic art from the occasional defacements of our walls and railings; but we still feel a little sceptical when M. Petzholdt assures us that there is nothing extraordinary in a boy filling a whole volume with these elaborate scrawls. If M. Petzholdt had taken the trouble to look at some of the barbarous hieroglyphics that have been collected in North America, he would have understood more readily how the Abbé Domenech, who had spent many years among the Red Indians, and had himself copied several of their inscriptions,<sup id="fnref:p351-1"><a class="footnote-ref" href="#fn:p351-1">3</a></sup> should have taken the pages preserved in the library of the Arsénal at Paris as genuine specimens of American pictography. There is a certain similarity between these scrawls and the figures scratched on rocks, tombstones, and trees by the wandering tribes of North America; and though we should be very sorry to endorse the opinion of the enthusiastic Abbé, or to start any conjecture of our own as to the real authorship of the ‘Livre des Sauvages,’ we cannot but think that M. Petzholdt would have written Jess confidently, and certainly less scornfully, if he had been more familiar than he seems to be with the litrle that is known vef the —picture-writing of the Indian tribes. As a preliminary to the question of the authenticity of the ‘Popol Vuh,’ a few words on the pictorial literature of the Red Indians of North America will not be considered out of place. The ‘Popol Vuh’ is not indeed a‘ Livre des Sauvages,’ but a literary composition in the true sense of the word. It contains the mythology and history of the civilised races of Central America, and comes before us with credentials that will bear the test of critical inquiry. But we shall be better able to appreciate the higher achievements of the South after we have examined, however cursorily, the rude beginnings in literature among the savage races of the North.</p>
+<p>Colden, in his ‘History of the Five Nations,’ informs us that when, in 1696, the Count de Frontenac marched a well-appointed army into the Iroquois country, with artillery and all other means of regular military offence, he found, on the banks of the Onondaga, now called Oswego River, a tree, on the trunk of which the Indians had depicted the French army, and deposited two bundles of cut rushes at ita foot, consisting of 1434 pieces; an act of symbolical defiance on their part, which was intended to warn their Gallic invaders that they would have to encounter this number of warriors. This warlike message is a specimen of Indian picture-writing. It belongs to the lowest stage of graphic representation, and hardly differs from the primitive way in which the Persian ambassadors communicated with the Greeks, or the Romans with the Carthaginians. Instead of the lance and the staff of peace between which the Carthaginians were asked to choose, the Red Indians would have sent an arrow \~ and a pipe, and the-message would have been equally understood. This, though not yet peindre la parole, is nevertheless a first attempt at parler aux yeuz. It is a first beginning which may lead to something more perfect in the end, We find similar attempts at pictorial communication among other savage tribes, and they seem to answer every purpose. In Freycinet and Arago’s ‘Voyage to the Eastern Ocean’ we are told of a native of the Carolina Islands, a Tamor of Sathoual, who wished to avail himself of the presence of a ship to send to a trader at Botta, M. Martinez, some shells which he had promised to collect in exchange for a few axes and some other articles. He expressed to the captain, who gave him a piece of paper to make the drawing, and satisfactorily executed the commission. The figure of a man at the top denoted the ship’s captain, who by his outstretched hands represented his office as a messenger between the parties. The rays or ornaments on his head denote rank or authority. The vine beneath him is a type of friendship. In the left column are depicted the number and kinds of shells sent; in the right column the things wished for in exchange—namely, seven fish-hooks, three large and four small, two axes, and two pieces of iron.</p>
+<p>The inscriptions which are found on the Indian graveboards mark a step in advance. Every warrior has his crest, which is called his totem, and is painted on his tombstone. A celebrated war-chief, the Adjetatig of Wabojeeg, died on Lake Superior, about 17938. He was of the clan of the Addik, or American reindeer. The fact is symbolized by the figure of the deer. The reversed position denotes death. His own personal.name, which was White Fisher, is not noticed... But there are seven transverse strokes on the left, and these have a meaningnamely, that he had led seven war parties. Then there are three perpendicular lines below his crest, and these again are readily understood by every Indian. They represent the wounds received in battle. The figure of a moose’s head is said to relate to a desperate conflict with an enraged animal of this kind; and the symbols.of.the arrow and the pipe are drawn to indicate the chief’s influence in war and peace.</p>
+<p>There is another graveboard of the ruling chief of Sandy Lake on the Upper Mississippi. Here the reversed bird denotes his family name or clan, the Crane. Four transverse lines above it denote that he had killed four of his enemies in battle. An analogous custom is mentioned by Aristotle (‘ Politica,’ vii. 2, p. 220, ed. Gottling). Speaking of the Iberians, he states that they placed as many obelisks round the grave of a warrior as he had killed enemies in battle. But the Indians went further; and though they never arrived at the perfection of the Egyptian hieroglyphics, they had a number of symbolic emblems which were perfectly understood by all their tribes. Eating is represented by a man’s hand lifted to his mouth. Power over man is symbolized by a line drawn in the figure from the mouth to the heart; power in general by a head with two horns. A circle drawn around the body at the abdomen denotes full means of subsistence. A boy drawn with waved lines from each ear and lines leading to the heart represents a pupil. A figure with a plant as head, and two wings, denotes a doctor skilled in medicine, and endowed with the power of ubiquity. A tree with human legs, a herbalist or professor of botany. Night is represented by a finely crossed or barred sun, or a circle with human legs. Rain is figured by a dot or semicircle filled with water and placed on the head. The. heaven with three disks of the sun is understood to mean three days’ journey, and a landing after a voyage is represented by a tortoise. Short sentences, too, can be pictured in this manner. A prescription ordering abstinence from food for two, and rest for four, days is written by drawing a man with two bars on the stomach and four across the legs. We are told even of war-songs and love songs composed in this primitive alphabet; but it would seem as if, in these cases, the reader required even greater poetical imagination than the writer. There is one war-song consisting of four pictures—</p>
+<p>1. The sun rising.</p>
+<p>2, A figure pointing with one hand to the earth and the other extended to the sky.</p>
+<p>8. The moon with two human legs.</p>
+<p>4. A figure personifying the Eastern woman, i.e. the evening star. These four symbols are said to convey to the Indian the following meaning:</p>
+<p>T am rising to seek the war path;</p>
+<p>The earth and the sky are before me;</p>
+<p>I walk by day and by night;</p>
+<p>And the evening star is my guide.</p>
+<p>The following is a specimen of a love song:</p>
+<p>1. Figure representing a god (monedo) endowed with magic power. 2. Figure beating the-drum and singing; lines from his mouth.</p>
+<p>3. Figure surrounded by a seerct lodge. 4, Two bodies joined with one continuous arm.</p>
+<p>5. A woman on an island.</p>
+<p>6. A woman asleep ; lines from his car towards her.</p>
+<p>7. Ared heart in a circle.</p>
+<p>This poem is intended to express these sentiments</p>
+<p>It is my form and person that make me great— MID OCP go bo</p>
+<p>Hear the voice of my song, it is my voice.</p>
+<p>I shield myself with secret coverings.</p>
+<p>All your thoughts are known to me, blush!</p>
+<p>T could draw you hence were you ever so far—</p>
+<p>Though you were on the other hemisphere—</p>
+<p>I speak to your naked heart. All we can say is, that if the Indians can read this writing, they are greater adepts in the mysterics of love than the judges of the old Cours d@’amour. But it is much more likely that these war-songs and lovesongs are known to the people beforehand, and that their writings are only meant to revive what exists in the memory of the reader. It is a kind of mnemonic writing, and it has been used by missionaries for similar purposes, and with considerable success. Thus, in a translation of the Bible in the Massachusetts language by Eliot, the verses from 25 to 32 in the thirtieth chapter of Proverbs, are expressed by ‘an ant, a coney, a locust, a spider, a river (symbol of motion), a lion, a greyhound, a he-goat and king, a man foolishly lifting himself to take hold of the heavens.’ No doubt these symbols would help the reader to remember the proper order of the verses, but they would be perfectly useless without a commentary or without a previous knowledge of the text.</p>
+<p>We are told that the famous Testéra, brother of the chamberlain of Frangois I., who came to America eight or nine years after the taking of Mexico, finding it impossible to learn the language of the natives, taught them the Bible history and the principal doctrines of the Christian religion, by means of pictures, and that these diagrams produced a greater effect on the minds of the people, who were accustomed to this style of representation, than all other means employed by the missionaries. But here again, unless these pictures were explained by interpreters, they could by themselves convey no meaning to the gazing crowds of the natives. The fullest information on this subject is to be found in a work by T. Baptiste, ‘ Hjéroglyphes de la conversion, ou par des estampes et des figures on apprend aux naturels a desirer le ciel.’ *</p>
+<p>There is no evidence to show that the Indians of the North ever advanced beyond the rude attempts which we have thus described, and of which numerous specimens may be found in the voluminous work of Schoolcraft, published by authority of Congress, ‘ Historical and Statistical Information respecting the History, Condition, and Prospects of the Indian Tribes of the United States,’ Philadelphia, 1851-1855. There is no trace of anything like literature among the wandering tribes of the North, and until a real ‘ Livre des Sauvages’ turns up to fill this gap, they must continue to be classed among the illiterate races*. It is very different if we turn our eyes to the people of Central and South America, to the races who formed the population of Mexico, Guatemala, and Peru, when conquered by the Spaniards, The Mexican hieroglyphics published by Lord Kingsborough are not to be placed in the same category with the totems and the pictorial scratches of the Red-skins. They are, first of all, of a much more artistic character, more conventional in their structure, and hence more definite in their meaning. They are coloured, written on paper, and in many respects quite on a level with the hieroglyphic inscriptions and hieratic papyri of Egypt. Even the conception of speaking to the ear through the eye, of expressing sound by means of outlines, was familiar to the Mexicans, though they seem to have applied their phonetic signs to the writing of the names of places and persons only. The principal object, indeed, of the Mexican hieroglyphic manuscripts was not to ‘convey new information, but rather to remind the reader by means of mnemonic artifices of what he had learnt beforehand. ‘This is acknowledged by the best authorities, by men who knew the Indians shortly after their first intercourse with Europeans, and whom we may safely trust in what they tell us of the oral literature and hieroglyphic writings of<sup id="fnref:p358-1"><a class="footnote-ref" href="#fn:p358-1">4</a></sup> the natives. Acosta, in his ‘ Historia natural y moral, vi. 7, tells us that the Indians were still in the habit of reciting from memory the addresses and speeches of their ancient orators, and numerous songs composed by their national poets. As it was impossible to acquire these by means of hieroglyphics or written characters such as were used by the Mexicans, care was taken that those speeches and poems should be learnt by heart. There were colleges and schools for that purpose, where these and other things were taught to the young by the aged in whose memory they seemed to be engraved. The young men who were brought up to be orators themselves had to learn the ancient compositions word by word; and when the Spaniards came and taught them to read and write the Spanish language, the Indians soon began to write for themselves, a fact attested by many eye-witnesses.</p>
+<p>Las Casas, the devoted friend of the Indians, writes as follows:</p>
+<p>‘It ought to be known that in all the republics of this country, in the kingdoms of New Spain and elsewhere, there was amongst other professions, that of the chroniclers and historians. They possessed a knowledge of the earliest times, and of all things concerning religion, the gods, and their worship. They knew the founders of cities, and the early history of their kings and kingdoms. They knew the modes of election and the right of succession; they could tell the number and characters of their ancient kings, their works, and memorable achievements whether good or bad, and whether they had governed well or ill. They knew the men renowned for virtue and heroism in former days, what wars they had waged, and how they had distinguished themselves; who had been the earliest settlers, what had been their ancient customs, their triumphs and defeats. They knew, in fact, whatever belonged to history; and were able to give an account of all the events of the past. . . . These chroniclers had likewise to calculate the days, months, and years; and though they had no writing like our own, they had their symbols and characters through which they understood everything; they had their great books, which were composed with such ingenuity and art that our alphabet was really of no great assistance to them. . . . Our priests have seen those books, and I myself have seen them likewise, though many were burnt at the instigation of the monks, who were afraid that they might impede the work of conversion. Sometimes when the Indians who had been converted had forgotten certain words, or particular points of the Christian doctrine, they began——as they were unable to read our books—to write very ingeniously with their own symbols and characters, drawing the figures which corresponded either to the ideas or to the sounds of our words. I have myself seen a large portion of the Christian doctrine written in figures and images, which they read as we read the characters of a letter; and this is a very extraordinary proof of their genius. . . . There never was a lack of those chroniclers. It was a profession which passed from father to son, highly respected in the whole republic; each historian instructed two or three of his relatives. He made them practise constantly, and they had recourse to him whenever a doubt arose on a point of history. . . . But not these young historians only went to consult him; kings, princes, and priests came to ask his advice. Whenever there was a doubt as to ceremonies, precepts of religion, religious festivals, or anything of importance in the history of the ancient kingdoms, every one went to the chroniclers to ask for information.</p>
+<p>In spite of the religious zeal of Dominican and Franciscan friars, a few of these hieroglyphic MSS. escaped the flames, and may now be seen in some of our public’ libraries, as curious relics of a nearly extinct and forgotten literature. The first collection of these MSS. and other American antiquities was due to the zeal of the Milanese antiquarian, Boturini, who had been sent by the Popein 1736 to regulate some ecclesiastical matters, and) who devoted the eight years of his stay in the New World to rescuing whatever could be reseued from the scattered ruins of ancient America. Before, however, he could bring these treasures safe to Europe, he was despoiled of his valuables by the Spanish Viceroy; and when at last he made his escape with the remnants of his collection, he was taken prisoner by an English cruiser, and lost everything. The collection, which remained at Mexico, became the subject of several lawsuits, and after passing through the hands of Veytia and Gama, who both added to it considerably, it was sold at last by public auction. Humboldt, who was at that time passing through Mexico, acquired some of the MSS., which he gave to the Royal Museum at Berlin. Others found their way into private hands, and after many vicissitudes they have mostly been secured by the public libraries or private collectors of Europe. The most valuable part of that unfortunate shipwreck is now in the hands of M. Aubin, who was sent to Mexico in 1830 by the French Government, and who devoted nearly twenty years to the same work which Boturini had commenced a hundred years before. He either bought the dispersed fragments of the collections of Boturini, Gama, and Pichardo, or procured accurate copies; and he has brought to Europe, what is, if not the most complete, at least the most valuable and most judiciously arranged collection of American antiquities. We likewise owe to M. Aubin the first accurate knowledge of the real nature of the ancient Mexican writing; and we look forward with confident hope to his still achieving in_his, own field as great a triumph as that of Champollion;the decipherer of the hieroglyphics of Egypt.</p>
+<p>One of the most important helps ‘towards the deciphering of the hieroglyphic MSS. of the Americans is to be found in certain books which, soon after the conquest of Mexico, were written down by natives who had learnt the art of alphabetic writing from their conquerors, the Spaniards. Ixtlilxochitl, descended from the royal. family of Tetzeuco, and employed as interpreter by the Spanish Government, wrote the history of his own country from the earliest time to the arrival of Cortez. In writing this history he followed the hieroglyphic paintings as they had been explained to him by the old chroniclers. Some of these very paintings, which formed the text-book of the Mexican historian, have been recovered by M. Aubin; and as they helped the historian in writing his history, that history now helps the scholar in deciphering their meaning. It is with the study of works like that of Ixtlilxochitl that American philology ought to begin. They are to the student of American antiquities what Manetho is to the student of Egyptian hieroglyphics, or Berosus to the decipherer of the cuneiform inscriptions. They are written in dialects not more than three hundred years old, and still spoken by large numbers of natives, with such modifications as three centuries are certain to produce. They give us whatever was known of history, mythology, and religion among the people whom the Spaniards found in Central and South America in the possession of most of the advantages of a long-established civilisation. Though we must not expect to find in them what we are accustomed to call history, they are nevertheless of great historical interest, as supplying the vague outlines of a distant past, filled with migrations, wars, dynasties, «nd revolutions, such as were cherished in the memory of the Greeks at the time of Solon, and believed in by the Romans at the time of Cato. They teach us that the New World which was opened to Europe a few centuries ago, was in its own eyes an ‘old world, not so different in character and feelings from ourselves as we are apt to imagine when we speak of the Red-skins of America, or when we read the accounts of the Spanish conquerors, who denied that the natives of America possessed human souls, in order to establish their own right of treating them like wild beasts.</p>
+<p>The ‘ Popol Vuh,’ or the sacred book of the people of Guatemala, of which the Abbé Brasseur de Bourbourg has just published the original text, together with a literal French Translation, holds a very prominent rank among the works composed by natives in their own native dialects, and written down by them with the letters of the Roman alphabet. There are but two works that can be compared to it in their importance to the student of American antiquities and American languages, namely, the ‘Codex Chimalpopoca’ in Nahuatl, the ancient written language of Mexico, and the ‘Codex Cakchiquel’ in the dialect of Guatemala. These, together with the work published by the Abbé Brasseur de Bourbourg under the title of ‘Popol Vuh,’ must form the starting-point of all critical inquiries into the antiquities of the American people.</p>
+<p>The first point which has to be determined with regard to books of this kind is whether they are genuine or not; whether.they are what they pretend to be—compositions about three centuries old, founded on the oral traditions and the pictographic documents of the ancient inhabitants of America, and written in the dialects as spoken at the time of Columbus, Cortez, and Pizarro. What the Abbé Brasseur de Bourbourg has to say on this point amounts to this:_-The manuscript was first, discovered by Father Francisco Ximenes towards the end of the seventeenth century. He was curé-of Santo-Tomas Chichicastenango, situated about three leagues south of Santa-Cruz. del Quiché, and twenty-two leagues north-east of Guatemala. He was well acquainted with the languages of the natives of Guatemala, and has left a dictionary of their three principal dialects, his ‘Tesoro de las Lenguas Quiché, Cakchiquel y Tzutohil.’ This work, which has never been printed, fills two volumes, the second of which contains the copy of the MS. discovered by Ximenes. Ximenes likewise wrote a history of the province of the preachers of San-Vincente de Chiapas y Guatemala, in four volumes. Of this he left two copies. But three volumes only were still in existence when the Abbé Brasseur de Bourbourg visited Guatemala, and they are said to contain valuable information on the history and traditions of the country. The first volume contains the Spanish translation of the manuscript which occupies us at present. The Abbé Brasseur de Bourbourg copied that translation in 1855. About the same time a German traveller, Dr. Scherzer, happened to be at Guatemala, and had copies made of the works of Ximenes. These were published at Vienna, in 1856°. The French Abbé, however, was not satisfied with a mere reprint of the text and its Spanish translation by Ximenes, a translation which he characterises as untrustworthy and frequently unintelligible. During his travels in America he acquired a practical knowledge of several of the native dialects, particularly of the Quiché, which is still spoken in various dialects by about six hundred thousand people. As a priest he was in daily intercourse with these people; and it was while residing among them and able to consult them like living dictionaries, that, withthe help of the MSS. of Ximenes, he undertook his own translation of the ancient chronicles of the Quichés. From the time of the discovery of Ximenes, therefore, to the time of the publication of the Abbé Brasseur de Bourbourg, all seems clear and satisfactory. But there is still a century to be accounted for, from the end of the sixteenth century, when the original is supposed to have been written, to the end of the seventeenth, when it was first discovered by Ximenes at Chichi-<sup id="fnref:p365-1"><a class="footnote-ref" href="#fn:p365-1">5</a></sup> castenango. These years are not bridged over. We may appeal, however, to the authority of the MS. itself, which carries the royal dynasties down to the Spanish Conquest, and ends with the names of the two princes, Don Juan de Rojas and Don Juan Cortes, the sons of Tecum and Tepepul. These princes, though entirely subject to the Spaniards, were allowed to retain the insignia of royalty to the year 1558, and it is shortly after their time that the MS. is supposed to have been written. The author himself says in the beginning that he wrote ‘ after the word of God (chabal.Dios) had been preached, in the midst of Christianity; and that he did so because people could no longer see the “‘ Popol Vuh,” wherein it was clearly shown that they came from the other side of the sea, the account of our living in the land of shadow, and how we saw light and life.’ There is no attempt at claiming for his work any extravagant age or mysterious authority. It is acknowledged to have been written when the Castilians were the rulers of the land; when bishops were preaching the word of Dios, the new God; when the ancient traditions of the people were gradually dying out. Even the title of ‘ Popol Vuh,’ which the Abbé Brasseur de Bourbourg has given to this work, is not claimed for it by its author. He says that he wrote when the ‘Popol Vuh’ was no longer to be seen. Now ‘Popol Vuh’ means the book of the people, and referred to the traditional literature in which all that was known about the early history of the nation, their religion and ceremonies, was handed down from age to age.</p>
+<p>It is to be regretted that the Abbé Brasseur de Bourbourg should have sanctioned the application of this name to the Quiché MS. discovered by Father Ximenes, and that he should apparently have translated it by ‘Livre sacré’ instead of ‘ Livre national,’ or ‘Libro del comun,’ as proposed by Ximenes. Such small inaccuracies are sure to produce great confusion. Nothing but a desire to have a fine sounding title could have led the editor to commit this mistake, for he himself confesses that the work published by him has no right to the title ‘ Popol Vuh,’ and that. ‘Popol Vuh’ does not mean ‘ Livre sacré.’ Nor is there any more reason to suppose, with the learned Abbé, that the first two_books of the Quiché MS. contain an almost literal transcript of the ‘ Popol Vuh,’ or that the ‘ Popol Vuh’ was the original of the ‘ Teo- Amoxtli,’ or the sacred book of the Toltecs. All we know is, that the author wrote his anonymous work because the ‘ Popol Vuh’—the national book, or the national tradition—was dying out, and that he comprehended in the first two sections the ancient traditions common to the whole race, while he devoted the last two to the historical annals of the Quichés, the ruling nation at the time of the Conquest in what is now the republic of Guatemala. If we look at the MS. in this light, there is nothing at all suspicious in its character and its contents. The author wished to save from destruction the stories which he had heard as a child of his gods and his ancestors. Though the general outline of these stories may have been preserved partly in the schools, partly in the pictographic MSS., the Spanish Conquest had thrown everything into confusion, and the writer had probably to depend chiefly on his own recollections, To extract consecutive history from these recollections, is simply impossible. All is vague, contradictory, miraculous, absurd. Consecutive history is altogether a modern idea, of which few only of the ancient nations had any conception. If we had the exact words of the ‘Popol Vuh,’ we should probably find no more history there than we find in the Quiché MS. as it now stands. Now and then, it is true, one imagines one sees certain periods and landmarks, but in the next page all is chaos again. It may be difficult to confess that with all the traditions of the early migrations of Cecrops and Danaus into Greece, with the Homeric poems of the Trojan war, and the genealogies of the ancient dynasties of Greece, we know nothing of Greck history before the Olympiads, and very little even then. Yet the true historian does not allow himself to indulge in any illusions on this subject, and he shuts his eyes even to the most plausible reconstructions,</p>
+<p>The same applies with a force increased a hundred-fold to the ancient history of the aboriginal races of America, and the sooner this is acknowledged, the better for the credit of American scholars. Even the traditions of the migrations of the Chichimecs, Colhuas, and Nahuas, which form the staple of all American antiquarians, are no better than the Greek traditions about Pelasgians, olians, and Tonians; and it would be a mere waste of time to construct out of such elements a systematic history, only to be destroyed again sooner or later by some Niebuhr, Grote, or Lewis. But if we do not find history in the stories of the ancient races of Guatemala, we do find materials for studying their character, for analysing their religion and mythology, for comparing their principles of morality, their views of virtue, beauty, and heroism, to those of other races of mankind. This is the charm, the real and lasting charm, of such works as that presented to us for the first time in a trustworthy translation by the Abbé Brasseur de Bourbourg. Unfortunately there is one circumstance which may destroy even this charm. It is just possible that the writers of this and other American MSS. may have felt more or less consciously the influence of European and Christian ideas, and if so, we have no sufficient guarantee that the stories they tell represent to us the American mind in its pristine and genuine form. There-are some coincidences between the Old Testament and the Quiché MS. which are certainly startling. Yet even if a Christian influence has to be admitted, much remains in these American traditions which is so different from anything else in the national literatures of other countries, that we may safely treat it as the genuine growth of the intellectual soil of America. We shall give, in conclusion, some extracts to bear out our remarks; but we ought not to part with Abbé Brasseur de Bourbourg without expressing to him our gratitude for his excellent work, and without adding a hope that he mav be able to realise his plan of publishing a ‘Collection of documents written in the ‘indigenous languages, to assist the student of the history and philology of ancient America,’ a collection of which the work now published is to form the first volume.</p>
+<p>Extracts from the ‘ Popol Vuh.’</p>
+<p>The Quiché MS. begins with an account of the creation. If we read it in the literal translation of the Abbé Brasseur de Bourbourg, with all the uncouth names of divine and other beings that have to act their parts in it, it does not leave any very clear impression on our minds. Yet after reading it again and again, some salient features stand out more distinctly, and make us feel that there was a groundwork of noble conceptions which has been covered and distorted by an aftergrowth of fantastic nonsense. We shall do best for the present to leave out all proper names, which only bewilder the memory and which convey no distinct meaning even to the scholar. It will require long-continued research before it can be determined whether the names so profusely applied to the Deity were intended as the names of so many.distinct personalities, or as the names of the various manifestations of one and the same Power. At all events, they are of no importance to us till we can connect more distinct ideas than it is possible to gather from the materials now at hand, with such inharmonious sounds as Tzakol, Bitol, Alom, Qaholom, Hun-Ahpu-Vuch, Gucumatz, Quax-Cho, &amp;c. Their supposed meanings are in some cases very appropriate, such as the Creator, the Fashioner, the Begetter, the Vivifier, the Ruler, the Lord of the green planisphere, the Lord of the azure surface, the Heart of heaven; in other cases we cannot fathom the original intention of names such as the feathered serpent, the white boar, le tireur de sarbacane au sarigue, and others; and they therefore sound to our ears simply absurd. Well, the Quichés believed that there was a time when all that exists in heaven and earth was made, All was then in suspense, all was calm and silent; all was immovable, all peaceful, and the vast space of the heavens was empty. There was no man, no animal, no shore, no trees; heaven alone existed. The face of the earth was not to be seen; there was only the still expanse of the sea and the heaven above. Divine Beings were on the waters like a growing light. Their voice was heard as they meditated and consulted, and when the dawn rose, man appeared. Then the waters were commanded to retire, the earth was established that she might bear fruit and that the light of day might shine on heaven and earth.</p>
+<p>‘For, they said, we shall receive neither glory nor honour from all we have created until there is a human being —a being endowed with reason. “ Earth,” they said, and ina moment the earth was formed. Like a vapour it rose into. being, mountains appeared from the waters like lobsters, and the great mountains were made, Thus was the creation of the earth, when it was fashioned by those who are the Heart of heaven, the Heart of the earth; for thus were they called. who first. gave fertility to them, heaven and earth being still inert and suspended in the midst of the waters.’</p>
+<p>Then follows the creation of the brute world, and the disappointment of the gods when they command the animals to tell their names and to honour those who had created them. Then the gods said to the animals:</p>
+<p>‘ You will be changed, because you cannot speak. We have changed your speech. You shall have your food and your dens in the woods and crags; for our glory is not perfect, and you do not invoke us. There will be beings still that can salute us; we shall make them capable of obeying. Do your task; as to your flesh, it will be broken by the tooth.’</p>
+<p>Then follows the creation of man. His flesh was made of earth (derre glaise). But man was without cohesion or power, inert and aqueous; he could not turn his head, his sight was dim, and though he had the gift of speech, he had no intellect. He was soon consumed again in the water. And the gods consulted a second time how to create beings that should adore them, and after some magic ceremonies, men were made of wood, and they multiplied. But they had no heart, no intellect, no recollection of their Creator; they did not lift up their heads to their Maker, and they withered away and were swallowed up by the waters,</p>
+<p>Then follows a third creation, man being made of a tree called tzitéj; woman of the marrow of a reed called sibac. They too, did neither think nor speak before him who had made them, and they were likewise swept away by the waters and destroyed. The whole nature—animals, trees, and stones—turned against men to revenge the wrongs they had suffered at their hands, and the only remnant of that early race is to be found in small monkeys which still live in the forests.</p>
+<p>Then follows a story of a very different character, and which completely interrupts the progress of events. It has nothing to do with the creation, though it ends with two of its heroes being changed into sun and moon. It is a story very much like the fables of the Brahmans or the German Miihrchen. Some of the principal actors in it are clearly divine beings who have been brought down to the level of human nature, and who perform feats and tricks so strange and incredible that in reading them we imagine ourselves in the midst of the Arabian Nights. In the struggles of the two favourite heroes against the cruel princes of Xibalba, there may be reminiscences of historical events; but it would be perfectly hopeless to attempt to extricate these from the mass of fable by which they are surrounded. The chief interest of the American tale consists in the points of similarity which it exhibits with the tales . of the Old World. We shall mention two only—the repeated resuscitation of the chief heroes, who, even when burnt and ground to powder and scattered on the water, are born again as fish and changed into men; and the introduction of animals endowed with reason and speech. As in the German tales, certain peculiarities in the appearance and natural habits of animals are frequently accounted for by events that happened ‘once upon a time —-for instance, the stumpy tail of the bear, by his misfortune when he went out fishing on the ice—so we find in the American tales, ‘that it was when the two principal heroes (Hun-Ahpu and Xbalanqué) had caught the rat and were going to strangle it over the fire, that le rat commenca &amp; porter une queue sans poil. Thus, because a certain serpent swallowed a frog who was sent as a messenger, therefore aujourd’hui encore les serpents engloutissent les crapauds.’</p>
+<p>The story, which well deserves the attention of those who are interested in the origin and spreading of popular tales, is carried on to the end of the second book, and it is only in the third that we hear once more of the creation of man.</p>
+<p>Three attempts, as we saw, had been made and had failed. We now hear again that before the beginning of dawn, and before the sun and moon had risen, man had been made, and that nourishment was provided for him which was to supply his blood, namely, yellow and white maize. Four men are mentioned as the real ancestors of the human race, or rather of the race of the Quichés. They were neither begotten by the gods nor born of woman, but their creation was a wonder wrought by the Creator. They could reason and speak, their sight was unlimited, and they knew all things at once. When they had rendered thanks to their Creator for their existence, the gods were frightened and they breathed a cloud over the eyes of men that they might see a certain distance only, and not be like the gods themselves. Then while the four men were asleep, the gods gave them beautiful.wives, and these became the mothers of all tribes, great.and small. These tribes, both black and white, lived and spread in the East. They did not yet worship the gods, but only turned their faces up to heaven, hardly knowing what they were meant to do here below. Their features were sweet, so. was their language, and their intellect was strong.</p>
+<p>We now come to a most interesting passage, which is intended to explain the confusion of tongues. *No nation, except the Jews, has dwelt much on the problem why there should be many languages instead of one. Grimm, in his ‘ Essay on the Origin of Language,’ remarks: ‘It may seem surprising that neither the ancient Greeks nor the ancient Indians attempted to propose or to solve the question as to the origin and the multiplicity of human speech. Holy Writ strove to solve at least one of these riddles, that of the multiplicity of languages, by means of the tower of Babel. I know only one other poor Esthonian legend which might be placed by the side of this biblical solution. “The old god,” they say, “when men found their first seats too narrow, resolved to spread them over the whole earth, and to give to each nation its own language. For this purpose he placed a caldron of water on the fire, and commanded the different races to approach it in order, and to select for themselves the sounds which were uttered by the singing of the water in its confinement and torture.”’</p>
+<p>Grimm might have added another legend which is current among the Thlinkithians, and was clearly framed in order to account for the existence of different languages. The Thlinkithians are one of the, four principal races inhabiting Russian America. They are called Kaljush, Koljush, or Kolosh by the Russians, and inhabit the.coast from about 60° to 45° N.L., reaching therefore across the Russian frontier as far as the Columbia River, and they likewise hold many of the neighbouring islands. Weniaminow estimates their number, both in the Russian and English colonies, at 20 to 25,000. They are evidently a decreasing race, and their legends, which seem to be numerous and full of original ideas, would well deserve the careful attention of American ethnologists. Wrangel suspected a relationship between them and the Aztecs of Mexico. These Thlinkithians believe in a general flood or deluge, and that men saved themselves in a large floating building. When the - waters fell, the building was wrecked on a rock, and by its own weight burst into two pieces. Hence arose the difference of languages. The Thlinkithians with their language remained on one side; on the<sup id="fnref:p375-1"><a class="footnote-ref" href="#fn:p375-1">6</a></sup><sup id="fnref:p375-2"><a class="footnote-ref" href="#fn:p375-2">7</a></sup></p>
+<p>Neither the Esthonian nor the Thlinkithian legend, however, offers any striking points of coincidence with the Mosaic accounts. The analogies, therefore, as well as the discrepancies, between the ninth chapter of Genesis and the chapter here translated from the Quiché MS. require special attention</p>
+<p>‘All had but one language, and they did not invoke as yet either wood or stones; they only remembered the word of the Creator, the Heart of heaven and earth.</p>
+<p>‘And they spoke while meditating on what was hidden by the spring of day; and full of the sacred word, full of love, obedience, and fear, they made their prayers, and lifting their eyes up to heaven, they asked for sons and daughters:</p>
+<p>«“ Hail! O Creator and Fashioner, thou who seest and hearest us! do not forsake us, O God, who art in heaven and earth, Heart of the sky, Heart of the earth! Give us offspring and descendants as long as the sun and dawn shall advance. Let there be seed and light. Let us always walk on open paths, on roads where there is no ambush. Let us always be quiet and in peace with those who are ours. May our lives run on happily. Give us a life secure from reproach. Let there be seed for harvest, and let there be light.”</p>
+<p>‘ They then proceeded to the town of Tulan, where they received their gods.</p>
+<p>‘And when all the tribes were there gathered together, their speech was changed, and they did not understand each other after they arrived at Tulan. It was there that they separated, and some went to the East, others came here. Even the language of the four ancestors of the human race became different. * Alas,” they said, “we have left ourlanguage. How has this happened? We are ruined! How could we have been led into error? We had but one language when we came to Tulan; our form of worship was but one. What we have done is not good,” replied all the tribes in the woods, and under the lianas.’</p>
+<p>The rest of the work, which consists altogether of four books, is taken up with an account of the migrations of the tribes from the Hast, and their various settlements. The four ancestors of the race seem to have had a long life, and when at last they came to die, they disappeared in a mysterious manner, and left to their sons what is called the Hidden Majesty, which was never to be opened by human hands. What it was we do not know. There are many subjects of interest in the chapters which follow, only we must not look there for history, although the author evidently accepts as truly historical what he tells us about the successive generations of kings. But when he brings us down at last, after sundry migrations, wars, and rebellions, to the arrival of the Castilians, we find that between the first four ancestors of the human or of the Quiché race and the last of their royal dynasties, there intervene only fourteen generations, and the author, whoever he was, ends with the confession: ‘This is all that remains of the existence of Quiché; for it is impossible to see the book in which formerly the kings could read everything, as it has disappeared. It is over with all those of Quiché! It is now called Santa Cruz!’</p>
+<p>March, 1862 A WORK such as M. Renan’s ‘ Histoire Générale et Systtme Comparé des Langues Sémitiques’ can only be reviewed chapter by chapter. It contains a survey not only, as its title would lead us to suppose, of the Semitic languages, but of the Semitic</p>
+<p><em>Scan pages 350–377 of the <a href="https://www.indianculture.gov.in/rare-books/title=Chips_from_a_German_Workshop_Vol._I/nid=239665">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p350-1">
+<p>[Skt.] Vuh:’ le Livre Sacré et les Mythes de l’Antiquité Américaine, avec les Livres Héroiques et Historiques des Quichés. Par l'Abbé Brasseur de Bourbourg. Paris: Durand, 1861.&#160;<a class="footnote-backref" href="#fnref:p350-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p350-2">
+<p>[Skt.] Pictographique Américain,’ précédé d’une Notice sur P'Idéographie des Peaux-Rouges. Par l'Abbé Em. Domenech. Ouvrage publié sous les auspices de M. Je Ministre d’Etat et de la Maison de l!Empereur. Paris, 1860.&#160;<a class="footnote-backref" href="#fnref:p350-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-1">
+<p>[Skt.] Buch der Wilden im Lichte Franzisischer Civilisation.’ Mit Proben aus dem in Paris als ‘ Manuscrit Pictographique Américain,’ verdffentlichten Schmierbuche eines Deutsch-Amerikanischen Hinterwillder Jungen. Von J. Petzholdt. Dresden, 1861.&#160;<a class="footnote-backref" href="#fnref:p351-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p358-1">
+<p>‘Manuscrit Pictographique,’ pp. 26, 29.&#160;<a class="footnote-backref" href="#fnref:p358-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-1">
+<p>Mr. A. Helps was the first to point ont the importance of this work in his excellent ‘History of the Spanish Conquest in ‘America,’&#160;<a class="footnote-backref" href="#fnref:p365-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p375-1">
+<p>other side were all the other races of the [Skt.]&#160;<a class="footnote-backref" href="#fnref:p375-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p375-2">
+<p>Holmberg, ‘Ethnographische Skizzen iiber die Volker des Russischen Amerika.’ Helsingfors, 1855.&#160;<a class="footnote-backref" href="#fnref:p375-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-works-of-confucius.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. THE WORKS OF CONFUCIUS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. THE WORKS OF CONFUCIUS
+</div>
+</div>
+</a>
+<a href="semitic-monotheism.html" class="md-footer__link md-footer__link--next" aria-label="Next: 16. SEMITIC MONOTHEISM">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+16. SEMITIC MONOTHEISM
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
