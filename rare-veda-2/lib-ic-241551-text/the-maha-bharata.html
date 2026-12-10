@@ -1,0 +1,612 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-241551-text/the-maha-bharata.html">
+<link rel="prev" href="the-ramayana.html">
+<link rel="next" href="legends-of-the-maha-bharata.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1790a6e2da"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. THE MAHA-BHARATA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-the-maha-bharata" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. THE MAHA-BHARATA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu Literature (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+HINDU LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ancient-books-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ANCIENT BOOKS OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mythology-of-the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MYTHOLOGY OF THE VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mythology-of-later-hindu-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MYTHOLOGY OF LATER HINDU WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedas-and-the-suttee.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE VEDAS AND THE SUTTEE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-the-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Chapter VII. THE UPANISHADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Chapter VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chapter IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-origin-of-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE ORIGIN OF MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ramayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE RAMAYANA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. THE MAHA-BHARATA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-maha-bharata.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. THE MAHA-BHARATA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-the-maha-bharata" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 THE MAHA-BHARATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="legends-of-the-maha-bharata.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LEGENDS OF THE MAHA-BHARATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-puranas.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE PURANAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="krishna.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. KRISHNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONCLUSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-the-maha-bharata" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 THE MAHA-BHARATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-the-maha-bharata">Chapter 11: THE MAHA-BHARATA<a class="headerlink" href="#chapter-11-the-maha-bharata" title="Permanent link">&para;</a></h1>
+<h2 id="111-the-maha-bharata">11.1 THE MAHA-BHARATA<a class="headerlink" href="#111-the-maha-bharata" title="Permanent link">&para;</a></h2>
+<p>than the dreams of a madman, but it must be admit­ ted that even the wildest fictions illustrate the ideas and the moral standards of the times in which they were produced.</p>
+<p>The literature of the Hindus is largely found in their two great epic poems, the Ramayana and Maha-bluirata.</p>
+<p>These masses of tradition and fable are the national treasuries from which their bards have borrowed the themes for their ballads, and their genealogists have taken the materials for their so-called histories.</p>
+<p>Hindu art is indebted to them for her subjects, and the Hindu drama constantly illustrates the characters of the two poems.</p>
+<p>Much of the matter of the Puranas has been taken from these storehouses of literature, and the later Brahmans have also drawn from them the subjects, and largely the matter, of their religious discourses.</p>
+<p>To reject these stories, then, as unfit to serve in any way the purpose of the historian would be to lose valuable hints concerning the inner life of this ancient people.</p>
+<p>It is, indeed, questionable how far they represent the real facts of the period to which they refer, but they certainly must reflect to a consid­ erable degree the feeling and the judgment of the age in which they were composed.</p>
+<p>The mass of Oriental literature found in these two</p>
+<p>THE ANCIENT BOOKS OF INDIA. great Epics comprises all that their own writers have left us of the social, political, and religious history of India.</p>
+<p>A familiarity with these two poems, therefore, is indispensable to a knowledge of the Hindus, as their iulluence upon the people is stronger and more universal than Europeans and Americans can fully ap­ preciate. They are held sacred as the repositories of their faith, and are cherished as the treasures of the historian.</p>
+<p>We might have expected that the traditions of the royal house of Bharata would throw some direct light upon the Aryan conquest of India; but the attention of the earlier warrior bards seems to have been concen­ trated upon the fratricidal contest between the two rival branches of the royal family.</p>
+<p>Legends have indeed been preserved concerning the early rajas, but the Kshatriya bards declared that the rajas of Bharata were descended from the moon, and that one of them had conquered Indra, the ruler of the gods.</p>
+<p>The Brahmanical compilers of these stories promptly admit­ ted both statements, but in order to establish the superiority of their own caste they asserted that the moon itself was begotten by a Brahmanical sage, and that the raja conquered Indra with the assistance of the Brahmans.</p>
+<p>It is with such material as this that the historian has to deal.</p>
+<p>Nevertheless, there is an apparently authentic tradition to the effect that the Kauravas, who were the sons of the blind raja Dhrita rashtra engaged in a long and bitter rivalry with their cous­ ins, the Plindavas, who were the sons of raja Pandu, and that it was this riu!ry between the two branches ^SsjsffMhe royal house that led to the great war from which the Maha-bharata derives its name.</p>
+<p>The in­ struction which was given to these princes throws con­ siderable light upon the so-called education of that age, and the whole story illustrates the relations that existed between Aryan settlers and the original inhabi­ tants.</p>
+<p>This Epic contains vivid pictures of the social posi­ tion of the Hindu woman before the Mohammedan conquest.</p>
+<p>The habit of seclusion, and the acknowl­ edged inferiority of their wives are to a certain extent natural to the Eastern nations, and prevailed even in the earliest times.</p>
+<p>Still, there are passages in both Epics which clearly establish the fact that the women of India were under less social restraint in former days than at present and enjoyed considerable liberty, of which they have been deprived by the influence of Mohammedanism.</p>
+<p>These strange traditions are not to be accepted, of course, as literal narratives, but they are to be studied carefully, that we may catch the historic value of their pictures, the meaning of their allusions, the sig­ nificance of their surroundings, and, above all, the spirit of the individual and national life which they depict.</p>
+<p>T H E R E L IG IO K OF T H E GREAT EPIC is in the main a spiritualistic pantheism, in which one spirit is represented as peopling heaven under various personifications and becoming incarnate upon the earth in a multitude of different, characters.</p>
+<p>But the work of compilation covered so long a period that</p>
+<p>THE ANCIENT BOOKS OF IN D IA. the poem exhibits almost all of the multitudinous forms of Hinduism; at times its heroes are models of strictness in their adherence to the rules of priest­ craft, and again they display the greatest laxity of conduct and a marked opposition to the ritual of the ecclesiastics.</p>
+<p>But upon one point at least it is always a unit, and that is the assertion of its own sanctity.</p>
+<p>Vyasa, the supposed author or compiler, says, in his exordium to the work: “ The reading of the Bharata is sacred ; all the sins of him who reads but a portion of it shall he obliterated without exception.</p>
+<p>lie who in faith shall persevere in listening to the recital of this sacred book shall obtain a long life, great renown, and the way to heaven.”</p>
+<p>To this day it is devoutly believed that only to listen to portions of either poem is a deed of such merit that it will insure prosperity in this world and happiness hereafter; that it will bring wealth to the poverty-stricken and chil­ dren to the barren woman.</p>
+<p>Patriotism, as well as religion, has shed a halo of sanctity over these great Epic3, which are regarded by the Hindu as a national possession and cherished by him as the peculiar heritage of his race.</p>
+<p>LITEHAllY STYLE.</p>
+<p>The Mahfirbharata, unlike the Ram ay an a, is not a single poem; it is an immense collection of Hindu mythology, legend and philosophy.</p>
+<p>The main narra­ five is merely a thread connecting a vast number of traditions and myths, the arrangement of which resem­ bles somewhat that of the Arabian Nights.</p>
+<p>In consequence of its miscellaneous origin and the ^v''5j?p®bthuctcd period of its composition, the style of the work is exceedingly varied; hut the language is usu­ ally simple and natural in its construction.</p>
+<p>The progress of the story is checked by no limitations either of time, space, or numbers; it is full of fabulous chronological and historical details, and its assertions arc genet ally of the wildest character.</p>
+<p>Space is measured by mill­ ions of miles, and time by millions of jears.</p>
+<p>In the descriptions of battle scenes, horses, men, and elephants are all said to number millions.</p>
+<p>Yet the fictions of the two Epics are still essential to the religious creed of the Hindus.</p>
+<p>It is true that the educated classes look upon the more extravagant myths as allegorical, but the great mass of the people receive them as liter­ ally true.</p>
+<p>The speeches which have been preserved in the Maha-bh&amp;rata are not characterized by the fiery elo­ quence which breathes from the lips of Homer’s heroes; on the contrary, they often seem childish and puerile. Still, there are occasional scenes which are character­ ized by vigorous and dignified thought.</p>
+<p>Homer’s heroes, however assisted by their tutelar deities, are always men ; but in the Indian Epics every great man is a god, and his foes arc demons.</p>
+<p>The deification of their heroes is supposed to be largely the work of Brahmanical compilers, who sought by this means to bring into their own ranks the most distinguished men of the Kshatriva class.</p>
+<p>The regard of the Indian soldiery for their favorite commanders still finds expression in an act of worship.</p>
+<p>The gal­ lant John Nicholson was revered by his men as a dem'- god, and was even compelled to punish them for their</p>
+<p>TIIE A N C IEN T BOOKS OF IN D IA. superstitious devotion.</p>
+<p>Therefore, it is natural that in the Indian Epics the boundaries between the divine and the human should be quite indefinite.</p>
+<p>Deities or semi-divine persons are constantly appearing upon the scene, while gods, animals, and men are liable at any­ time to change places.</p>
+<p>In the Iliad and Odyssey the supernatural is per­ haps almost as prevalent, but it is introduced and maintained with more consistency, and hence adds to the sublimity of those poems, instead of detracting from them, as is frequently the case with the Hindu Epics.</p>
+<p>But iu portraying scenes of domestic love and loyalty, the Sanskrit writings cannot be surpassed, even by the eloquence of the Grecian classics.</p>
+<p>Human nature is world-wide, and the warm heart of the Hindu pours out his love iu the luxuriant poetry of his own tropical clime.</p>
+<p>We also find the highest portrayal of woman’s truth and purity, even though she is often held in a position entirely unworthy of her great devo­ tion.</p>
+<p>The sacredness of love and the holiness of do­ mestic tics are as beautiful in the lines of the Hindu poet as in the grander numbers of Homer.</p>
+<p>T H E AGE OF T H E M A H A -B U A R A T A.</p>
+<p>This work appears to have been the slow growth of three or four centuries.</p>
+<p>It is supposed that the ear­ liest part of it was written before the I lain ay ana; for it describes a conflict between rude colonists at a time which is nearer to the earliest settlements of the Aryans, while the Ramavana represents a more ad­ vanced civilization.</p>
+<p>But the principal narrative of the Malni-bharata is so completely covered by later addihat it is hardly possible to analyze critically the chronology of the composition.</p>
+<p>W lien the story of the great war had become a national tradition, subse­ quent compilers did not hesitate to insert in the text the legends of the later wars waged by the Aryans against the aborigines during their progress toward the southeast.</p>
+<p>There are evidences of at least three compilations or collections of these scattered legends and songs of India.</p>
+<p>They were gathered and arranged by different authors at various times during a period covering three or four hundred years.</p>
+<p>Sir Monier W illiams assigns the first orderly completion of the Maha-bharata in its Briihmanized form to about the second century B. C.1 But he points out the fact that while many of the legends are Yedic and of great antiquity, many others are comparatively modern and have probably found a place in this collection during the Christian era.</p>
+<p>The primitive elements of the text seem to belong to early times; but its comparatively modern form and other indications have'induced scholars to assign portions of the work to the early centuries of our own era.</p>
+<p>Weber and Lassen agree in their interpretation of a passage in the Malni-bluirata to the effect that early in the Christian era three Brahmans visited a com­ munity of Christians, and that on their return “ they were enabled to introduce improvements into the hereditary creed, and more especially to make the wor­ ship of Krishna Vflsudeva the most promiueut feature of their system.” * If these Orientalists are correct in<sup id="fnref:p297-1"><a class="footnote-ref" href="#fn:p297-1">1</a></sup><sup id="fnref:p297-2"><a class="footnote-ref" href="#fn:p297-2">2</a></sup></p>
+<p>THE ANCIENT BOOKS OF INDIA. their rendering of this passage, it proves beyond a doubt that some parts of the Maha-bharata were writ­ ten during the Christian era.</p>
+<p>Prof. Weber, also, who is a man of critical judgment and profound scholarship, says, “ The final redaction of the work in its present shape . . . . must have been some centuries after the commencement of our era. 1</p>
+<p>We may also cite the testimony of the distinguished native scholar, Kashinath Trimbak Telang, M. A., who states that “ we have reason to believe some parts . .. of the Malm-bharata to have been in existence prior to the sixth century after Christ, and that some parts of the thirty-seventh chapter were probably extant in the time of Patawjali ; viz., the second century before Christ.” 2</p>
+<p>J. Talboys Wheeler claims that a part of the story of Duryodliana was “ borrowed from the Koran of the Mussulmans.”</p>
+<p>If lie is correct in this supposition, it brings some portions of the Maha-bharata down into the Christian era at least as far as the seventh cen­ tury.</p>
+<p>TKANSLATION OF T H E WOBK.</p>
+<p>We have not as yet a complete translation of this great treasury of Hindu literature, but many portions of it have been given to the English-speaking world and some of them have been repeatedly translated. The task of analyzing and fairly representing the work as a whole by European scholars has been greatly facili­ tated by the discovery of a manuscript translation of<sup id="fnref:p298-1"><a class="footnote-ref" href="#fn:p298-1">3</a></sup><sup id="fnref:p298-2"><a class="footnote-ref" href="#fn:p298-2">4</a></sup> vlJiysfke more important portions, which was probably made by the late Prof. H. H. Wilson.</p>
+<p>This valuable docu­ ment was placed some years ago in the Calcutta library, under the head of Bhagavad-gTta, but it was at last found to contain the bulk of the Maha-bhfirata.</p>
+<p>The discovery was made by J. Talboys W heeler, who pre­ pared a critical and valuable digest of the whole paper, consisting of nine folio volumes.</p>
+<p>Sir Monier Williams, Dr. Muir, Rev. H. Milmau, and others have also made careful translations of some portions of it, and other parts have been rendered into English by a prominent native scholar.</p>
+<p>We have, besides, more than one careful analysis of the whole poem.</p>
+<p>In the two following chapters we shall give as briefly as possible the principal story of the Mah8.-bha.rata. full translation of the whole of this colossal poem would till about seventeen volumes, but we shall present merely an outline of what purports to be the historical portion.</p>
+<p>The events here recorded are represented as taking place in an age previous to the one in which the poet wrote, the heroes of the great war having lived and died perhaps a thousand years before their deeds were placed upon record.</p>
+<p>These events, which took place (if at all) in the early Vedic period of Indian history, have been very much colored and changed by the opinions of the succeeding age.</p>
+<p>The religion which flourished at the time of the great war had to a great extent passed away, and a new one had been estab­ lished before the poems were composed.</p>
+<p>Hence, the heroes of the Malia-bharata are more or less deified by</p>
+<p>THE AN CIEN T BOOKS OF IND IA. the fancy of the Brahmanical compilers, and the stu­ dent of modern times can only guess at the amount of historical fact which may have been transmitted orally from one generation to another during this long period.</p>
+<p>CHAPTER XVIII. LEGENDS OF T1IE MAUA-BHARATA. THE GREAT WAR. T H E K A UR AVAS A N I)</p>
+<p>P A N D A V A S — T H E</p>
+<p>T O U RN A M EN T —</p>
+<p>S V A Y A m VARA— T H E</p>
+<p>HOM E-COM ING— D R A U P A D I</p>
+<p>M A RRIES F IV E H U SB A N D S— T H E COUNCILS OF W A R —</p>
+<p>PR E PA R A T IO N S</p>
+<p>FOR T H E</p>
+<p>GREAT</p>
+<p>W A R — T H E</p>
+<p>C H A L ­</p>
+<p>LEN G E G IV E N A N D ACCEPTED— RULES</p>
+<p>OF W A R FA R E.</p>
+<p>N early times the royal house of Bharata was rep­ resented by two rajas, who were brothers.</p>
+<p>Raja Paniju was a mighty warrior, the hero of many con­ quests, and his kingdom, the raj of Hastiniipur, was as great and glorious as it had been under the reign of raja Bharata.</p>
+<p>He was the father of five princely sons, who were called the Pandavas.</p>
+<p>The name of the eldest was Yudhi-slithira.</p>
+<p>Bhlma, the second son, was dis­ tinguished for his voracious appetite, it being the fam­ ily custom to serve as much food to him as was eaten by his four brothers.</p>
+<p>The next was gallant Arjuna, tall, handsome, and kingly in his bearing.</p>
+<p>The two youngest sons were Nakula and Sahadeva. The royal brother of raja Pantju was the blind king Dliritarashtra, who was the father of a family called Kauravas, after their ancestor Kura.1</p>
+<p>The eldest son was named Durvodliana, but the bravest was Duhsfisaua.<sup id="fnref:p301-1"><a class="footnote-ref" href="#fn:p301-1">5</a></sup></p>
+<p>THE ANCIENT BOOKS OF INDIA. 2 8 4 -</p>
+<p>Raja Pan (In died while yet comparatively young, and the blind king took the surviving widow of his brother and her five sons into his own palace.</p>
+<p>lie tried to nurture in the young princes a genuine re­ spect and affection for each other, but a spirit of rivalry and jealousy seemed to exist between them from .arh/'p repared to meet any foe upon the battle-field.” The Malm-raja replied, “ Let a place be prepared on the great plain outside the city where your pupils may engage in a mock combat and display their skill before all the chiefs and the people of the raj.”</p>
+<p>So Drona ordered that preparations be made for a great tourna­ ment without the city, and had the vast space assigned for the sport protected by barriers.</p>
+<p>On one side of the ground galleries were built for the Malm-raja and . his chieftains; on the other were placed galleries for all the ladies of the royal house of Ilastinapur.</p>
+<p>The morning of the tournament dawned without clouds.</p>
+<p>The great trees in the amphitheater stood like tall columns supporting the heavy roof of foliage above them, and were decorated with bright flags. Long garlands of rich tropical flowers were festooned around the galleries, loading the air with their fragrant breath.</p>
+<p>At an early hour the populace from all parts of the raj filled the great plain, pressing as closely as possible around the barriers of the amphitheater. Soon the blind raja was led in and escorted to his place on a throne which had been erected for him and covered with the fairest blossoms of the land.</p>
+<p>At his right hand sat his faithful uncle, Bhishma, who man­ aged the affairs of the raj for the king, who had been his care from childhood.</p>
+<p>On the left of the Maha-raja sat Vidura, his half-brother, who was appointed to ex­ plain to him the scenes that took place on the plain below them.</p>
+<p>The ladies of the royal house occupied the other galleries, which were bright with the sheen of silken garments and the radiant light of jewels flashing amidst the flowers.</p>
+<p>But the most highly</p>
+<p>T H E A N C IE N T BOOKS OF IN D IA .' favored of the ladies were Gandharl, the mother of the Kauravas, and Kuhti, the mother of the Pundavas. Their womanly hearts were throbbing with joyous an­ ticipation over the gallant deeds of their princely sons, and they waited .anxiously for the opening of the tour­ nament.</p>
+<p>When all was ready Drona, the preceptor, entered the arena clad in garments of the purest white and offered the incense of praise to their gods.</p>
+<p>Then came the princes lightly girded for exercise and bearing. their bows in their hands.</p>
+<p>Bowing low at the feet of their preceptor they awaited his commands.</p>
+<p>As they stood there in the glory of their young manhood, a loud cheer went up from the multitude, for their training had developed every muscle, and their fine physiques and princely bearing won the hearts of the people.</p>
+<p>Their skill was tested in shooting arrows—first on foot; then galloping around the amphitheater on horses they still struck the mark with wondrous pre­ cision.</p>
+<p>Afterward they exhibited their archery from chariots or the backs of elephants, always winning loud huzzas from the spectators.</p>
+<p>Then there were brilliant mock fights with the sword and buckler.</p>
+<p>Drona at last called upon his favorite pupil, Arjuna, and the young chieftain stepped forth as stalwart and handsome as one of the gods.</p>
+<p>He entered the arena clad in golden mail and gracefully bearing in his hand a bow inlaid with pearl.</p>
+<p>The multitude greeted him as another Indra, and the glad heart of his mother who sat in the gallery above him throbbed with exul­ tation.</p>
+<p>There had been set up the figure of an iron boar, and Arjuna sent, live arrows into its mouth at</p>
+<p><em>Scan pages 291–304 of the <a href="https://www.indianculture.gov.in/rare-books/title=Hindu_Literature_of_the_Ancient_Books_of_India/nid=241551">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p297-1">
+<p>See Iud. Wis., j. 3)9.&#160;<a class="footnote-backref" href="#fnref:p297-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-2">
+<p>Hardwick, of. I, p. 182. See also Notes from Weber and Lassen.&#160;<a class="footnote-backref" href="#fnref:p297-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-1">
+<p>Hist. Tml. Lll. I'-&#160;<a class="footnote-backref" href="#fnref:p298-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-2">
+<p>hut Bhngavad glut. i&gt;. He.</p>
+<p>I lie lime of Putanjall is still a debated ques- )ioii, but Prof. Max MUIIcr places him after the third century of the Chris­ tian era.&#160;<a class="footnote-backref" href="#fnref:p298-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p301-1">
+<p>i It Is said Unit Gandharl, the wife of the blind raja, once hospitably en­ tertained a great cage, whereupon ho offered her any boon that she might</p>
+<p>283&#160;<a class="footnote-backref" href="#fnref:p301-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-ramayana.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. THE RAMAYANA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. THE RAMAYANA
+</div>
+</div>
+</a>
+<a href="legends-of-the-maha-bharata.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. LEGENDS OF THE MAHA-BHARATA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. LEGENDS OF THE MAHA-BHARATA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

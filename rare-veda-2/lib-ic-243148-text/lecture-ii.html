@@ -1,0 +1,911 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-243148-text/lecture-ii.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="lecture-iii-the-arrangement-of-the-rigveda.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1790a6e2da"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. LECTURE II - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-lecture-ii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ghate's Lectures on Rigveda (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface to the Second Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-ii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-lecture-ii" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 LECTURE II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii-the-arrangement-of-the-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Lecture III. THE ARRANGEMENT OF THE RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv-history-of-vedic-studies.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Lecture IV. HISTORY OF VEDIC STUDIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-method-of-studying-the-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE METHOD OF STUDYING THE RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-different-views-held-regarding-the-contents-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE DIFFERENT VIEWS HELD REGARDING THE CONTENTS OF THE RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="religion-and-mythology-of-the-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. RELIGION AND MYTHOLOGY OF THE RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="social-life-in-the-rigvedic-age.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SOCIAL LIFE IN THE RIGVEDIC AGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedic-metre.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. VEDIC METRE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-age-of-the-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE AGE OF THE RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-sanskrit-words-and-proper-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SANSKRIT WORDS AND PROPER NAMES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-lecture-ii" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 LECTURE II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-lecture-ii">Chapter 1: LECTURE II<a class="headerlink" href="#chapter-1-lecture-ii" title="Permanent link">&para;</a></h1>
+<h2 id="11-lecture-ii">1.1 LECTURE II<a class="headerlink" href="#11-lecture-ii" title="Permanent link">&para;</a></h2>
+<p>THE VEDIC LITERATURE and its relation to other Sanscrit Literature</p>
+<p>What is Ihe Veda? The view of regarding the meaning of Veda—Veda is the sum of g5=TS and “TiliOTs— Vedic and Post-Vedic Literatures—Three periods of Vedic I iterature—gftf and tRjfd'— The period—The fourfold gfppTT corresponding to the four priests— Rigveda, the most ancient and important— g v ^ a n d Blacl: a id White his'orical importance-The STTSOT period—The dis inction between and aiisprr— The ir?OTT OTOT— The jfpffT-pscr arfJPT</p>
+<p>Tlie literary estimate of the</p>
+<p>— 3fK°W s—</p>
+<p>-OTr.OT- -The meaning of the word g^ T f^ _,T h e ten principle s _The f^5f r&gt;eriod—Their character and literary estimate—The six ^ rF s ; TCWT, WOTlTOTr. WOT, and TryfT— The STIdWC-T of &#36;VW?T, OTOTf., ~JTrd)OT1 P T ^ — ils contents— JrrpP Prior to trrfofr^r— Two fTTtb's— tpi?T, UPT, w :ind w m r w «5fs, OTritTT, afSSVfts,</p>
+<p>Before we proceed to discuss the relation wnich the Veda bears to other Sanskrit literature, let us ask ourselves the question, ‘W hat is the Veda ?’ N o logically correct defi­ nition free from the faults of 3TOT1%, OTOTTTih-r and OTPTf can be given. T o begin with, Veda means knowledge (from the root, PPl * to know ’) ; Veda means t%OTj then secondarily the term denotes works OTOTs) containing the Purr, the most sacred and authoritative POTT, works whose authority i» not to be questioned, and which are the last tribunal in matters of dispute whether in religion- or p h"</p>
+<p>phy, or social cus­ toms.</p>
+<p>is of interest to know how the great Vedic tisl SUnr defines1 the Veda. In his introduction to the</p>
+<p>WT°T first states the prima facie case thus: “ If you define the Veda as the last of the three kinds of evid en ceperception, inference and scripture— that will not do.</p>
+<p>The definition would be too wide, as it would include the UgTtTs and others. For, by universal consent, sfPW or scripture is defined as that which is an instrument of the right appre­ hension of things not evident to the senses.</p>
+<p>And such a definition applies to these ^Trfs as well. You next propose to add ‘ provided it be not of human origin’ and think in that way to make your definition faultless ; that also will not do. For the Veda, too, made as it was by 'Y'JPfT, is of human origin. You will perhaps next say that by airrkw you meun not made by a corporeal living being</p>
+<p>But this will not</p>
+<p>For, from such texts as H iwfhf ’FPT: it is cleat th: this Lord, too, has a body.</p>
+<p>But, you say, the kind of body you mean is one which is the result of the works of a previous life; the author of the Veda has no such body, and that is what you mean when you say that it is ‘not of human origin.’ But this also will not do.</p>
+<p>For the Vedas were produced by such living beings as</p>
+<p>TTg and sfll'oif. For we have such texts as, ‘ the Rigveda was born from ariff, the 3^% from trUf the dirnitf from "il1 .RT,’ from which it must be recognised that t'T'f is the maker of the Vedas, as being the director of stiff and others. If you define the Veda, as a collection of sayings made up oi *FSTs and ffT*PTs, that will not do ; for it has<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">1</a></sup> ^|HWta K%^ ^ &gt; e r been definitely decided, what a i f ? is and what a *rntr°T.</p>
+<p>Thus there is no adequate definition of the Veda."</p>
+<p>To all this TJHTT replies as follows : “ The definition of the Veda as the sum of *F?s and ?iSWIs is a faultless one ana therefore it is that aTTWF? in his WTRHHT says : ‘ The Veda is the name given to the iF?s and sfTOTs. ’ ”</p>
+<p>Further on, HHFT discusses the meaning of IF? and SPJFT as follows :l</p>
+<p>“But it may be said, the definition of the Veda, accordto which it is the sum of iF?s and ^TiiFTs is not a good definition, because no one can say what constitutes a *F? ar c! what a sfTSr&amp;T. J^ot so.</p>
+<p>For the nature of both has been clearly determined in the seventh and eighth arf'hjrFTs of the first TIT of the second</p>
+<p>A t the STPflH rite a text is used which runs as follows: 3T5T gffl? IF? F *|i&lt;)|i). Now'there is no definition of a IF?, because it is impossible to frame a defi­ nition which shall not be either too wide or too narrow. If we say that a IF? is that which refers to a thing enjoined, we shall exclude tire *i*-?:</p>
+<p>3Hc5"*TcT, which is itself in form an injunction or f?T?. If we give an etymological definition, and say that IF? comes from IFF ‘thinking’ that dd include the -TrSHTs, If we say that a JF? is that which nds in 3THT (pre. 2nd per. sing, of</p>
+<p>‘to be’), that would ex­ clude all hymns ending in the first person forms and so on.</p>
+<p>“ N ot so</p>
+<p>It is a good definit on to say that whatever the sacrificing priest calls a IF? is a IF?. I is denomination indicates that the texts used for the reminding of the perfor­ mance of a rite, and others are also IF?S.<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">2</a></sup> the texts which follow end in the word ?3T.</p>
+<p>STJT 9tRH? CRPT \~~ and texts like it are invocations. Such.texts as</p>
+<p>RBrJi T^?T are directory. Such texts as 3TT! FPRI^TITR R^-jtTl^ are philoso­ phical in character (f^flW T); and so on.</p>
+<p>Thus, since the fl-=ls are so very varied in kind, there is no common quality except denomination, which will serve for a definition. But the need of some definition has been shown by old teachers. Even the sp'fs could not come to the end of things taken one bv one ; it is only when things are comprehended under a definition that learned men can master them ’</p>
+<p>Sc the denomination by experts or learned men (3TTH&amp;n&gt;) in the words that this is a Mantra is the definition-</p>
+<p>“ In the ritual, a text is used which runs as follows: tRT?»TifjRlT%r</p>
+<p>Now there is no definition of a ^ltW0!. Wh ? Because, there being no limit to the divisions of the Veda, any definition which should seek to discriminate between the *cAlul parts and the ether parts would be either too narrow or too wide.</p>
+<p>The</p>
+<p>' ait, of which we have already spoken, is one.</p>
+<p>The remaining parts have been thus summed up by ancient teachers fi'V ipfatt W fin * I</p>
+<p>TTT&amp;qT &lt;JTT:*R!TT</p>
+<p>‘ It. will not do to say that' to define a *n?R&gt;T we have only to cry that it must be one or other of the things just enumerated. For al? these, classes are found in the *T-=Ts too”. Then there follow illustrations from the containing the classes enumerated.</p>
+<p>"T h en is there no definition of a •TtlSR ?</p>
+<p>There is, and we give it.</p>
+<p>W e have seen reason to hold that the is divided into two parts JF=r and m?W and we have laid down how the *F5T part is to be known.</p>
+<p>W ell, whatever is not</p>
+<p>; that is our definition of a “W A This very definition is given by.liw fr in the two 9 3 s:</p>
+<p>J^HEtrr and irrfl&amp;RI**:.”</p>
+<p>After having shown that what is called CThfTCT, StFT, ^ t, 5rnr»It and fTRi*iW are only different kinds of 3|&#36;)H|s mentioned underdistinctive names, he concludes : “ There are, therefore, besides the *F5f and »ff5iul no other parts of the Veda.' And we have shown how these two are to be distinguished from each other.</p>
+<p>That definition of the Veda, then, according to which it is the sum of *P5(s and srrilWs, is established."</p>
+<p>You see how very vague is the connotation of the terms</p>
+<p>*F=r and</p>
+<p>5 and their denotation is to be ascertained only from tradition. Thus according to the ortho­ dox view both the *T^s (or what we shall call tifstiis) and the ■•fftFPis go by the common appellation of Veda, not­ withstanding the wide gulf between the two in point of language, form and ideas.</p>
+<p>Generally speaking, Sanskrit literature may be classed under two broad divisions : Vcdic literature, and non-Vedic (or rather post-Vedic) literature.</p>
+<p>The codes of law by Manu and others, the epics, classical literature, philosophi­ cal works, commentaries and manuals, all come under post- Vedic literature, of which a beginning is marked by the predominance of the continuous metre.</p>
+<p>Vcdic litera­ ture itself may be divided into three great divisions : the *F^s (or tbf'iUs). the “TTJtWs and the</p>
+<p>O f these the fire ■ two, as has been shown, are the proper, while the apt* are not. '^XrTmsWis' -^ / xg^, .„^ 7 H e re is the place to refer to the well-known distinction between WET and WEL</p>
+<p>JUSls andaUPXs are called fET, while the «5Ts are called wfa.</p>
+<p>The *fEf is what is heard, as opposed to what is composed or remembered ; it is revealed scripture, self-evident and self-authoritative, not composed by any human authors. The gift's of the hymns (^9Ps) are thus called</p>
+<p>‘ the seers of the tf’Ss.’ They are not responsible for the contents of the iT'5ls.</p>
+<p>1 hey are only the mediums communicating between gods and men.</p>
+<p>-Ml**, the oldest known expositor of the Veda, while explaining the genesisof the PUP1?, on which he writes a commentary, says1:</p>
+<p>I 3^5IPI tPH Wn?TW&#36;«( ^</p>
+<p>-51 I Here it is distinctly said that W (duty) revealed itself to the who handed it down by oral instruction to their descendants, to whom gu did not manifest itself.</p>
+<p>This is the orthodox view ; hence the extreme sacredness and im­ portance of the gf^.</p>
+<p>It can be easily seen how this view came into existence and continued to gain strength. we know, oral tradition was the only means, in early days, of communicating learning, A teacher, who learnt his TTP^PT from his preceptor, taught the same orally to his pupil, and this practice, continued from times in-'-.caiorial. natu­ rally led to the belief that the Veda? were handed down in the same manner; it was difficult to believe how they could have been composed iy some particular persons."<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">3</a></sup></p>
+<p>opposed to the gfrT. there is the ^glrT, or traditional works of human origin, which are solely based on the *FRTs, and which are possessed of authority, only inasmuch as they have their foundation in the srfcTs.</p>
+<p>A s fflTIKcS, the great dl^l'TT writer, remarks:</p>
+<p>^sflW prfw r r a w</p>
+<p>TJsTTHTf^n cTW im n^</p>
+<p>Thus everything contained in the tyicfs is supposed to be confirmed by something corresponding in the gfrf and when there is an antagonism between the dicta of the gfcT and</p>
+<p>-b- former prevails:</p>
+<p>m fr</p>
+<p>FflWiM It should be noted that often the title WJTH is applied not only to the H works but also to the metrical codes of *T5 and</p>
+<p>FT, which, however, we have not included in the Vedic literature</p>
+<p>To the first or flfr-TT period, belong the four ttffTTTs of the four Vedas tmnt, W3T and apTWT.</p>
+<p>O f these the is the oldest and most important, not only from the Point of view of its contents, but also from the orthodox stand-point.</p>
+<p>1 his four-fold division of the Hf^cTls evidently presupposed an elaborate development of t e sacrificial riiual, since even the simplest sacrifice required the four principal priests roJ, and the more eleborate saev/aces requiniij, not less than sixt&lt; on priests.</p>
+<p>This following verst*from d states succinctly the functions of *he four piec.ts tiuman origin,’ that affl-rr end others wtre not :hc roinpctcu but merely the instruments of communication, with the °hject of aliat in* greater impenance to the ‘/edoa and rnainaining their riorily, since it rests merely on a conjecture.</p>
+<p>Rt nrar% wsrtQi «</p>
+<p>»15U f^f &lt;}T1%</p>
+<p>*RTST JTPH fa WWlH 1 «f: iil</p>
+<p>The ^Tr[ priest recites verses from the accompany­ ing the offering of oblations; the 3^T5 chants psalms at the sacrificial ritual from the the stgpj; is a general superintendent, whose duty it is to watch everywhere and to make corrections whenever any mistakes are committed • n the general routine or particular details of the sacrifice. The is thus required to be versed in all the Vedas The creates the form or body oh the sacrifice.</p>
+<p>Manual work such as preparing the altar fa?r), placing the logs of wood in a particular position, making the oblations, and so on is the spot's duty. For the guidance of 'his sffwrf is meant the TTfa, which is a mixture of prose formula; containing practi­ cal directions for the sacrifice and metrical portions. should be noted that orginally there were only three Vedas1,</p>
+<p>HTfpr, and^rqq;, known collectively as the m t ; the fourth. ^Pn -h-, which is evidently far removed inspirit from the old X edas, was only afterwards added to the triad. Thus the three Vedas presupposed their character of being subsidiary to the sacrifice.</p>
+<p>And from the point of view of the sacrifi­ cial ritual the ^ of the 3T®rf, on whom falls the main burden of the sacrifice, should deserve precedence, but even orthodox opinion is in favour of regarding the Rigvedaas the first and of primary importance.</p>
+<p>Even W i , who had first<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">4</a></sup> SiM&#36;fnented on the and then proceeded to comment on the Rigveda has to admit that the Rigveda must be given precedence ‘‘in such exercises as the learning of all the four Vedas, the continual study of them and the spiritual sacrifice which consists in the recitation of them.” In the well-known the Rigveda is mentioned first and then the other Vedas hwt? trsrrer h w im</p>
+<p>Not only is the pre-eminence of the Rigveda thus es­ tablished on account of its being mentioned first, it also follows from the fact that it is tire cause of strengthening or confirming the different parts of a sacrifice.</p>
+<p>Thus the have the text:</p>
+<p>tRtwsr Wt*T fVqft firfaw ft! 3T=3T rTTfdJrfrt I</p>
+<p>The ararws, too, cite a speech of 3TCT’s addiesed to SnopWT, which implies the primacy of the Rigveda: 3^1</p>
+<p>Leaving aside the Rigveda we shall for the present pro­ ceed to the ft WIT Bflrn'.</p>
+<p>In the first place, it must be stated that the ;TW'TT does not really seem to be an independent production, since it has taken many verses, a very large number indeed, from the Rigveda,</p>
+<p>A s we have said above the flW prayer book was specially intended for the JT'TkJ priest, who was to chant the psalms at the sacrifices.</p>
+<p>The krfflT text proper ot the ’-•AT-* consists of two parts, the jjrirrlrj? and the «W T %.</p>
+<p>The fust is divided into six lesson: (jprreTj'), each of which contains ten decades of stanzas, except the last which has only nine,</p>
+<p>1 Ins</p>
+<p>•&gt; also called</p>
+<p>The verses of the ate X ^ ^ ^ c la s s ifie d under the following five heads : 1</p>
+<p>(treat­ ing of the god of Fire); 2</p>
+<p>(treating of indra); 3 W H (treat­ ing of the god of Wind); 4 &lt;m^T, and 5</p>
+<p>(both treating of the supreme god, so named because these verses were pro­ claimed to the world by 3It&gt;ui, the god of Dawn, and by the preceptor of the Asuras respectively).</p>
+<p>The =**5s, when chanted, are called</p>
+<p>. he book of longing to the f - t i s called while those belonging to the constitute W and HTWi.</p>
+<p>The peculiarity of the is that generally three verses are grouped together and form one the first verse being tal en from the UfaiMV, and this group of verses is chanted in various ways, with the W Pt so occurring in the</p>
+<p>Hence the HHPis of the Scftftrjr are called HfTtT.</p>
+<p>A t the end of the S^TM-T? comes the which is regarded by some as a part of the WTT-HP, by others as a separate work.</p>
+<p>The consists of several sections referring to the following topics in order:</p>
+<p>2 w t,</p>
+<p>4 a # *, 5 p , 6 sttmavr, and 7 p</p>
+<p>Collection* of hymns arranged in a particular way, and set to music are called HTHs.</p>
+<p>One mode of recitation is simple and applies only to the W s or hymns taken from the Rigveda, and adopts three f’TTs, the 3^M, and frrfrtT.</p>
+<p>The 3'HrT is high and emphasized, the 8T54fff is low, and the occupies a sotnewhni middling position.</p>
+<p>The other mode, the musical chanting of t.i e Hr*IP, is far more elaborate and has to do with seven notes called respectively ys, Sfurr, fgcfHT, gmq-,</p>
+<p>W , -and T#, corresponding to the rmr, 1 ,H,</p>
+<p>3TPT, and R1H respectively.’<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">5</a></sup></p>
+<p>rom the HTHMT we now pass on to the T3TT, whichher specially and solely meant for purposes of the sacrificial ritual and which is, therefore, quite different in character from the two mentioned above.</p>
+<p>The word is ex­ plained in various ways:</p>
+<p>aTHHtcTTSTTRHTHr ’Eg: ‘ a is that, the number of letters in which is not fixed” ; 3It||rJp+,| T g :; 1^3°T ■'fSflHlHr H'etSIfS'rnrir+T TgTT:.1 This gg^T is twofold, 5HF (white or pure) and</p>
+<p>(dark). A very curious story is told by HtfPfT, about this twofold division of the ■’-I'jN't, in the beginning of his *.naj on the in view of the gradually degenerating intellectual powers of men, arranged the Veda into four groups, respectively called</p>
+<p>Tgf^, HTHT ana and taught them orally to his four pupils TeT, aiftH and JPfp-t respectively, who, in their turn, handed them down to their pupils.</p>
+<p>taught the Tg% to W ' W and other pupils. Once, got angry with TI51-r?pr and asked him to give back what he bad learnt. ^ITT'nfn vomitted the Veda bv the power of 4h!; while the other pupils, at the command oi the Jftf, swallowed up the ajus thus vornitted, assuming the form oi JHTVrTT birds, 1 bus 11 e ^ ajus tacomo dark and was called ft»r and fTr%HT.</p>
+<p>felling aggrieved, prayed to the Sun, who came to him in tl c. form of a horse</p>
+<p>1. Tl f refers to the triad either of HTTffT, IT and or of 3Tr?r, sTfirnr and tarter. — v .p s.</p>
+<p>I, p- 39,'</p>
+<p>-j. The cause of anger is elsewhere (Calcutta MSS. 0». staled t.</p>
+<p>\:: l^rffgST asked his pupils to practise some rides in</p>
+<p>THRIFT w ‘ W the u-.it rmritv order to make good for the W pm nffT.</p>
+<p>s fellows proposed * . « he should alone ho and weal r ■ trefiv'. with the aus'eritias. At this'gsnmpT w*s enraged and thought him to be a •despisnr to the Brahmans, and gave him back the ^TaP^.</p>
+<p>Hence this is called 3&#36;&gt; owing to the bright form of the Sun and iMtHp-l after the ~raT form of tire Sun.</p>
+<p>Perhaps the epithet US? refers really to the fact that the MTSttHHftifiaHI is free from a mixture with the ^iST'Ts (or sacrificial directions), as opposed to the fF°Pn3^. which is really a mixture of both TP5J and =il#uT.</p>
+<p>a commentator on ?rraffa-£%rTT observes in his introduction:</p>
+<p>hjtot f^rm:</p>
+<p>srrara t k - f s g v n : i c T W &gt; W n t H T H f d 3 % 5 T I f T</p>
+<p>T T 3 - m re i h ^ fltsft =r m r r i s m stt^ ht # 7 W P T =ert I smaPT 3TTOT The HrtfTT might have been named'MxRhr after this TTRTTt.</p>
+<p>Ther^</p>
+<p>HffciT of the "Tspfe. which has fifteen. ?TP0Ts farP-T, etc. from the fifteen followers ot who first read them), is divided into forty ®TWOTs each of which is again divided into short sections (■TfXfH's) the total number of these sections being 1975. The hrst twenty-five sWTTs contain the formulse for the general sacrificial ceremonial : STWRETs 1 and 2, those for the new and full-moon sacrifices (^&lt;T and T^HW) ; 3. for the morning and evening fire sacrifice, as well as for 'he sacrifices to be offc red every four months, at the commencement of the three seasons: 4 to 8. for the HHT sacrifice in general: 9 and 10, for t' O modifications of it (5rT3TT’RPS9?IWifH15l) ; 11 to 18. for the construction of altars for the sacred fires; 19 to 21, for the tfmtrrfr:', a cetemony originally appointed to expiate the evil effects of too free indulgence in the Soma drink: and 22 to 25, for the horse-sacrifice (aWP*).</p>
+<p>1 he next fifteen sT^Ffs, which are evidently of more recent origin, are called % qT (sup­ plements) in the commentaries of 5TTT and rTsfNr: ST^THTs, 26 to 29 contain sacrificial formulas which belong to the ceremonies treated of in the earlier at^Tra's; while 30 to 39 contain formulae for entirely new sacrificial cere­ monies, viz., the 5PJTHX, WWHW, PJijipf and</p>
+<p>The last srajTT stands in no direct relation to the sacrificial ceremo­ nial ; it is what is known as the</p>
+<p>The Hf^rTT of the is arranged in seven books (W ttt or qrr'Ts) containing from five to eight lectures '■*i«rFT, W9T or 5fTI33&gt;). Each lecture is subdivided into 3T3TTs. The first STINT'S' corresponds with the first of the 5P? fjRjcil, but all the rest differ, and so does the arrangement of the subjects.</p>
+<p>Many of the topics are indeed alike in both the flftcHs, but differently placed and differently treated. Thus the ceremony called TTjFTT occupies the eighth H3T of the first 3prT&gt; and is preceded by the bT'JrT'f and the mode of its celeb­ ration. which occupy fourteen sections in t he preceding UV. Consecrated fire is the subject of the fourth and fifth books. The seventh book treats largely of the " it them, including the forms of preparing and drinking the Soma juice1’.<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">6</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">7</a></sup> V 'J I5 'v )ive pass on to the last of the ETfctT, that of the which is much later in origin1 and which thus forms the transition from the ETftfTs to the sHfluis.</p>
+<p>The text of the consists of twenty «FTng's, each ^F5" is divided into several s?35(]^s, and each contains a number of</p>
+<p>I he contents of ^FFsT 1 to 7 are distributed according to tne number of stanzas contained in the hymns. the hymns have on the average four stanzas ; in 2, five; in 3. six ; in 4, seven ; in 5. eight to eighteen ; in 6, three ; and in 7, about half the hymns have only one stanza each.</p>
+<p>^EFeTs 8— 13 contain longer pieces.</p>
+<p>The contents of all these thirteen t^FgA are indiscriminately intermingled.</p>
+<p>1 he following five ^JPPj's on the contrary, fere arranged according to uniformity of subject-matter.</p>
+<p>14 contains the stanzas relating to the wedding rite, which consist largely of JTSts from the tenth JF3F Qf the Rigveda.</p>
+<p>15 is a glori­ fication of the Supreme Beihg under the name of Vriitya, wnile 16 and 17 contain certain conjurations.</p>
+<p>The whole of 1 5 and nearly the whole of 16, moreover, are composed in prose of the type found in the STfiFTs. 5JTF? 18 deals with burial and the manes; Tke 14, it derives most of its stanzas from the tenth of the- Rigveda.</p>
+<p>9TF3- 19 consists of a ly lacking, every pray er b t ~ coupled wn.i some iiartionlar rite and aiming solel y at securing r-&gt;:U#rm1 advantage?. As a natural res .tit, ibe formula- of it* YajurvaJn are .'.,11 o! dteary repetition* or variations of the same idea and abound with half or wholly unintelligible interjection?, particularly the syllable on."</p>
+<p>. Ti e cede* is no doubt a late product; but, as Macdoneil (Hhlury S u n ,k m L iU ra tu rt, p. 185) rightly observes: "The spirit which breathe* in it ir that of a prehistoric age.</p>
+<p>A few of it. actual charms probably date vmr. little tncdtfication from the Indo-European period.1 . . y e ^ ipixtur of supplementary pieces.</p>
+<p>20, with a slight ex­ ception, contains only comp’ete hymns addressed to Indra, which are borrowed, directly and without any variation from the Rigveda,</p>
+<p>Th e matter of this last 'FT'HT relates to the ritual, and is entirely foreign to the spirit of the</p>
+<p>It was undoubtedly added to establish the claim of the Atharva to the position of a fourth Veda, by bringing it into connection with the recognized sacrificial ceremonial of the throe old Vedas.</p>
+<p>From an historical point of view, the is far more important than the inasmuch as the former is not at all liturgical in character.</p>
+<p>The aPTW? gives us an insight into the habits and. customs of ' he masses in general.</p>
+<p>T o quote W hitney: “ The most prominent characteristic feature of the Atharvan is the multitude of incantations which &gt;'t contains; these are pronounced either by the person who is himself to be benefited, or, more often by the sorceiei for him, and are directed to the procuring of the greatest variety of desi able ends : most frequently, perhaps, long life, or recovery from grievous sickness, is the object sought ; then a talisman, such as a necklace, is sometimes given, or in very numerous eager,, some plant endowed with marvellous virtues is to be the immediate external means of the cure; further, the attain­ ment of wealth or power is aimed at, the downfall of enemies, success in love or in play, the removal of petty pests, and so on, even down to the growth of hair on a bnid pule."</p>
+<p>The is also named or the Veda of the -iSK priest, the general director cf the sacrificial ceremonial. I hat this was a mere pretence intended to attract greater sacred­ ness to it, because the was supposed tq know all the y X ,. thrde Vedas, is quite clear from the fact that in most of the old books, only the three Vedas are referred to. “W 'f 5.</p>
+<p>33, we have:</p>
+<p>sru^rr ftsrr herT i m srsic* iHr 5n^TT un^ricr 3513;.</p>
+<p>Even EM|JI. in his introduction to his RfR' on the has q large number pf passages arrayed against it, denying the character of a fourth Veda to the work. And ETO further remarks ifrt fwtuq; i ?rs^ nfs^- tfE5TR t&amp; lf^gnSW T ^Eqifn g^rFTTT^-</p>
+<p>*3 srftpnffc# 1 *rcr?HTft =gr admitting thereby the different character of the work before him.</p>
+<p>b rom the m3}s we now go to the *nAfnT3 and it is like passing from one world to another.</p>
+<p>The &lt;=ir#Bls are solely liturgical in character and presuppose an elaborate and most artificial development of the cult of sacrifice. A ll the trifling details of the sacrificial ceremonial are minutely treated and phantastic etymologies of words are given with a sacredness and significance beyond all proportion attached to them.</p>
+<p>Haug, in the introduction to his edition of distinguishes between the *PSs and 'V&gt;Ts as follows : “ That part which contains the sacred prayers, the invocations of tire different deities, the sacred verses for chanting at the sacrifices, the sacrificial .formulae, blessings and curses pronounced by priests is called the produce of thinking. By »rran&gt;T we have always to understand that part of the Veda, ''' which contains speculations on the meaning of the iT^s, gives precepts for their application, relates stories of their origin in connection with the sacrificial rites, and explains the secret meaning of the latter.” Though their professed object is to teach the sacrifice, they allowed a much larger space to dogmatical, exegetical, mystical and philosophical speculations than to the ceremonial itself.</p>
+<p>Their characte­ ristic feature is deliberation and discussion.</p>
+<p>The H|fV!,Jis are prose works, and their syntax represents the oldest stage in the development of Sanskrit prose.</p>
+<p>N ot only have all the four Vedas their separate HRiPTs but even different ^IWTs of the same Veda have different srnsrBis. The title srfiSPT may be explained in several ways, either as works written by the sn^Ws for the sacrificial cere­ monies of the W V *. or as works relating to the srgPX priest, or as w irks dealing with i.e. prayer or sacrifice in general. The principal known "fW’T of tire Rigveda is the</p>
+<p>“TfiSfor relating to the of the =k‘ HhHs.</p>
+<p>A curious story regarding the origin of the work and its title is told by tii m the introduction to his commentary on that work.</p>
+<p>Thcie was a sage who had many wives, and one of them was called JHTT.1</p>
+<p>She had a son whose name wa3</p>
+<p>The father neglected him and loved the other sons more than and at a certain sacrifice, he allowed all the other sons to sit on his lap, but refused the honour to flflW . Thereupon</p>
+<p>1. The legend says that</p>
+<p>'-as the son of fgTT. 'the other woman’, not the iejallj married wife of the tin;' ; he-.ce his neglect by 1&gt;i&lt;</p>
+<p>Taiaporevala (ProtteJ: ■ ?« oto Frt-nuicHont o f iht First royal father-. O riental Conftrtncr, r-ooaa, pp. 95 if ' see*-* with n. 1&gt; prol ability '» •. m ci Inrias Aiis.rej* with Avestan Aeora. V.S.S WJW -Wy -1. / played to the goddess of Earth, who appeared at once and offered a divine throne to JTtfr^TtT and seated him on it. The goddess then made him a great scholar. T o H&#36;UTtf W enlightened by the boon of the goddess of Earth, there appeared or was revealed, the</p>
+<p>••W and called the rSRij 5ii^ul and rttTPT -TR'RPE.</p>
+<p>The 3i&#36;)U! is divided into eight tIT3^STs or pentads, each of which contains five sr-'-iPTs.</p>
+<p>Thus the whole work con­ sists of forty chapters. at^TRs 1 to 13 treat of the duties of the fTij priest in the stftfHW sacrifice; 14 explains the mean­ ing of the term srftiSPT and several other matters; 15 to 17 describe the</p>
+<p>&lt;fTS?T, stfincR and other sacrifices; 18 con­ tains the tules to be observed by the ffpj priest; aTRRs 19 to 24 treat of the duties of the ’ T'J priest at the twelve minor sacrificies; 25, the expiatory ceremonies to be performed by tire T jPTT-T, the time of performing the sacrifice and the duties of the «(SX. priest; 26 to 30, of the duties of the ShitSfl,, and the six minor priests at the Soma sacrifice; 31 to 40, of the sacrifices to be performed by a fclP-PT, and the mutual relation of the 5U5luls and the StPRs.</p>
+<p>The other STSTO of the Rigveda is called</p>
+<p>Uiwv and represents the</p>
+<p>To the Tiirfy? belong several «hT3P&gt;T8 of which the StT'TRJ (or ^hifT,) and the 'Rtf^Vr (a supplement of the previous one), are well-known.</p>
+<p>T o the is attached the</p>
+<p>*il5lirT, and to the the 5RPPT ^TsW, so called because it consists of 100 aratFTs,</p>
+<p>This work iS, next to the Rigveda, the most important production in die whole range of Yedic literature.</p>
+<p>have not only provided the priests with the^^ details of sacrificial ritual ; but they also contain the basis of grammar and etymology, subjects which were afterwards developed to such a great extent as to attain the dignity of science.</p>
+<p>If webring together all the scattered etymological passages in the several they by themselves would make a good H W , and one may notice in *m^’s H W the frequent quotations from ^T^s (ending with fM ? fWRn.or which he brings forward in support of the parti­ cular etymology he proposes.</p>
+<p>More important than this is the fact that the contain the germs of the later epic tales.</p>
+<p>spTfcpT the celebrated King of the f t s in the w nTT-a is mentioned here for the first time, in this W W</p>
+<p>The TFirs however, who proved victorious in the epic war, are unknown to the early literature, either 5TT5nTs or *PTs and is still a name of P *.</p>
+<p>But as the e p i c i s a son of *'&lt; hi« origin is doubtless to be traced to this epithet of India. O f two legends which furnished the classical poet W with the plots of two of his most famous dramas one is tol, herein detail, and the other is at least alluded to</p>
+<p>The slo; y of the love and separation of 3 and ST*TT already dimly shadowed forth in a hymn of the R.gvedn. is nere related in greater detail. * T , son of f*R T and of the nymph 3r&#36;H'g r, also appears on the scene in this</p>
+<p>T o the •snr^rr belongs the JTrnWFT which consistsof two books, (the first containing five chapters, the second sixj. both evidently very late in origin.</p>
+<p>Though the *m&lt;ns represent, no doubt, a most interesting phase in the history of Indian thought, still, judged as literary productions, they are most disappointing.</p>
+<p>The impression they produce is one of pedantry anaTit Tm ay say so, sometimes of downright absurdity.</p>
+<p>There is no lack of striking thoughts, of bold expression, of sound reasoning and curious traditions in these collections, but these are only like precious gems set in a base metal.</p>
+<p>The general character of these works is marked by shallow and insipid grandiloquence, by priestly conceit, and antiquarian pedantry.</p>
+<p>The decline and degeneration of the simple and pure spirit of the Rigveda is seen everywhere, accompanied by a complete misunderstanding, of the old Vedic literature, resulting from the idea that everything else is subsidiary to sacrifice.</p>
+<p>H ow this spirit affected the traditional course of Vedic exegesis will be more fully explained on another occasion.1</p>
+<p>T o this period of the Vedic literature also belong works going by the name of and HTPTT^s which often form only the concluding portions of the several but which on account of the absolutely distinct character of their con­ tents and language deserve to be reckoned as a distinct category of literature.</p>
+<p>Yhe STK^sFs are so-called perhaps because they were works to be read in the forest (3R,TTr) in contradistinction to the regular *rn*PJTs, which were to be read in the village (?rm).</p>
+<p>SPT’rr on the says sn m * 11</p>
+<p>Or the reason might be that these aTT^lTs were the 3nsms for the vow of the anchorite, as they contain expla­ nations of the ritual and allegorical speculations thereon.<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">8</a></sup> ii his alone was possible for the ^HNW, as a subs'itute the actual sacrificial observances which were no longer practicable.</p>
+<p>The sil^uA’+zs form a natural transition to the speculation of the STTf^T^s altogether emancipated as these are from the limitations of a formal cult.</p>
+<p>Thus it may be seen that these three classes of works, the =!75Ws proper, the and the -i'JM'f^s mark three consecutive stages, not only in the Indian thought in general but in the life of every individual.</p>
+<p>The £rnJT°Ts advocating the actual observances of the sacrifice are meant for the CfW ; the atTo'Ws whose sub­ ject is the allegorical sacrifice, for the</p>
+<p>; and the purely philosophic, for the</p>
+<p>They mark the three dis­ tinct paths to viz. &#36;■#, TWTT and ^TPT.</p>
+<p>1 he 3tn%'T? s mark an absolutely different path from that of the works that preceded them in the Vedic canon. Th e TTRT-.s comprehended in the Vedas, are, however, included in the *jf?r and are at present the most popular works.</p>
+<p>They are popularly called the eTtT*rT, perhaps be cause they form the closing part of the Vedic canon, oi because they contain the highest and ultimate goal of the Veda as they deal with JTr?T or Supreme Bliss.</p>
+<p>Fney are, as it were, the kernel of the whole revelation.</p>
+<p>It is to be noted that though they are looked upon as the basis of all the six systems of theistic philosophy, still it is only one of these, the gxPCifWMf or ^i-d, that has received the title as such. Knowledge, and not mere ceremonial, is the way to happiness. that is the ke; note of the works w i are uo considering.</p>
+<p>The overdoing of the sacrificial cult hrough on its own downfall, which culminated in the STRV^s. ^~'^y^ T h e word 3'tH'i V originally meant a * sitting, conficlmvtial secret sitting * (in contrast to FiTTF ortitK, an * assembly ') and then, a ‘ secret teaching, secret doctrine,’ a WFL 3FM'U-s are frequently spoken of as : 5TcT</p>
+<p>(flW 0, &lt;:), ?PT «TTFRT:</p>
+<p>^.) qx# &#36;ST (FT</p>
+<p>An attempt to maintain secrecy with regard to abstruse, and therefore easily misunder­ stood, doctrines seem to be implied in such warnings as qT? trqsqgiF sure nur grs#rerf%% One who has read the i ■tH't'SS may have been struck by the feature that a teacher refuses to impart instruction to a pupil who has approached him, until by persistence in his endeavour, he has proved his worthiness to receive the instruction, as is illustrated, for instance, by the story of fIT%%^and the god of death (in 3UT) or by that of suf and</p>
+<p>(tpruenur.)</p>
+<p>Originally there must have been one Tlf'TTF for every ?W ’ of the four Vedas, just like the *Ui»iJls.</p>
+<p>A t present we know of the following ^TTUTFs, the ytKFI'lf'TOF, the (both belonging to the</p>
+<p>; i-tlKI'T (belonging to tbc U U m ); ftM tf, qrar and</p>
+<p>(belonging to the 'i* ' Pyqq, and (FT (to the spr</p>
+<p>The number cd TTPTTXs belonging to the i8 large, amongst which the iy*TG, UIUPU-T and tTH may be mentioned. The ,en principal cTTUiT^s known as are:</p>
+<p>-jr, V-pn, erp=r|nr. cdufa, tlT, ' T, !?9T, S'-S^, MWlpPr.</p>
+<p>‘What is this world?,’ ‘W ho am I?,’ ‘What becomes of me alter death?': such questions are asked and boldly answered in these s4f*Hs. There is • ” utter absence of systematic uniformity about them.</p>
+<p>The he breadth of thought which one meets with in remarkable, and may be appreciated if V^A^^^iepalls that not only the but also the and-WTs, the s'trrPH's and profess to base their systems on the teachings of the OTr^T^s.</p>
+<p>It is unnecessary to give a synopsis of the ^TTOT^s, as these are easily accessible and much indeed has been written on them both in English and in the Vernaculars. But it would not be out of place to refer here to the question as to what the 7lrffn?s teach, which has been answered in various ways.</p>
+<p>Many eminent scholars, along with the orthodox Hindus, especially of W&#36;WZ, hold that the ?T+.t:H^|Vrf represents the true teaching of the TTPTT^s. In spite of many inconsistent and mutually incoherent texts met with therein, the has best succeeded in accomodating all and evolving one definite system there­ from.</p>
+<p>The gist of the according to this view may be summed up as follows</p>
+<p>The »TFmi is the knowing subject within us.1</p>
+<p>The stiffly , as the knowing subject, is itself un­ knowable.'</p>
+<p>The yrrWT is the sole reality. It is the metaphysi­ cal unity which is manifested in all empirical plurality: an indication that all plurality is mere *rpnv'</p>
+<p>Thus, these people say that though the expression in the strict sense of ignorance or ®lk)&lt;n or illusion,</p>
+<p>1. a. fife 3, 8, lit m^RtrrsfeT ?? ^T-^WSf^r ^ fRppTiSTfT</p>
+<p>TWFI.</p>
+<p>2-W- 3 4. 2: ^ jTSJR rT &lt;&#36;r.‘ * =TR jHMT: IJ -f fwkllWRTTT TTJIT'fRTt.<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">9</a></sup> ^^-rrs&amp;y be of a later date, still the doctrine that the universe is illusory was taught already in the ■JTT'i'Ks ; and that the older the texts of the ^TRT^s the more emphatically do they maintain this illusory character of the world of experience.</p>
+<p>On the other hand, others hold the view that the ■JTMM-* s. contain no one doctrine, as evidenced from the fact that all the six systems of philosophy try to deduce their doctrines from the STPTTtfs ; that even the germs of the so-called • ; v+; schools like the and were present in them.</p>
+<p>This view is well stated in the very first paragraph of his Vaishnavism Saivism and minor religious systems' by Dr. R. G. Bhandarkar, which may be quoted he:e, as it points out very lucidly the standpoint from which we should regard the</p>
+<p>“ The old Vedic gods became indis­ solubly involved in the elaborate and mechanical system of worship that had grown up.</p>
+<p>Speculations as regards the appropriateness of the rules and modes of worship and their efficacy as regards man’s good in this world and the next became prevalent.</p>
+<p>But all this did not satisfy the religious spirit of the people.</p>
+<p>Religious, speculation of a more natural order came to be established about the close of the Hymn-period and was continued into that of the S‘iH '1« 8. The various problems about God, man and the world engaged she attention of many thinkers and a variety of solutions was airived at.</p>
+<p>It is generally believed that the TiMTsfs teach a system of Pa m ; but a close examina­ tion will show that they teach not one, but vinous systems of doctrines as regards the nature of God, man and the world and the relations between them.<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">10</a></sup> ^^^pM ^/system s of modern times, which are mutually incoti^ sistent. quote texts from the 3TI%^s as an authority for their special doctrines.</p>
+<p>These references to the old books are correct in the most prominent cases, but when the advocates of the systems force into other texts of an opposite nature a meaning consistent with their own special doctrines, they are manifestly wrong.</p>
+<p>That the tfNpn'j.s teach not one but various systems must follow from the.fact that .they are com­ pilations just as the Rigveda WIFcTT is.</p>
+<p>The speculations of the old seers vere clothed by them in words, and these were handed do- .n orally and came to form a large floting mass.</p>
+<p>W c have now arrived at the third and last period of Vedic literature, viz. the period ; from gfcT we new pass on to G/HT.</p>
+<p>The &lt;S?T works form the connecting link between the Vedic and the po9t-Vedic literatures.</p>
+<p>1 he style of these wo.ks, the • 1 style, is very peculiar and stands unrivalled in the history of all the literatures of the world.</p>
+<p>If the sriXPTs toed on the side of verbosencss and repe'’Lion. these erred on the side of 1 irevity.</p>
+<p>A HV rowans an aphorism, u sentence highly artificial, enigmatic and as brief as possible.</p>
+<p>T1 e «?Ts were merely mnemonic catchwords, the rest of the doctrines being stored up in memory or developed in the form of a com­ mentary.</p>
+<p>They have absolutely no literary or esthetic value and are quite unintelligible without commentaries</p>
+<p>For the sake of brevity, certain technical words (or WFTs) ai convention ' rules of interpretation I'fTTHi'tls) were ire nr.f which made the W s meie riddles to one who did not !•&gt; t master tire foimer</p>
+<p>The grammar aphorisms of an the most typical product of t!ie style.</p>
+<p>Brevity was . ' :d more than everything else.</p>
+<p>The saving of but one syllable ''^as-^gardecl as a matter of greater joy than even the birth of a son.</p>
+<p>And this desire for brevity may be explained thu3.</p>
+<p>The W t s and other works relating to the sacrificial ritual became so voluminous and bulky that it became almost impossible to remember them and utilize them. Hence arose the necessity of short and convenient treatises which could be easily committed to memory.</p>
+<p>O f course in the days when the ritualistic observances were actually in full vogue, these treatises could not have been as obscure and unintelligible to them for whom they were meant as they became afterwards; for, in early times many things must have been quite familiar and plain which are now penectly unin' telligible.</p>
+<p>The most important works belonging to the literatuie are the six ^TTFs.</p>
+<p>This name does not imply the existent e of six distinct books or treatises intimately connected with the sacred writings, but merely the admission to the edic canon of six subjects the study of which was necessary for the reading, understanding or proper sacrificial employ­ ment of the Veda.</p>
+<p>The six treatises known as the aie PTJtT (pronunciation),</p>
+<p>(metre), * 1 1 ^ (grammar), ftVP (etymology),</p>
+<p>(astronomy), and</p>
+<p>(ceremonial), w l.ch we shall now briefly review in order.</p>
+<p>f m defines a f&#36;W thus fSrw^.</p>
+<p>W l t f T I rpcr-TT fsy'vrr.</p>
+<p>It v s a name given to works containing rules regarding the proper pronunciation of Vedic texts</p>
+<p>The prose work now known as</p>
+<p>(generally p anted at the end of the tfftftT along with other W s ) must be, no doubt, a very modem work and one of the least successful attempts pre-supjwsing many similar works in the past. These T*'HT works must have been originally embodied as chapters in the later included in more scientific treatises known as Ulid?li&lt;f^s. “ These STTTnSlH.'^s were written for practical purposes: their style is free from cumbrous ornaments and unnecessary subtleties.</p>
+<p>It is their object to teach and not to edify ; to ex­ plain. not to discuss/’</p>
+<p>The word sfTffRTPpr literally means ‘that which belongs to every ?TTt?r.’</p>
+<p>In the course of time, as the spoken language underwent changes, the language of the scriptures must have begun to appear archaic,</p>
+<p>Besides, different persons or groups of persons must have differed from each other ir. the matter of the pronunciation of the texts, Tiich gave rise to different STTOTs or recensions of one and the same Vedic text</p>
+<p>So that ultimately the necessity of laying down certain rules regarding the phonetics and metre was feiit, in order to stop any further changes.</p>
+<p>Thus came into existence the SU’TfTPFTs, each intended for a particular 5TTW.</p>
+<p>Here 1 may explain the proper signification of the term ■T ; i- and other allied words.</p>
+<p>The word ?TW literally means a ‘ branch’, which is very vaguely used by the orthodox people.</p>
+<p>Thu four Vedas are often spoken of as the four branches or -i* T s of the Veda.</p>
+<p>But more properly the word applies to v. text of the Veda as read and handed down in a particular school, corresponding to our modern readings or recensions.</p>
+<p>In general the ?TWTs of the same Veda differed very little from each c.ner, except in the matter of pronunciation, or the addition or omission of a few verses.</p>
+<p>Thus ?TW means a particular text and not a particular school.</p>
+<p>during ,&gt;e performance of his before utter­ ing his nar.e, says n; f^srrr'TlwHt, ihat. is, one who reads or studies the text of the Rigveda as handed down by the 5TT .: ■i;;, ' as opposed to the now extinct).</p>
+<p>leads us to a word also very promiscuouslj^J^Lj used</p>
+<p>It is explained by spKft in his commentary on the</p>
+<p>A number of men formed into one body, pledged to the reading of a certain 5TOT of the Veda.</p>
+<p>Thus denotes the aggregate of the students of a particular recension of the Vedic text.</p>
+<p>TKtX is another word in this connection, mean­ ing an assmbly of W ”Ts meeting together and containing men belonging to diffrent WTs. According to H3 and W ought to consist of twenty-one 3fTfS1,Ts well-versed in philosophy, logic and theology.</p>
+<p>TTRIT says:—</p>
+<p>^7-mt</p>
+<p>?nit srrfa</p>
+<p>Thus a corresponds to University, which may con­ sist of persons belonging to different ^ I s or colleges.</p>
+<p>And the books or treatises belonging to a are called tn^s, Which may contain not only the W h^ T s concerning the several 5TT*tTs of the but other kinds of treatises also.</p>
+<p>There is one HTRf?TT^. written by for the 5TT+.';- srraT of the Rigveda.</p>
+<p>Another there is for the m fe . attribut­ ed to VTWVT. and the ^TI^T m T (also by # 5 T ) forms the nmt.- TW for the =mTTT-.</p>
+<p>O f these. I may briefly, notice here the contents of the TOSnnflWCT by stf-TT, in order to give you \:.n idea of what kind of works these so-called are. This ’’trftRTt^'rr seems to be a, comparatively .ate work, since it is a mixture of and. m 9**.</p>
+<p>which latter were lhc distinguishing .feature of the poet * * works.</p>
+<p>It is divided into three W T s each of which is again divided into 6 S ^fe&amp; ciof which there are thus 18 in all.</p>
+<p>The 1st TZZ ^the'TftHPTNH1? treats of letters, vowels and consonanttheir varieties and peculiarities, and other technical matters. The 2nd TRJ called the HT^TTtt355' treats of the HTScTT and •especially the combinations and mutations of vowels. treats of accents ; 4,5 and 6, of the combinations and muta­ tions of consonants; 7 to 9, of the circumflex accent</p>
+<p>11, of the elision of nasals, etc.; 12. of compound letters: 13, of the origin of letters, of the different n ^ s or internal efforts, which precede the utterance of letters: 14, of the powers of letters; 15, of the rules for reading the Veda within certain prescribed times; and 16 to 18, of metres, their feet and their presiding divinities.</p>
+<p>The second is 9 ^ which is also designed for the purpose of securing the proper reading and reciting of Vedic texts.</p>
+<p>A s we have seen, the closing sections of the # ^ 8 Ml fe, 311^3 treat of this very subject.</p>
+<p>1 he Y tT work known at present is a work by FUT^ which, however, cannot be the oldest</p>
+<p>For f i f e ’s treatise deals with the Vedic as well as classical metres, looking upon both ps equally important. A s in the case of the fiw , we have whole chapters in ir^Ws, and sfT^PFs, explaining and accounting for the names of the’ different metres.</p>
+<p>O f the Vedic metres I shall speak jriotC fully in another lecture*</p>
+<p>The third is W</p>
+<p>T or grammar, which is necessary for the understanding of the Veda, and the work which nc . • passes for this '*m is the sprp^Tfr of Ufllft.</p>
+<p>This could not have been orginally the %»(1T proper, since as remarked already the msWPft deals mainly with the c’ cssicai Sanskrit, and only by way of exception with the Vedic Sanskrit, reasonable to suppose that the work marks the last attempt in this province, which on account of its great merits acquired such a great celebrity as to supersede almost all that had been written on grammar before it.</p>
+<p>Tw o Other works on grammar deserve to be noticed here, both belonging to a period anterior to TTFrrih; the on the d°lliT affixes1 and the i Huttos. The affixes are those by which nouns are formed from roots, the nouns being used in a conventional sense, and not in strict accordance with their radical meaning.</p>
+<p>They are called because in the Ws, as we have them, is the first-mentioned affix. In their present form, the S?s seem to treat the Vedic words as exceptions.</p>
+<p>The f%cfji^rs treat only of the accent and as the accent is used in Vedic words only, this second collection of 5?s is only meant for the Vedic dialect.</p>
+<p>The fourth --t-Jsf, to which we shall now turn, is the concerning itself with the derivation or etymology of words, and as such necessary for the understanding of the . Vedic text."</p>
+<p>This is at present represented by the work of tJTEIT.</p>
+<p>It is necessary here, in order to avoid confusion, to dish aguish the two works from each other, which are both attributed to dlt*.</p>
+<p>One is the IdVFs consisting of mere lists of words, a id the other is the commentary on the same; and it must be the fs mer work which is regarded as the '-KTiF. The peculiarity of this is that it is solely devoted to<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">11</a></sup><sup id="fnref:p53-2"><a class="footnote-ref" href="#fn:p53-2">12</a></sup> xfsMyJJ X ^ T ^ ^ r lc words.</p>
+<p>I he Wr^s OT consists of three portions divided according .to the subject matter of the words.</p>
+<p>The first of these, is called the 4K^-+; =frrn3'». where, for the most part, lists of synonymous words are given.</p>
+<p>This portion occupies the first three afSJH*.</p>
+<p>In the first of these, words connected with things relating to space, time etc. in this and other worlds are given.</p>
+<p>In the second, words connected with men, their limbs, etc., and in the third, words express­ ing qualities of both the preceding objects, such as thinness, shortness, etc. are given.</p>
+<p>The fourth which forms the second portion of the *Tult(i&lt;J or the vocabulary, is called TTOj since for the most part, it consists of obsolete Vedic words and homonyms; for this reason, it is also called</p>
+<p>WtT.</p>
+<p>The fifth and the last chapter of the forming the third portion, is called</p>
+<p>; for the names of tire or deities are given therein.</p>
+<p>On this vocabulary is written a commenta&gt;y which js also called and which is very important for several reasons.</p>
+<p>Firstly, it represents the type of the earliest classi­ cal style.and in this respect stands by itself.</p>
+<p>S&gt;con&gt; h it is the oldest known attempt in the field of Vedic exegesis, unparailed in respect .of ingenuitv and boldness, and at the same time, firmly founded on the material provided by the and straws, which are full of incidental references to etymological explanations of words.</p>
+<p>This iVnP consists of twelve chapters followed by two more tfrfef'P charters; each chapter is further ilvided into several W®*f8 (sections).</p>
+<p>O f these the first three :=tWP-Ts form the •V,irj'y..y:T' &lt;Jea ,;0g XS;J, the words in the first thien of the or iginal ftsurf, atWfWs 4 to 6 form the &amp;/V :TfiF5 -w- y ^ J dealing with the obsolete Vedic words container in aT'-TPT 4 of the ^</p>
+<p>And the remaining six aGTFTs form the 4 ^ +;l13¥, corresponding to the 5th aT^TH-T of the f^ F f. The most interestir.g portion is the discussion which covers the -whole of the first stWFT, and a part of the second, as well as the seventh sphi-M, which was as an admirable introduction ■to the study of the Veda.</p>
+<p>begins with four parts of speech, 'TW. STTCpJRT, and Pl4ld (nouns, verbs, prepositions and other indeclinables) which he defines and distinguishes from each other clearly. H e then proceeds to establish the main standpoint of the school to which he belongs, viz. that all nouns are derived from verbs, after refuting in his own way all that can be said against that view. I abstain from citing the discussion in full, since a separate course of 1 tures bearing on Nirnkta alone lias been arranged for you.</p>
+<p>However, 1 cannot refrain from quoting the pertinent remarks of M ax M id ler1 in this connec­ tion</p>
+<p>I doubt, whether even at present, with, all the new light which comparative philology has shed on the origin of words, questions like these could be discussed more satis­ factorily than they were by Yuska.</p>
+<p>Like Y: ska we maintain i iat all noons have their derivation, but like YwT.a we murl confess that this ;s a matter of belief rather than r 1 proof. W e ,dinit with*! ska that every noun was originally an appellative and in strict logic, we are b a n d to admit that language knows neither of homonyms nor synonyms,</p>
+<p>But granting -hat there arc such words in the history of eveiy language, granting that several objects sharing in the same predicate, m aybe called by the same name, and that the seme</p>
+<p>I. Op. cit. p. 168. ' ;■ object possessing various predicates, may be called by the different names, we shall find it as impossible as Yiska to lay down any rule why one of the many appellatives became fixed in every dialect as the proper name of the Sun, the Moon, or any other obiect or why generic words were found­ ed on one predicate rather than another.</p>
+<p>A ll we can say is what Yaska says, it was so Svabhavatah by itself, from acci­ dent, through the influence of individuals, of poets or law­ givers.</p>
+<p>It is the very point in the history of language, where languages are not amenable to organic laws, where the science of language ceases to be a strict science, and enters into the domain of history."</p>
+<p>TWr next proceeds to explain the purpose served by in which connection there is a very interesting discus­ sion whether the E^s of the Veda (for whose understanding the is mainly intended) are possessed of a meaning or not.</p>
+<p>Even in Tiw’s time, it appears, the Vedic languagehad become portly unintelligible.</p>
+<p>The first chapter con­ cludes with some verses eulogising him who knows the meaning of the Vedas.</p>
+<p>The second chapter opens with a statement of the canons which he lays down foi the deriva­ tion of words.</p>
+<p>In the case of those words where the accentuation and formation are grammatically regular and whe e there is a direct connection between the meaning of the word and th« appellative power of the root, there is no difficulty: but where no such tiling is possible, we should only look to the sense of the word and try to derive it either on the ground ot some common meaning or even of some common letters.</p>
+<p>It is with the filth of the 2nd that the derivation of the regular lists of words begins. V , ^ y 1 wish to draw your attention here to two important points regarding who is alleged to be the author of both treatises.</p>
+<p>The first is that 3TW is far prior to TTfafr as is evident from the facts that MlPlPf quotes his name in the ^^FTIT^r diV (11, 4. 63), that many grammatical WTs occur in 'TlPlM *s work which he does not define, being probably v r -31 known in his time and having been already well defined and ■explained by his joredecessors; whereas in the very begin­ ning of work, tire author thinks it necessary to explain the distinction between nouns and verbs.</p>
+<p>The same con­ clusion follows from the fact that an improvement on the treatment of prepositions is to be observed in W IH ’s grammar, both as regards the different sub-divisions of them and their meanings.</p>
+<p>The second point to be noticed is that rrrr-t-:, the author of the is a diffrent person from ^TTR , the author of the Pfsjvgr’ and for the following reasons : In the first place -TFW himself says towards the end of the first ST^TFT of the that there were weft's who had a direct revelation of W . They communicated the by oral instruction to those who came after them and had not such a knowledge.</p>
+<p>Their successors again becoming unfit for ora! instruction, prepare d ■tins work (viz. the tPlitir*T or f rrjvg), the Veda and the TWs. Here ’TPS' l! e author of distinctly say: that the fas"!- was the work of some former sjrprs.</p>
+<p>In the s-rond place although invariably explains the words, according to their order in the he in one case makes an exception, vix., with the words ^ and</p>
+<p>(IV . 17).</p>
+<p>In illustrat­ ing the use of these words, *TR3&gt; quotes a paurt of a verse from the Veda in which both the words occur, but in a different</p>
+<p>Cf, Sarup, op. cif. Introduction, p, 14.—V.S.S,</p>
+<p>On this, in his ff^r on the remarks: “ T^e order of the words in the is 3 W W but in the WTSTTC, the order is reverse.”</p>
+<p>Hence it is known that the ■H'MI-HI’M is related by some soft's and that the commentatoi is different from them.</p>
+<p>Lastly at the conclusion of his work, 3Tvf7 says “ A salutation to</p>
+<p>Here he must have been doubtless thinking of his ancestor, who was the author of the *WI4tW."</p>
+<p>1 cannot leave this subject without asking each and every student of the Rigveda to read the book and to remember that but for d’Prf/s attempts at explanation, howso­ ever unreasonable they might appear to us sometimes, (notwithstanding that the existence of come traditional authority for the interpretations and derivations he offers is implied), many a verse of the Rigveda would have remained absolutely unintelligible to uj.</p>
+<p>The fifth</p>
+<p>(ritual), which is specially intended for the proper application of the Vedic texts.</p>
+<p>The proper are based upon the which are full of rich material, and these pre-suppose a me hodica! and fixed dis­ tribution of the sacrificial rites amongst the different kinds of priests. They contain the rules referring to sacrifices, with the omission of all things which are not immediately con­ nected with the ceremonial.</p>
+<p>They are more practical than, the anW'Ts, which for the most part are taken up wit: mystical historical, mythological, etymological and theological dis­ cussions.</p>
+<p>The following remarks of OTW in hi* oi irnc .tan</p>
+<p>Cf. Sar.ip, o p . cit. p.238—V.S.S.</p>
+<p>Tlie authorship of the f a w and the f b w hrs c-en , m dini mued by Karinafkar and Siddlieshv.ar Vann* in tii Proteedin;. and "•trccsacHonj of iht Fir* OrUntai Conftrrmc. V- ona, pp. 62 f — .5.3 ^^pnfi^tKe srram will serve to give you an idea of the nature and purpose of the qPhRRs</p>
+<p>&lt;nr m snl^’fcrrctr^iwTi m i if^tr &lt;i: i RftnrfifrR^-</p>
+<p>JT^°I</p>
+<p>*Rtf(R I s r r r ^ittrT'T ^r p r : q^wR-rwr, i *mr r s r t r w r^R 5tR^Nr*h</p>
+<p># # 1 ?RT</p>
+<p>Hf&lt;iut'-inVn&lt;?IruiR^t-</p>
+<p>■pr^nfr: I *K51»3J %</p>
+<p>There are two ^5TO3Ts for die ffa priests, one by a n w m, and th &gt; other by *ll&lt;yFR.</p>
+<p>O f these the aTTRcTH divided into two main parts, each part consisting of 6 apRPTs, and each 3fRR being again divided into serveral They deal with 5^T and ’Ti^RIR and such other Vedic sacrifices.^</p>
+<p>There are several S^Ts for the 3Tv:T:! priest, of which the ■a?r of q'iqR=T and aTTWTR (belonging to die F^IW T p). and those of qnRER (belonging to the may be men­ tioned here. The P s for the ceremonial of the '■■'SIT priests, who followed the HRhy, are ascribed to ^LSTRR and ST-TIR3!, both following the authority of the uiu* ) aTiPt.</p>
+<p>“The qrTTlRs are important in the history of Vedic Literature, because they not only mark a new period of literature nr a icw purpose in the literary and rt-ugious life of India, but they contributed to the gradual extinction of the numerous ••qrW°Ts which to us are, therefore. only known by name.</p>
+<p>The introduction ot a*: ! R was ti c introduction 1 2</p>
+<p>1. Max Muller, ot&gt;- til. p. IPO : ‘The kalpssutrasliave tb» advantage of being elcar, abort, complete and porieet'.</p>
+<p>F&lt; r a synopsis of the contents, see the tuition of the text published in ire B ib lio th e c a IntUco series.— V. S. S. 5®f.ajlSj^w book of liturgy . . . In a short time, the authors or ■&lt;fxrfQ5fs became themselves the founders of new ^ T s , in which the 93s were considered the most - xsc ntial portion of the sacred literature, so that the hymns and siTPs were either neglected or kept up under the name of the hymns, and stTOTs of the new RTTs having ceased to form by them­ selves the foundation of an independent tradition or school.’ 1</p>
+<p>T o the same category of literature belong two nti :r classes of tCTs, the and the</p>
+<p>Bo h are \: seluded under the common title of WTH-Rs, in opposition to the #r&lt;T#Ts, noticed above.</p>
+<p>These lat*&gt;r deal with rites and sacrifices enjoined by the Vedas and thus derive their authority from and ^WHs.)</p>
+<p>The former, how­ ever, derive their authority only from or immemorial tradition.</p>
+<p>The deal with ceremonies performed by the married householders, chiefly for the benefit of the family : whereas the T“ ■” '.IMffrv.'T^r. deal with rules to be observed by the rising generation regulating the various relatione of everyday life.</p>
+<p>It is these, also called as in which are to be discovered ti e originals of the later metrical law-codes such ns the *ig - ;r</p>
+<p>'•nyjf-T and others.</p>
+<p>O f the there may be mentioned here, the</p>
+<p>(belonging to the</p>
+<p>’• or the T3J4?). the rfri^ W*?? (belonging to the WW-rr) and the 3TTV5PH and</p>
+<p>Sire? (belonging to the ?&amp;'•&amp;.)</p>
+<p>The 3nWPT&lt;T W TV3T consists of four -TRRs, being sub-divided into 04, 10, 12. and 2 sections respeclivi.T'.</p>
+<p>T ne i ~ v . i</p>
+<p>!-alt '' "n are. «n%?,;.T tjhe sacrificial ceremony which is intended to impart</p>
+<p>I. Max MuHtr", op. til. n.-lP6. f.</p>
+<p>ian an aptitude without which he would be excluded from the sacrifices, and from all the benefits of his devotion; “ifosUT, offering oblations to Gods ; -&gt;?)&lt;**the ceremony of cutting the hair of the child; 3W-W the ceremony of invest­ ing him as a student and handing him over to a under whose care lie is to study the scriptures and to perform all the offices of a “TSHliui; or a religious student; fUTTLcTd, re­ turning from the JJ^'s house, after having served his appren­ ticeship and grown up to manhood ; ft w , marriage and other ceremoneis relating to the life of a house-holder, domestic rites in which certainly there is more of human interest than in the great sacrifices described in the</p>
+<p>The offerings themselves are generally of a simple nature and the cere­ monial does not require the assistant.- of a large number of professional priests.</p>
+<p>A log of wood placed on the fire of the hearth, an oblation poUred out to the gods or alms given to the 5TRms ; this is what constitutes a TPFW.1</p>
+<p>In all this 331 ritual is disclosed that deep-rooted tendency in the heart of man to bring the chief events of human life in connection * with a higher power, and to give to our joys and sufferings a deeper significance and a religious sanctification,</p>
+<p>Tae last 3^1 it to be noticed is 'j-Mlicri or astronomy, which is lepreser.ted by one little tract, the object of which is not to ♦ each tronomy, but to convey such knowledge of the heavenly bodies as is necessary for fixing the days and hours of the Vedic sacrifices.</p>
+<p>In ^rr«Rvr« and we find fre­ quent allusions to astronomical subjects, and even in the hymns we find traces which indicate a certain advance in</p>
+<p>The eei cr.il kinds of •pirituat or metaphorical rrgrs described &gt;r, ryfo IV of vfo nV® m«y be noticed iruthis conneotioo. X^Hpb^aikservation of the moon, as the measurer of time ; the intercalary month is referred to in the Rigveda (I. 25. 8.)</p>
+<p>In conclusion I wish to draw your attention to some miscellaneous works of less importance belonging to this period, which scarcely deserve the name of literature.</p>
+<p>Such, for instance, are the STg^W^ts or systematic indices to various portions of the ancient Yedic literature.</p>
+<p>Amongst these the most important is the of the Rigveda. by gives the first words of each hymn, the number of verses, the name and family of the poets, the names of the deities, and the metres of every verse.</p>
+<p>tells us in his 'YNfjfi|&lt;br, a commentary of this that before qHWPPT there existed one index of the poets, one of the metres, one of the deities, one of the afSfr^s (die old chapters of the Rigveda), and One of the hymns, and that these indices were composed by StFHF to whom the well-known work also ascribed.</p>
+<p>For the ■Md'Yb there are three aigfriHrs .one for the</p>
+<p>STHfT of%f%fWs, the other for the of the ’STVI-ffipr and the third for the</p>
+<p>STPTT of the 'TPH'tPiRtg. For the the oldest atg^iTWr is the apipr sr[4rJT, other ex­ isting sbnRftfits being much later.</p>
+<p>For the there is one</p>
+<p>Besides these there is a class of works called the TKTfl1? (appendices), which deserve a mention in passing. One of them is the ascribed to sibrsfT, a treastise on the various schools into which die Vedas had branched off. brieiiy narrating the traditions relating thereto.<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">13</a></sup></p>
+<p>k3-A—i ^ ^ M ^ e n o t yet fallen into that monotonous uniformity, which w e find in works like the UT^T'W^ or the later S ^ s.</p>
+<p>The&gt;' ■ therefore, may be considered the very last offshoots of Vedic literature, but they are V e^ic in their character an they must be supposed to have originated at the expiring moments of the V ed ic ages.</p>
+<p>Their object is to supply information on the theological or ceremonial points which ha been passed over in the «?s. most likely because they were not deemed of suffcient importance, or because they were supposed to be well-known to those more immediately con­ cerned.</p>
+<p>The perfunctory and superficial treatment of the subject matter in these works bears witness to incipient intellectual and literary degeneracy.</p>
+<p><em>Scan pages 24–63 of the <a href="https://www.indianculture.gov.in/rare-books/title=Ghate's_Lectures_on_Rigveda/nid=243148">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p25-1">
+<p>See Peterson's Honrfioo*.&gt;t, I. p, 5. [Compare atro Lakshiuan Sarv's summary of anti-vedic scepticism in the Introduction to his ec im it the Nirukta: th * Nigh*ntu and th* Nirmktm, Oxford Uni. varsity [Skt.] S, SJ&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>gc spifi and similar texts direct the sacrifice, ff'^H ^and similar texts are in pra =t of the gods. Ft</p>
+<p>and</p>
+<p>l, Op. Cit. p 24&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Here w j. neecj not &lt;Jjgcuss the view that the Brahmins or priesu</p>
+<p>ltcly "bread the idea that the soric ures were 3pTt?iPT ‘ not c -&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>Aet 1. verse 14:</p>
+<p>&gt;nfcr&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>See the verses from the</p>
+<p>.looted in Madras Catalogue of MS3. pt. I.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>1. A general ideaof the contents of the Yajurveda maybe had from tto following notation from Macdonell’s History o f Sanskrit literature&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>EH ■ ” The religion of the Yajurveda may bedesi rihed as a kind of mecha­ nical pyoi-'V.alism, A crowd of priests conducts a. vast and complicated system of external ceremonies, to which symbolical significance is atir,bitt­ ed aad to the smallest miautia- of which the greatest weight is at'.ached. In this 3 ifling atmosphere of yerpe'ual aacrifce .. J ritual, the trul relyic. s opiri* of the Rlf.eJ-s could not possible survive. Adoration of</p>
+<p>pr.v/er and bericficenc* o</p>
+<p>he gi [Skt.] as well as the consciousncn of guilt, is en&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>S e e b e l o w C h a p t e r V.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>gr m</p>
+<p>PTfifff vnrfcr. I he religio-philoso-&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>Pm” clopudia of Jndo-Aryan Research, vol. III. fascicule 6, p l.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>i, Pr. K. P. Pall' u, Anualt of the Bhandctk,ar fnstilatc, 1922-23, pp 111</p>
+<p>siting Katyayana, Pataujali, Jlnen lrabnddhi. Kaiyata and Haradatta comei'di. that 1’ "ini is the author oi the Unadi Sutras also.—V S S&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-2">
+<p>0n il“ Nirul‘ta- see</p>
+<p>excellent edition by L a k s h m a n Sarup, The i ightintu and Iht Niru^lat Oxford University Press, 1920-21.—V.S.S*&#160;<a class="footnote-backref" href="#fnref:p53-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>he style of the TRT?^ is less concise than that of the f iie simple [Skt.] W i preponderates.</p>
+<p>Still the TPTjV t,&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="lecture-iii-the-arrangement-of-the-rigveda.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. Lecture III. THE ARRANGEMENT OF THE RIGVEDA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. Lecture III. THE ARRANGEMENT OF THE RIGVEDA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

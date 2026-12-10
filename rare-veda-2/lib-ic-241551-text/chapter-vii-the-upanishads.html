@@ -1,0 +1,637 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-241551-text/chapter-vii-the-upanishads.html">
+<link rel="prev" href="chapter-vi.html">
+<link rel="next" href="chapter-viii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1790a6e2da"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. Chapter VII. THE UPANISHADS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-chapter-vii-the-upanishads" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. Chapter VII. THE UPANISHADS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu Literature (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+HINDU LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ancient-books-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ANCIENT BOOKS OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mythology-of-the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MYTHOLOGY OF THE VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mythology-of-later-hindu-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MYTHOLOGY OF LATER HINDU WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedas-and-the-suttee.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE VEDAS AND THE SUTTEE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. Chapter VII. THE UPANISHADS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-vii-the-upanishads.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. Chapter VII. THE UPANISHADS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-chapter-vii-the-upanishads" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 Chapter VII. THE UPANISHADS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Chapter VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chapter IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-origin-of-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE ORIGIN OF MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ramayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE RAMAYANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-maha-bharata.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE MAHA-BHARATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="legends-of-the-maha-bharata.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LEGENDS OF THE MAHA-BHARATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-puranas.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE PURANAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="krishna.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. KRISHNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONCLUSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-chapter-vii-the-upanishads" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 Chapter VII. THE UPANISHADS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-chapter-vii-the-upanishads">Chapter 5: Chapter VII. THE UPANISHADS<a class="headerlink" href="#chapter-5-chapter-vii-the-upanishads" title="Permanent link">&para;</a></h1>
+<h2 id="51-chapter-vii-the-upanishads">5.1 Chapter VII. THE UPANISHADS<a class="headerlink" href="#51-chapter-vii-the-upanishads" title="Permanent link">&para;</a></h2>
+<p>a g e o f t h e u p a n i s h a d s.</p>
+<p>A c c o r d in g to th e c h r o n o lo g y u s u a lly r e c e iv e d S a n s k r it s c h o la rs, th e m o s t a n c ie n t th e s e b o o k s m u s t h a v e s lig h t ly p r e c e d e d th e rise o f B u d d h is m (GOO</p>
+<p>S ir M o n ie r W illia m s , h o w e v e r, a ssig n s 5 0 0 B. U . a s th e u tm o s t lim it o f th e ir a n tiq u ity.</p>
+<p>B u t , a c c o r d ­ in g to M a x M u lle r , th e g e r m s o f t h e d o c tr in e s t a u g h t in th e U p a n is h a d s m a y b e fo u n d in th e e a rly p e r io d o f V e d ic lite r a tu r e, w h ic h h a s b een p r o v is io n a lly fix e d a t fr o m 8 0 0 to 1 0 0 0 B . O.</p>
+<p>There are many whose exact chronology it is almost impossible to determine, although it is easy to see that they belong to very different periods of Hindu thought, and some of them must be quite modern, as mention is even made of an Allah Upanishad.</p>
+<p>Several Upanishads occur in the later Brahmanas, but the recognized place for the most ancient of these works is in connection with the Aranyakas1 (or forest books), which generally form an appendix to the Brahmanas, but are also sometimes included under the general name of Brahmana.</p>
+<p>The Upanishads belong to what the Hindus call the ►Sruti, or revealed literature, in opposition to Smriti, or traditional literature, which is supposed to be founded upon the former, and therefore can claim only a second­ ary importance and authority.</p>
+<p>The first in the list is</p>
+<p>T H E CHA N D O G Y A U P A N IS H A D .’</p>
+<p>This work belongs to the Sama-veda, and is one of<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">1</a></sup></p>
+<p>A N C I E N T</p>
+<p>B O O K S</p>
+<p>I N D I A. the most important contributions to the orthodox phil­ osophy of India, viz., the Vedanta.</p>
+<p>This important Upanishad purports to give a full account of the sylla­ ble Om.</p>
+<p>The opening sentence is “ Let a man medi­ tate on the syllable Om—called the udgitha, for the udgitha (a portion of the Sama-veda) is sung begin­ ning with OS,”</p>
+<p>This sacred syllable has been the source of no little trouble and perplexity on the part of European scholars, as it had to be pronounced at the beginning of each Veda, and at every recitation of Vedic hymns. As connected with the Sama-veda, Om is called udgitha. Muller says that the syllable originally meant “ that” or “ yes,” but it is also considered the symbol of all speech and of all life.</p>
+<p>It is also the name for all physical and mental powers; also the principle of life, or living spirit, which is identified with the spirit in the sun.</p>
+<p>Therefore, lie who meditates upon Om, meditates on the spirit in man as identical with the spirit in nature, or in the sun, and thus lie is supposed to be led to a recognition of the self in man as identi­ cal with the highest self, or Brahman.</p>
+<p>Meditation on that syllable is supposed to mean the long-continued repetition of it, until the mind is drawn away from all other subjects and concentrated upon a higher object of thought, which is symbolized by the sacred syllable.</p>
+<p>The exposition of Om, or of udgitha. as given by this Upanishad, is as follows: “ The full this method of transliteration Is followed, the first two letters must always ho Italicized or else the K will be pronounced like tlm English K, whereas it should be pronounced like &lt; h In church, Many scholars therefore prefer to write the name “ C’haudogj u,” as it Is more liable to be correctly pro­ nounced by tbo English reader. x%fji.Q,e^Hnt, however, of Om is this: The essence of all beings is the earth; the essence of the earth is water; the essence of water, the plants; the essence of plants, man; the essence of man, speech; the essence of speech, the Rig-veda; the essence of the Rig-veda, the Sama-veda; the essence of the Sama-veda, the udgitha, (which is Om).</p>
+<p>That udgitha (Om) is the best of all essences, the highest, deserving the highest place, the eighth.</p>
+<p>By that syllable does the threefold knowledge (the sacrifice, more particularly the Samasacrifice, as founded on the three Vedas) proceed. When the Adhvaryu priest gives an order, he says Om. When the Hotri priest recites, he says Om.</p>
+<p>When the Udgfitri priest sings, he says Om—all for the glory of that syllable.</p>
+<p>“ The threefold knowledge (the sacrifice) proceeds by the greatness of that syllable (the vital breaths), and by its essence (the oblations).</p>
+<p>Now, therefore, it would seem to follow that both he who knows this (the true meaning of the syllable Om) and he who does not, perform the same sacrifice; but this is not so, for knowledge and ignorance are different.</p>
+<p>The sacri­ fice which a man performs with knowledge, faith, and the Upanishad, is more powerful.</p>
+<p>This is the full ac­ count of the syllable Om."1</p>
+<p>There were three classes of priests engaged in the soma sacrifices, and each one was obliged to begin lih part of the ceremonial with Om, therefore the whole sacrifice was said to be dependent on that syllable,<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">2</a></sup></p>
+<p>T H E A N C IE N T BOOKS OF IN D IA. and for the glory of that syllable as an emblem of the Highest Self, the knowledge of whom is the indirect result of all sacrifices.</p>
+<p>The great importance of this syllable is expressed by the vital breaths of the priest the sacrificer and his wife.</p>
+<p>J he essence of the syllable is supposed to be many things: for instance, the rice and corn and other urti cles used in the oblation.</p>
+<p>The sacrifice which is' de­ pendent upon the syllable Om is supposed to ascend to the sun, and as the sun sends rain, and rain pro­ duces food, and food produces life, breath and food are due to the syllable Om. This syllable seems to have been U8ed on all occasions, both in sacrifice and in S i w . T f ' T</p>
+<p>•it'™* meaning, M i„ the 12th Klianda of the 1st Prapattaka.</p>
+<p>-Now follows the udgitha of the dogs.</p>
+<p>Vaka DaHihya.</p>
+<p>went oat to repeat the Ved quiet place.</p>
+<p>“ A white dog appeared before him, and other dogs gathered around him (the white dog), and said to him 1 ir, sing and get us food, we are hungry.’</p>
+<p>3* “ The white d°g said to them, ‘Come to me to­ morrow morning.’</p>
+<p>Vaka palbhya watched.</p>
+<p>“ T h e d o g s c a m e o n , h o ld in g to g e th e r , e a c h d o c -c e p in g ie ta il o f th e p r e c e d in g d o g h is m o u th as th e p n e s ts d o (h o ld ea ch o th e r ’s g a r m e n ts )</p>
+<p>w h en v a ie g o in g to sin g p raises w ith th e V a h is h -p a v a in a n a i l , . ^ A ft e r th e y h a d</p>
+<p>8 e ttle d th e y ^ ^ eg a n to</p>
+<p>. 0m let « d,,ink.</p>
+<p>Om mav the divine anina pra^iati Savitri brine Lord of food, bring hither food, bring it Om.- it is represented as being used by dogs in order to obtain their food, but the</p>
+<p>Manda closes as abruptly as it began and gives no information as to whether they received the food or not.</p>
+<p>The allusion to the priests in the fourth verse applies to the cere­ mony where the priests have to walk in procession, each holding the gown of his predecessor.</p>
+<p>Varuna (the sky) and Prar/apati (year), alluded to in verse 5, are explained as different appellations of Savitri (the sun), meaning rain-giver and man-protector. The sylla­ ble Om is elsewhere explained as representing all the deities of the earth, the air, and the sky.</p>
+<p>t h e k e x a u p a n i s h a d.</p>
+<p>The Kena or Talavakara was one of the Upanishads published in English by Rammohun Roy.</p>
+<p>It was also published in Germany, and has been more or less in­ vestigated by many scholars.</p>
+<p>The prominence given to this important Upanishad both by native and European scholars, would seem to justify the quotation of the 1st M anda: 1 2</p>
+<p>1. “ The pupil asks: £At whose wish does the mind sent forth proceed on its errand ? x.t whose command does the first breath go forth ? At whose wish do we utter this speech ?</p>
+<p>What god directs the eye or the ear ? ’</p>
+<p>2. “ The teacher replies: ‘It is the ear of the ear —the mind of the mind—the speech of the speechthe breath of the breath—and the etc of the eye. M hen freed (from the senses) the wise on departing fiom this world become immortal. 106</p>
+<p>THE ANCIENT BOOKS OF INDIA.</p>
+<p>3. “ The eye does not go thither, nor speech, nor mind.</p>
+<p>We do not know, we do not understand, how any one can teach it</p>
+<p>4. “ It is different from the known; it is also above the unknown. Thus have we heard from those of old, who taught us this.</p>
+<p>5. “ That which is not expressed by speech, and by which speech is expressed, that alone, known as Brah­ man, not that which people here adore.</p>
+<p>6. “ That which does not think by mind, and by which they say mind is thought, that alone, known as Brahman, not that which people here adore.</p>
+<p>7. “ That which does not see by the eye, and by which one sees (the work of) the eyes, that alone, known as Brahman, not that which people here adore.</p>
+<p>8. “ That which does not hear by the ear, and by which the ear is heard, that alone, known as Brahman, not that which people here adore.</p>
+<p>9. “ That which does not breathe by breath, and by which breath is drawn, that alone, known as Brahman, not that which people here adore.”</p>
+<p>This peculiar metaphysical work closes with the de­ claration that “ The feet upon which the Upanishad stands are penance — restraint — sacrifice. The Vedas arc all its limbs. The True is its abode.</p>
+<p>“ He who knows this Upanishad, and has shaken off all evil, stands in the endless unconquerable world of heaven—yea, iu the world of heaven.”</p>
+<p>THE KATHA UPANISHAD.</p>
+<p>This is one of the oldest and most important of these books, and is quit.i familial1 to European students '^f-S anskrit.</p>
+<p>It formed part of the Persian translation, was rendered into English by Rammohun Roy, and has been quoted by many scholars as one of the most per­ feet specimens of the mystic philosophy and poetry of the ancient Hindus.</p>
+<p>This document opens with the story of Naciketas. The father of this unfortunate youth had given all of his property to the priests and devoted his son to death.</p>
+<p>Naeiketas is represented as going to the abode of Yama, the King of Death, by whom ho is kindly re­ ceived.</p>
+<p>He is requested to choose throe boons.</p>
+<p>For the first boon, the boy chose that he might be restored to life and see his reconciled father once more; for the second that he might know the fire by which heaven is gained; for the third he requested the King of Death to teach him whether or not the soul existed after death.</p>
+<p>Yama entreated him to choose any other boon than this, but the youth persisting in his demand to be enlightened upon this subject, Yama finally explained the matter to him in the following language: “ The good, the pleasant — these are separate ends —</p>
+<p>The one or the o'ther all mankind pursues;</p>
+<p>But those who seek the good alone are blest;</p>
+<p>Who choose the pleasant miss man’s highest aim.</p>
+<p>The sage the truth discerns — not so the fool.</p>
+<p>But thou, my son, with wisdom hath abandoned</p>
+<p>I he fatal road of wealth that leads to death.</p>
+<p>I wo other roads there are, all wide apart,</p>
+<p>Ending in widely different goals — the one</p>
+<p>Called ignorance, the other knowledge—this, 1 0 8</p>
+<p>A N C I E N T</p>
+<p>B O O K S</p>
+<p>I N D I A. 0 Naciketas, thou dost well to choose. The foolish follow ignorance, but think They tread the road of wisdom, circling round With erring steps —like blind men led by blind. The careless youth, by lust of gain deceived, Knows but one world, one life; to him the Now Alone exists, the Future is a dream. The highest aim of knowledge is the soul. This is a miracle beyond the kou Of common mortals, thought of though it be, And variously explained by skilful teachers.</p>
+<p>ho gains this knowledge is a marvel, too. He lives above the cares — the griefs and joys Of time and sense — seeking to penetrate ih e fathomless unborn, and eternal essence. The slayer thinks lie slays, the slain Believes himself destroyed; the thoughts of both Are false, the soul survives, nor kills, nor dies;</p>
+<p>Tie subtler than the subtlest, greater than The greatest — infinitely small, yet vast, Asleep, yet restless, moving everywhere Among the bodies — ever bodiless.</p>
+<p>1 hink not to grasp it by the reasonipg mind, The wicked ne’er can know it. Soul alone Knows soul; to none but soul is soul revealed.” 1</p>
+<p>I bus is the immortality of the soul distinctly taught in this l panishad; but the soul is represented as being asleep, yet moving restlessly everywhere. It is also stated that the “ wicked ne’er can know it,” thereby broadly hinting that only the good are immortal; it<sup id="fnref:p126-1"><a class="footnote-ref" href="#fn:p126-1">3</a></sup> ^^ft^perhaps as lucid an explanation of a future life as we could expect to receive from Yuma, the King of Death.</p>
+<p>A IT A R E Y A U P A H IS H A D.</p>
+<p>This Upanisluid which was translated for the ‘'Bib­ liotheca Indicaf by Dr. Roer, appears to be almost hope­ lessly mixed with the Aranyakas or forest books, and the first chapter is simply a continuation of the Aitareya-brahmana.</p>
+<p>Savana speaks of the Aitareya-aranyaka as a part of the Brahmana, and Sankara, who is a still earlier au­ thority, conveys the idea that both the Upanishad and the Aranyuka may bo classed as Brahmana.</p>
+<p>In this Upanishad we find much repetition of matter which, even at first, was useless and absurd.</p>
+<p>For instance, in relation to men and deities, it is said: “ By repeating the first verse three times they (men) become twenty-five.</p>
+<p>The trunk is the twenty-fifth, and Prayapati (the year) is the twenty-fifth.</p>
+<p>There are ten Au­ gers on his hands, ten toes on his feet; two legs, two arms and the trunk, the twenty-fifth.</p>
+<p>Now this day consists of twenty-five, and the stoma hymn of that day consists of twenty-five.</p>
+<p>It becomes the same through the same.</p>
+<p>Therefore, the two, the day and the hymn, are twenty-five.</p>
+<p>This is the twenty-fifth with regard to the body.</p>
+<p>Next, with regal'd to the deities: The eye, the ear, the mind, the speech and breath — these five deities (powers)—have entered into that person (purusha), and that person entered into the five dei­ ties.</p>
+<p>He is wholly pervaded there with his limbs to the very hairs and nails.</p>
+<p>Therefore, all beings, to the</p>
+<p>A X C I E N T</p>
+<p>B O O K S</p>
+<p>1 X D I A. very insects, are born as pervaded (by the deities or " senses).” 1</p>
+<p>THE KAUSHlTAKI-BRAHMAXA UPANISHAD.</p>
+<p>This TJpanishad discourses upon the future life and teaches that all who leave this world (or this body) go to the moon.</p>
+<p>Those who reach the light half of the moon meet with a glad reception, for “ the moon de­ lights in their spirits,” while those who reach the dark half are not joyously received, but are sent on to be born again.</p>
+<p>The moon is represented as the door to the heavenly world.</p>
+<p>If a man objects to her, she sets him free; but if the man does not object, she sends him down as rain upon the earth.</p>
+<p>His next birth is favorable or otherwise, in direct proportion to his virtue and wisdom ; ho may be born as a worm or an insect; as a fish or a bird; as a lion, or a boar, or a serpent.</p>
+<p>He may assume the shape of a tiger or a man.</p>
+<p>lie may happen to be in favorable or unfavor­ able localities, and he is as likely to be found in hell as anywhere else.</p>
+<p>If, upon returning to the earth in any of these forms, any one asks him from whence he came, ho is to reply: “ From the wise moon, who or­ ders the seasons—when it is born consisting of fifteen parts—from the moon who is the home of our ances­ tors. . . Therefore, O ye seasons, grant that I may attain immortality (knowledge of Brahman), by this my true saying, by this my toil. I am like a season, and the child of the seasons.</p>
+<p>‘Who art thou ?’ the sage asks 11st Aran., 3 Adhy., 8 Khan. 3This work was translated for the “ Bibliotheca ludica" by Prof Cowell of Cambridge. ^''^'SgJuu.</p>
+<p>‘ I am thou/ he replies.</p>
+<p>Then, he sets him free to proceed onward.”1</p>
+<p>THE VAJASANEZI SAW2HITA UPANISHAD.</p>
+<p>The peculiar character of this book appears to be the recognition of the necessity of good works as a preparation for the reception of the highest knowledge. The doctrine that the moment a man is enlightened ho becomes free, as taught in the other Upanishads, led (according to Muller) to a rejection of all disci­ pline and a condemnation of all sacrifices, which could hardly have been tolerated in the last chapter of the Yajur-veda Samhita.</p>
+<p>In this Upanisliad Brahman is called Is, or lord ; it treats of the demoniacal and sunless worlds, to which all go who have lost their identity.</p>
+<p>It is said that “ All who worship what is not true cause enter into blind darkness.</p>
+<p>Those who delight in true cause enter, as it were, into greater darkness.”</p>
+<p>“ One thing they say is obtained from (knowledge of) the cause, another, they say, from (knowledge of) what is not the cause. . . lie who knows at the same time both the cause and the destruction (the perisha­ ble body) overcomes death by destruction (the perisha­ ble body), and obtains immortality through (knowledge of) the true cause. . . Breath to air and to the immortal. Then this my body ends in ashes, Om ! Mind, remem­ ber ! B,unember thy deeds ! Mind, remember ! Remem­ ber thy deeds! ”</p>
+<p>11st Adhy., 3.</p>
+<p>THE ANCIENT BOOKS OF INDIA.</p>
+<p>t h e Is a.</p>
+<p>This is a very short Upanishad which has been translated by Max Muller, and also by Sir AVm. Jones and Dr. liber, but wo here give the poetical rendering by Sir Monicr Williams of about half the work. “ Whate’er exists within this universe Is all to be regarded as enveloped By the great Lord, as if wrapped in a vesture. Renounce, 0 man, the world, and covet not Another’s wealth, so shalt thou save thy soul. Perform religious works, so mayst thou wish</p>
+<p>I’o live a hundred years; in this way only Mayst thou engage in worldly acts untainted. To worlds immersed in darkness, tenanted By evil spirits shall they go at death AV ho in this life are killers of their souls. There is one only Being who exists Unmoved, yet moving swifter than the mind; Who far outstrips the senses, though as gods They strive to reach him ; who himself at rest</p>
+<p>Transcends the fleetest flight of other beings;</p>
+<p>AV ho like the air, supports all vital action.</p>
+<p>Tie moves, jet moves not; he is far, yet near;</p>
+<p>He is within this universe, and yet</p>
+<p>Outside this universe ; whoe’er beholds</p>
+<p>All living creatures as in him, and him—</p>
+<p>The universal spirit—as in all,</p>
+<p>Henceforth regards no creature with contempt.</p>
+<p>The man who understands that every creature</p>
+<p>Exists in God alone, and thus perceives</p>
+<p>The unity of being, has no grief no illusion.</p>
+<p>He, the all-pervading,</p>
+<p>Is brilliant, without body, sinewless,</p>
+<p>Invulnerable, pure, and undeliled</p>
+<p>By taint of sin; he also is all-wise,</p>
+<p>The Ruler of the mind, above all beings,</p>
+<p>The Self-existent,</p>
+<p>He created all things</p>
+<p>Just as they are from all eternity.” 1</p>
+<p>There are many other Upanishads, but an examina­ tion of these extracts will give an idea of their general literary character, and the tenor of their teachings, as a whole.</p>
+<p>I lieso treatises were considered the completion of revelation; they were held to be a very important portion of the Veda, or knowledge, and in the esti­ mation of their best thinkers, like Rammohun Roy, they were by far the most important portion, being the grandest and noblest utterances of the Veda the point to which all previous revelation tended.</p>
+<p>the thiee grand divisions of edic literature which have been discussed under the heads of Mantra, Brfihmana and Upanishad, all come under the head of Sruti—that which is directly heard or revealed.</p>
+<p>The voice of divine knowledge heard by the Risliis, or sages, and by them either orally transmitted or written down exactly as heard.</p>
+<p>We shall now consider the teaching of these oracles upon the most important doctrinal points of the Hindu faith.</p>
+<p>j oo much care and discrimination cannot be usc&lt;l in the examination of this subject, ip view of the act that they are considered the most vital portion of the Veda. i i Ind. WIs., p. 39.</p>
+<p><em>Scan pages 119–131 of the <a href="https://www.indianculture.gov.in/rare-books/title=Hindu_Literature_of_the_Ancient_Books_of_India/nid=241551">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p119-1">
+<p>These works, as well as the Upanishads, are so obscure that it is said to be necessary to road them in the loneliness of the forest, -' Prof Max Mtiller, the translator, gives “ AVtendogy* ” as the orthog rap ty o</p>
+<p>this Upanishad and tills is of course absolutely correct, but, if&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-1">
+<p>1st Prap.—1st Khan. The quotations from the rpanishads, unless otherwise indicator are from Midler’s translations.&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-1">
+<p>Williams' trans., i„di Wls _ p ^&#160;<a class="footnote-backref" href="#fnref:p126-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-vi.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. CHAPTER VI">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. CHAPTER VI
+</div>
+</div>
+</a>
+<a href="chapter-viii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. Chapter VIII">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. Chapter VIII
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

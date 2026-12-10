@@ -1,0 +1,634 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-243148-text/lecture-v.html">
+<link rel="prev" href="lecture-iv-history-of-vedic-studies.html">
+<link rel="next" href="the-method-of-studying-the-rigveda.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1790a6e2da"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. LECTURE V - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-lecture-v" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ghate's Lectures on Rigveda (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface to the Second Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii-the-arrangement-of-the-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Lecture III. THE ARRANGEMENT OF THE RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv-history-of-vedic-studies.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Lecture IV. HISTORY OF VEDIC STUDIES
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-v.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-lecture-v" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 LECTURE V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-method-of-studying-the-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE METHOD OF STUDYING THE RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-different-views-held-regarding-the-contents-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE DIFFERENT VIEWS HELD REGARDING THE CONTENTS OF THE RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="religion-and-mythology-of-the-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. RELIGION AND MYTHOLOGY OF THE RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="social-life-in-the-rigvedic-age.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SOCIAL LIFE IN THE RIGVEDIC AGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedic-metre.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. VEDIC METRE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-age-of-the-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE AGE OF THE RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-sanskrit-words-and-proper-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SANSKRIT WORDS AND PROPER NAMES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-lecture-v" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 LECTURE V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-lecture-v">Chapter 4: LECTURE V<a class="headerlink" href="#chapter-4-lecture-v" title="Permanent link">&para;</a></h1>
+<h2 id="41-lecture-v">4.1 LECTURE V<a class="headerlink" href="#41-lecture-v" title="Permanent link">&para;</a></h2>
+<p>HISTORY OF VEDIC STUDIES</p>
+<p>ANCIENT PERIOD</p>
+<p>Explanatory passages in the sn^PO" S— If IW ?T 1M — W W of JjppF— The discussion about the meaninglessness of Jl^Ts— The estimate of TIT^j’s service—Several explanations of one and the same word or pass­ age—The ^TW s— Tile TElTritPEs— .The</p>
+<p>— The</p>
+<p>— Mere faith without reasoning, not sufficient for interpretation-The work of 4Nitl&lt;*S— The ^ T 4 5 IW of w r r a t - T h e theological bias-no con­ tinuity of tradition—occasional misunderstanding of the Vedic spirit— The invaluable service rendered by -H|t)u|,</p>
+<p>N ext we have to consider the work done by the Ancients in the field of Vedic exegesis.</p>
+<p>If we go over the ^fSTTs, which themselves form a part of the sacred canonical works, and bring together all those passages which contain explanations of tffildf texts or derivations of words, w e shall have before us a large mass of material, which will prove to be an important contribution to the V edic interpretation. Even to critical European scholars, such explanatory refer­ ences found in the ^TSPJTs have proved of use to determine ti e meanings of words which are otherwise ambiguous, or unintelligible.</p>
+<p>I he works noticed above (in Lecture</p>
+<p>2 ) a r e also attempts in the same direction, though they relate m o r e to the text and orthography than to the regular interpretation. Works like the of 3Tfcqm and the If^TcTT are im­ portant from the point of view of the preservation of the text, only indirectly serving the purpose of Vedic interpretation. VSj^wji^rirst and foremost as a direct attempt to interpret the Vedic texts, stands the Mt»* of ?;rrw, than which no older work of the type is known to-day.</p>
+<p>Of course, it is to be remembered that even this old work must have been far removed in age and spirit from the period of the -"ftsdTs, as appears from the fact that often makes a twofold dis­ tinction, while explaining the meanings of words.</p>
+<p>Thus for instance, in the section on PlHlcis, he remarks:</p>
+<p>HRiqisa</p>
+<p>?%RT I dfdT tmmpSWT vrrtPTtH I tll</p>
+<p>Here the distinction of the language of the scriptures or the Vedas (including both ETfrrTs and sm-Ws) and the language of intercourse in vogue at the time, is clearly meant. The language of the day must have differed considerably from the Vedic language, in order to justify the necessity of such references.</p>
+<p>But the same fact is proved beyond doubt by the discussion regarding the question whether the *t-=is arc possessed of a meaning or not. On account of its great interest 1 shall quote it here in full :* "Now,without this work, the meaning of the hymns cannot be understood; but he who does not comprehend their meaning cannot thoroughly know their accentuation and grammatical forms. Therefore, this department of science is the complement of grammar, and an instrument for gaining one’s own object.” — Then<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">1</a></sup><sup id="fnref:p90-2"><a class="footnote-ref" href="#fn:p90-2">2</a></sup></p>
+<p>J forth ^TfU who proceeds to object thus.— “ I f m i s fUW or the science of interpretation is intended to make the sense of the *FHs clear it is useless, for the *T«rs have no sense.</p>
+<p>This is established by the following arguments</p>
+<p>The statements (in the hymns and texts) have certain fixed words, and a certain fixed arrangement.</p>
+<p>The JUHs are endowed with their forms by the</p>
+<p>\: thus,— “Spread thyself widely out” — 3^5WT 3U UUUirU U JIWH: HUUTH—</p>
+<p>U W 1. 22— “ and so he spreads’ ’-iTSsra^ifr</p>
+<p>(sfTcnutT HTgrn' I. 3. 6. 8.).</p>
+<p>They prescribe what is impracticable : thus “ deliver him, plant’ “axe, do not injure him,” thus he speaks while striking.</p>
+<p>iheir contents are self-contradictory ; thus Th ere was but one Rudra, and no second ” and again "there are innumerable, thousands of Rudras on earth ” so also Tndra. thou hast been born without a foe” and again Tndra van­ quished a hundred armies at once."</p>
+<p>A person is enjoined to do an act with which he is already acquainted thus “address the hymn to the fire which is being kindled.</p>
+<p>( 1 his is said by the priest to the fT?.)</p>
+<p>Again it is said “ Aditi is everything,</p>
+<p>“ Aditi is the Sky,” “ Aditi is the atmosphere,”</p>
+<p>The signification of the</p>
+<p>,s indistinct, as in the case of such words as</p>
+<p>(1. 16. 93), 4T|DHUT, (V . 44. 8), -nr^nfir (V I. 12. 4), *ig&#36;T (V III. 66.4).”</p>
+<p>1 o these objections raised by replies as olluws : “ The have a sense, for their words are the A v «3 W'/{as those in the ordinary language).</p>
+<p>A »n&#36;iaT saVt (w W , h 4), what is appropriate in its form, is success­ ful in the sacrifice” ; that is to say, when the verse, ^ which is recited, refers to the ceremony which is being performed.</p>
+<p>A s for the argument about the fixity of words and their arrangement, this is the case in ordinary language also,</p>
+<p>A s for the B’als being endowed with their form by a slT5PIr) the sfTSTJT is a mere repetition of what has been already said in the rp%s.</p>
+<p>A s for the prescribing of something impracticable, it depends on the statements of the scriptures, whether an act is TfflT or arfifflT.</p>
+<p>A s for the contents of the being self-con­ tradictory, the same thing occurs in ordinary language also; thus "this 3TSPi; is without a rival” ‘‘the King has no enemies.”</p>
+<p>As for the enjoining of something with which a man is already acquainted people are in the same way saluted i y their names, though they already know them; and the</p>
+<p>(a dish of curds, ghee and honey) is mentioned to those who are well acquainted with the same.</p>
+<p>As for the statement ‘‘Aditi is everything," the same thing is said in common language also; thus— ‘‘all fluids or flavours reside in water.”</p>
+<p>A s for tire indistinct signification, it is not the fault of the post that the blind man does not see it; it is the man’s, fuuit</p>
+<p>Just as in respect of local usnges; men are distinby superior knowledge, so, too, among those learnSha men who are skilled in tradition, he who knows mo =t is worthy of approbation.”</p>
+<p>From this discussion, it is quite evident that in the days the meaning of the had become obscure : what is more is that such questions as whether the H^Ts are mean­ ingless or not were boldly raised and discussed, although may be merely a man of straw, used as a device only to teach more impressively, as the commentator a1! under­ stands, or some real ^ representing some school like other referred to by as Europeon scholars conjecture.1</p>
+<p>The very fact of the existence of the original H'ST0? on which the is a commentary, points to the conclusion that the sense of many of the Vedic words had been commonly forgotton.</p>
+<p>For, what occasion was there for compiling vocabularies of Vedic words, if the sense of these words was well known ?</p>
+<p>The same thing is also clear from many passages in JTUSF,s work, in which he attempts to explain Vedic words by their etymologies (a process often tentative, which would have been unnecessary if their meanings had been perfectly known), or in which he cites the opinions of different classes of inteipreters who had preceded him, and who had propounded different explana­ tions.</p>
+<p>Whether there was any regular tradition of Vedic inter­ pretation preserved throughout the period which must have elapsed between the HvsTs and snjPTs on the one hand and the<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">3</a></sup> % ^ ie 4 r it condition of Vedic learning.</p>
+<p>Though the In d S i ^commentators like may not be regarded as infallible, still they cannot be altogether neglected as the help they render is simply invaluable.</p>
+<p>I quote here Roth’s own remarks in this connection Vedic interpretation could impose on itself no greater obstruction than to imagine that the Indian commentators were infallible, or that they had inherited traditions which were of any value.</p>
+<p>Even a superficial examination shows that their plan of interpretation is the very opposite of traditional, that it is in reality, a grammatical and etymologi­ cal one, which only agrees with the former method in the erroneous system of explaining every verse, every lineevery word by itself, without inquring if the results 3 0 obtained harmonize with those derived from other quarters.</p>
+<p>If the fact that none of the commentators are in possession of any- »hmg more than a very simple set of conceptions regarding, e. g. the functions of a particular god, or even the entire contents of the hymns which they are continually intruding into their interpretations, be regarded as a proof of their having inherited a tradition, it will at least he admitted that this poverty of ideas is not a thing which we have any reason to covet.</p>
+<p>In this set of conceptions are included those scholastic ideas which were introduced at an early period, indeed, but not until the hymns had already become the subject of Earned study, and the religious views and social ciicumstancea on which they are based had lost all living reality. .What is -.rue of Siiyana or any of the other later com­ mentators, applies essentially to Y; ska also.</p>
+<p>He, too, is a learned interpreter who works with the materials which his V^r^decessors had collected but he possesses an incalculable advantage, in point of time over those compilers of detailed and continuous commentaries and belongs to a quite differ­ ent literary period, viz. to that when Sanskrit was still under­ going a process of natural growth.”</p>
+<p>I am not p-epared to go so far as to assert that planations are altogether without the basis of tradition. Although there are several instances where the derivations proposed ai-.near to be fanciful, still in a large number of cases,</p>
+<p>\:s remarks are followed by licT &lt;T 3 r&#36;»r^ or STRT UrfFRcT* which shows that FUUdF had in view some old authority in the form of a ur^TOT passage.1 It is unfortunate that we cannot trace back all such instances to their original, owing to the fact that many a 'srr&lt;Jj|i| has been lost.</p>
+<p>What sort of explanations and interpretations are attempted in the can be judged from the instances given below.</p>
+<p>In F%PFP J[. |6, refers to the opinions of various former schools regarding the meaning of the word i iur srero i i m r ^ jqtimua fuMPriTTjHt auru i m gai-rr i '*n ^ 3 Ur-5 u siffufg f^^Trqi^- srn-’ i</p>
+<p>W ho was ^F ?</p>
+<p>A cloud’, say the</p>
+<p>(etymolo­ gists).</p>
+<p>‘ An Asura, son of PTf ’ say the gFcTTFftfars (story­ tellers); the fall of rain arises from the mingling of the wate s and of lightning.</p>
+<p>1 his is figuratively depicted as<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">4</a></sup> Cv^®jE|^lict.</p>
+<p>The hymns and »Hj)«ls describe as a se^ S sitL i by the expansion of his body, he blocked up the streams. W hen he was destroyed, the waters flowed forth.”</p>
+<p>Th en again in Nir. III. 8, alludes to the views of older writers regarding the Vedic word</p>
+<p>Thus we see that several older interpreters of the Vedas, both classes and individuals, are frequently refer­ red to by though, unfortunately, none of their works are available.</p>
+<p>O f these, the is the most general name, meaning the old expounders of the Veda, of the same type as JTPPF himself, mainly taking their stand on etymological derivation.</p>
+<p>The WTifrr^s who are generally referred to, while noticing differences in the con­ ceptions of the Vedic gods, are those interpreters who take the euhemeristic view, according to which the gods of my­ thology were generally deified mortals and their deeds the amplification in imagination of human acts.</p>
+<p>In addition to exposition of the Veda in the stricter sense, there existed also liturgical interpretations of numerous passages such as w e find in the stfSIDls and other kindred treatises, in which it was attempted to bring the letter of the received text into harmony with the existing ceremonial.</p>
+<p>Such liturgical interpretations are called by those of the *JTftr*Ts or persons skilled in sacrifical rites.</p>
+<p>Akin to theirs appears to have been the mode of interpretation adopted by the ^ rca. By this we must probably understand that method of explana­ tion which, differing from the grammatical etymologies, referred ►he origin of the words and conceptions to occasion1: which vere in a certain sense historical.</p>
+<p>'1 cannot leave this subject without quoting the fo flow ^ ing passage, in translation, from the 12th section of the 1st TRRTE, which refers to the antiquity of the •H^s and the qualifications necessary for expounding them.</p>
+<p>“ This reflective deduction of the sense of the hymns is effected by the help of sacred tradition and reasoning.</p>
+<p>I he texts are not to be interpreted as isolated, but according to their context.</p>
+<p>For, a person who is not a or a devotee has no intuitive insight into their meaning.</p>
+<p>W e have said before that among those men who are versed in tradition, he who is most learned deserves especial commendation. When the ^TPTs were ascending, men inquired of the gods, ‘ W ho shall be our 3tTTs T</p>
+<p>The gods gave them for a 3?f'f the science of reasoning, the art of deducing by reflection the sense of the hymns.</p>
+<p>Therefore, whatever meaning any learned man deduces by reasoning that possesses authority equal to a 3nVs,"</p>
+<p>Though this passage belongs to a chapter called TRiiie (or supplement), and is regarded by Roth as the work of some author subsequent to</p>
+<p>, still it is sufficient to establish the fact that the ancients distinctly recognized the necessity of reason ns a factor in the ascertainment of rcbgiois truth or the definition of ceremonial practice or the interpretation of important or obscuie scriptural passages. That the ancients had at leas! an idea of the inductized method of interpretation follows from this- whether they could actually use it in practice or not, is a different ques" tion.</p>
+<p>This passage marks a stage of thought when mere faith v.as found to be insufficient, a view most emphatically expressed by Si«TN!&#36; afterwards, as opposed to the whose view is virtually, if not avowedly, fo u n d e a o ii* reasoning.</p>
+<p>TTFirVs grammar, as noticed already, mainly deals with the classical Sanskrit1 and treats the Vedic forms as only irregularities.</p>
+<p>H e, too, mentions that the</p>
+<p>(subjunctive) was peculiar to the V edic dialect and that it altogether fell into disuse in later Sanskrit.</p>
+<p>has written regular commentaries on all the principal TTHT^s which, no doubt, belong to the Vedic canon but we are not immediately concerned with them. It is only occasionally that passages from the fl%cTfs are interpreted by him, in the course of his argumentations, in his great vn^T.</p>
+<p>Th e have made several contributions to the Vedic exegesis ; the very object of the jfwi'9T, as Colebrooke says, is the interpretation of the Vedas.</p>
+<p>“ Its purpose ,” snys in his rrwpnr^T, 11 is to determine the sense of revelation."</p>
+<p>Dut the rules and canons which they lay clown refer more to the application of the liturgicul texts, and the ascertainment of the relative importance of texts when mutually inconsistent</p>
+<p>The</p>
+<p>Vedic interpretation proper. they do not concern themselves with.</p>
+<p>However, to give you some idea of these rules laid down by the tfN tW s 1 may quote here one sue): canon which is very frequently refei red to m Sanskrit works.</p>
+<p>It runs thus.</p>
+<p>f-n tTtprwiTiJtTu</p>
+<p>HTnHFgirdftlW’Jrf- (lf* I*</p>
+<p>Herein research favours the view that in the afg]Y?fT% there is i hi: norm laid down for the language spoken in the higher circles of thi</p>
+<p>2. Jaimim Sutra, III 3. i ocuily of thr i cried.— V. S. S.</p>
+<p>-/-y Direct mention, a mere indicatory mark, a sentence, context, order or place of mention and etymology, when any of these circumstances referring to the same text lead to inconsistent conclusions, every following circumstance is weaker than every preceding one and thus must yield to it.” )</p>
+<p>The most direct, and the most important contributions, however, to the Vedic exegesis are by the great UPUTmTi, is a detailed commentary on the Rigvcda trf^TTT which is preceded by a very informing and learned introduc­ tion.</p>
+<p>UUm was the minister of PRD?, the King of fWuDTT now lying in ruins, near Hampi on the 1 ungabhadra river, in the Bellary district.</p>
+<p>J®’ and sffifT who succeeded him, were brothers, who threw off the Mahomedan yoke and founded the empire of firsuWI't' about the middle of the 14th Century A . D.</p>
+<p>It was under the patronage of these princes that UPT0! and his brother tfW , who was looked upon as Guru by the princes, did all their literary work and inaugu­ rated a period of great literary activity.</p>
+<p>also wrote a commentary on the YrfT*! STS I and anTcrW , on the cUTTfUf trikai" and soon.</p>
+<p>Jf.vDf afterwards called</p>
+<p>?7WT is the author of the well-known TUtTYWTfnT or a compendium of all the philosophical systems, as well ns of 1*' [?fl the most popular metrical treatise op #frr- rr^sr</p>
+<p>In the *UfPPT^TST, the commentary on the Rigveda flnpij has paraphrased each and every word in the text, pointing out all grammatical peculiarities, giving etymological deri­ vation* of difficult and new woros where possible, at the aame time explaining the liturgical application of each and ;C every "verse.</p>
+<p>That this commentary of fTT^ viewed ^ToQrstandpoint is full of defects cannot be denied.1 him, the Rigveda, along with all other so called cpnonical works called the Veda, was a holy book, a store of wisdom, secular and philosophical, whose authority was not to be questioned.</p>
+<p>Every word of it was sacred.</p>
+<p>Naturally he could not entertain the idea of applying the rules of higher criticism to it, which were admissible only in the case of human compositions. And again, the theological point of view swayed very strongly with em-H.</p>
+<p>The ff^RTTs mainly dean with ritual, or at least were meant for application to ritualistic ceremonies and throughout his work one can easily detect the theological bias. A t the beginning of every hymn flTW, before commencing to paraphrase the actual text, first states the name of the sacrifice or the offering to which the hymn or its verses arc subservient or at which they are to be recited.</p>
+<p>Coming to actual textual explanations, we receive the impression that no living tradition relating to Vedic exegesis the’ e was in the time of flTT'T.</p>
+<p>When a word is obscure, he generally proposes more than one explanation, without, showing his preference for any one of them.</p>
+<p>Sometimes he has recourse to curious devices in such cases of difficulty, e. g. giving one case form the meaning of another, or con­ necting a verb with a subject without agreement in point of person or number.</p>
+<p>(or the doctrine that a root &gt;'an have more than one meaning) is brought in by him to</p>
+<p>Compare aluo Macdonell on "The principles to be followed in Irnmln'in^ lho Kif. -cda ’ in *bc Bhandarltar Commemoration Volumt. p0. G I'.—V.S.S. f^ v ^ ^ r je / his purpose times without number.</p>
+<p>Then sees no objection to explaining words in an isolated manner, without caring to see whether the particular mean­ ing which he assigns to the word in the. particular passage holds good in other similar passages where the word occurs in a similar connection.</p>
+<p>Like ^TT^, he depends mainly on etymological derivations, and he has no scruple to take as implied or understood any word or words to complete the meaning of the sentence.</p>
+<p>H e frequently refers to the iAvTftT, passages from the ^WTs and aTTU^I^s; and as a rule he quotes fully the explanations of *TT^P, wherever possible, beginning with the remark</p>
+<p>The Vedic myths he explains in the light of later ideas with whose influence, of course, he ia strongly imbued.</p>
+<p>So also, while explaining the occasion of certain hymns, BTW quotes legends which are absolutely incongruous with the spirit of the Rigveda.</p>
+<p>One instance would suffice to show’ that the meaning of the hymns was altogether iorgotten or most completely mis­ understood in later times.</p>
+<p>O f course is not to be held solely responsible for this, as this sort of misunderstanding had commenced even as early as the *13^3. In hymn X. 121. beginning with fifUnppT: tigqhcUsr, the refrain of every verse is •SB# fc.v-T fWMI P-m, which literally translated, should mean, “ W hat god should we worship, with an offering or obla- HonV'— a simple and perfectly natu.al question. vcarning of the human heart to search after that god who. being the beginning of the world, and the first genn and the shape, of all life, reveals himself all over in nature. sees the divinity in its manifestation nowhere, now there* elsewhere and again he always asks, doubting. ^ longing,</p>
+<p>Who is this god ,o whom „ e present our ottering ■</p>
+<p>N ow let us see how m m has explained the word m k !n the very introduction to the hymn, he remarks ^STwrftW srsmra^rcrr.</p>
+<p>Every hymn, nay, every verse, having reference to a sacrifice, must have a deity.</p>
+<p>In order to discover a deity where no deity existed, the most extraordinary objects, such as drum, stones, plants, were raised to the artificial rar 1. of deities.</p>
+<p>In accordance with the same system, fTFT7! here (and he has the support of the *mor8,) unmindful of the longing &#36; t poet tor the unknown God exalts e, alia the interrogative nronoun itself to the rank of a deity and y and acknowledges a god ln h,S cornniei'tary on the first verse, he remarks:—</p>
+<p>3TT « : ^ri*n% t in r#</p>
+<p>Thus we have here four different emanations.</p>
+<p>The idea that these ancent hymns were written simply for the sake o their sacrifices and that whatever interpolation they though</p>
+<p>-it to assign to these acts must be borne out by the hymns has vitiated the whole system of Indian exegesis. Il mig.it be justified perhaps, if ,t had only been applied to the purely sacrificial hymns, particularly to those which a,e our .1 in m m a of the mm*, and the ^</p>
+<p>But the Rigveda too, has experienced the same treatment at the hands of our commentators, and the stream of tradition flowing from the" J rountain-head of the original poets has, like the waters of the disappeared in the sands of a desert.</p>
+<p>Not only was the true nature of the gods completely lost sight of, but new gods were actually created out of words, which could never have been intended as names of divine beings as we see in the instance just given.</p>
+<p>So far I have pointed out the defects in UPPVs work, viewed from the modern critical standpoint.</p>
+<p>But 1 have not yet told the whole truth.</p>
+<p>There is another side to the picture.</p>
+<p>L et us imagine what the condition of V edic scholar­ ship would haVe been to-day, without this of W T. T h e n o n ly can its full worth be realised.</p>
+<p>1 he great Vedic exegesist of the 14th century has left no word unexplained, howsoever obscure it may be.</p>
+<p>I cannot do better than quote an extract from M ax M uller’s preface to his Vedic Hum'ns; “ It is well-known to them who have followed my literary publications that I never entertained any exaggerated opinion as to the value of the traditional interpretation of the Veda, handed down in the theological schools of India and preserved to us in the great commentary of Silyaua. More than twenty years ago, when it required more courage to speak out than now, I expressed my opinion on that subject in no ambiguous language and was blamed for it by some of them who now speak of S.iyn ia as a mere drag, in the progress of V edic scholarship.</p>
+<p>Even a drag, however is sometimes more conducive to the safe advancement of learning than a whip ; and those who recollect the history of V edic scholar­ ship during the last five ard twenty years know best that</p>
+<p>1, Dart 1, p. xxx. y^lstK .pll its faults and weaknesses, Siyana’s commentary W asL^ a sine qua non for a scholarlike study of the Rigveda. I do not wonder that others who have more recently entered on that study are inclined to speak disparagingly of the scholastic interpretations of Siiyana.</p>
+<p>Th ey hardly know how much we all owe to his guidance in effecting our first entrance into this fortress of V edic language and Vedic religion, and how much even they, without being aware of it, are indebted to that Indian Eustathius.</p>
+<p>I do not withdraw an opinion which 1 expressed many years ago and for which I was much blamed at the time, that Sayan a in many cases teaches us how the Veda ought not to be, rather than how it ought to be, understood.</p>
+<p>But, for all that, who docs not know how much assistance may be derived from a first translation, even though it is imperfect, nay, how often the very mistakes of our predecessors help us in finding the right track ?</p>
+<p>If now we can walk without Sayana,1 we ought to bear in mind that five and twenty years ago, we could not have made even our first steps, we could never at least have gained a firm footing without his leading strings. If, therefore, we can now see further than he could, let us not forget that we are standing on his shoulders.”</p>
+<p>But things have grown much brighter for HHTJf. positive worth is discoveied in work by Vedic scholars like Pischel and Geldner; and in many cases it is WPT&gt;T who bits upon the light and the only right meaning of a word or a passage, though of course no earnest seeker after truth would attach any worth to his grammatical and etymological subterfuges,</p>
+<p>W e may take one instance to</p>
+<p>1. X doubt this very much even to day x'iv. illustrate the truth of this.</p>
+<p>Roth— who was the first to attacK conservative Sanskritists and to assert that any conscientious European exegesist could interpret the Veda better than ■W I-rem ark s that all the Indian commentators explain the word ifrr as ‘ water ’ ; whereas, the word really must mean quite the opposite, i. e, * land.’</p>
+<p>N ow this is not quite correct. N o doubt tfUTW, in many of the passages in the Rigveda where the word occurs, explains it as</p>
+<p>But in X . 27. 21, he explains the word sW tt as 5 ? ^ thereby hitting upon the original meaning of the word even more correctly than Roth himself.</p>
+<p>means ‘ orb, circle’ and is there used to denote, just like the word JP3^ , ‘ region, domain, lands earth ’ as opposed to the ‘ sea or ocean.’</p>
+<p>W hile in his commentary on R V . 1., 163. 1, explains s f m as flTOTUri</p>
+<p>\: in the same verse, however, as it occurs in^° 4. 2. 8. 1. he explains it as av&lt;i?ii'P’H4*11^&lt;?&gt;-11 ^ i and explains it a s l# : TORTO; in m°</p>
+<p>29. 12. In Rigveda V. 55. 5, explains</p>
+<p>&amp; &amp; £ fT ^ :, while in %° 2. 4. 8. 2. as T iig w i</p>
+<p>WcTT 4. 3. 1, O T I says, jrsnf^PTcIT: %cpcTT tro'-tm. In the same way JU-far explains, the wrord in</p>
+<p>13. 53, who never seems to give the meaning of ’ water but paraphrases it always as</p>
+<p>\: while onWT® 3° 11. 44, he says : gft'TRDT^r 'riSJWT Thus we see here, that the meaning which Roth gives io the word gTPI was well known to Indian scholiasts and was accounted for in a more correct manner.1</p>
+<p>It was remarked above that there appears to be no unbroken tradition of Vedic exegesis; and this distinctly follows from the fact that in a large number of cases</p>
+<p>1. See X)ediscfte Studicn, Vol. 1, Introd. p. 6. n^&amp;JVww .wy ^ {Mitoses a number of different derivations of one and the same word.</p>
+<p>H e mentions several schools and works, but unfortunately he does not throw any light upon the exact sources of information of which he makes use in his own interpretation of the Veda.</p>
+<p>Thus he has made use of he also refers to dwr:,. aftrm m :, frrm w:, m m m :-, arrcum:, also mentions ’ ^ snrt ^r?r«T, and ushers in different views with such words as SFT sffiT, ^TTT »JTf, 'BIST?!?'.</p>
+<p>Several other commenatries on the Rigveda are mentioned, but we know nothing definite about them. Thus there are</p>
+<p>'Tftwmtrr, and</p>
+<p>Again'^irnsr in his commentary on the T?I^r. mentions the i fq- Q{ BTPrfad, all of whom seem to be older than WT°r.</p>
+<p>n fh r and 3T7 are the great and equally important commentators on the but we are not concerned with them here except when we have to refer to their inter­ pretation of verses common to both the Rigveda and the Yajurveda</p>
+<p>L E C T U R E V I THE METHOD OF STUDYING THE</p>
+<p>RIGVEDA The method is everything—The object of including Rigveda in the</p>
+<p><em>Scan pages 89–106 of the <a href="https://www.indianculture.gov.in/rare-books/title=Ghate's_Lectures_on_Rigveda/nid=243148">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p90-1">
+<p>(ha9 ibis sense) both in the common speech pod liio Vedic dialect: t&gt;fn* 'like Agni', 'like Indra’, etc.</p>
+<p>The word *T has the sei so of negation in die common speech, and both (i. e. the sense of nega­ tion si 'I comr. o-iiion) in llio Vedic dialect.” —V.s.S.&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-2">
+<p>Xirkutn '. IS,</p>
+<p>See Sarup, op. cit. p. i6f. for explanatory notes -and fomtnei.is on iu.- hove,—V. S S&#160;<a class="footnote-backref" href="#fnref:p90-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>on the other hand, it is very difficult to decide in the</p>
+<p>Snrup,'op. c it. Introduction, p. 72, gives additional reason* foi ass ., ng that Kautsa was a historical entity,—V.S S.&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>The j)f3pjT quotations in the Nirukta have been collected and identified by Gune, B h a n d a r ^ a r C om m em oratio n V o lu m e , pp. 43 ff.—V.S.S.&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-iv-history-of-vedic-studies.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. Lecture IV. HISTORY OF VEDIC STUDIES">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. Lecture IV. HISTORY OF VEDIC STUDIES
+</div>
+</div>
+</a>
+<a href="the-method-of-studying-the-rigveda.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. THE METHOD OF STUDYING THE RIGVEDA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. THE METHOD OF STUDYING THE RIGVEDA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

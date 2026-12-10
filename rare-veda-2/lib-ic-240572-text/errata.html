@@ -1,0 +1,1557 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-240572-text/errata.html">
+<link rel="prev" href="books-consulted-in-the-preparation.html">
+<link rel="next" href="../lib-ic-241551-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1790a6e2da"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>ERRATA. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#errata_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+ERRATA.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A History of India From the Earliest Times (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i-the-aryan-conquest.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BOOK I. THE ARYAN CONQUEST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-early-civilisation.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II. EARLY CIVILISATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-the-separation-of-the-persians-and-the-indians.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III. THE SEPARATION OF THE PERSIANS AND THE INDIANS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-the-conflict-between-the-aryans.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V. THE CONFLICT BETWEEN THE ARYANS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i-the-aryan-conquest-chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. BOOK I. THE ARYAN CONQUEST · CHAPTER VI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-the-vedic-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII. THE VEDIC RELIGION.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-social-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII. SOCIAL LIFE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-the-rgveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X. THE RGVEDA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. BOOK II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-iiiii-the-lunar-dynasties.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTERS II–III. THE LUNAR DYNASTIES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-the-kast-line.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER IV. THE KAST LINE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-the-yadavas.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER V. THE YADAVAS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-magic-and-medicine.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER II. MAGIC AND MEDICINE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-the-philosophy-of-the-upanisads.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER IV. THE PHILOSOPHY OF THE UPANISADS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aryans-in-southern-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE ARYANS IN SOUTHERN INDIA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-crossing-of-the-vindhya-range.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER II THE CROSSING OF THE VINDHYA RANGE,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-the-history-of-the-yadavas-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER III. THE HISTORY OF THE YADAVAS, THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-the-early-history-of-the-pandavas.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER IV. THE EARLY HISTORY OF THE PANDAVAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-the-imperial-sacrifice.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER V. THE IMPERIAL SACRIFICE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. BOOK II · CHAPTER VI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CHAPTER VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Chapter VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-the-king-s-revenue-and-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. CHAPTER IX. THE KING'S REVENUE AND THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-trade-and-industries.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. CHAPTER X. TRADE AND INDUSTRIES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-social-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. CHAPTER XI. SOCIAL LIFE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iv-chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. BOOK IV. CHAPTER I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-philosophy-of-the-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. CHAPTER II THE PHILOSOPHY OF THE SUTRAS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-iiiii-the-philosophy-of-the-sutras-contd.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. CHAPTERS II–III THE PHILOSOPHY OF THE SUTRAS—(Contd.)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-social-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. CHAPTER IV. SOCIAL LIFE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. CHAPTER V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-e.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX E
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="books-consulted-in-the-preparation.html" class="md-nav__link">
+<span class="md-ellipsis">
+BOOKS CONSULTED IN THE PREPARATION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+ERRATA.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="errata.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+ERRATA.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#errata_1" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#errata_1" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="errata">ERRATA.<a class="headerlink" href="#errata" title="Permanent link">&para;</a></h1>
+<h2 id="errata_1">ERRATA.<a class="headerlink" href="#errata_1" title="Permanent link">&para;</a></h2>
+<p>Page. Line. Incorrect. Correct. 4 and 26/19 &amp; 20| Vindhya Vindhya 49 17 Duties Deities 67 25 Savitrr Savitr &amp;4 13 the ‘to be dropped ) 99 |28&amp; 29 Anarta Anarta 101 31 &amp; 82 ‘the’ &amp; ‘of’ (to be dropped ) 102 15 hiss on his son 108 7 Nahusa Yadu 117 10 younger eldest 198 11; Bharga Bhargabhimi 215 &amp;2 Ksshmir Kashinir » 33 Rochamsna Rochamina 216 31 1 fon from 232 28 no not 261 14 Babylonians Babylonian 262 12 Ekasaanas Ekdsanas 269 2 Anuisgasana Parva) Anuégasana Parva 293 9. essenses essence 293 20 Sankhya Karika Sinkhya Karika 295 1 Sainkhya Sankhya 314 18 Unversal Universal Notes Sudayvmna _| Sudyumna AP. A-p. 4</p>
+<p>Ambairsa I</p>
+<p>Ambarisa</p>
+<p>INDEX</p>
+<p>Ahamyati D2 Abhayada D2 Ahankara 293 Abhijit Ba Ahi 57 Abhikdla 182 Ahichchhatra 209 Abhimina 293 Ahinagu S2 Abhimanyu —-229,81,S2 Ahinara S2 Achhivaka 66 Ahindaka 270 Action 237 Ahiras 218 Adhiratha 200,C4, |. Ahriman 22 Adhvaryu 21,66 Ahuka 199 Adhisimakrsna S82 Ahuramazda 9, 22,23 Adina El Ailadhana 183 Adi-Parva 277 Airyaman 22 Aditi 58, 60, 90 Aitareya Brihmana 22, Adityas 242 25, 85, 101, 127, 135, Administration 241 137, 151, 152, 280 Afringan 21 Aja A7 Agastya 185 Ajaka 2 Agneya 183 Ajamidha 115, 202, D3 Agni 22,52,97 Ajatadatru 281, 284, S2 Agnidh 65 Akkads 28 Agni Purina 108,109 Akrati 218 Agnirasa 207 Akrodhana D6 Agnistoma 129, 308 Akrira B5 Agnivarna A8 Aksauhini 226, 253 Agrahiras 282, 283 Akurvati 188 Agrahayani rites 307 Alambusa 102 grayana 135 Alambusa 231 Agriculture 16,77, 259 Alarka -E1,107 © Ahalya 201, D5 Algebra 2 Amarsa A8</p>
+<p>Angada (son 197, AZ Amatya 251 of Laksmana)</p>
+<p>Angiras 47,52, 61 Amavasu 1,104, 198 Amiavasu E2</p>
+<p>Angirasas 100, 106,140 Ambalika 203</p>
+<p>Angirasa Haritas 91</p>
+<p>Angramainyu 9 Ambarisa I 91, A4</p>
+<p>Anila 114, D2 Ambarisa 100, A8</p>
+<p>Animals 117 Ambarisa I] A6,S1 Ambasthas 113, 218</p>
+<p>Animal Food 78,277</p>
+<p>Aiijana Ad Ambika 203</p>
+<p>Anjasi 32 Amitrajit S2</p>
+<p>Antargiri 215 Axéu Bl</p>
+<p>Antariksa . S2 Amsudhiana 183</p>
+<p>Anu 113, 116, B1, C3 Arhsuinat A6</p>
+<p>Anu 155 Argumati — 32</p>
+<p>Anuha 201, D4 Amulets 144</p>
+<p>Anuratha B4 Amfirtaraya sor</p>
+<p>Anus 4, 40 Ananitra 198, B5</p>
+<p>Anusisana Parva 277 Anaranya A4</p>
+<p>Anuvinda 217, B7 Anarchy 243 Anarta A2</p>
+<p>Apichyas 85, 119, 243</p>
+<p>Aparparyat 183 Anarta (country) 2, 99,315</p>
+<p>Apartiila 182 Anavaratha B4</p>
+<p>Apastamba 305 Anavastaka 134</p>
+<p>Apratiratha 114, D2 Andhaka 198, 204, Ba</p>
+<p>A pri hymns 21° Andhra 2,35, 218, 270 Andira lil</p>
+<p>Apsaras 61</p>
+<p>Aptoryama 129 Anenas 106, Ei</p>
+<p>Aptyas 243 Anenas A2</p>
+<p>Arabs 2, 3 Anenas A6</p>
+<p>Aradvat 112, C2 Anga 203-207</p>
+<p>Arakan 112 Anga 113-116, S1, C4</p>
+<p>Aramati 22 Angada 191</p>
+<p>Armaiti 23 Aranya Kanda 275</p>
+<p>Asura Marriage 265 Aranyak chiefs 217</p>
+<p>Asvamedha 101, 129, 131, Aratta » 112</p>
+<p>240,272, 280 . Aravin D6</p>
+<p>Asvamedhadatta S2 Arbuda 217</p>
+<p>Aésvamedha Parva 277 Arctic rigions 6, 13, e¢ seq</p>
+<p>AéSvatthiman 206, 209, Ardra A2</p>
+<p>237, D5</p>
+<p>Aégvayuiji 134 Arista 100 Aristanemi A4</p>
+<p>Atharvan 21, 52, 61,140 Arithmetic 2</p>
+<p>Atharvaveda 139, et sey Arjikiya 40</p>
+<p>Athrava 21 Arjuna Kirtavirya 108,</p>
+<p>Atiratra 129,308</p>
+<p>109, 121, Bz, S81</p>
+<p>Atithi A7 Arjuna —_200, 205, et seq,</p>
+<p>Atithigva 204</p>
+<p>B7, 82, D7</p>
+<p>Atman 289, 801, 383 Arms 253</p>
+<p>Atomic Theory 302, 303 Army 252, 257</p>
+<p>Atri 103, B1, He Arrows 74</p>
+<p>Atyagnistoma 129 Arsa 265</p>
+<p>Aurva 92 Arsenal 256</p>
+<p>Ava 112 Aryaman 22, 67</p>
+<p>Avanti 200, B7 Aryavarta 313</p>
+<p>Avantis 109, 236 Asamafijas 94, A6</p>
+<p>Avidya 288-289 Asana 298~299</p>
+<p>Aviksit 101,119, A Asandivat 280</p>
+<p>Avyakta 292 Ascetic 309</p>
+<p>Ayati Bl Asmaka 95, A7</p>
+<p>Ayodhya 183 Asoka 284, &#36;2</p>
+<p>Ayodhya Kanda 275 Asramavisi Parva 277</p>
+<p>Ayogava 269 Astaka 105</p>
+<p>Ayogava Sairandhra 269 Astra 254</p>
+<p>Ayu 32 Astronomy 2,19</p>
+<p>Ayu 52 Asuras 23, 24,25,90,95,</p>
+<p>Ayus 104, 106, Bi, Ei</p>
+<p>161, 162 Ayutajit Ba</p>
+<p>Beans 259 Ayutisva AG</p>
+<p>Boef 73 Ayutiyus 82</p>
+<p>Bel 154-156 Ayutiyus Dé</p>
+<p>Bentley 195</p>
+<p>Bhadraratha «64 Babhru 112</p>
+<p>Bhadragrenya 107, 121, Babhru 198, B5</p>
+<p>81, B2 Babhruvahana D7</p>
+<p>Bhaga 67 Babylon 1, 18, 27, 28,</p>
+<p>Bhagadatta 215</p>
+<p>29, 258</p>
+<p>Bhagas 55 Babylonians 261</p>
+<p>Bhigavata 101, 106, 112 Bactrian Greeks 2</p>
+<p>Bhagiratha 94, 118, A6, Badarayana 285, 287 Badhrayasva D5, 201</p>
+<p>Bhigirathi 183 Bahirgiri 215</p>
+<p>Bhajamina 198, 204, B4, Bahlikas 182, 216 Bahu 92, AG</p>
+<p>Bhajamina 200, Ba Bahugava D2</p>
+<p>Bhaji 198, Ba Bahulagva AG</p>
+<p>Bhalandana 101, A</p>
+<p>Bhallita 201, D4 Bahuratha D3 Bakxos 55</p>
+<p>Bhanu 82 Balakasva E2</p>
+<p>Bhinumat A4 Balarima A</p>
+<p>Bhanuratha 82 Bali 54</p>
+<p>Bharadvaja 47</p>
+<p>Bharadvaja 114, 128 Bal 118, 116, &#36;1, C3</p>
+<p>Bharata (son of Dusyanta) Bandhumat Ad Bandi . 269</p>
+<p>114, D2, 81</p>
+<p>Bharata (son of Dagaratha) Banga 118, C4 Banga (country) 116, 217</p>
+<p>176, 179, et seq</p>
+<p>Bharata (Yadava) Bz Baragyz 30, 219</p>
+<p>Bharatas 41, 46, 48 Barbarakas 216</p>
+<p>Bhirga 198, Ei Barley = 17 Baudhiyana 318</p>
+<p>Bhirgabhimi El Bhargas 216</p>
+<p>Boar Incarnation 160 Bhargavas 108</p>
+<p>Boats 17</p>
+<p>Brahma 90, 103, B1 Eg Bhariinda Forest = 183 Bhava (deity) 162</p>
+<p>Brahma . 265 Bhava B4</p>
+<p>Brahmadatta 201, 204, Bhavanmanyu 115, 123,</p>
+<p>&#36;1, D4</p>
+<p>Brahinan 288, 289, 290</p>
+<p>&#36;1, D2 Bhils 35, 220</p>
+<p>Brahman (priest) 66 Bhima 200, 205, ct sey,</p>
+<p>Brahmanachchhamsin 66</p>
+<p>Brihmanas (caste) 68, 135,</p>
+<p>B7, D7 Bhima El</p>
+<p>266, 280, 305, 312 Bhimaratha 107, 121, El</p>
+<p>Brahmanaspati 60 Bhimaratha 122, &#36;1, B3</p>
+<p>Brahma Purdna 93, 111 Bhisma 203, 204, 205</p>
+<p>Brahma Sitras 290 ct seq, 229 et seq, D6</p>
+<p>Brahui language 29 Bhismaka 217</p>
+<p>Brhadiranyaka Upanigad . Bhigtna Parva 277</p>
+<p>166, 171, 287 Bhoja’ 116</p>
+<p>Brhadasva S2 Bhoja 242</p>
+<p>Brbadasva 91, AQ Bhojakata 217</p>
+<p>Brhadbala 280, S1, Sz, Bhojas 109, 198, Bd Bhrgukachchha 259, 261</p>
+<p>Brhadbhinu C4 Bhrgus 41, 52, 61</p>
+<p>Brhadisu D4 Bhujyu 79</p>
+<p>Erhadisu D5 Bhiri D7</p>
+<p>Brhadraja S2 Bhivigravas ~ 231</p>
+<p>Brhadratha S2 Bhivrigravas D7</p>
+<p>Brhadratha D6 Bimbisira 281, 284, S2</p>
+<p>Brhadvasu D4 Bindumati 91</p>
+<p>Brhanmanas C4 Bindusira S2</p>
+<p>Brhant 215 Black Antelope 313</p>
+<p>Brhaspati 60, 103 Blind persons 312</p>
+<p>Brhatkarman S2 Bloomfield 141</p>
+<p>Brhatkarman C4</p>
+<p>Brhatkarman Da</p>
+<p>Chandraketu 197, A7</p>
+<p>Brhatksana S2</p>
+<p>Chariot 17, 75, 254</p>
+<p>Brhatksatra 115, D2</p>
+<p>Charioteers 253</p>
+<p>PRrhatksatra 115, D2</p>
+<p>Charmanvati 209, 217</p>
+<p>Pr hatsamhita 227</p>
+<p>Charvikes 287</p>
+<p>Bride 67</p>
+<p>Chaturanga 118, C4</p>
+<p>Bridges 256</p>
+<p>Chavillikara 281 7 Budha 103, B1</p>
+<p>Chedi 111, 116, 200, 202,</p>
+<p>Budha Ee, Ad</p>
+<p>216, 224</p>
+<p>Buddha (Gautama) 196,</p>
+<p>Chhala A8</p>
+<p>Chhandogya Brahmana</p>
+<p>281, 314</p>
+<p>Buddhindriyas 293</p>
+<p>150</p>
+<p>Bukka I 86</p>
+<p>Chhandogya Upanisad</p>
+<p>165, 168, 171, 172</p>
+<p>China 1, 261</p>
+<p>Caldwell (Bishop) 29</p>
+<p>Chinas 93, 215 4 Cambodia 1</p>
+<p>Chitraka B5 i Camels 219</p>
+<p>Chitrakita 184 \: Caspian Sea 1k</p>
+<p>Chitrangada D6, 203 "2 Caste 68, 69, 70, 106, 136,</p>
+<p>Chitraratha B1 vd 137, 138, 269</p>
+<p>Chitraratha S2 ; Cattle 77,259</p>
+<p>Chitraratha C4 3 Cavalr 253</p>
+<p>Chola 112 " Central Asia 5, 11 i Ceylon 176, 262</p>
+<p>Cholas 215, 261 s Chakravartin 118</p>
+<p>Chunchu A6 y « Chaksus D5</p>
+<p>Chyavana 59 \: eee rations ion Teg</p>
+<p>Chiksusa C3</p>
+<p>Chyavana D6</p>
+<p>Chaldea 1, 139</p>
+<p>Chyavana A2</p>
+<p>Chambal 118</p>
+<p>Chyavana D5</p>
+<p>Champa —-113, 200, C4</p>
+<p>Champa 113, 200</p>
+<p>Clan organisation 42, 43</p>
+<p>Chandala 269</p>
+<p>Cloth 29, 78, 260, 261</p>
+<p>Colebrooke 3, 227</p>
+<p>Chandragupta 227, 284,</p>
+<p>Cosmic principle 290</p>
+<p>Dasyus 26,36, 37, 42, 67, Cosmos 63, 165, ef seg Cough 142</p>
+<p>215, 267</p>
+<p>Davis 228 Cows 259,</p>
+<p>Deaf and dumb persons Creation 63</p>
+<p>- 312 Croll Dr. . 12 Cultivators 312</p>
+<p>Defensive tactics 256</p>
+<p>Destri 68</p>
+<p>Deucalion 228 Dabhiti 37,88</p>
+<p>Deussen (Dr. Paul) 173,. Daitya 9, 108 wQoe tee ste ee</p>
+<p>290 Daiva 265</p>
+<p>Devadeva 105 Daksa 90</p>
+<p>Devaka D6 Daksa 127</p>
+<p>Devaka 199, B4 Dala A8</p>
+<p>Devaki 199, Bd Dama LOLA</p>
+<p>Devaksattra B4 Damaghosa 200, B7</p>
+<p>Devamidhusa B4 Damayanti 266</p>
+<p>Devinika A7 Daimodara I 282, 82</p>
+<p>Devapi D6,202 Damodara II S2</p>
+<p>Devaprastha 215 Danda 90, A</p>
+<p>Devarita A Dandaka 180</p>
+<p>Devarata Ba Dantavaktra 200, 207, B6</p>
+<p>Devas 9,23,24,25,90,95 Daradas 216</p>
+<p>Devatithi Ds Darbhaka 52</p>
+<p>Devavrdha 198, Bd Darva C3</p>
+<p>Devayina 171 Darvas 93, 216</p>
+<p>Devayani Bt DaSaratha I: A?</p>
+<p>Dhanaka 188, Be Dasaratha II 95 et seq,</p>
+<p>Dhanvantari 106, Ei peeks. coin ae oS oa</p>
+<p>113, 182, A7, SI</p>
+<p>Dharma S82 Daégaratha B3</p>
+<p>Dharma C2 DaSaratha Jataka . 175</p>
+<p>Dharmaketu El Dasarha 101, 111, B3, 81</p>
+<p>Dharmanetra Bi Dasarnakas 216</p>
+<p>Dharmaratha C4 Dasas 26</p>
+<p>Dharma Sitras 305 et seq</p>
+<p>Discipline 307 Dharmavardhana 188 Dharmin S2</p>
+<p>Diseases (varieties of) 143- Dharstakas 99,A</p>
+<p>144 Dhimat 104, Ei</p>
+<p>Dista 100-119</p>
+<p>Diti 61 Dhrsta 90, 99, 109, A</p>
+<p>Divakara 82 Dhrstadyumna 202, 204,</p>
+<p>209, 229, 234, &#36;1, D5</p>
+<p>Divine right of kings 246</p>
+<p>Diviratha C4 Dhrstaketu 202, &#36;1, D5, (grandson of Drupada )</p>
+<p>Divodisa 89 Dhrstaketu (of Chedi) 224,</p>
+<p>Divodisa I 107, 117, 121,</p>
+<p>S1, El Dhrstaketu (Solar.d) A2</p>
+<p>Divodisa IT 121, &#36;1 Dhrstuketu El</p>
+<p>Divodaisa 201, 204,81, D5 Dhrsti Ili</p>
+<p>Divya 198, B4 Dhrta , Cz</p>
+<p>Divyakataka 218 Dhrtaraistra &#36;1, D6, 208,</p>
+<p>Donkeys 219</p>
+<p>204, 205, ef sey</p>
+<p>Draupadi 202 Dhrtavrata C4</p>
+<p>Dravidians 2, 26, 27, 260 Dhrti AG</p>
+<p>Dravidas 218 Dhrti C4</p>
+<p>Drdhanemi D3 Dhrtimat D3</p>
+<p>Drdhasena S2 Dhruva 114, D2</p>
+<p>Drdhagva . A. Dhruvasandhi A8</p>
+<p>Dress 72, 273 Dhimrisva Abd</p>
+<p>Drona 205 et seg, 219, 234 Dhundhumiara 91 ct seq Dhyusitasva A8</p>
+<p>Drona Parva 277 Dice 70</p>
+<p>Drubyu 112, 113, 116,B1, Dilipa I AG Dilipa IZ 95, 118, S1, A7</p>
+<p>Druhyus 4, 41 SAS aren Dilipa D6</p>
+<p>Drupada = 202, 204, 205 Dirghabahu Aj et seq, 81, D5 Dirghatamas 106, Et</p>
+<p>Dubgasana D6, 221, 21 Dirghatamas 123</p>
+<p>Durdama 107, 108, &#36;1, Bz Dirghavenus 262</p>
+<p>Duryaman C2 - Duryodhana D6, 204, 205</p>
+<p>Forests 242</p>
+<p>Four stages of life 307 et seq Dugana 186 et sey Dusyanta 114, D2</p>
+<p>Frédin 22 Duties (of kings) Bll</p>
+<p>’ Fruits 289</p>
+<p>Furs 219 Dvaraka 30, 99, 211 Dvirapala 241 Dvimidha 115, 201, D3</p>
+<p>Gadhi 104. Dvivida 217</p>
+<p>Games 70, 243 Dyaus Pitar 17, 49, 53</p>
+<p>Gandaka 98, 216</p>
+<p>Gindhira 112, 197, 219, Earth 49, 169</p>
+<p>254</p>
+<p>Gandhira 112, C2 Education 105, 270 Eggeling (Prof) 128, 131</p>
+<p>Gindhira princes 281</p>
+<p>Gandhiras 254, 282 Ego 292 Egypt 1, 189, 259,263</p>
+<p>Gandhiri 206 Ekasala 183</p>
+<p>Gandharvas 61, 91, 208, Elephant 259</p>
+<p>220, 265</p>
+<p>Ganga 203 Elephant corps 253 Elphinstone 227</p>
+<p>Ganges 36, 40, 118, 182, Emisa 160</p>
+<p>209, 213</p>
+<p>Garbhadhana 308 Epic poetry 274</p>
+<p>Garga 115, D8 Epics 274-8</p>
+<p>Gargi 166, 167, 266 Europe 6</p>
+<p>Gargyas 115 Exemption from taxation</p>
+<p>Gauri 114</p>
+<p>312</p>
+<p>Gautama 311 Famine 202</p>
+<p>Gautama Haridrumata 137 Fever 141</p>
+<p>Gautama Rahugana 96, 97</p>
+<p>Quotidianus 141</p>
+<p>Genesis 157</p>
+<p>Tertian 142</p>
+<p>Ghatotkacha D7, 211</p>
+<p>Girivraja 182, 216 Flesh 272</p>
+<p>Gobhanu C2 Food 73, 271 Godavari 283, C2</p>
+<p>Harigchandra 92, 127, S81, Godhara 185</p>
+<p>Harita (son of 105 Gold 217, 262 Gomati 40</p>
+<p>Visvamitra) Gomati 188</p>
+<p>Harita (Yadava) 110, B3 Gomedha 73</p>
+<p>Harita (son of Yu- Gonanda I 281, 82 vaniigva ITT) 91, A4 (Jonanda IT 282, Sz</p>
+<p>Harita (son of Rohita) AG Gopatha Brahmana 151</p>
+<p>Haritas Angirasa 91 CGorresio 195</p>
+<p>Harivarnsa 93, 100, 277 Grain 259</p>
+<p>Harsavardhana El</p>
+<p>Haryanga 200, C4 Grama 42 Framadhipati 250</p>
+<p>Haryaégva I A2 (frimani 42</p>
+<p>Haryasva IT A4 Graimar - 285</p>
+<p>Haryasva D5 Gravastub 66</p>
+<p>Haryaégva (Videha- Greece 1 dynasty) &lt;A2 Greeks 125</p>
+<p>Haryasva Sl Grhapati 65</p>
+<p>Harigchandra 154 Grhapatni 65</p>
+<p>Hastin 115, D3. Grhya rites 307</p>
+<p>Hastinapura 115, 118, Grierson (Dr.) 11, 88</p>
+<p>182, 208, 222, 280 Grtsamada 47,106, El</p>
+<p>Hastiprsthaka 183 Gudar 283</p>
+<p>Hataka 216 Guha 184</p>
+<p>Haug (Dr.) 21-81 Gurjaras 2</p>
+<p>Haviryajnas 308</p>
+<p>Haya 108, B1</p>
+<p>Heeren (Prof.) 49 Haihaya 108, Bi</p>
+<p>Hema C3 Rane een Se Haihayas 2, 92, 105, 108,</p>
+<p>Hemachandra 102, A5</p>
+<p>118</p>
+<p>Herambakas 217 Hari 73</p>
+<p>Hermit 309 Hanuman 189</p>
+<p>Hewitt 29, 125-9 Harihara 86</p>
+<p>Tran 11 Hidimbi . 211 Himalaya ‘118, 197</p>
+<p>Travat D7, 231 Hindukush (Mts.) 11</p>
+<p>Tron 17, 262 Hiranyanabha 204, &#36;1, A8</p>
+<p>Irrigation 77, 259 ’ Hiadini 183</p>
+<p>Ishtar 155</p>
+<p>Isti 21 Hoernle (Dr ) 87 Horses 219, 220, 259</p>
+<p>Iévara 296, 297, 298 Hospitality 308</p>
+<p>Igvara Krsna 291 Hotr 21, 65, 66</p>
+<p>Ivory 258</p>
+<p>Izdubar 154 Houses 69 ne eee ere Hrdika B4 Hrasvaroman A4 Huns 2,5</p>
+<p>Jabala . 137 Hunter Sir W. 2,26</p>
+<p>Jacobi (Prof.) 81</p>
+<p>Jahnu 104, 120, &#36;1, E2 Ice Age 12</p>
+<p>Jahnu D6, 202 Thering 15,19, 164</p>
+<p>Jaimini 285-7 Jjashne 21</p>
+<p>\~ JSaimini 276 Iksvaku 90, A</p>
+<p>Jamadagni 104, 105, St lla K2</p>
+<p>Jambuprastha 183 Tlavila A7</p>
+<p>Janaka (the Videgha) 96, Tlavila AS Lisa 137</p>
+<p>Janaka (father-in-law Imperial sacrifice 214 e sey of Rama) 177 Imperishable Being 167</p>
+<p>Janaka (Magadha d.) S2 Indigo 289</p>
+<p>Janaka (Kashmird) S82 Indra, 22, 45, 55, 161</p>
+<p>Janamejaya (Dista’s Indrajit 190 et seq</p>
+<p>" line) 102, A5 Indraprastha 213, 215</p>
+<p>Janamejaya (Piru’s son) Indriyas 289</p>
+<p>114, D2 Tndrota 204</p>
+<p>Janamejaya C3 Indus 40, 218</p>
+<p>Janamejaya D6 Infantry 253</p>
+<p>Janamngjaya (g. grand-</p>
+<p>Ksemadhanvan 87 Krmi C3, 113</p>
+<p>Ksemaka 280, 82 Krmila 118</p>
+<p>Ksemendra 281 Krostu 110, 117, Bi</p>
+<p>Ksemya S2 Krpa 202, 205, 239, D5</p>
+<p>Ksemya D3 Kyrpi D5, 202, 207</p>
+<p>Ksudraka 82 Kréasva Ad</p>
+<p>Ksupa A Kréasva A5</p>
+<p>Kubera 35 Krsna 82</p>
+<p>Kubha 40 Krsna 119, 204, 224, 228</p>
+<p>Kukura 199, B4</p>
+<p>280, 282, Sf</p>
+<p>Kukkutaka 270 Krta (Solar dyn.) A2</p>
+<p>Kalinda 215 Krta (Son of Visvamitra)</p>
+<p>Kulingas 262</p>
+<p>105</p>
+<p>Kalinga (town) 182 Krta (Dvimidha’s line) 204</p>
+<p>Kulisi 82</p>
+<p>; S1, D3</p>
+<p>Kumbhakarna 191 Krtagni B2</p>
+<p>Kundaka &#36;2 Krtaka D6</p>
+<p>Kuni Ad4 Kyrtangas Be</p>
+<p>Kunte 55 Krtaiijaya 82</p>
+<p>Kuati 200, 206 Krtaratha - A</p>
+<p>Kunti Bl Krtavarman Bz</p>
+<p>Kunti B3 Krtavirya 108, B2</p>
+<p>Kuntibhoja 200, 217 Krti A6</p>
+<p>Kuru -D6, 202 Krti Bi Krtirata Ad</p>
+<p>Kuruhara 288</p>
+<p>Kuruksetra 182 Kytvi 201</p>
+<p>Kurupaiichalas 243 Kramu 40</p>
+<p>Kuruvatss Ba Ksgatriya 68, 69, 136, 266,</p>
+<p>Kuga 197, 204, A7</p>
+<p>280, 305 Ksattradharma Et</p>
+<p>Kusa (Kashmir) 282, 82 Ksattraijas S2</p>
+<p>Kusa E2 Ksatravrddha 106, 118,E1</p>
+<p>Kuégadhvaja 178,198, Ad Ksemadhanvan A7</p>
+<p>Kuéigra D6 Kugamba E2 Kuganiibha Ka</p>
+<p>Macdonell (Prof.) 39, 62, Kuéasthali 99</p>
+<p>63, 67, 68 Kusika 45</p>
+<p>Maddhiras 216 Kutikostika (river) 183</p>
+<p>Madgur 269 Kutsa 37,39</p>
+<p>Madhava (the Videgha) Kuvalayasva AQ</p>
+<p>97,98 Kuyava 382</p>
+<p>Madhu 109, B2</p>
+<p>. Madhu B2</p>
+<p>Madhu B2</p>
+<p>Madhuchchhandas = 105 Lake-dwellings © 18</p>
+<p>Madhyadega 87, 88 Tiakgmana 176 e¢ seq A7</p>
+<p>Madhyamakeya 218 Land 249</p>
+<p>Midhyama 83 Lanka 187</p>
+<p>Madra (country) 218 Lassen 19, 259, 263</p>
+<p>Madraka C3 Lava 197, AZ</p>
+<p>Madranabha 270 Lava (Kashmir dynasty)</p>
+<p>Madras 93, 211, 237</p>
+<p>282, &#36;2</p>
+<p>Magadha 269 7 Lavana 196</p>
+<p>Magic 133 et seq Lead 262</p>
+<p>Magistrate 251 Lenormant 263 Lesa - Ei</p>
+<p>Mahabharata 4, 32, 107, Levara 282</p>
+<p>175, 267</p>
+<p>—date of the—227 Linga Purina 11k</p>
+<p>Mahabhasya 285 Liquor 73, 272</p>
+<p>* Mahabhoja 198, Bd Lohita 216</p>
+<p>Mahadhrti —A4 Lohitya 183</p>
+<p>Mahimanas C3 Lolora 282</p>
+<p>Mahamani C3 Lomahargana 276</p>
+<p>Mahanandin Sz Lomapada (or Romapade)</p>
+<p>Mahaprasthanika</p>
+<p>208</p>
+<p>Parva 277 Ludwrig 79 Lunar Mansions 148, 162</p>
+<p>Maharoman - A4 Mahasvat As</p>
+<p>Maru A2 Mahivirya A2</p>
+<p>Maru A8 Mahavirya D3</p>
+<p>Maruddha king 217 Mahendra 105</p>
+<p>Marudeva : &#36;2 Mahettha 218</p>
+<p>Maruts 58 Mahidharas - 216</p>
+<p>Marutta 101,119, A3,S1 Miahisikas 93</p>
+<p>Marutta C2 Mahismat 108, Bl</p>
+<p>Matarisvan 52, 68 Maihismati 207</p>
+<p>Mathura =—-196, 197, 204, Maireyaka 269</p>
+<p>214 Maitrivaruna 66</p>
+<p>Matinara 114 Maitreya Brihmana 202</p>
+<p>Matriarchal system 32 Maitroyi 166, 266</p>
+<p>Matsya Avatara 153 Malabar 29</p>
+<p>Matsyagandha 276 Maladas 216</p>
+<p>Matsya king 217 Malajas 176</p>
+<p>Matsya princes 229 Malavas 2, 218</p>
+<p>Matsya Purina 99,111, Malini 182</p>
+<p>112, 201, 280 - Manas(Mind) 293, 301, 8038</p>
+<p>Matsyas 41, 183, 211, Manasyu D2</p>
+<p>216, 224 Mandarichala 200, 262</p>
+<p>Mattamayiras 218 Maudhatr 91, 118, A4, S1</p>
+<p>Mattiuaza — 82 Manduka 216</p>
+<p>Maudgalya Brabmanas Mango trees 259</p>
+<p>201 Manjugrima 217</p>
+<p>Mauneyas 91 Mana Sarovara 216</p>
+<p>Mausal Parva 277 Manthara 179</p>
+<p>Max Muller 4, 19, 33, 40, Mantri 2Al</p>
+<p>81, 285, 291 Manu 90, 118, 153, A2</p>
+<p>Medhatithi 114, D2 Manu Smrti 9,10</p>
+<p>Medhivin S82 Maricha 176, 186</p>
+<p>Medicine 2, 106, 107, 139 Markandeya Purana 101</p>
+<p>Mogasthenes 8 Marriage 32, 67, 265</p>
+<p>Mehatnu 40 seperti:</p>
+<p>Mules 219 Meru (mt) ~ 90, 220, 262 Metals 18, 261</p>
+<p>Musk 220 Metres . 85</p>
+<p>Muslin 29 Mevas / g</p>
+<p>Mutibas 35 Military tactics 256 Minaratha AG</p>
+<p>Nabanazdista 100 Mitani 82</p>
+<p>Nabhiga 90, 100, A8 Mithila 97,177</p>
+<p>Nabhaga —~ A6 Mithra 22,53 °</p>
+<p>Nabhiga 100, Ad Mitra —«-- 22, 53, 61, 161</p>
+<p>Nabhiga 101, A3 Mitrasaha 94</p>
+<p>_ Nabhanedistha 100 Mitriayu D5, 202</p>
+<p>Nabhas AZ Mlechchhas 218, C2</p>
+<p>Nagas 34, 91 Moats 256</p>
+<p>Nahusa 106, 108, 118, B1, Modak - 227 Modapura 215</p>
+<p>Naksgatra 19 Moksa . 289</p>
+<p>Nakula D7</p>
+<p>Nala 94, 266, 273 Mongols 5</p>
+<p>Nala 110, B1 Money lenders 312</p>
+<p>Nala A7 Monkey kings 217 Monogamy 67</p>
+<p>Nanda 227 Months 149</p>
+<p>Nanda 284, S2 Mookerji Radhi Kumud</p>
+<p>Nandivardhana A2</p>
+<p>Nandivardhana &#36;2</p>
+<p>262</p>
+<p>Nandivardhana S2 Morlot (Mr) : 14 Mountains 169</p>
+<p>Nara (Solar) A</p>
+<p>Nara D3 Mrdu S82</p>
+<p>Nara 118, C3 Mrttikivati 117, 198 Muchukunda 90, A4</p>
+<p>Narisyanta 90, 99, A2</p>
+<p>Narisyanta A3 Mudgala 201</p>
+<p>Narmada 30, 92, 117, 118, Muir (Dr.) 51, 57, 70, 71</p>
+<p>217 Mijavat 36</p>
+<p>Natas: 217 Milaka ' 95, AZ Naubandhana 36</p>
+<p>Nizir 156 Navaprabhraméana 36</p>
+<p>Noah - «157 Navarastras 118</p>
+<p>North Pajichila 115 Navaratha Bs</p>
+<p>Nrchaksus 82 Navigation 17, 29, 30</p>
+<p>Nrga (son of Manu) 90, A. Nedistha 90, 100, 101, A</p>
+<p>Nrga (son of Usinara) 113, Nestr 65 New and full moon rites</p>
+<p>Nrpanjaya D3</p>
+<p>Nrpanjaya S2</p>
+<p>307 Nicha king 217</p>
+<p>Nrpévali 281 Nichakru 280, S2</p>
+<p>Nyaya System 285, 299 Nichyas 35, 119, 243 Nighna 119, BS</p>
+<p>Ocean 51 Nikumbha A Nila - 201, D5, 201</p>
+<p>Odin 55 EMT tes ae annem Nila 217,</p>
+<p>Offensive tactics 258</p>
+<p>Ornaments 72 Nilini 201</p>
+<p>Oxen 259 Nilmata Purina 281 Nimi 90, 96, 118, Al Nimi B4</p>
+<p>Padarthas 803 Ninib 156</p>
+<p>Padmamihira 281 Nipa 200, 201</p>
+<p>Padmivati 284 Niramitra D7</p>
+<p>Pahlavas 2, 98 Niramitra (Lunar dyn) S2</p>
+<p>Paila 276 Niramitra (Magadha dyn)</p>
+<p>Pain 291</p>
+<p>Paigicha marriage 265 Nirukta 80</p>
+<p>Palaka 82 Nirvrti B3</p>
+<p>Palestine 27 Nisidas 35, 119, 184, 216</p>
+<p>Pilita 110, B38</p>
+<p>218, 238</p>
+<p>Pajichakarpasa 208 Nisadha A7</p>
+<p>Paiiohila (C) 182 Nisadha 94</p>
+<p>Paiichala kings 216 Niyoga</p>
+<p>Paiichilas 115, 118</p>
+<p>266, 268</p>
+<p>Pagunadmpati 162 Pajichanada 218</p>
+<p>Patala 29,30,119 Pafichavirnéa Brihmana</p>
+<p>Pataijali 285</p>
+<p>156</p>
+<p>Pater Familias 264 Pandavas Ch. V et seq S1</p>
+<p>Patriarchal system 65,264 Pandu D6, 203, 205 Pandu Saupiks 270</p>
+<p>Pauravas 218</p>
+<p>Payment in kind 249 Pandya kings 217</p>
+<p>Peacocks 28,263 Pandyas 112, 211, 218,</p>
+<p>Pearls 217, 262</p>
+<p>225, 261, 262</p>
+<p>People 243 Panini 175-285</p>
+<p>Period of studentship 307 Panis 79</p>
+<p>Physician 80 Para D4</p>
+<p>Pippilaka ants 220 Para 1138</p>
+<p>Pigacha 34,144 Para D4</p>
+<p>Pitryina 171 Para C4 Paradas 93</p>
+<p>Plants 143</p>
+<p>Pliny 3 Parameksu C3</p>
+<p>Polyandry 264 Parisara 208, 276</p>
+<p>Polygamy 264 Parasava 269</p>
+<p>Polytheism 140 Parasurima (Rima) 104,</p>
+<p>105, E2, Si</p>
+<p>Potr 65,66</p>
+<p>Prachetas 112, C2 Paravrt 110, B2</p>
+<p>Praczhinvat 114, D2 Pargiter 108 Pariksit D7</p>
+<p>Pradaras 262</p>
+<p>Pradyota § 280,284, S2 Parikgit (son of Abhi-</p>
+<p>Pragijy otisa 215 manyu) 276, 279, S2</p>
+<p>Praigvat 183 Paripatra A8</p>
+<p>Prajapati 23 Paripatra mts 313 Pariplava 52</p>
+<p>Prajipatya Parisads 271</p>
+<p>“Prakrti 292 Parnas 117, 198</p>
+<p>Pralamba (town) 182</p>
+<p>Pralayas 294 Parusni 36, 40, 41 Pastimes 70,273</p>
+<p>Praminas</p>
+<p>287 Pramati 198</p>
+<p>Prgata 202 Pranfigu 90,99, AS</p>
+<p>Prgni 58 Praméu A8</p>
+<p>Prsni B5</p>
+<p>Prtha 200, B7 Priniyama 298 Prasena 199, Bd</p>
+<p>Prthivi 49 Prasenajit 104</p>
+<p>Prthu AQ Prasenajit 120, &#36;1, A4</p>
+<p>Prthu D4 Prasenajit &#36;2</p>
+<p>Prthudina Bi Prasensjit S2</p>
+<p>Prthujaya Bl Prastotr 66</p>
+<p>Prthukarman Bi See toe mt Ee Prasugruta A8</p>
+<p>Prthulakga Cx</p>
+<p>Prthukirtti Bl Pratardana 107, 117, E1,</p>
+<p>Prthurukma B38 Pratibandhaka A</p>
+<p>Prthusena D4 Pratihartr 66</p>
+<p>Prthusravas Bi Pratikgattras B4</p>
+<p>Prthusravas 110 Pratipa 204, S1</p>
+<p>Prthuyasas 181 Pratipa D6</p>
+<p>Psychie principle 290 Pratipakga . El</p>
+<p>Pulinda (country) 216</p>
+<p>Pulindas 85,217 Prativindhya D6 Prativindhyas 215</p>
+<p>Pulkasa 270 Prativyoma 82</p>
+<p>Pulse 289 Pratt 227</p>
+<p>Pumsavana 308 Praudha Brahm-na 150</p>
+<p>Punarvasu B4 Pravira D2</p>
+<p>Pundarika A7 Pravira D5</p>
+<p>Pundra 118, C4 Precious stones 28,220,262</p>
+<p>Pundra (country) 113, 211 Prisons 241</p>
+<p>- 116, 217 Prometheus 274</p>
+<p>Pundra 35 Prsadasva A3</p>
+<p>Punyajanas 99 Prsadagva Ad4</p>
+<p>Parandhi 67 Prsadhra 90,91, A3</p>
+<p>Puranjaya 90, A2 Pragastr 66</p>
+<p>Puranjaya C3</p>
+<p>Raji 106 Purohita 44,241</p>
+<p>Rajyavardhana A(3) Piru 111,113,116, Bi, D2</p>
+<p>Raksasa Marriage 265 Purujanu D5</p>
+<p>Raksasas 33, 176, 186, Purukutsa 91,92,A4, &#36;1</p>
+<p>189 Purumidha D3</p>
+<p>Rima 174 et seg, S1 Puriravas 103,153, B1, H2</p>
+<p>Ramakgiri 218 Parus 4,40,43</p>
+<p>Raman 155 Purusa 4, 40, 43</p>
+<p>Ramathas 218 Purusidas — 218</p>
+<p>Ramiyana 4, 174—6, Purusamedha 129, 133</p>
+<p>274—~6 Parva Mimaimsa 285—7</p>
+<p>Ramayana (date of the) 195 Puskara 197, A7</p>
+<p>Rambha 106, El Puskara 218</p>
+<p>Rananjaya S2 Puskariivati 197</p>
+<p>Rantideva D3 Puskarin D3</p>
+<p>Rantindra .114, 120, 81, Puspavat Dé Pusya A8</p>
+<p>Rasi 11, 40</p>
+<p>Rathitara A3 Radha 200</p>
+<p>Rathwi 21 Raghu A?</p>
+<p>Raudrasva D2 Raghu 110, B1</p>
+<p>Ravana 187 _ Rahula 82</p>
+<p>Reha 82 Raivata 99, 259, A</p>
+<p>Rehika 104 Rajadhidevi 200, B7</p>
+<p>Revata 99, 117, A2 Rajagrha 214, 281</p>
+<p>Revati A2 Rajanya 68</p>
+<p>Reveda 4, 7, 8,14, 77, 79, Rajapati 216</p>
+<p>80, 81, 86, 97, 162 Rajas 293</p>
+<p>Rhys (Prof.) 6 Rajasiiya 101, 129, 130,</p>
+<p>Rice 32, 259</p>
+<p>214</p>
+<p>Ripunjaya 281, 82 Rajatarahgini 3, 281</p>
+<p>Risley (Sir H.) = 27, 88 Rajaivali 196</p>
+<p>Ritualism 126 Rajendralal Mitra 73, 299 Ritujit A4</p>
+<p>Sidhyas 243 River crossing 249</p>
+<p>Sagara 93, 94, 117, 118, Rjigvan 37</p>
+<p>A6, S1 Rjraéva 59</p>
+<p>Sahadeva D7, 206 Rksa I 202, 204, 91, D6</p>
+<p>Sahadeva A5 Rkga IT D6</p>
+<p>Sahadeva D5 Rochamana 215</p>
+<p>Sahadeva (Solard.) &#36;2 Rohitigva 121, Ad, S1</p>
+<p>Sahadeva (Magadhad.) S2 Romans 125</p>
+<p>Sahadeva Ei Romapida 111, B3</p>
+<p>Sahaiiji Bl Rome 1</p>
+<p>Sahasrajib 108, 117, BL Rsikas 216</p>
+<p>Sahasrajit B4 Rta AG</p>
+<p>Sahasrinika 284, S2 Rteyu D2</p>
+<p>Saibya 110° Rtuparna 94, 122, &#36;1, A6</p>
+<p>Saibyas 113 Rubies 217 inyas 115 Ruchiradhi D3</p>
+<p>Sairisa 218</p>
+<p>Sikala » 218 \~ Ruchiragva D4 Rudra 58, 161</p>
+<p>Sikala dwipa 215 Rukmakavacha B3</p>
+<p>Sakala éakha 85 Rukmesu B2</p>
+<p>Sakas 5, 98, 117, 216, 218 Ruruka AG</p>
+<p>Saktri 94 Rusadgu BL</p>
+<p>Sakuni 99</p>
+<p>Sakuntala 114</p>
+<p>- Sikya 284, S2 Sabaras 35</p>
+<p>Sal Forest 183 Sabhinara C8</p>
+<p>Sala D7 Sabhi Parva 277</p>
+<p>Salmali 182 Sachinara S2</p>
+<p>S‘alvas 93 Sacritice 17, 271</p>
+<p>Salya 225, 230, 234, 287, Sacrificial system 124, et seq, 151 et seq</p>
+<p>2389 Sadanira 98</p>
+<p>Salyakartan 183 Sadagva D4</p>
+<p>Salya Parva 277 Samainda 217</p>
+<p>Sarasvati (river) 40, 41, Samara 201,D4</p>
+<p>218 Samaveda 81,124</p>
+<p>Sarasvati (goddess) 162 Sambara 38</p>
+<p>S‘arloda (river) 220</p>
+<p>S’armakas 216 Sambhita A4 Sarhhatigva A4</p>
+<p>S/armistha Bi S’amika 279</p>
+<p>Sarpas 93</p>
+<p>Sarpabali 134 S’amina B4</p>
+<p>Sirvabhauma D6 Sannatimat D3 Sampira D4</p>
+<p>Sarva Dargana Sarhgraha</p>
+<p>285 Sarvarana D6</p>
+<p>Sarvakima A6 Samyati, Bl</p>
+<p>Sarvamedha 129-133 Samyati D2</p>
+<p>Sarviinukramani 85 Sandalwood 258</p>
+<p>Sarvatraga D7 Saiijaya A4</p>
+<p>Saryati 90, 99, 258 dafijaya A6 Saiijaya &#36;2</p>
+<p>Sagabindu 91, 110, 120, Sajijaya El</p>
+<p>B1, Si</p>
+<p>S/asvata 90 Sanjayanti 218</p>
+<p>Sisvata A6 S’ankhanabha A8</p>
+<p>S‘atadyumna AA Sankhya philosophy 285,</p>
+<p>Satajit Bi</p>
+<p>287, 291, ct seq</p>
+<p>S/atajit B4 Sankhya Karika 291, 293</p>
+<p>S‘atananda 201, D5 Sankbya Pravachana 291</p>
+<p>S/atanika I 280, 92 sankhya Sidra 291</p>
+<p>S‘atanika IT S2 Sankhya Siitras 291</p>
+<p>S’atinika D7 Sankrti D3 Sannati 107, El</p>
+<p>S‘atanika 82</p>
+<p>S’atayus E2, 104 S‘antanu 201, 202, 204, Dé S‘inta 118</p>
+<p>Satrughna 176, 197,204, Santardana B6</p>
+<p>Sattrajita 199, Bd S‘anti Parva £77</p>
+<p>Sattva 293 S’aradanda river 182</p>
+<p>Satvata 204,91, B4 Senajit 7 S2</p>
+<p>Satvatas 224 Serpent 45</p>
+<p>Satyadhvaja A4 Serpent worship 28 "3 Satyadhrti 201, D5, 2t S’esa, 28 . Satyadhrti (Solar) A2 Setu 112 Satyadhrta De Shamash 155 a Satyajit 208. Shawls 219, 273</p>
+<p>Satyajit (Pafichila) 235 Shumir and Akkad 18, Po</p>
+<p>Satyajit . S2 4</p>
+<p>Satyaka 199, BS Sibi 118, 218, C8 Satyakima 137 Sifa 32</p>
+<p>Satyakarman C4: Sighra A8</p>
+<p>Satyaketu EL S‘ikhandin 232, 238</p>
+<p>Satyaki 199, 224 ih cloth ot</p>
+<p>Satyaratha A6 ver</p>
+<p>Satyarathi AG Simantonnayana 308</p>
+<p>Satyavati — 104, 2 Sehapura ; ny ! Satyavati "903, 276 indhu 29, 211, 258, ¢</p>
+<p>Satyavrata § (Triganku) i (See ane under Tacs)</p>
+<p>92, 121, Ad, SI ir wipa Bs Saudisa 94,95, AG Shit te Ds</p>
+<p>Saudisa D5 ie,</p>
+<p>S’aunaka (Indrota Daivapi) opal 9, 708, 8, a</p>
+<p>230 Sisupa » 220,</p>
+<p>S/aunaka 276 me 69 wre i } S/aunaka Et Site yus , Be</p>
+<p>. Saundikeyas 109 Sky 17, 169</p>
+<p>Saupake 270 Sodagin 129 - Sauptika Parva 277 Solomon 28, 263</p>
+<p>Sayana 86 Soma 108 7 Schlegel 274 Soma 57, 61, 74 \: Senabindu 215 Soma 129, 81 ‘ Senajit D4 Somadatia 102,51, Ad</p>
+<p>Sthalipaka 134 Somadaitta D7 Somadheyas 216</p>
+<p>Sthanumati 183 Somaka D5</p>
+<p>Stolen property 312 Somapi D6</p>
+<p>Stone axes 27</p>
+<p>Story of the Flood 153-160 Somayajnas 308 Soul — 105</p>
+<p>Strabo . 3</p>
+<p>Stri Parva 277 South Pajichila 115</p>
+<p>Subahu 197, AZ Spikes 256</p>
+<p>Sia mei S‘raddha 307</p>
+<p>Subahu 216</p>
+<p>Subala S2 Sravanakarma 134</p>
+<p>Subbiluliuma 82 S‘ravasta 91,4</p>
+<p>Subhadra 234 Sravasti 91</p>
+<p>Subhisa Aé6 S‘rauta rites 308</p>
+<p>Subrahmanys 66. S'renimina 216</p>
+<p>Suchandra AS Sriijaya AS</p>
+<p>S’achi &#36;2 Srijaya C3</p>
+<p>Suchidratna &#36;2 Srijaya 204, &#36;1, Ds Sriijayas 41</p>
+<p>Sudimi 215</p>
+<p>Sudaman 182 Srrotriya 312</p>
+<p>Sudargana As S‘ruta 94, AG</p>
+<p>Sudas 39-41 S'ruta A6</p>
+<p>Sudasa D5 S’rutadeva 200, B6</p>
+<p>Sudasa - A6 S‘rutakrman D7</p>
+<p>S‘uddhodana 82 Srutakirtti 200, Be</p>
+<p>' Sudesna 222, S'rutanjaya S2</p>
+<p>Sudeva A6 S’rutagsoma D7</p>
+<p>Sudeva S1 S'rutasravas Ds</p>
+<p>Sudhanus D6, 202 Srutavat 82 brutayus E2, 104</p>
+<p>Sudhanus D6</p>
+<p>Sudhanvan A6 S'rutayus Ad State 241</p>
+<p>Sudhrti A3 State Council 251</p>
+<p>S‘adras 68, 136, 151, 152, Stein (Dr) 283</p>
+<p>215, 218, 267, 305, 312</p>
+<p>Sun 58, 90, 169 Sudyumna D2</p>
+<p>S‘unahotra 106 Sugriva 88 et sey</p>
+<p>Sunahsgepa 105, 127,81, E2 Submas 118, 116, 215,</p>
+<p>Sunaka 108</p>
+<p>217</p>
+<p>Sunaksattra S2 Subma 118, C4</p>
+<p>Sunaya AG Suhotra De</p>
+<p>Sunaya * &#36;2 Suhotra _ Ee</p>
+<p>Sunika Qt Suhotra D3</p>
+<p>Sunita “&#36;2 Suhotra D7</p>
+<p>Sunitha EL Sujiti B2</p>
+<p>Sunitha Sz S'uka 201, 276</p>
+<p>Supirsva D3 Suketu Et</p>
+<p>Suparsva 216 Suketu A2</p>
+<p>Supirsva A4 Sukhabala &#36;2</p>
+<p>Supratika &#36;2 Sukrti D4</p>
+<p>Supratipa Sz Suksattra S2</p>
+<p>S‘tra B4 Sukumira 216</p>
+<p>Stra 200, BG Sukumira El dira 109, Bg Sukumira 217 Sumilya S2</p>
+<p>Suri (wine) 73, 272 -</p>
+<p>Surabhi Pattana 218 Sumana 101 diirasena - 109, Be Sumanas Ad</p>
+<p>Strasena, 197, A7 Sunantu 276</p>
+<p>Sarasena 217 Sumantu E2 Sumati 102, A5</p>
+<p>Suragtra 218</p>
+<p>Suraths D6 Sumati D3</p>
+<p>Suratha 2 Sumati (of Vaisali) 203, 51</p>
+<p>Surendra 288, S2 Sumati . §2</p>
+<p>Surrippaka 154 Suunitra 198, B5</p>
+<p>S’irpanakha 185 Sumitra &#36;2 poy</p>
+<p>Surpéraka 30, 258 Sumitra 176</p>
+<p>Sirya 53 Sunitra 217 Sumitra 280</p>
+<p>Taittiriya Upanigad 170 Susandhi A8</p>
+<p>Taksa 197, AZ Susinti D5</p>
+<p>Taksaka 279° Susartu 40.</p>
+<p>- Takgaéila 279, 197 Susena &#36;2</p>
+<p>Talajangha 109, B2 Susoma. 40</p>
+<p>Talajanghas 2, 92, 109 Susrama _ 92</p>
+<p>Talavanas 218 Suéruta A6</p>
+<p>Tamas B3 Suéravas 39</p>
+<p>Tamradwipa 218 Sita 269</p>
+<p>Tamsu 114, D2 Sutapas C3</p>
+<p>Tandya Brah- — Slutudri 36, 40, 45 mana 150 Suvarna S82</p>
+<p>Tanmitras 298 Survarnamani 283</p>
+<p>Tapi 30 Suvarnaroman A4</p>
+<p>Tard 103 Suvira D3</p>
+<p>Tattva Samiisa 291-2 Suvira C3</p>
+<p>‘Taxation 249 Suvrata S82</p>
+<p>. Tejobhivana _ 182° Svahi Bi</p>
+<p>Theistic Sankhya 297 S'vapika 269</p>
+<p>Thibaut (Dr) 19 Svaphalka Bd</p>
+<p>Thractaona 22 Svargirohana Parva 277</p>
+<p>Thrita ; 22 Svayambhoja - Ba</p>
+<p>Tigma S2 Svayarvara 211, 266</p>
+<p>Tilak B, G. 6, 11, 81, 82,196 S‘veti 40</p>
+<p>Titiksu C3, 113 S'vetaketu 169</p>
+<p>Tittiri §1, A Swords 220</p>
+<p>Tonsure 308 Syllogism 301</p>
+<p>Fenda</p>
+<p>Toramana 2 Syria ; 263</p>
+<p>Torana 183</p>
+<p>Totemism 27 Tadaka 176</p>
+<p>Trade 88 Taittiri &#36;1</p>
+<p>Tradesmen 312 Taittiriya Samhita 7,9</p>
+<p>Traigamba C2 Taittiriya Brahmana 150 ee Ed oad poe meee cme se a Traitana — 22 Uktha AS q Trasadasyu 92,A4 Ukthya 129, 308 ‘ Trayyaruna D3 Ulktka 215 iW Trayyaruna A4 Universal Soul 165, 166, g Treasury 242 294 7 Tridhanvan A4 Universe 63,.64, 165 et seg</p>
+<p>Trigartas 211,215,218 Unnetr 66 I Trikakud 36 Upadeva Bs t Triktta 36 Upadhis 288-9 i Triganku (Satyavrata) Upagiri 215 i 92,121, A4,S1 Upagu AG i Trita 22 Upanisads 165-178,288, . Trnabindu 102, 119, Ad 294</p>
+<p>Troyer (M.) 195 Uparichara D6 i. Trtsus 41,43 Upavaktr 66 if Tuni B5 Uranus 50 j Tura 280 Urja 215 ¥ Turvasas 4-40-41 Urjaviha A4</p>
+<p>Turvasu 111,112, 116, Bi, Uruksepa 82 , , C2 Urvasi 103 ‘ : TuSara 93 Uéadratha C3, 113 i Uganas B3 \: U Usas 17, 51, 52 \: Udakaena D4 Usige 58</p>
+<p>Udayaéva S2 Usinaras 243, 254 \: Uddalake 169 Vena =</p>
+<p>‘ ara B ’ Tee 0 Parva ny Uttarakinda 275 \: Ugrasravi 276 243</p>
+<p>Ugriyudhe01,204,81,D3 Uttara Madras 119, 243</p>
+<p>Ujjihina 183 Uttara Mimimsi 285-7</p>
+<p>Vasistha 47, 92, 94,95, 4 Vahlika D7</p>
+<p>Vasistha (high priest Vahni C2 of Dasgaratha) 196 Vaibhojas 112-116</p>
+<p>Vasigtha (author of the Vaidehaka 269</p>
+<p>Dharma Siitras) 311 Vaidya(O.V.) = 175,227</p>
+<p>Vasudina 52 Vainahotra El</p>
+<p>Vasudeva 200, B6 Vaigali 102, 119, 198, 208</p>
+<p>Vasuki 29; Vaisarnpiyana 276</p>
+<p>Vatadhana 218 nM</p>
+<p>Vatadhipa a7 Vaigesika 285-7</p>
+<p>Vatsa S82 - Vaigya 68, 69, 136, 267,</p>
+<p>Vatsapri 101, A8;</p>
+<p>305 Vajapeya 129, 130</p>
+<p>Vatsavyuha &#36;2; Vajranibha A8</p>
+<p>Vayu 22. Vali 181 ef seq</p>
+<p>Vayu 22 a</p>
+<p>Vayu Purana 93, 99, 106, 4 Valmiki 274 Vamadeva 47</p>
+<p>109, 110, 111, 112, 280 4 Vimadeva 215</p>
+<p>Vegavat Ad od Vamana 54, 160 Vana Parva 277</p>
+<p>Venu 108, B1 Vangrda 37</p>
+<p>Venya “17 S| Vanksu 219</p>
+<p>Verethraghna 22</p>
+<p>Vibhidaka nuts 70 4 Vapugmat 101</p>
+<p>Vibhisana 190 “4 Varahamibira 227</p>
+<p>Vibhraja D4 ' \~ Varmakas 216</p>
+<p>Vibhu- El E Varanivata 210 Varuna 50, 54, 61, 161</p>
+<p>Vichitravirya 203, 276, 4 Varatha 183</p>
+<p>Vidarbha 111, 116, B3, 81 a Varitha lil</p>
+<p>Videha 216 A Vasas 243</p>
+<p>Videhas 98 Visavas 242</p>
+<p>Vidhi 286 i Vasaiyin 70</p>
+<p>- ches wemaiialeibil’ oa “et epee sesp Pet tater ats agp. bee</p>
+<p>Visokii Vidura 209, 210</p>
+<p>283 Vidtratha D6</p>
+<p>Vispati</p>
+<p>Visruta Viiiratha . . B4</p>
+<p>Visrutavat Vijaya _ #1</p>
+<p>Viévichi Vijaya . AG</p>
+<p>114</p>
+<p>Viévagasva Vijaya ' AG</p>
+<p>215</p>
+<p>Visvagasva Vijaya C4 Vikrti B2</p>
+<p>Visvajit Vikuksi ‘90,A</p>
+<p>Visvajit</p>
+<p>Visvaksena Village administration 250 Village comounities 32</p>
+<p>Vigvimitra Village headman 249</p>
+<p>Visvamitra</p>
+<p>92, 95, 104,</p>
+<p>105, 118,120, 121, E2,S1 Viloman Ba Vimati 99</p>
+<p>Visvimitra (of Dagaratha’s Vimsa , A8 reign) 176</p>
+<p>Viévasaha Vinata 183 Vinda 217, B7</p>
+<p>Visvavasu. Vindhya range 4, 26, 35,</p>
+<p>Visvivasu</p>
+<p>119, 174, 188</p>
+<p>Vitasti</p>
+<p>36, 40 Vipas 86, 45, 122</p>
+<p>Vitatha</p>
+<p>114, D2 Vipra - &#36;2</p>
+<p>Vitibotra Viprthu Bs</p>
+<p>Vitihotras</p>
+<p>109 Virapaini 32</p>
+<p>Vivirhsati Virasena 94</p>
+<p>Viyati Virlita 211, 222, 223, 224,</p>
+<p>Vijinivat</p>
+<p>- Bil</p>
+<p>237</p>
+<p>Vrka Virata Parva 277</p>
+<p>Vrsa Virupa A3</p>
+<p>Vrsadarbha Vis 42</p>
+<p>Vrsana Visékhayiipa — 82</p>
+<p>122, St, Be</p>
+<p>Visni Vigala 177</p>
+<p>Vygni</p>
+<p>B38 Visnu 54,160, 161</p>
+<p>Vrsni Visnu Purina 98, 95, 99</p>
+<p>100, 112</p>
+<p>Vrsni</p>
+<p>198, BS<sup id="fnref:p403-1"><a class="footnote-ref" href="#fn:p403-1">1</a></sup></p>
+<p>_ Yaska 86 Vrsnimat 82 Vrtra 21, 45, 56, 58</p>
+<p>YaSovati 282, 52</p>
+<p>Yati . Bu Vrtraban 22</p>
+<p>Yitudhinas 33 Vyakta 292</p>
+<p>Yaudheyas . 113 Vyasa 201, 203, 276</p>
+<p>Yaudheyi . D6 Vyoman B3</p>
+<p>Yava ie</p>
+<p>Yavanas 2, 93, 218</p>
+<p>Yayati 111, 112, 118, 114, Weapons 75</p>
+<p>S1, Bi, C2 Weaving 17, 78</p>
+<p>Yima 17, 54 Weber (Prof) 98, 174, 176</p>
+<p>Yogas 285, 297 Wolls 77, 256, 259</p>
+<p>Yudhijit 198, B5 Wheat 259</p>
+<p>Yudhisthira 200,205, et seq Wilford (Col.) 195, 227</p>
+<p>B7, D7 Wilson (Dr) 3,7, 228</p>
+<p>Yuetchi 8 Wine 73,272</p>
+<p>Yugandhara Bs Wonren 65,78, 266, 312</p>
+<p>Yuvanisva I AZ Woolen cloth 261</p>
+<p>Yuvanisva I] A4 Worship 289</p>
+<p>Yuvanisva II] 91,A4</p>
+<p>Yuvanisva 104</p>
+<p>Yuvarija 241</p>
+<p>Yuyudhana 199, BS Yadavas 117 Yadu 110, 116,B1 Yadus 4, 40 Yajnakrta El Yajnavalkya § 166, 167</p>
+<p>Zaotar 91 Yajurveda 124, 138</p>
+<p>Zend Avesta 9, 10, 11, 12, Yaksas 34, 35</p>
+<p>15, 21, 22, 69 Yama 17, 54</p>
+<p>Zeus 17, 49</p>
+<p>Zinc 262 Yami 54</p>
+<p>Zodiac : 19 Yamuni 36, 40, 100, 118,</p>
+<p>Zoroaster</p>
+<p>15, 49, 140</p>
+<p>213 vat</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0405.jpg" alt="Page 405 of the scan: a picture, a plate or a page with little text." loading="lazy" width="557" height="926">
+<figcaption><strong>Scan page 405.</strong> Page 405 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0406.jpg" alt="Page 406 of the scan: a picture, a plate or a page with little text." loading="lazy" width="548" height="926">
+<figcaption><strong>Scan page 406.</strong> Page 406 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 375–406 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_History_of_India_From_the_Earliest_Times_Vol..../nid=240572">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p403-1">
+<p>Rae ten ineinecauntee ee [Skt.] yl SA adigincget adhe te che&#160;<a class="footnote-backref" href="#fnref:p403-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="books-consulted-in-the-preparation.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: BOOKS CONSULTED IN THE PREPARATION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+BOOKS CONSULTED IN THE PREPARATION
+</div>
+</div>
+</a>
+<a href="../lib-ic-241551-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
