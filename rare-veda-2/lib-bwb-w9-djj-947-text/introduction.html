@@ -1,0 +1,879 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-bwb-w9-djj-947-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="vedic-hymns-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1790a6e2da"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Wisdom of the East (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedic-hymns.html" class="md-nav__link">
+<span class="md-ellipsis">
+VEDIC HYMNS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="vedic-hymns-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. VEDIC HYMNS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-agni.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. TO AGNI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-ushas-the-dawn.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. TO USHAS, THE DAWN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-dawn.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. TO THE DAWN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-dawn-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. TO THE DAWN (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-asvins.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. TO THE ASVINS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-asvins-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. TO THE ASVINS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-surya-the-sun.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. TO SÜRYA, THE SUN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-vishnu.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. TO VISHNU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-indra.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. TO INDRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-indra-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. TO INDRA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-indra-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. TO INDRA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="song-of-indra.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. SONG OF INDRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sarama-and-the-panis.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SARAMA AND THE PANIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-heaven-and-earth.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. TO HEAVEN AND EARTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-varuna.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. TO VARUNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-varuna-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. TO VARUNA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-varuna-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. TO VARUNA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-mitra.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. TO MITRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-indra-and-varuna.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. TO INDRA AND VARUNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-maruts-the-storm-winds.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. TO THE MARUTS, THE STORM-WINDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-indra-and-the-maruts.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. TO INDRA AND THE MARUTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-indra-and-the-maruts-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. TO INDRA AND THE MARUTS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-rudra.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. TO RUDRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-parjanya.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. TO PARJANYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-soma-being-purified.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. TO SOMA BEING PURIFIED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-soma-being-purified-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. TO SOMA BEING PURIFIED (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-indra-and-soma.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. TO INDRA AND SOMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-pushan.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. TO PUSHAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-adityas.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. TO THE ADITYAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-all-gods.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. TO THE ALL-GODS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-all-gods-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. TO THE ALL-GODS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-vach-speech.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. TO VACH, SPEECH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-waters.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. TO THE WATERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="visvamitra-and-the-rivers.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. VISVAMITRA AND THE RIVERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ribhu-and-his-companions.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. RIBHU AND HIS COMPANIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ribhu-and-his-companions-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. RIBHU AND HIS COMPANIONS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="apri-hymn.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. APRI HYMN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-horse.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. TO THE HORSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-horse-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. TO THE HORSE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-sacrificial-post.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. TO THE SACRIFICIAL POST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-priests-fee.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. TO THE PRIESTS FEE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="war-chariot-and-war-drum.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. WAR CHARIOT AND WAR DRUM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-house-dog.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. TO THE HOUSE DOG
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-yama.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. TO YAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="funeral-hymn.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. FUNERAL HYMN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="funeral-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. FUNERAL VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="charm-for-restoring-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. CHARM FOR RESTORING LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-purusha.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. TO THE PURUSHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-brihaspati.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. TO BRIHASPATI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-prajapati.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. TO PRAJAPATI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-prajapati-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. TO PRAJAPATI (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>THE theory of evolution, which once appeared to explain away religion as an elaboration of ancient superstition, has had an exactly opposite result.</p>
+<p>Evolution shows man's repeated attempts at interpreting and accounting for all the facts of his experience, and there has arisen, at more than one time and place, the question of the nature of existence as a whole, and of man's relation to it.</p>
+<p>Not that the question had to be asked in this general form before religion could arise.</p>
+<p>What the actual problems were, to which man's earliest religious views were the answer, belongs at present to sociological speculation. Yet if we could prove that the religious belief of savage peoples was the earliest form of religion, this would not reduce the truth of higher religions to the level of this type of thought.</p>
+<p>A religion makes its appeal to the experience of those who hold it, and does not rest for its validity upon the theories which earlier peoples may have formed. These earlier views are no more explanations or justifications of present problems than the savage's view of a thunderstorm is a part of the modern theory of electricity.</p>
+<p>Without discussing what the validity of any particular religion consists in, it is enough to point out that the evolution of religions and of moral ideas shows a progress, not indeed always in one direction.</p>
+<p>A ritual system may become overlaid with magical beliefs, and conceptions of the divine may degenerate.</p>
+<p>But we do find the emergence of more and more adequate views, which are not dependent for their truth or value upon the fact that they may have been preceded by others more rudimentary.</p>
+<p>In India we have a unique instance of the growth of a religion for three thousand years. We can trace different stages in the Veda itselfthe simple belief in the divinity of the sun and the lightning, and the belief in beings who will grant favours and punish the wicked, as well as the tendency which later became the doctrine that all these powers are manifestations of one ultimate reality.</p>
+<p>The word Veda means “knowledge.”</p>
+<p>It is the general name given by the Hindus to four collections of religious works, which contain the sacred knowledge necessary for the performance by the priests of the rites of the brahmanical religion.</p>
+<p>Each</p>
+<p>Veda consists of two parts, mantra or hymns, and brahmana, extensive compositions mainly in prose, containing interpretations of the hymns and dealing with the ritual of the sacrifice.</p>
+<p>There are several recensions of each Veda, known as</p>
+<p>“ branches," and many more must have existed, which grew up ín different priestly schools.</p>
+<p>The term Veda as used by Western scholars is usually applied to the hymns alone, which are certainly far earlier in date than the Brahmanas that accompany them. The four collections of hymns are the Rigveda, “the Veda. of verses,” the Saémaveda,</p>
+<p>“‘ the Veda of melodies,” the Yajurveda, “ the Veda of sacrifice,” and the Atharvaveda, “ the Veda of the Atharvan priests.”</p>
+<p>Of these the Rigveda is the largest and most important.</p>
+<p>IntheSàmaveda the hymns are arranged for chanting at the Soma sacrifice, and most of the verses are found in the Rigveda.</p>
+<p>The Yajurveda represents a later stage, and contains besides hymns sacrificial prose formulas.</p>
+<p>The Atharvaveda is devoted chiefly to magical hymns and spells for obtaining good luck, healing diseases, and warding off the attacks of demons.</p>
+<p>In its present form it is later than the Rigveda, but much of its substance is very old.</p>
+<p>Itis true that we often find the three Vedas mentioned, while the Atharvaveda is ignored; but this only shows that for long it was not recognised as a Veda by the three other schools, to which the performance of the regular sacrifices belonged. The Veda is held to be eternal.</p>
+<p>The sages to whom the hymns are ascribed are the revealers. They are said to have “ seen " the hymns directly, and they are “ seers "' in the literal sense.</p>
+<p>This literature extending over centuries has given rise to many problems and theories which are far from being finally settled.</p>
+<p>The present work is confined to a selection of hymns from the Rigveda, and especially to those which illustrate the religious ideas and theological beliefs of the Indian people from the earliest period at which they can be traced.:</p>
+<p>The hymns of the Rigveda are 1,028 in number, arranged in ten books. Most of them are addressed to gods or groups of gods, but there are others, especially in the tenth book, of a narrative or dramatic character, as well as spells, some of which recur in the Atharvaveda, and marriage and burial hymns. Much of the tenth book evidently belongs to the latest stage of the Vedic period.</p>
+<p>The ancient language, usually called Vedic Sanskrit, is in a different dialect from that which at least since the third century B.c. has been the classical language of India, and which is properly known as Sanskrit, i.e. " polished, adorned.”</p>
+<p>The determination of the age of the Rigveda rests upon sufficiently elastic calculations.</p>
+<p>The<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">1</a></sup> earliest Brahmanas being pre-buddhistic are put at 800-600 B.c., and the fact that in them the texts of the hymns were beginning to be misunderstood, and that their language shows a later stage, has led to the generally held conclusion that 1000 B.C. is a minimum date for the close of the Rigveda period, during which the hymns were composed.</p>
+<p>The preceding millennium would cover the growth of the period, but Mr. B. G. Tilak and Professor Jacobi on astronomical grounds have independently sought to place them 2,000 years earlier than the period usually accepted.</p>
+<p>The conclusions of these scholars have not won general acceptance, but they show on what very hypothetical considerations the question still rests.</p>
+<p>Another problem is raised by the fact that Sanskrit belongs to the family of languages called Indo-European.</p>
+<p>It is descended with Greek, Latin, Persian, the Keltic, Germanic, Slavonic and some other groups, from one original language, spoken by a people settled somewhere in Europe. We cannot infer that all the present speakers are descendants of this people.</p>
+<p>That involves a yet unsolved anthropological question, though this fact was not clearly recognised by early investigators.</p>
+<p>Partly owing to this confusion it was<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">2</a></sup> further assumed that the Vedic hymns take us back very nearly to the culture of the undivided Indo-European period, and that it is consequently possible to see the development both of language and religion almost from their origins.</p>
+<p>The question now admits of being more exactly stated.</p>
+<p>The geographical references in the hymns show that their authors were settled in India, in the district of the five rivers, the Sindhu (Indus) and its tributaries ; and the close resemblance of their language to that of the ancient Persians implies that both peoples must once have lived together in Iran.</p>
+<p>The first problem is to determine how the hymns were understood by the Hindus themselves.</p>
+<p>As such they are not primitive, nor even if we could infer from them what was the religion of the early Indo-Europeans, should we have any reason to think that we had reached the beginnings of religion.</p>
+<p>Both from archeology and linguistics we can infer that there were earlier ages of human culture with forms of language far anterior to the formation of the</p>
+<p>Indo-European group.</p>
+<p>The primary interest of the Vedic hymns is in giving us an actual picture of the religious ideas of the early Hindus, but they are also invaluable documents in showing how various religious notions have developed and have been transformed ; and their very complexity is a safeguard against the tendency to be satisfied with a too simple a priori theory of the origin or origins of religion.</p>
+<p>One theory is that religion arose from the worship of deceased ancestors.</p>
+<p>This is usually held to be more convincing than the theory of nature worship, in that it gives a reason why man as a fact came to believe in divine or superhuman beings,</p>
+<p>But in the Veda we do find nature worship as a real living religion, and no theory of the origin of religion can ignore it. is of course no explanation to say that man " personified " the powers of nature.</p>
+<p>This is to assume that he started with our distinction of the personal and non-personal.</p>
+<p>In the hymns themselves we frequently find the wider distinction of “that which moves and that which moves not.” Personification is no explanation of the origin of gods.</p>
+<p>When the belief in gods already exists, the personification and deification of an abstraction is easy, as in the case of Speech (Hymn XL), but it does not tell us how man came to believe in the superhuman or divine.</p>
+<p>It is now usual to call early man animistic, and it is certain that he had not our views of what is alive and what not.</p>
+<p>Yet it does not follow that he supposed that the objects of his fear or wonder were animated by spirits behind them.</p>
+<p>When fire came forth from the wood and fire-drill, he saw something that moved and actually ate the sacrifice offered.</p>
+<p>To the worshipper it was a kindly or</p>
+<p>The angry being that needed no personifying. great light that moved across the sky, the lightning from the storm-cloud, the beneficent springs and rivers, were actual mighty beings, not the mere</p>
+<p>The symbols of beings who controlled them. Soma sacrifice itself, with the ritual of which the is an important hymns are chiefly connected,</p>
+<p>This mode of instance of this stage of belief. thought is frequent enough in the Veda, and is sufficient to explain why it contains no references</p>
+<p>The actualgods needed no symbols. toimages.</p>
+<p>This type of nature worship would be as adequate an explanation of the belief in gods as the theory of ancestor worship, if we had not good reason for holding that religion had existed</p>
+<p>But besides this it does not for ages previously.</p>
+<p>Ancestor explain all that we find in the Veda. worship is there also.</p>
+<p>These ancestors are the Fathers, who receive special offerings, and who</p>
+<p>One form of the dwell in a special heaven. ancestor-worship theory is the old and discredited theory of Euhemerus of the age of Alexander, according to whom the gods are deified heroes. It is discredited because it tried to account for everything, but yet there are some features which it explains.</p>
+<p>We do find deified heroes in the</p>
+<p>Yama, king of the dead, is said to have Veda.<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">3</a></sup> been the first man.</p>
+<p>The Аќуіпв, the gods who bestow honey and heal diseases, were explained by some of the earliest commentators as two ancestral kings.</p>
+<p>This deification is intelligible when there is already a belief in gods.</p>
+<p>We find it actually taking place in Indian religion, when Krishna, the hero of the Yadava tribe, becomes identified with the Vedic god Vishnu, and a whole mythology is invented for him.</p>
+<p>But this is not sufficient to explain how the belief in gods could arise, nor is it identical with the much more elementary belief that the dead in some form continue to exist.</p>
+<p>Even in Greece we see the worship of the dead and of Olympian deities, but the two classes are never confused.</p>
+<p>This distinction is equally clear in the Veda, and it pre-sents a problem for the history of religion to solve,</p>
+<p>The Veda speaks of ancient and modern sages, and the hymns themselves show developments in religious conceptions.</p>
+<p>Some of the gods cannot certainly identified with natural phenomena.</p>
+<p>Even the earliest commentators are not agreed.</p>
+<p>This is not surprising when it is seen how mythological ideas are constantly changing and developing.</p>
+<p>Mythology is one of early man’s attempts at natural science, the wish to have an explanation for natural events, or to give a meaning to some ceremony.</p>
+<p>It is an addition both to belief and to ritual.</p>
+<p>The first investigators sought to find a common stock of myths among the Indo-European peoples, but not one has survived.</p>
+<p>Even of the gods themselves only one, Dyaus, the Greek Zeus, can be identified with certainty.</p>
+<p>The Veda itself and the whole history of Indian religions show that mythology is not &amp; permanent groundwork of belief, but that it is in constant evolution. the Veda it develops on one hand into the philosophical hymns, which evidently find the older myths inadequate, and in the popular religion it evolves a system of new gods and myths, in which the older deities are almost forgotten. Indra, the most prominent deity in the Veda, with a rich mythology, has been explained as a thunder god.</p>
+<p>He slays the serpent and lets loose the cows, but he is so far removed from the natural phenomenon that scholars are not agreed whether the myth of releasing the cows refers to the clouds that pour down rain, or to the rivers set free from the demon of frost.</p>
+<p>The question is further complicated by the fact that we are not dealing with one united community, but with a number of tribes in which special cults probably developed, leading to duplications and subsequent identifications of similar divinities.</p>
+<p>It is possible to trace the Vedic religion back to a pre-Indian stage.</p>
+<p>The Indian and ancient Persian languages are so closely related that the two peoples are held to have once formed one community in Iran, this being the Indo-Iranian or Aryan stage.</p>
+<p>This is also indicated by the fact that Indian soma corresponds to Avestan haoma, the god Mitra to Mithra, and that there is a number of other identical religious terms.</p>
+<p>One of these is asura, meaning “ god " in the Veda, Avestan ahura, as seen in the Avestan Ahuramazda.</p>
+<p>The</p>
+<p>Indian deity who shows most relationship in character to the righteous Ahuramazda is Varuna.</p>
+<p>He is a god whose moral characteristics are emphasised in à way very unlike any of the others.</p>
+<p>To him the worshipper confesses his sins, and recognises him as the upholder of the universe.</p>
+<p>The hymns to him in their elevation remind us of the Psalms of David.</p>
+<p>There is nothing in the Veda to identify him with a natural phenomenon, but he regulates the seasons and the waters, and in later mythology becomes a water-god.</p>
+<p>This peculiar feature of Varuna raises a question important for the history of any religion—that of borrowing.</p>
+<p>Oldenberg has ascribed Varuna’s special character to his having been taken over from a Semitic people, and the later discovery of other ancient civilisations in Asia Minor has made the theory of borrowing still more probable, but this was not necessarily from the Semites.<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">4</a></sup></p>
+<p>The most remarkable find has been the discovery of cuneiform tablets at Boghazkeui in Asia Minor, some ninety miles east of Angora, by Hugo Winckler</p>
+<p>1907.</p>
+<p>These tablets are treaties between the Hittite and Mitanni kings of the fourteenth century</p>
+<p>The Mitanni language is neither Semitic nor Aryan, but the tablets contain references to certain gods nearly identical with the names Mitra, Varuna, Indra, and the Nasatyas (A&#36;vins)</p>
+<p>These are Vedic gods, and they must also have been Indo-Iranian, the names have corresponding forms Avestan.</p>
+<p>The discoverers took it for granted that the names were adopted into Mitanni from the Aryans, without even raising the question whether the Aryans were not the borrowers. If the names had had intelligible meanings in Sanskrit like the names of the Sky, the Dawn, and Fire, there would have been some reason for assuming an Aryan origin, but the meaning of these gods, as will be seen below, has always been a puzzle both to the ancient Hindus and to western scholars.</p>
+<p>Not one of the names has been explained from Sanskrit or any allied language, their significance as nature-gods doubtful or unknown, and none of the gods, except perhaps the Nasatyas, have any parallels among the Indo-European peoples other than the Indo-Iranians.</p>
+<p>These difficulties, the unexplained names, the disputed interpretations of the gods, and the absence of such gods amongst any other Indo-European peoples, receive à much simpler explanation if we suppose the Indo- Iranians to be the borrowers.!</p>
+<p>The hymns addressed to natural powers and beings evolved through mythological speculation, and to gods borrowed or inherited from still earlier forms of religion, form the bulk of the</p>
+<p>Besides these we find other strata collection. of thought—hymns to Ribhu and his two companions, skilful artificers resembling the elves, to tutelary deities such as Vastoshpati, “ lord of the house," Kshetrapati, “lord of the field," and a belief in demons or hostile beings of various</p>
+<p>The probability of borrowing from non-kinds. Aryan Indian tribes is here generally recognised. Magie also, the belief that by the performance of certain prescribed actions and the utterance of formulas some wished-for event will follow, is</p>
+<p>Oldenberg has said that found in all the Vedas. teaching and learning went on in a sacramental atmosphere saturated with magic, but still many of the hymns are real prayers, direct requests to a personal god asking him for protection and</p>
+<p>Yet as magic was certainly practised, welfare. it is easy to see, even in a hymn which glorifies the victory of Indra over the demon of drought, how it could come to be used magically.</p>
+<p>The<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">5</a></sup> assert that Indra is victorious is a spell, which accompanied by the appropriate action produces rain.</p>
+<p>These are some of the elements that are found in the earliest religious thought of India. the Veda itself we find a progress to monotheism, first in identifying one god with others, and finally expressed explicitly, not merely by the philosophers, but in the orthodox religious teaching, as by the great commentator Sàyana, who explains the Vedic religion as the worship of the supreme Lord under the forms of Indra and the rest. was in the Upanishads, the theological treatises appended to the Brahmanas, that the doctrine of the absolute One was first definitely formulated; and in the teaching of a theologian and Vedantist like Ràmànuja it has become the belief that “there is a supreme Person (purusha), utterly opposite to all evil, and one with the good; the cause of the origin, preservation, and dissolution of the world; who is entirely different from all else, all-knowing, who wills truth, who is the one ocean of affection for allthose who resort to him, supremely merciful, beyond the possibility of aught being equal or superior to him, whose name is the highest Brahman."</p>
+<p>The Soma sacrifice is no longer celebrated (“ it is not performed in this kalpa [age]," said a Brahmin to me), but the words of the Veda still</p>
+<p>Commentary on the Brahmasitras, iv. 22, enter into the daily worship, into the birth, wedding, burial, and other ceremonies, and every orthodox Hindu of the higher castes repeats on rising the prayer to the God Savitar</p>
+<p>Upon that excellent glory</p>
+<p>Of the God Savitar may we meditate;</p>
+<p>May he stimulate our thoughts.</p>
+<p>Norz.—The best account of what is actually known of Indo-European religion will be found in O. Schrader’s Aryan Religion in Hastings’</p>
+<p>Hille-</p>
+<p>Ethics.</p>
+<p>and of Religion Encyclopedia</p>
+<p>Ausg.,</p>
+<p>(kleine</p>
+<p>Mythologie</p>
+<p>Vedische brandt’s Breslau, 1910) and Macdonell's Vedic Mythology (Strassburg, 1897) are the most useful for Indian beliefs, the latter giving full references. Barnett’s Hindu Gods and Heroes, in the same series as the present volume, gives an account of the Vedic gods, and emphasises in particular the significance of hero-worship.</p>
+<p>EDITORIAL NOTE THE object of the Editors of this series is а very definite one.</p>
+<p>"They desire above all things that, in their humble way, these books shall be the ambassadors of good-will and understanding between</p>
+<p>East and West—the old world Thought and the new of Action.</p>
+<p>In this endeavour, and in their own sphere, they are but followers of the highest example in the land. They are confident that a deeper knowledge of the great ideals and lofty philosophy of Oriental thought may help to a revival of that true Spirit of Charity which neither despises nor fears the nations of another creed and colour.</p>
+<p>L. CRANMER-BYNG.</p>
+<p>S. A. KAPADIA. NORTHBROOK SOCIETY,</p>
+<p>21 CROMWELL Roap,</p>
+<p>KENSINGTON, S.W.</p>
+<p><em>Scan pages 13–28 of the <a href="https://archive.org/details/bwb_W9-DJJ-947">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p16-1">
+<p>These have been rendered in prose, except Hymns XIII and LIV.</p>
+<p>A metrical version tends to disguise the difficult passages, and, except in the case of trishtubh metre (eleven syllables), gives no impression of the esthetic effect of the originals.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>The latest investigations by Dr. P. Giles place this people in the districts extending from Bohemia along the south of the Carpathians to the Balkans.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>The soma was a plant, said to grow on mountains.</p>
+<p>Its identity is now unknown.</p>
+<p>The stems were pressed, and the juice mixed with honey or milk formed an intoxicating drink, which was offered to the gods and drunk by the worshippers.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>It is not often possible to make a close comparison with Persian religion, as the reform of Zoroaster overthrew the ancient nature worship and established a lofty monotheism, in which the devas appear as demons.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>Cf, Macdonell and Keith, Vedic Index, i, p. viii; Cambridge History of India, i. 72, 320.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="vedic-hymns-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. VEDIC HYMNS (2)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. VEDIC HYMNS (2)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
