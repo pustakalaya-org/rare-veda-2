@@ -1,0 +1,939 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-wg1079-text/brihat-jataka-2.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="chapter-iii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1790a6e2da"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. BRIHAT JATAKA (2) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-brihat-jataka-2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. BRIHAT JATAKA (2)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1885 -The Brihat Jataka Of Varaha Mihira (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brihat-jataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+BRIHAT JATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. BRIHAT JATAKA (2)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="brihat-jataka-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. BRIHAT JATAKA (2)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-brihat-jataka-2" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 BRIHAT JATAKA (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CH. 4
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CH. 5
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Chapter V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CH. 6
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-vivii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Chapters VI–VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CH. 7
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CH. 8
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Chapter VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-ch-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Chapter IX. CH. 9
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-ch-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Chapter X. CH. 10
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-ch-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Chapter XI. CH. 11
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii-ch-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Chapter XII. CH. 12
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-ch-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Chapter XIII. CH. 13
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv-ch-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Chapter XIV. CH. 14
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv-ch-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Chapter XV. CH. 15
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi-ch-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Chapter XVI. CH. 16
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii-ch-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Chapter XVII. CH. 17
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii-ch-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Chapter XVIII. CH. 18
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix-ch-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Chapter XIX. CH. 19
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CH. 21
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. CH. 22
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. CH. 23
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. CH. 24
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. CH. 25
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. CH. 26
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. CH. 27
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. CH. 28
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-brihat-jataka-2" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 BRIHAT JATAKA (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-brihat-jataka-2">Chapter 1: BRIHAT JATAKA (2)<a class="headerlink" href="#chapter-1-brihat-jataka-2" title="Permanent link">&para;</a></h1>
+<h2 id="11-brihat-jataka-2">1.1 BRIHAT JATAKA (2)<a class="headerlink" href="#11-brihat-jataka-2" title="Permanent link">&para;</a></h2>
+<p>Definitions and Elementary Principled</p>
+<p>(Zodiacal.)</p>
+<p>1. May the Sun give us speech, who by his light illumines the Moon,(a) who is the path of those who have no rebirth, who is the Atma of those who know the Atma, who is the Deva worshipped in sacrificial rites, who is the Lord of the Devas and of the Lights of the sky, Who is the Author of the origin, growth and annihilation of the worlds, who is sung in the Vedas in various ways, who is possessed of many rays and who forms the Lamp of the three worlds*</p>
+<p>NOTE8.</p>
+<p>(a) In conneotion with this we would draw the atten¬ tion of the reader to what the author says on the subject of the Moon receiving light from the Sun in Stanza 2 of Chapter IV of his Brihat* Samhita, which runs as follows;</p>
+<p>"The rays of the Sun falling on the watery Moon re¬ move the darkness of the night (on Earth) just in the same way as light reflected from a mirror (placed in the Sun) re¬ moves the darkness (from) within a roOm.”</p>
+<p>Digitized by ^.ooQle</p>
+<p>And in the Vedas we find the (risible) Moon briefly defined as follows:</p>
+<p>u Surya rasmischandramah.”</p>
+<p>The Moon is the rays of the San.</p>
+<p>2. Thongh various well written works on Astrology(a) the productions of able men—exist for the enlighten¬ ment of intelligent Btndents (of horoBoopy), I begin to construct (this) small boat (consisting) of stanzas (written) in various metres and of several meanings for (the benefit of) persons of broken attempts to cross the vast ocean of horoscopy.</p>
+<p>NOTES.</p>
+<p>(a) Bach works as those of Parasara, Garga, Badarayana, Satyacharya and others.</p>
+<p>3. According to some, the word hora is a corruption of the word Ahoratri, the first and last letters (syllables) being dropped. The soience (of horoscopy) treats of the effects of the good and bad deeds (karma) of men in their previous births.</p>
+<p>4. The (twelve) signs of the Zodiac, commencing with the first point of Aries and of (the asterism of) Aswani, and consisting, each, of nine stellar quarters and forming a circle, are respectively the head, face, breast, heart, belly, nave), abdomen, genital organ, two thighs, two knees, .two ankles and the two feet of Kalapuruslia. (The terms) Basi, Kshetra, Graha, Biksha, Bham, Bhavana, are synony¬ mous terms.</p>
+<p>Digitized by t^,ooQle tJH. I.]</p>
+<p>NOTES.</p>
+<p>The following taljle will he useful for purposes of ready reference:—</p>
+<p>Sign. ■</p>
+<p>. Part of body.</p>
+<p>R(l8i.</p>
+<p>... Aries</p>
+<p>Mesha</p>
+<p>... Head</p>
+<p>... Taurus</p>
+<p>Vrishabha</p>
+<p>... Pace</p>
+<p>... Gemini</p>
+<p>... Canoer '</p>
+<p>... Breast</p>
+<p>Mitbuna</p>
+<p>... Heart</p>
+<p>Xataka</p>
+<p>•.. Leo</p>
+<p>... Belly</p>
+<p>Simha</p>
+<p>... Virgo</p>
+<p>... Navel</p>
+<p>Kanya</p>
+<p>... Libra</p>
+<p>... Abdomen</p>
+<p>Tula</p>
+<p>... Scorpio</p>
+<p>... Genital organ</p>
+<p>Yrischika</p>
+<p>... Sagittari</p>
+<p>... Two thighs</p>
+<p>Dhanus</p>
+<p>... Two knees</p>
+<p>... Capricorn</p>
+<p>Makara</p>
+<p>... Aquarius</p>
+<p>Kumbha</p>
+<p>...Two ankles</p>
+<p>... Pisces</p>
+<p>... Two feet</p>
+<p>Meena</p>
+<p>The twenty-seven asterisms are :—</p>
+<p>... p Arietta</p>
+<p>... 35 Arietis, and Mnsca 'eAr*^' Aswini 'Bharani</p>
+<p>... 7 Tauri, Alcyone s^54-Kritfeika</p>
+<p>... a Tauri, Aldebaran 7i4*v**Rohini</p>
+<p>... A Orioois %***•* Mrigasirsha f) — Pnnnrvasu</p>
+<p>... a Orionis iaft**-Ardra</p>
+<p>... 6 Gemini Pollux</p>
+<p>... o Oancri j^e^O'r-PuBhyft</p>
+<p>... 8 Hydrae v&gt;//#/"* Asblesha</p>
+<p>... a Leonis, Begulas</p>
+<p>... 9 Leonis</p>
+<p>... P Leonis</p>
+<p>U. Phalguni</p>
+<p>... 9 Oorvi ^e^nfT-Hasfca</p>
+<p>... a Bootis, Arotnrus #,</p>
+<p>... « VirginisSpica filii/t'A Ohitra ‘£0i*at^Swati</p>
+<p>... • Librae oflSrA— Visskha</p>
+<p>... 9 Scorpion!* % UM ~ Anuradba ft* a Scorpionis, Ar it ares &gt;A^r Jyeshta</p>
+<p>... A Scorpionis</p>
+<p>•** Mala</p>
+<p>Ashadha -</p>
+<p>... 9 Sagittarii £ Sravsna</p>
+<p>M# q Sagittarii</p>
+<p>Aghadha</p>
+<p>... a Aquilae, Atair</p>
+<p>... P Delpbini</p>
+<p>8ravishta</p>
+<p>... A Aquarii</p>
+<p>Staabhishak</p>
+<p>... cr PegaM</p>
+<p>P. JBhadrapnda</p>
+<p>... y P gasi and Andremedae v,a*ivi*TJ. Bhodrapada</p>
+<p>5 Pisoium /l^^-Bevafci</p>
+<p>These asterisms or lunar mansions are divided each into four equal parts known as Nakshatrapadas. There</p>
+<p>Digitized by Google</p>
+<p>OH. li are therefore 108 each parts in the ecliptic, and each sign contains nine such parts or 2J stellar divisions The first asterism, Aswini, commences at the first point-of Aries, which is the star Bevati, about 20° to the eaBt of the Vernal (Equinox—(Vide Introduction), so that the second quarter of the asterism of Krittika commences the first point of Taurus. The third quarter of the asterism of Hrigasirsha commences the first point of Qemini, and the fourth quarter of the asterism of Funarvasu commences the first point of Oancer, and so on.</p>
+<p>Eaoh of the terms Basi, Kshetra, Qraha, &amp;o., means a sign of the Zodiac, whioh is a twelfth part of the heavens or 30° of the ecliptic.</p>
+<p>6. Sign Pisces is of the shape of(a) two fish ; sign Aquarius is of the shape of a man with a. (water) pot; sign Gemini is of the shape of a man and woman, (the former) with a stick and (the latter) with a lyre, both seat¬ ed in one seat; sign Sagifctari is of the shape of a man who in his lower parts is a horse j sign Capricorn is of the shape of a crocodile with the face of a deer ; sign Libra is of the shape of a person with .scales (in his hand); and (sign Virgo is of the shape of) a virgin ia a boat with crops (in one hand) and a light (in the other). The other signs resemble in shape(2&gt;) the different creatures denotted by their names. The dwelling plaoes of the several signs are places appropriate to the several creatures.</p>
+<p>■ , ; NOTES.</p>
+<p>(а) Sign Pisces is of the shape of two fish lying side by side, the head of the one being near the tail of the other.</p>
+<p>(б) That is, Aries (Mesha) is of the shape of a ram: Taurus (Vrishabba), of the shape of a bull} Cancer (Kata-.</p>
+<p>Digitized by ^.ooQle ka), of the shape of a. crab : Leo (Simlia), of the shape of a* lion; and Scorpio (Vrischika), of the shape of a scorpion.</p>
+<p>This stanza as well as stanza 4 are chiefly useful in questions 6onneoted with horary astrology—in the disco¬ very of stolen property and the like.</p>
+<p>6. Mars, Venus, Mercury, the Moon, the Sun, Mer¬ cury, Venus, Mars, Jupiter, Saturn, Saturn and Jupiter are respectively the lords of the Signs, and of the Navamsas and Dwadasamsas ; and the several signs (of the Zodiac beginning from Aries) commence respectively with the</p>
+<p>' NOTES. Navamsas of Mesha, Makara, Tula and Kataka.</p>
+<p>Six modes oi division of ike ecliptic (860o) for borosoopio purposes known as the Shadvarga are mentioned (vide stanza 9). These are Basi (sign) in whioh the ecliptio is divided into 12 equal parts of 30° each; (vide stanzA 4). Hora in whioh each sign is divided into two eqaal parts of 15° each ^vide stanzas 9 and 11). Drekkana in which a sign is divided into three eqaal parts of 10b each (vide stanzas 11 and 12); Navamsa in whioh a sign is divided into nine equal parts of 3o 20* each; Dwadasamsa, in whioh a sign is divided into twelve equal parts of 2o 3 CP eaoli; and Trimsamea, in whioh a sign is divided into thirty equal parts of a degree eaoh (vide stanza 7). The Navamsas t each sign being divided into 9 equal parts and there being 12 juoh signs, there are in all 12X9 or 108 snob divisions in the eoliptio. We have already (vide stanza 4) seen that the ecliptio contain 27x4 or 103 stellar quarters or N&amp;kshatrapadhs ; it follows therefore that a Navamsa is a Naksliatrap&amp;da, that is one-fourth of a lunar mansion. The .108 Navamsas beginning from the first point of Aries bear the same names os the twelve signs of the Zodiao counted over and over again : the first Navamsa of Mesha is Mesha itself; that of Vrisbabha is Makara ; that of Mithnna is Tula; and that of Kataka is Kataka itself. The same order holds for the 4 signs from Simha to Vrischika and for the 4 from Dhaous to Meena. the same Navamsas t that is the Trikona signs of ^ In other words the four sets of Trikona or triangular signs begin with / Mesljj, SimhajD hJhus begin with the Navamsa of Mesha. ^ CUrtf . MjtiXna, KtuftSia begin with the Navamsa of ^fifta; and</p>
+<p>Vrishabha, KanSfya, Makara begin with the Navamsa of Makara. Vflifr+i Kwki, Vrisomka, Mdfea begin with the Nawansa of K&#36;&amp;ika.</p>
+<p>The Dwadasamsas : The twelve parts into whioh eaoh sign is divided bear the same names as those of the signs of the Zodiao. The name of the first Dwadasamsa of a particular sign is the name of tbo sign itself. So Ac., ending with Vrishabha and sotm. ~ that the 12 Dwadasamsas of Mesba are Mesha, Vrishabha, Mithunn, Ac., ending with Meena. Those of Vrishabha are Vrishabha, Mithuna, Kataka, Ac., ending with Mesha. Those of Mithuna are Mithuua, Kataka, Simha,</p>
+<p>Digitized by ^.ooQle i °? fche ^avamBas Dwadasameas are the nme as the lords of the Basis (signs). These are mentioned in the text in the order of the signs. It will be found that the San and Moon have each a house. "a t£et°xfcher enets hftve each two bo™**' These hoasesare known as Swoksbetras j Thas</p>
+<p>Yenns is the lord of Vrishabha and Tala. v</p>
+<p>Mars is the lord of Mesha and Vrisohika.</p>
+<p>Mercury is the lord of Mithuna and Kannya.</p>
+<p>Jupiter is the lord of Meena and Dhanus.</p>
+<p>Saturn is the lord of Kumbha and Makara.</p>
+<p>The Moon is the lord of Kataka, and the Sun is the lord of Simha.</p>
+<p>There are several modes of oonstruoting a figure of the heavens. The one used in Southern India is the one recommended by Jaimuni—-the author of Astrological Ahporisms. It is given below, and the reader is referred to the appendix for diagrams relating to the several modes of division of the eoliptio referred to above.</p>
+<p>.Vrishabha</p>
+<p>Mithuna</p>
+<p>Meena, Jupiter.</p>
+<p>Mesha, Mars.</p>
+<p>Venus.</p>
+<p>Mercury.</p>
+<p>Kumbha, Saturn</p>
+<p>Kataka, Moon.</p>
+<p>BASI OHAKBA.</p>
+<p>Makara, Saturn.</p>
+<p>Simha, Sun.</p>
+<p>Vrisohika,</p>
+<p>Kanya,</p>
+<p>Dhauns, Jupiter.</p>
+<p>Tula, Venus.</p>
+<p>Mars.</p>
+<p>Mercury.</p>
+<p>7, Five, five, eight, seven and five parts (degrees) are respectively those of Mars, Saturn, Jupiter, Mercury, and Venus, in the odd signs. In the even signs their jj IfOTBS. 'f order is reversed. The ends (last Navamsas) of Kataka, ' Vrisohika and Meena are known as Riksha sandhis.</p>
+<p>This stanza defines Trimsamsas, and their lords* Ab already observed Trimsamsais division of each sign into thirty equal parts, each part being a degree. The odd signs are Mesha, Mithuna, Simha, Tuli, Dhanus and Kum¬ Vrisohika, Makara and Meena. ^ ^ bha, The even signs are Vrishabha, Kataka, Kannya, Itrfr Y3 1 ^</p>
+<p>Digitized by ^.ooQle t'vtV-</p>
+<p>In the odd signs the first five degrees are the Trim* samns of Mars; the next fire are those of Saturn; the next eight are those of Japiter; the next seven are those of Mercury; and the last five are those of Venus. In the even sigos the first five are those of Venus; the next seven are those of Mercury; the next eight are those of Jupiter; the next five are those of Saturn ; and the last five are those of Mars. The Trimsamsa division is used by the author in his Chapter relating to the horoscopy of women.</p>
+<p>8. The terms Kriya,' Tavuri, Jituma,' Kulira, Leya, Pathona, Juka, Koarpi, Toukshika, Akokera, Hridroga and Antyabha (are other names for the signs of the Zodiac).</p>
+<p>NOTES.</p>
+<p>All the above names, excepting Kulira and Antyabha are evidently Greek terms—a circumstance clearly indica¬ ting that the intercourse between the learned men of India and Hellan was more than superficial.</p>
+<p>9. A planet is said to be in its Varga if it be in its Lrekana, Hora, Navamsa, Trimsamsa, Dwadasamsa and Kshetra. The term Hora means both the, rising sign and one half of a sign oE the Zodiac.</p>
+<p>NOTES.</p>
+<p>These terms have already been explained (vide stanza</p>
+<p>The term Kshetra means a house or a sign. For the Namefc and Lords of the Hora divisions of a sign vide Stanza 11.</p>
+<p>10. The signs Aries, Taurus, Gemini, Cancer, Sagittari and Capricorn are known as the night signs ;(a) and, with the exception of Gemini, they rise with their feet(6)* The</p>
+<p>Digitized by ^.ooQle</p>
+<p>[CH. I.</p>
+<p>BR1HAT JATAXA. other signs rise with their heads(c) and are powerful by day(d). The two fish rise by both (head and foot)(e).</p>
+<p>NOTES.</p>
+<p>(a) Therefore the day signs are Leo, Virgo, Libra, Scorpio, Aquarius and Pisces.</p>
+<p>(b) Signs that rise by their feet are known as Prishtodaya Rasis and these are Aries, Taurus, Cancer, Sagittarii and Caprioorn..</p>
+<p>(c) Signs that rise by their heads are known as Sirodaya Basis, and these are Gemini, Leo, Virgo, Libra, Scor¬ pio and Aquarius.</p>
+<p>(d) Therefore the Prishtodaya signs are powerful at night.</p>
+<p>(e) For the shape of the sign Pisces vide Stanza 5.</p>
+<p>11. The signs (from Aries) are (by turns) malefic and benefic, masculine and fominine (a) and movable, fixed and both (movable and fixed)(6). The signs Ajies, Taurus, Gemini and Cancer with their triangular signs denote each respectively the East, South, West and North(c). The two horas of the odd signs are respectively the Solar and Lunar horas, and the two of the even signs are reapectiviy the Lnnar and Solar horas. The lords of the Drekkanas,(d)(of a particular sign) are respectively the lords of that sign, the 5th sign and the 9th sign*</p>
+<p>NOTES.</p>
+<p>. (a) In. other words the odd signs are all malefic and masculine, and the even signs are all benefic and feminine.</p>
+<p>(5) Aries, Cancer, Libra and Capricorn are movable signs.</p>
+<p>Taurus, Leo, Scorpio anh Aquairus are fixed signs. ] Gemini, Virgo, Sagittari and Pisces are both (movable and fi?ed) and are also known as common signs*</p>
+<p>Digitized by ^.ooQle</p>
+<p>(c) The signs Aries, Leo and Sagittari are'known as the Eastern signs,</p>
+<p>Tara8, Virgo and Capricorn are Southern signs.</p>
+<p>Gemini, Libra and Aquarius are Western signs.</p>
+<p>Cancer, Scorpio and Pisces are Northern signs/,</p>
+<p>(d) For example: The lords of the three Drekk&amp;n&amp;s of Leo are respectively the Sun (lord of Leo), Jupiter (lord of Sagittari the nth house) and Mars (lord of Aries the 9th house).</p>
+<p>12. According to some(a) the lords of the two horns of a sign are respectively the lords of the sign and of the llthsign((); and the lords of the three Drekkanas of a sign are respectively the lords of the sign, the 12th sign and the 11th sign(c)'from it.</p>
+<p>NOTES.</p>
+<p>(а) That is, according to Garga and men of his school. Bat the author^ opinion is that expressed in stanza 11 in which he is supported by the opinion of Satyaeharya.</p>
+<p>(б) The lords of the two horas of Sagittari, for in¬ stance, are respectively Jupiter (lord of Sagittari) and Ve¬ nus (the lord of Libra the 11th house</p>
+<p>(c) The lords of the three Drekkanos of Sagittari, for instance, are respectively Jupiter (lord of sagittari), Mars (lord of Scorpio the 12th house) and Veuus (lord of Libra the llth house).,</p>
+<p>13. The Signs Aries, Taurus, Capricorn, Virgo, Cancir, Pisces and Libra are respectively the Ubolia (exaltation) signs of the Sun and other planets. The 10th, 3rd, 28th, l*5th, 5fcb, 27th, and 20th are the degrees of main exaltation of the several planets. The 7th or •</p>
+<p>Digitized by ^.ooQle</p>
+<p>[CH. I. opposite signs are the Neecha (depression) signs ; and the degrees of main depression are the same as given above.</p>
+<p>NOTES.</p>
+<p>A planet in his exaltation sign is considered as exoeedingly powerful and one in his depression sign as excee¬ dingly weak. The Sun and Moon are also treated as pla¬ nets* The Hindu Astrological order of the planets is the same as the days of the week. The following table is given for convenience of reference. Planets* Uceha or Exal¬</p>
+<p>Neecha or de¬ Degree of main tation Signs. pression -Sign 8.</p>
+<p>Exaltation or</p>
+<p>Sun. Aries.</p>
+<p>Depression.</p>
+<p>Libra.</p>
+<p>Moon. Taurus*</p>
+<p>Scorpio.</p>
+<p>Mars. Caprioorn.</p>
+<p>Cancer.</p>
+<p>Mercury. Virgo-</p>
+<p>Pisces*</p>
+<p>Jupiter. Cancer.</p>
+<p>Capricorn.</p>
+<p>Venus. Pisces.</p>
+<p>Virgo.</p>
+<p>Saturn* Libra,</p>
+<p>Aries.</p>
+<p>14. In the movable and other signs (a) , the first, the central and the last Navamsas are known as Vargottama positions. Planets in such positions will prodace good effects. The signs Leo, Taurus, Aries, Virgo, Sagittari* Libra, and Aquarius are known as the Moolatrikona houses of the planets respectively.^)</p>
+<p>NOTES.</p>
+<p>(a) The Vargottama places are : The first Navamsas of the 4 movable signs Aries, Cancer, Libra, and Capri¬ corn.</p>
+<p>eTh 5th Navamsas of the; four fixed signs, Taurus, Leo, Scorpio and Aquarius.</p>
+<p>The 9th Navamsas of the four movable and fixed signs pemini, Virgo, Ssgittari and Pisces.</p>
+<p>Digitized by ^.ooQle CH. I.]</p>
+<p>These Navamsas will be found to bear the same names os the signs themselves. For example: the first Navamsa of Aries is Aries; the first of Cancer is Cancer, and so forth.</p>
+<p>The fifth Navamsa of Taurus is Taurus; of Leo is Leo and so fovth.</p>
+<p>The ninth Navamsa of Qemini is Gemini, of Virgo is Virgo, and so forth.</p>
+<p>(b) The following list contains the Moola Trikona, signs of the planets</p>
+<p>Moola Trikona signs.</p>
+<p>Planet*.</p>
+<p>Sun.</p>
+<p>Leo.</p>
+<p>Taurus,</p>
+<p>Moon..</p>
+<p>Aries.</p>
+<p>Mars.</p>
+<p>Mercury.</p>
+<p>Virgo.</p>
+<p>Jnpiter..</p>
+<p>Sagittarir</p>
+<p>Libra.</p>
+<p>Venus,</p>
+<p>Aquarius. «’</p>
+<p>Saturn.</p>
+<p>15. The significations of the 12 houses from the rising Bign (nsoendant) are respectively (a native’s) body, family, brothers, relations, sons, enemies, wife, death, deed of virtue, avocation, gain and loss (a). The 8rd, 6th, 10th' and 11th houses from the ascendant are known as the Upachaya (improving) Bigns, but not so according to some.(b)</p>
+<p>NOTES.</p>
+<p>Asoendantor,</p>
+<p>(a) The following is a list of significations of the seve¬ ral houses of the Zodiac from the asoendant.</p>
+<p>1st house....Body, fame, limbs.</p>
+<p>2nd „ ...Family, wealth, eyes, speech truthfulness.</p>
+<p>3rd „ ...Brothers, bravery, meals:</p>
+<p>Digitized by ^.ooQle</p>
+<p>4tli „ ...Relations, education, mother, cows, dwel¬ ling plaoe, carriage) comfort,</p>
+<p>5th „ '...Sons, intelligence, previous karma.</p>
+<p>Oth „ Enemies, kinsmen, diseases.</p>
+<p>7th „ ...Wife, generosity, respect.</p>
+<p>8th „ ... Death, duration of life.</p>
+<p>9th „ ...Deeds of virtue, father, medicine. L 10th „ ...Avocation, knowledge, clothes. Hth „ ...Gain, earning. 12th ,; ...Loss, bad deeds, travels.</p>
+<p>(&amp;) Garga and astrologers of his school are.of opinion that the 3rd. Oth, 10th and 11th houses cease to be Upachaya places if malefic planets or planets which are un¬ friendly to the lords of these 4 houses should either occupy such houses or aspect the same. But the author does not agree with Garga and be is supported in his views by Satyacharya and by Yavaneswara,</p>
+<p>16. The twelve signs of the Zodiac beginning from the ascendant are known technically as the signs of (1) Kalpa (power), (2) Sva (wealth), (3) Vikrama (prowess), (4) Graha (dwelling place), (5) Pratibha (intelligence), (6) Kshata (wound), (7) Maumatha (desire), (8) Randhra, (9) Guru (father or preceptor), (10) Mana (respectability), (11) Bliava (acquisition), (12) Vyaya (loss). The 4th and 8th hquses are known as Chaturasra signs. The 7th house is known as Dyuna and the 10th house is known as Ajna.</p>
+<p>notes;</p>
+<p>A number of astrological terms are defined in this stanza.</p>
+<p>17. The 1st, 4th, 7th and 10th houses are known as Kantaka or Kendra or Chatushtaya houses (quadrants or</p>
+<p>Digitized by ^.ooQle CH. I.] angles). If these four houses should happen to he biped, possess strength., . ' aquatic, oeutiped and quadruped respectively, they then</p>
+<p>NOTES. half of Sagittari and Aquarius. ' flra(.</p>
+<p>The biped signs are: Gemini, Libra, Virgo, the first '</p>
+<p>The aquatic signs are: Cancer, the £m4 half of Capri corn,and Pisces. half of (Sagittari an^of Capricorn..</p>
+<p>The only centiped sign is Soorpio.</p>
+<p>The quadruped signs are Aries, Taurus, Leo, the second</p>
+<p>18. , The houses next to the angles are known as Panafthara houses and those next to them are known as. Apokima houses. The 4th house is known as Hibuka, Amba, Snkha and Vesma. The 7th house is known as Jamitra. known as Meshoorana and Karma. . . v The 5th house is known as Trikona. The 10th house is</p>
+<p>NOTES.</p>
+<p>Panapbara and Apoklima are Greek terms.</p>
+<p>The Panaphara houses are the 2nd, 5th, 8th and 11th houses. ! J houses.</p>
+<p>The Apoklima houses are the 3rd, 6th, 9th and 12th</p>
+<p>19. If the lord of the asoondant or Jupiter or Mercury should either occupy it or aspect it, the ascendant (Lagna) would become powerful and not by other planets, JL’be Kendra signs are naturally powerful (a) The biped signs are powerful during the day, the quairuped signs at night, and the centiped signs at sunrise and at sunset. The Mana (measurement) (i) of the first six signs from Aries are 20, 24, 28, 82, 36, and 40 respectively ,* and those</p>
+<p>Digitized by ^.ooQle of the next six signs are 40, 86,82, 28, 24, and 20 respeo* tively. The 3rd house is known as JJuschikya. The 9th as Tapas and Tritrikona.</p>
+<p>NOTES.</p>
+<p>(a) It therefore follows that Pannphara houses Are' less powerful than the Kendras, and Apoklima houses are the weakest houses of all.</p>
+<p>(b) This is used in stanza 23, Ch. Y.</p>
+<p>20. The twelve signs beginning from Aries are res* pectively (Aries) red, (Taurus) white, (Qemini)of the color of the parrot, (Cancer), of the color of Patali (trumpet flower), (Leo) black white, (Yirgo) variegated in color, (Libra) black, (Scorpio) of gold oolor, (Sagittari) of the color of-the busk of paddy, (Capricorn) white red, (Aquarius) of the color of Mongoose, and (Pisces) of the color of fish.. The signs are known as Plava (depressed) in the direction of their* lords. The 2nd house to that oooupied by the Sun is known as Yesi.</p>
+<p>NOTES.</p>
+<p>(a) For the use of this vide stanza 21, Ch. Y.</p>
+<p>CHAPTER II. Definitions and Elementary principles oontinn.</p>
+<p>ed—(Planetary).</p>
+<p>. 1. To the Kalapurusha, the Sun is the soul, the Moon is the mind, Mars is strength, Meroury'is speech, Jupiter is knowledge and health, Venus is desire, and Saturn is sorrow. Of the planets the Sun and Moon are kings, Mars is Gene* ral,-Mercury is the first prinoa,' Jupiter and Venus are u« sellers and Saturn is servant. J</p>
+<p>Digitized by t^,ooQle OH. II. J</p>
+<p>2. Heli is the Sun ; Seetharasmi is the Moon ; Hcmna, Vit, Gna, Bodhana and Indnpntra (Son of Moon) are the names of Mercury ; Ara, Vakrs, Kroradrik, Avaneya (son of Earth) are the names of Mars; Kona, Manda, SuryaputrA (son of the Sun) and Asiba (the black planet) are the names of Saturn.</p>
+<p>8. Jeeva, Angirasa, Hnraguru (the preceptor of the* Devas), Vachasampati, Ijya are the names of Jupiter; Sukra, Bhrigu, Bhrigusuta, Situ ttbe white planet),Asphujit, are the names of Venus; Tama (darkness), Agu and Asura are the names of Rahu (the Moon’s ascending node); Sikhi is the name of Ketu (the Moon’* descending node). Terms synonymous with the above should - also1 be accepted (as the names of the several planets).</p>
+<p>4* The Sun is'of a red and dark-brown color; the Moon is white ; Mars is not of a tall figure, and is both red and white; Mercury is green like the color of the bent grass ; Jupiter is yellow like molten gold; Venus is neither, very white nor very black, and Saturn is black.</p>
+<p>NOTES.</p>
+<p>The Color of a person will be that of the planet most powerful^at the time of his birth.</p>
+<p>5. Tho Sun presides over copper color; the Moon over white color; Mars over red color; Mercury over green oolor; Jupiter over yellow color; Venus over a mixture of various colors; and Saturn over black color, (a)</p>
+<p>The Sun is Agni; the Moon is Varuna; Mars is Subbramania;Mercury is Vishnu ; Jupiter is Indra; Venus is Indrani (Indra’s wife); and Sa turn is Brahma (6)'. ‘ The Sun presides over east; Venus, south-east; Mars south; Rahu 6otith-west; Saturn west; the Moon north* west; Mercury north ; Jupiter north-east. (*)</p>
+<p>Digitized by ^.ooQle</p>
+<p>The waning Moon, the Sun, Mars, Saturn and Mercury ' when in conjunction with any of these are maleiio planets (dr</p>
+<p>NOTES.</p>
+<p>(a) These are useful in ascertaining the color of stolen articles and in determining the color of the flowers to be used in the worship of the planets.</p>
+<p>(b) From the powerful planet at the time of one’s birth* it can be ascertained which particular Deva a person would worship.</p>
+<p>(c) . These are useful in determining the position of the entrance of the delivery room of a woman and in die covering the direction of escape of thieves.</p>
+<p>(d) Jupiter, Venus and Mercury when in conjunction with either of these, are benefie planets*</p>
+<p>6. Mercury and Saturn are hermaphrodite planets (a); theMQonand Venus are female planets, and the rest (6) are male planets. . Mars is fire; Meroury is earth ; Jupiter * ' . NOTES. is akas (ether) ; Venus is water; and Saturn is air.(c)</p>
+<p>(a) Meronry is female hermaphrodite and Saturn is male hermaphrodite.</p>
+<p>(b) That is, the San, Mars and Jupiter are male planets.</p>
+<p>(c) Also the Son is fire and the Moon water.</p>
+<p>7. Venns and Jupiter are Brahmins ; Mars and the Sun are Kshatriyas ; the Moon is a Vysya ; Mercury is a Sudra ; and Saturn is a Chandala.</p>
+<p>The Moon, the Sun and Jupiter aria of Satwaguna (good temper) ; Meroury and Venns are of Rsjognna (pas¬ sionate temper) • Mars and Saturn areof Tamoguna (dark temper)</p>
+<p>Digitized by ^.ooQle CH. Il.j</p>
+<p>8. The Sun haasomewbai yellow eyes, ie of the height of the length of the two at-ms stretched out, of bilious nature and with very little hair' on his head. The Moon- has a thin and a round body, is of an exceedingly windy and : phlegmatic nature, is learned and has a soft voice and beautiful , eyes.</p>
+<p>9. Mars has sharp and cruel eyes and a young body,, is generous^ of bilious nature, of Unsteady mind, and has a narrow middle.</p>
+<p>Mercury has an impediment in his speech, is fond of joke, and is of a bilious, windy and phlegmatic nature. " 10. Jupiter has a big body, (a) yellow hairs and eyes, high intellectual powers, and a phlegmatic nature. '</p>
+<p>Venus leads a comfortable life, has a beautiful body, fair eyes, a windy and phlegmatic nature, and black curling hairs.</p>
+<p>. .. ,r NOTES..</p>
+<p>(&lt;0 Jupiter is the biggest of all planets, and the auoient Hindus were aware of it centuries ago.</p>
+<p>11. Saturn is lazy, has eyes of gold color, a thin and tall body, large teeth, stiff hair, and is of a windy nature. ■</p>
+<p>Saturn is strong in muscles, the Sun iti bones, the Moon in blood. Mercury in skin, Venus in semen, Jupiter in flesh,, and Mars in the marrow of the bones.</p>
+<p>12. The Sun presides over the place of worship; the Moon over wells; Mars over the fire place; Mercury over play grounds;‘Jupiter over the store room; Venus over \:&lt;*bed room, and Saturn over plaoos where :swoopings are gathered.</p>
+<p>The garment of the Sun is of thick thread; that of the Moon is new; that of Mars is partly burnt; that of</p>
+<p>Digitized by t^.ooQle</p>
+<p>[oh. 11. Mercury is wet /that of Jupiter is somewhat used that of Venus is strong ; and that of Saturn is torn.</p>
+<p>The San presides over copper ; the Moon over gems; Mars over gold; Mercury over brass; Jupiter over silver ;(o) Venus over pearls; and Saturn over iron.</p>
+<p>When either Saturn is in the ascendant or when his Drekkana is rising, the season denoted is Sisira—January and February.</p>
+<p>When either Venus is in the ascendant, or when his Drekkana is rising, the Beason denoted is Vasantha (Spring) &gt;—March and April..</p>
+<p>Similarly in the case of the Sun or Mars, the season ' denoted is Greeshma (Summer)—May and June. In the case of the Moon, the season is Varsha (Winter)—July, and August. In the case of Mercury stheeason is Sarat— September and Ootober. Aud in the case of Jupiter the season is Hemanta—November and Deoember.</p>
+<p>NOTES.</p>
+<p>(a) When Jupiter is in his house. He presides over gold.</p>
+<p>23. All the planets aspect the 3rd and 10th houses with a quarter sight, the 5th and 9th houses with half a sight, the 4th and 8th^houses with three-quarters of a sight, and the 7th house with a full sight; but Saturn, aspeots the 3rd and 10th houses with a full sight; Jupiter aspeots the 5th and 9th houses with a full sight, and Mars aspects the 4th and 8th houses with a full sight.</p>
+<p>NOTES*</p>
+<p>Suppose A to be a point in the eoliptio occupied by an aspecting planet; divide the eoliptic into 12 equal parts of 30° each, beginning from A. So that the 12 points of divi¬ sion will be those respectively marked by A, 30°, 60 ,90® 120®, 150°, 180°, 210°, 240°, 270°, 300®, and 330®, and</p>
+<p>Digitized by ^.ooQle for purposes of planetary aspects, these points are respect¬ ively the middle points of the lBt, 2nd, 3rd. 4th, &amp;c. to 1 i houses. So that a planet at A aspects with a quarter Bight the middle points of the 3rd and 10th houses, t. s.f the points marked 60° and 270° respectively; similary it aspects with a half sight points marked 120° and 240° with three-quarters of a sight points marked 90° and 210°; and with a full sight point marked 180°. The degree of aspects for other places most be determined by proportion or rule of three, from the degree of aspects of the next points before and behind. As regards the special aspects of Saturn, Jupiter and Mars, a similar course should be adopted- But if one planet aspects another planet, then subtract the longitude of the former from that of the latter, t. e, take the distance between the two planets in degree and calcu¬ late the degree of aspect as stated above.</p>
+<p>14. The Sun indicates six months; the Moon two Ghatikas or forty-eight minutes; Mors a day; Mercury two months ; Jupiter a month; Venus a fortnight; and Sa¬ turn a year.</p>
+<p>The Sun presides over pungent flavor ; the Moon over salt flavor ; Mars over acerbity ; Mercury over mixed fla¬ vor ; Jupiter over sweetness; Venus over sourness; and Saturn over bitterness.</p>
+<p>15* According to some Jupiter is the friend of the Sun ; Jupiter and Mercury are the friends of the Moon; Venus and Mercury are the friends of Mars. The Moon,, Mars, Jupiter, Venus and Saturn are the friends of Mercnry. The Sun/ the Moon, Mercnry, Venus and Saturn, are the friends of Jupiter. Mars, Mercury, Jupiter and Saturn are the friends of Venus. Mercury, Jupiter and Venus are the friends of Saturnfa). But according to Satj acharya a planet’s friends are the lords of the 2nd I2bb, 5th, 9th, 8th, and 4th houses from his Moolatrikoua</p>
+<p>Digitized by ^.ooQle</p>
+<p>[CH. II. pignas well as the lord of the exaltation sign of such planet9 provided they do not confliot with the lords of the ’ remaining houses.(6),</p>
+<p>NOTES.</p>
+<p>(а) The other planets are the enemies.</p>
+<p>(б) The same may be expressed otherwise: the lords of the,remaining houses are the foes of a planet, provided they do not conflict with the lords'of the seven houses des¬ cribed above. Putting the two together we get the fol¬ lowing results:</p>
+<p>(1) . Those lords of the seven houses who may not at the same time be the lords of the remaining houses are the friends of the particular planet.</p>
+<p>(2) Those lords of the latter houses who may not at the same time be the lords of the former houses arethe^foes of the particular planet. *</p>
+<p>(3) And those who may be the lords of both are neither the friends nor the foes of the particular planet.</p>
+<p>Following the above rule, the author himself gives for eaoh planet, his friends, foes, and neutrals in the following two stanzas. (Vide note at the end of stanza 17).*</p>
+<p>16. Saturn and Venus are the enemies of the Sun, Mercury is his neutral, and the rest are his friends.</p>
+<p>The Sun and Mercury are the' friends of the Moon and the rest are her neutrals, (a)</p>
+<p>' The Sun, the Moon, and Jupiter are the friends of Mars; Mercury is his enemy, and Venus and Saturn arediis neutrals.</p>
+<p>The Sun and Venus are the friends of Mercury ; the Moon is his enemy, and the rest are his neutrals.</p>
+<p>17. Mercury and Venus are the enemies of Jupiter; Saturn is his neutral, and the rest are his friends.</p>
+<p>Digitized by ^.ooQle ch.ii]</p>
+<p>Mercury And Saturn are the friends of Venus ; Mars and Jupiter are her neutrals* and the rest are her enemies*</p>
+<p>Venus and Mercury are the friends of Saturn ; Jupiter is his neutral, and the rest are,his enemies*(h)</p>
+<p>Thus have I stated oyer . again at length the views of ' Satyacharya regarding the natural or permanent frienship, enmity and neutrality among planets*</p>
+<p>NOTES.</p>
+<p>(а) The Moon has no enemies.</p>
+<p>(б) We will now examine how the author arrived at N the three results given in the last two stanzas. Take the oase of the Sun. His Moolatrikona house is Leo. (Vide stanza 14.) The 2nd, 12th, 5th, 9th, 8th, and 4th houses from Leo are respectively Virgo, Cauoer, Sagittari, Aries, Pisces and Scorpio. The exaltation houses of the Sun is Aries. The lords of all these houses are respectively Mer¬ cury, the Moon, Jupiter, Mars, Jupiter, Mar and Mars or dropping the repetitions, we get, Mercury, Moon Jupiter and Mars. . Of the 7 houses Aries being repeated, we have been dealing with only six houses. The other six houses of the Zodiac are Leo, Libra, Capricorn, Aquarius, Taurus and Gemini. Their lords are respectively the Sun, Venus, Saturn, Saturn. Venus andvMercnry, or dropping the repe¬ titions, and also the Sun, we get Venus, Saturn and Mer¬ cury. We will compare these with the lords of the former get of houses, viz, Mercury, Moon, Jupiter, and Mars. We find that Mercury is the only planet ocouriog in both the lists. It is therefore the Sun's neutral. Venus and Sa¬ turn are his enemies, and the Moon, Mars and Jupiter are bis friends. And so with the other planets.</p>
+<p>18. Planets that occupy the 2nd, 12th, 11th, 3rd, 10th and 4th houses from a particular planet are the friends of that planet and the rest are his enemies for the time. &gt; Ac¬ cording to some, the planets that occupy the exaltation</p>
+<p>Digitized by ^.ooQle</p>
+<p>[OS. II« sign of a particular planet are also the friends of that pla¬ net. Combining together the three natural relations (vide stanzas 16 and 17) with the two relations for the time now given, we may determine the five following relations exist¬ ing between planets: Atimitra (great friend), Mitra (friend), Sama (neutral), Satru (enemy) and Atisatru, (great enemy.)</p>
+<p>NOTES.</p>
+<p>Stanzas 16 and 17 relate to the three relations of per¬ manent friendship, neutrality and enmity. Stanza 18 re¬ lates to the two relations of temporary friendship and en¬ mity. Combining the two together we get the following results.</p>
+<p>Uuder Stanza</p>
+<p>Under Stanzas</p>
+<p>Result.</p>
+<p>16 &amp; 17</p>
+<p>Mitra. =</p>
+<p>Satru. ===</p>
+<p>Atimitra.</p>
+<p>Mitra.</p>
+<p>Mitra* =</p>
+<p>Atisatru.</p>
+<p>Satru.</p>
+<p>Satru. =</p>
+<p>Mitra.</p>
+<p>Sama.</p>
+<p>Satru. =</p>
+<p>Satru.</p>
+<p>Sama.</p>
+<p>* Sama.</p>
+<p>Mitra*</p>
+<p>19. A planet has sthanabala (local or positional strength) when in his exaltation sign,(a) friendly sign,(6) Brekkanu/c) in his Navamsa,(d) or in his Kshetra, house.(e) ybl' 7~yi Ifercury and Jupiter are powerful when in theEastf/) or Wising sign. The Sun and Mars are powerful when on the south or tenth sign, Saturn is powerful when in the West or setting sign, and the Moon and Venus are powerful when in the North or the 4th sign (Patala).</p>
+<p>NOTES.</p>
+<p>vide</p>
+<p>II. 16 to 18.</p>
+<p>I. 11 and 12.</p>
+<p>Digitized by Google</p>
+<p>SRHIAT JATAXA. OH. II.] . (f) that is : they then possess Dikbala. According to some oommentators, Mercury and Jupiter are powerful when in the Eastern triangular signs of Aries, Leo and Sagittari. The Sun and Mars are powerful when in the Southern triangular signs of Taurus, Virgo and Capricorn. Saturn is powerful when in the Western triangular signs, of Germini, Libra and Aquarius j and the Moon and Venoa are powerful when in the Northern triangular signs of Can¬ cer, Scorpio and Pisoes,</p>
+<p>20. The Sun and the Moon possess ChesMdbata (motional strength) when in any of the six signs from Makara. The other planets possess it when in their retro¬ grade motion or when in conjunction with the Moon (Samagatna) or when in their greatest brillianoy or when they happen to be the northern planets in planetary conjunction (Tudba).</p>
+<p>21. The Moon, Mars and Saturn possess Kaldbala (temporal strength) at night; Mercury possesses it both day and night; and the other planets(a) possess it by day* The malefic planets possess it during the waning moon (Krishna paksha) and the benefio planets during the wax¬ ing moon (Sukla paksha). Also eaoh planet has it in his year, month, day and hour.</p>
+<p>Saturn, Mars, Mercury, Jupiter, Venus the Moon and the Sun are eaoh naturally stronger than the immediately preceding planet in the order stated.(&amp;)</p>
+<p>NOTES.</p>
+<p>(o) That is, ths Sun, Jupiter, r——A—</p>
+<p>(b) Such strength is known as Naisargikabala.</p>
+<p>Before applying the astrologioal truths contained in the subsequent pages, the reader must consider the strength or weakness of each house, of its Lord, and of the planets</p>
+<p>Digitized by ^.ooQle</p>
+<p>CH. It. occupying or aspecting suoh house. For these and various other purposes it will not do to have a mere Itasi Ohakra or Navamsa Chakra to represent roughly the planetary posi¬ tions. The actual longitudes (sphuta) of the planets and of Lagoa from Eevati should be known.</p>
+<p>Digitized by ^.ooQle</p>
+<p><em>Scan pages 35–58 of the <a href="https://archive.org/details/wg1079">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="chapter-iii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. CHAPTER III">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. CHAPTER III
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

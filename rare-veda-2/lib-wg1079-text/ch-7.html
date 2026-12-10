@@ -1,0 +1,756 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-wg1079-text/ch-7.html">
+<link rel="prev" href="chapters-vivii.html">
+<link rel="next" href="ch-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1790a6e2da"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. CH. 7 - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-ch-7" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. CH. 7
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1885 -The Brihat Jataka Of Varaha Mihira (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brihat-jataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+BRIHAT JATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brihat-jataka-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BRIHAT JATAKA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CH. 4
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CH. 5
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Chapter V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CH. 6
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-vivii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Chapters VI–VII
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. CH. 7
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="ch-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. CH. 7
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-ch-7" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 CH. 7
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="ch-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CH. 8
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Chapter VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-ch-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Chapter IX. CH. 9
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-ch-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Chapter X. CH. 10
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-ch-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Chapter XI. CH. 11
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii-ch-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Chapter XII. CH. 12
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-ch-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Chapter XIII. CH. 13
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv-ch-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Chapter XIV. CH. 14
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv-ch-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Chapter XV. CH. 15
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi-ch-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Chapter XVI. CH. 16
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii-ch-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Chapter XVII. CH. 17
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii-ch-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Chapter XVIII. CH. 18
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix-ch-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Chapter XIX. CH. 19
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CH. 21
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. CH. 22
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. CH. 23
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. CH. 24
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. CH. 25
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. CH. 26
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. CH. 27
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. CH. 28
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-ch-7" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 CH. 7
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-ch-7">Chapter 9: CH. 7<a class="headerlink" href="#chapter-9-ch-7" title="Permanent link">&para;</a></h1>
+<h2 id="91-ch-7">9.1 CH. 7<a class="headerlink" href="#91-ch-7" title="Permanent link">&para;</a></h2>
+<p>it is waxing Moon, there will be no early death even if the Moon occupy the 6th or the 8tl£house.</p>
+<p>9. If the Moon be full andjbe aspected by Jupiter occupying a Kendra, there will be no early death.</p>
+<p>10. If Jupiter, the Moon, Yenus and Mercury occupy he houses, the Navamsas or the Drekkanas of benefic pla¬ nets, there will bo no early death.</p>
+<p>11. If either the lord of the house occupied by the Moon or if a benefio palnet occupy a Kendra, there will be no early death.</p>
+<p>12. If malefic planets occupy benefic Vargas (divi¬ sion,) and be aspected by benefic planets, oocnpynig benefic Yargas, there will be no early death*</p>
+<p>13. If Balm occupy the 3rd, 6th or 11th house and be aspected by benefic planets, there will be no early death.</p>
+<p>14. If all the planets occupy the Sirodaya signs, there will be no early death.</p>
+<p>15. If at the time of birth, a benefic planet successful in planetary fight (conjunction) bo aspected by another benefio planet, there will be no early death.</p>
+<p>16. If the full Moon be aspected by all the planets, there will be no early death.</p>
+<p>CHATTER VII. On Ayurdaya ok The Determination of the Length of Life</p>
+<p>1. According to Maya, Yayanacharya, Manittha and Parasara, the maximum number of the years of the Sun the Moon and planets are respectively 19, 25, 15, 12, 15, 21 and 20 when the planets are in their exaltation degrees.</p>
+<p>Notes.</p>
+<p>In this chapter are given several methods for deter-</p>
+<p>Digitized by ^.ooQle</p>
+<p>[oh. 7. mining the length of human and other animal life from the planetary positions at the time of birth. The author first proceeds to state what is known as Pindayurdaya.</p>
+<p>The years given by the Sun when in his exaltation degree is 19.</p>
+<p>Moon</p>
+<p>Mars it 15</p>
+<p>Mercury</p>
+<p>Jupiter</p>
+<p>Venus</p>
+<p>Saturn</p>
+<p>The exaltation signs with the exaltation degrees of the several planets are given in stanza 13, Ch I.</p>
+<p>Before the length of life oan bo ascertained, the years given above have to be subjected to various reductions. . 2. If the planets are in their depression degrees, their years will be one-half of those stated above; if in any other places, the years shall be obtained by proportion(a). The number of years given by Lagna is the same as the number of Navamsas of the rising sign that may have risen above the horizon(h). According to some(c) the number of years given by Lagna is the number of signs between the first point of Aries and the Lagna(d). Again, if a planet be in an inimical sign, he loses a third of his period(e); if he be an Astangata(/J planet, he loses one-half; but no reduction need be made in the case of Mars (g) occupying an inimical sign, or in the case of Saturn and Yenns being As-</p>
+<p>. # Notes. tangata planets.</p>
+<p>(a). Suppose, for instance, the Sun to occupy the 2lst degree of Sagittavi. Required his years. The exaltation de¬ gree of the Sun is the 10th degree of Aries and his depresssion degree is the 10th degree of Libra When in the latter degree the number of years of the Sun will be ono</p>
+<p>Digitized by ^.ooQle OH. 7.] half of whatitisin the former degree, t.e., fine-half of 19 or 9| years. From the 10th degree of Libra to the 10th degree of Aries is 180 degrees. So that every degree gives us 9j years. Now from the 10th degree of Libra to the 21st * T It) degrees. 71 degrees give us 7lX years = 3 years, H degree of Sagittari is 2 signs and 11 degrees t. e-, 60 -f 11 or 71 months and 29 days. Adding this to 9i years, we get 13 years, 5 months and 29 days. The years of the other pla¬ nets may be similarly ascertained. These years are subjeot to certain reductions as will be seen further on.</p>
+<p>(b). The author gives here what is known as Lagnayurdaya, that is, the rising sign gives a number of years in the same way as the planets do. A sign of Zodiao consist¬ ing of nine Navamsas gives us 9 years.. So that if the 10th degree of Leo be rising, the number of years given by Lagna X 9 years = 8 years.</p>
+<p>(a). Some: Manittba and men of his school. y</p>
+<p>(d) . In other words each sign of the Zodiac gives a year; so that if the 10th degree of Leo, the 5th sign from Aries, be rising, the number of years given by Lagna = 4+^9 years = 4 years, 4 months. The Commentator adds that in the case of Lagnayurdaya, the rule given in note(fi) should be followed, if the lord of the rising Niivamsa be powerful, and that given in this note should be followed if the lord of the rising sign be powerful.</p>
+<p>(e) . Planetary period ascertained as per note(o).</p>
+<p>(/). A planet is said to be an Astangata one when lie disappears within a particular limit from the Sun, his light being then obscured by the light of the Sun. This limit varies with different planets. In direct course, dis¬ appearance and re-appearance take place as follows</p>
+<p>Digitized by t^,ooQle</p>
+<p>XBIH1T J1TAKA*</p>
+<p>Marg when.'within'17 degrees from the Sun.</p>
+<p>(Mercury v (^But when retrograde</p>
+<p>Jupiter ..</p>
+<p>Saturn.</p>
+<p>But i when retrograde</p>
+<p>The Moon ••• ••• — -v</p>
+<p>(9)* The word liserl *n text is Vclktcl;</p>
+<p>this is nterpreted to mean Mars by some and into « a planet of retrograde motion” by others. So that, raccording to the latter,no reduction for being in an inimical sign need be made from his years if the planet be retrogradejn motion. In this view Varaha Mihira conours. But the other view has the support of Badarayana.</p>
+<p>s. If malefip planets occupy the J2th, Uth, 10th, 9tb, 8tb, or 7th house from the rising sign, a reduction in full, one of one-half, one-third^jone-fifth and one-sixth shall be made respectively in the years obtained. If the planets occupying the said houses be benefic ones, the redaction will only be one-half (a) of what was stated for&lt;;each Bat if several planets occupy a single sign, the redaction shall be made for the most powerful one. This is according to Satyacharya.(6)</p>
+<p>Notes.</p>
+<p>(a). Where the amount of reduction was stated to be full in the case of a malefic planet, it is only one-half in the oase of a benoiic planet; whoro it was stated to ho one-half in the former oase, it is only one-fourth in tlielatter case, and so forth.</p>
+<p>Qi). In this view Varaha Mihira concurs.</p>
+<p>4. If a malefic planet occupy the rising sign, then multiply the total number of years already obtained by the</p>
+<p>Digitized by Google</p>
+<p>DHITfAT JATAKA* number of Navamsas between tbo first point of At^cs and the Lagna of the rising Navamsaand divide the product by 108. The quotient willtbe the number of years to be subtracted (a) from the total number of years already ob¬ tained^). But if the malefio planet be aspeoted by a benefic one, the amount of reduction will only be^ oue-half of what was stated above.</p>
+<p>Notes.</p>
+<p>(а) . The reduction is known as Krurodayaharana.</p>
+<p>(б) . According to some the number of years of reduc¬ tion is obtained by multiplying the total number of years already obtained by the number of Navamsas of the rising sign that have risen above the horizon and dividing the product by 108, the total number of Navamsas of the Zodiac*</p>
+<p>5. The maximum length of life of man and the ele¬ phant is 120 years and 5 days, that of the horse is 82 years, that of the ass and the camel is 25 years/that of the buffalo and the ox is 24 years, that of the dog ] (a) is /2 years, and that of the goat and the like(5) is 16 years.^</p>
+<p>Notes. To find out the length of life of an animal. Make the calcu¬ lation as for a man and multiply the result by the maximum period of life of the particular animal and divide the pro¬ duct by 120 years and 5 days. The result will be the length of life of the animal required.</p>
+<p>(а) . Dog and animals with claws*</p>
+<p>(б) . Goat, the deer and the like.</p>
+<p>6. The length of life of a person bom when the last Navamsa of Piscos is rising, when Morcury has just passed 25 minutes in sign Taurus and when all the other planets occupy their exaltation signs is the maximum period of 120 years and 5 /lays</p>
+<p>Digitized by ^.ooQle</p>
+<p>Notes.</p>
+<p>The horoscope referred to in the text is given below.</p>
+<p>Sun. Venus.</p>
+<p>Moon. Lagna.</p>
+<p>Mercury.</p>
+<p>Jupiter.</p>
+<p>Past Chakra. Mars.</p>
+<p>Saturn.</p>
+<p>As all planets exceptingMercury are in their exaltation Bigns (and in their exaltation degrees as supposed by the Commentator) the years given by such planets are the maximam years assigned to them. The maximum number of years ofMercury when in his exaltation degree, viz., the 15th degree of Virgo is 12, and when in his depression degree, viz., the 15th degree of Pisces, is 6. The re¬ maining 15 degrees of Pisces give ns 6 months. Sign Aries gives us a year. Now the first degree of Taurus gives 12 days and therefore 25 minutes of the 1st degree give us 25 = 5 days. So that the years of Meronry = 6 years + 6 months + 1 year + 5 days = 7 years, 6 months and 5 days.</p>
+<p>Again, as the end of sign Pisces was rising, according to the Commentator the nine Navamsos of sign Pisces give ns 9 years; bo that we have the following J</p>
+<p>Jupiter ... 15 yrs-</p>
+<p>Venus 21 „ The. Snn ..19 yrs.</p>
+<p>Saturn ... 20 „ Mars' ...15 )) The Moon..25„</p>
+<p>Lagoa ... 9 ,, Mercury .. .7 yrs,6 ms. 5 ds.</p>
+<p>Now a reduction known as Chakrapataharana is to be wade from the years of Mars and Saturn, these two being</p>
+<p>Digitized by ^.ooQle brihjlt j at aka. malefic planets, the former occupying the 11th house and the latter the 8th house from the rising sign.’JThe amount of reduction therefore is one-half in the case of Mars and one-fifth in the case of Saturn. Accordingly after making the reduction, the years of Mars will be 7? and those of Saturn will be 16. Reductions known as Satrukshetraliarana, Astangata harana and Krurodaya harana have not to be made in this case* The lesalting years therefore are—</p>
+<p>Months. Days*</p>
+<p>Years.</p>
+<p>fil l%# The Sun The Moon Mars<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">1</a></sup></p>
+<p>[OH. 7. and Saturn occupy their depression degrees, and Mars occu¬ pies the 28th degree of sign Aquarius. Venus</p>
+<p>Sun.</p>
+<p>Moon. 'Mertfiiry.</p>
+<p>Saturn. Mars. Lugua.</p>
+<p>Basi Chakra. Jupiter.</p>
+<p>Now as the Sun, the Moon and Venus are in their exal¬ tation degrees, their years are respectively 18, 25 and 21; and as Mercury, Jupiter and Saturn occupy their depression degrees, their years are one-half of their maximum years, that is one-half of 12, 15 and 20 or 6,7J and 10 respectively. Now the 28th degree of Capricorn is the exaltation degree of Mars&gt;and as he occupies the 28th degree of Aquarius, he is removed from the exaltation degree by exacjrty 80 degrees. His maximum number of years when in the 28tli degree of Capricorn being 15 ; 30 degrees or a sign gives us or year and 3 months. Subtracting this from 15 years we get 13 years and 9 months as the yearn of Mars. As sign Aquarius was just rising Lagna gives us no years; so that at this stage the planetary years stand as follows</p>
+<p>The Sun 19 years.</p>
+<p>Mercury 6 years.</p>
+<p>The Moon 25 „</p>
+<p>Jupiter 7 years G ms.</p>
+<p>Venus 21 „</p>
+<p>Saturn 10 „ and Mars 13 years 9 months. Now as Jupiter, a benefic planet occupies the 12th house from the rising sign, his years a (for a redaction of one-half of their length ; so that, after</p>
+<p>Digitized by ^.ooQle ca. 7.]</p>
+<p>BnflUT J IT AKA. the redaction, he gives as only 3 years and 9 months. Again, as all the planets occupy friendly signs, no Batruj£shetraharana need be made. Saturn being within 10 degrees from the Sun is an Astangata planet and therefore his years suffer iT redirection of one half. So that after the. rwkietien- he gives us &amp; years. Thus we have the follow¬</p>
+<p>The Sun lg years* Mercury 6 years. ing.</p>
+<p>The Moon 25 ... Jupiter 3 ys. 9 ms.</p>
+<p>Venus 21 ... Saturn IO &amp; years,</p>
+<p>Mars 13 years 9 months.</p>
+<p>Total 98^years 6 months. J'iow as Mars, a malefic planet* occupies the rising sign* the total number of Sflfyears and 6 months have to be sub¬ jected to a deduction known as Krurodaya harana. In other words the 108 Navamsas of the ecliptic represent the total number of years. Now there are 10 X 9 = 90 Navamsas between the first point of Aries and the first point of Aquaria. The quantity of reduction therefore is X 98~ years and 6 months* Therefore the years remaining after the reduction = tVV * 93"years and 6 mouths = ]​(T years and ^months, the length of life required. This of course is less than 20 years.</p>
+<p>8. To the very yoga to which the maximum length of life has been assigned, certain astrologers (a) have ascribed the life of a king. There is an evident error in this. Another error is that persons (born under the yoga of a sovereign) are often found to live long and poor.</p>
+<p>Notes. (a.) Jiucli as Badarayana and Yavaneswara. The objection amounts to this That the very yoga which, according to Pindayurdaya is said to give a person the maximum length otlife is const-</p>
+<p>Digitized by ^.ooQle dered by certain astrologers as Baja Toga. In either Case several planets cccupy their exaltation 6igns (vide stanza 1, Chapter XI.) The Commentator considers this stanza too, not as the author’s, the objection raised being an absurd one. For, it is wrong to suppose that a particular yoga cannot be both a yoga for long life and one for the life of a sovereign. The other objection raised in the text is evidently a frivolous one and ought to be proved before it can be met.</p>
+<p>9. According to Joevasarma the maximum number of years for each planet when in his exaltation sign and degree is one-seventh of the maximum length of human life—120 years and 5 days,—which is 1*7 years, 1 month, 22 days, and ghatikas. (a) la this view Jeevasarma stands alone and is not supported by other authorities. According to Satyacharya, the planetary years are the same as the number of Navamsas passed over by each planet(t). This view has the support of many authorities.</p>
+<p>Notes* (a.) Just as in Pindayurdaya, the several reductions are to be made and then the resulting length of life ascertained. (/&gt;). Counting from the Navamsa of Aries immediately preceding ; so that no planet can give more than 12 years.</p>
+<p>10. According to Satyaoharya, convert the Sphuta or longitude of the plauot into minutes ; divide the nurnbor minutes by COO ; the quotient will represent the number of Navamsas passed over by the planet from the first point of Aries. Divide this by i2, the remainder will give the number of Navamsas from the Navamsa of Aries the number is</p>
+<p>Notes. ' also the number of years and fraction of a year for the planet- Suppose the longitude of the Sun to bo 115 degrees lg</p>
+<p>Digitized by ^.ooQle</p>
+<p>• bbihat jataka. minutes. This converted Into minutes gives 6,913 minutes^ Now as a Navamsa contains 200 minutes the num_ ber of Navamsas passed over by the Sun from the first point of Aries = V™ = 34^. Dividing this by 12, we get as remainder 10^ Navamsas from the next preceding Navamsa of Aries. This then represents tli© years of the Sun which will be found to bo 10 years. 6 montiis 23 days and 24 ghatikos ; and so on for each planet.</p>
+<p>11. Again, if any planet occupies its exaltation sign or is retrograde in its motion, the years assigned to it, shall be trebled ; and if the planet be in its Vargottama or Navamsa or Swakshetra or Dnekkana, its years shall be doubled^ The above is a special feature in Satyacharyar^s Ayurdaya. In other respects, it resembles the Pindayurdaya—the several redaotlons(a) already refer¬ red to apply to the present case.</p>
+<p>Notesr</p>
+<p>(a). The redaction known as Krnrodaya harana does not apply to Satyaoharyar*s method. (Vide stanza 12),</p>
+<p>12. According £d Satyacharya the years, months, &amp;c. for the Lagoa, the rising degree,are the same as the number of Navamsas passed over (a) (as in the case of the planets); but if the rising sign be powerful(ft), then, the number of signs passed over represents the years, months, &amp;c,« The reduction known as Krurodayaharana does not apply to Satyaoharyar’s method. In the oase of the other reductions the years giyeu in the first stanza ought not to be employ¬</p>
+<p>Notes.</p>
+<p>(a). Beginning from the next preceding Navamsa of Arie8&lt; '</p>
+<p>Digitized by Google lmiHAT JATAKA,</p>
+<p>(l). As stated in stanza 19, Oh I,</p>
+<p>(c). That is the special years of each planet according to Satyacharya’s method ought to be subjected to the several reductions.</p>
+<p>18. Iu the matter of Ayurdaya, the method of Satya- Charya is the best. Objection is made to it cm the ground that the planatery years have to be multiplied several times(a) This is wrong; where any period has to be multiplod by several numbers, it will be sufficient if the period is multiplied by the largest number(i).</p>
+<p>Notes.</p>
+<p>(а) . Suppose Mercury to occupy sign Virgo which is bis exaltation sign as well as his house.</p>
+<p>It would seem that under stanza 11, Mercury’s years should first be trebled and then doubled. Is this to be done ? Again, suppose Mercury to occupy the last Navamsa of sign Virgo whioh is his Vargotama position. His years, it would appear, have to be doubled on that account.Already we found that for being in his house, his years had to be doubled. The question is whether the years of Mercury have to be doubled twice. Again, suppose Mercury while occupying Virgo, his exaltation sign, is also retrograde in his motion for which his years have to be trebled* Are his years then to be trebled twioe. No.</p>
+<p>(б) . If any period has to be doubled twioe or thrice, ;t will be enough if it be doubled but once, and where the period has to be trebled twice or thrice, it will bo enough if it be trebled but once. Again, if any period has to be both doubled and trebled, it will be enough if it be only trebled</p>
+<p>14, The life of a person horn when sign Cancer is ris¬ ing, when Jupiter and the Moon occupy such rising sign, when Mercury and Venus opeupy the Kendras and the other</p>
+<p>Digitized by ^.ooQle planets occupy the llth,6th and 8rd houses is not subject to ordinary calculation, but far exceeds the maximum period of normal human existence(c).</p>
+<p>Notes.</p>
+<p>(a). In other words, the ordinary ^yurdaya rules for ascertaining the length of a man’s life do not apply to the horoscope mentioned in the text. For further particulars vide Chapter IX. Notes.</p>
+<p>Notes:—It may be interesting to quote here a few horos¬ copes of the nature of the one referred to in the last stanza to which the ordinary Ayurdaya rules do not apply. These are mainly the horoscopes of eminent sages who are suppos¬ ed to live for several centuries.</p>
+<p>(1) . The rising sign is Leo and Jupiter occupies it, Venus occupies Cancer, Mercury the 2nd house Virgo, and the malefic planets occupy the Upachaya places, viz., the 3rd, 6th, 10th, and 11th houses. A person born in the above yoga will live for 1,000 years. '</p>
+<p>(2) . The Sun and Mars oocupy the 4th house from the ascendant; Saturn occupies the rising sign, Rahu the 12th house and the other planets the 8th house. A person born in the above Yoga will live for 2,000 years.</p>
+<p>(3) . The rising sign is Aries, and the Sun occupies it. Saturn occupies the 4th or the 9th house. Mars the 7th house, and powerful Moon the 12th house. A person born in the above yoga will live for 2,000 years by the power of drugs.</p>
+<p>(4) . The rising sign is Sagittari or Pisces, and Jupi¬ ter occupies it; sign Gemini is unoccupied and Venus occu¬ pies one of the Kendra houses. A person born in the above yoga will live for a great number of years by the power of drugs and will attain the position of Indra.</p>
+<p>Digitized by ^.ooQle</p>
+<p>[OH. ?f</p>
+<p>BftlHAT JATAKA.</p>
+<p>(5)f If all the planets occupy either a single sign or the Trikona or the Kendra houses, a person born in the yoga will either die immediately after birth or live for a yuga by the power of nxantrat,</p>
+<p>6. If malefic planets do not occupy the Trikona houses, • benefic planets do not occupy the Kendra houses, and if the 8th house be not occupied by a malefic planet, a person born in the yoga will become a Deva.</p>
+<p>7. The rising sign is Taurus and Venus occupies it. Jupiter occupies oue of the Kendra houses and the other planets occupy the 3rd, 6th and 11th houses. A person, born under the yoga will become a Peya after living for a great number of years by the power of drugs and mantras.</p>
+<p>8. The rising sign is Canoer; Saturn occupies sign Libra; Jupiter occupies Capricorn &gt; and the Moon occupies Taurus. A person born under the yoga attains the position of Brahma after Hying a great many years by the strength of drugs and mantras.</p>
+<p>9. The rising sign is Canoer and Cancer is also the rising Navamsa; Jupiter occupies one of the Kendra houses * Mars the 7th house &#36; and Venus is in Simhasanamsa(a)« A person born in the above yoga will live long by the power of drugs*</p>
+<p>10. The rising Navamsa is the last Navamsa of sign Virgo and Mercury occupies it ; Jupiter occupies the 7th house and is in Gopuramsa or Saturn is in Mridvarasa.. A person born under the above yoga will live for an infi^ nito number of years*</p>
+<p>11. Venus is in Devalokamsa; Mars in one of the Kendra houses and Jupiter is also in one of the Kendra houses and is in Simhasanamsa. A person born in the above yoga will live for a countless number of years.</p>
+<p>(a). For an explanation of these Amsaa or planetary positions, yide the note at the end*</p>
+<p>Digitized by ^.ooQle</p>
+<p>12. Venus occupies one of the Kendra houses and is in Vargottarna position and in Paravatamsa; Jupiter occu¬ pies one of the Kendra houses and is in Swargalokamsa; A person born in the above yoga will live for a countless number of years by the power of drugs*</p>
+<p>13. Jupiter occupies one of the Kendra houses, and is in Gopuratnsa; Venus occupies one of the Trikona houses Und is in Paravatamsa and the risiUg sign is Cancer; a person born in the above yoga will live for a yoga.</p>
+<p>14. The rising sign is CanCer and Jupiter occupies it Und is in the Navamsa of Ssgibtari and 2 or 8 planets occupy the Kendras. A person born in the above yoga will live long and attain the position of Brahma.</p>
+<p>15. Venus occupies the 3rd or 11th house and is in Gopura or other Amsas* and the rising Navamsa is Taurus of sign TauriUu A person born in the above yoga will live long and attain the position of Brahma*</p>
+<p>16. Venus occupies the rising sign &#36; Jupiter the 7th house; the Moon* sign Virgo, and the rising Navamsa is Aries of sign Sagittari. A person born in the above yoga will obtain salvation;</p>
+<p>17. Mercury occupies the 5th house and is in Gopura or other amsas; the rising sign is Aquarius and Jupiter occupies it. A person botn in the above yoga will attain the position of Brahma.</p>
+<p>18. Jupiter occupies one of the Kendra houses. Saturn Occupies the ilth house. The Sun occupies the 2nd house , Gulika (the higher apsis of a planet’s course) occupies the 7th house and Mars occupies the 9th house* A person born in the above yoga will live for a yuga.</p>
+<p>19* Jupiter and Mercury are in the Trikoiia houses j</p>
+<p>Digitized by ^.ooQle</p>
+<p>[oh. 7 the rising sign is Taurus and Mars oocupies it and the Moon is in Gopuramsa. A person born in the above yoga will live for 2,000 years.</p>
+<p>20. Jupiter oocupies one of the Kendra houses ; the rising sign is Cunoer, Mars occupies the 7th house and Saturn the 4th house; the time of birth is the light half of the month. If the birth of a person occurs in the above yoga and by day he will live for 10,000 years.</p>
+<p>21. Jupiter, Saturn, Mars and Venus occupy the Ken¬ dras and are mutually in Kendra positions to one another, or they all occupy the Trikona houses. A person born in either of the above yogas will live for 10,000 years.</p>
+<p>22. Benefic planets occupy the Kendras ; Malefic pla¬ nets occupy the 3rd, 6th, and 11th houses; the rising sign is Leo and Jupiter occupies it. A person born in the above yoga will live for 60,000 years.</p>
+<p>23. The rising sign js Capricorn and planets from Mars to the Sun occupy it excepting Jupiter who occupies the 3rd house. A person born in the above yoga will live for a Kalpa.</p>
+<p>24. The last Navamsa of sign Aries is the rising Navamsa and Jupiter or Venus occupies it; the Moon occu¬ pies the 5th Navamsa of Taurus or Sagittari or Mars is in Simhasannmsa. A person born in the above yoga will live for a countless number of years.</p>
+<p>25. The Suu and Mercury occupy fixed signs; the Moon occupies sign Taurus, and Venus sign Gemini; the rising sign is Cancer and Jupiter occupies it, or the rising sign is Libra and Saturn occupies it. A person born in the above yoga will become a Muni or a Itisln.</p>
+<p>23. The Moon is in Devalokamsa ; Mars is in Paravatamsa; the Sun is in the rising sign and in Simhasanamsa A person born in the above yoga will become a Muni or a Bishi.</p>
+<p>Digitized by ^.ooQle</p>
+<p>BBIH1T JlTlKA.</p>
+<p>27. The Snn oocupios sign Aries ; Jupiter either the 9th house or sign Cancer and the malefic planets occupy the 3rd, 6th, and llth houses. A person born in the above yoga will become a Muni.</p>
+<p>Ameas explained.</p>
+<p>In Chapter I we have referred to the six modes of di¬ vision of the Ecliptio known as Shadvarga. Certain writers have four more divisions known as Saptamamsa, Dasamsai Shodasamsa and Shashtyamsa. These ten divisions of the ecliptic are known as Dasavarga.</p>
+<p>Saptamamsa is division of a sign of the Zodiac into 7 equal parts. The lords of the 7 parts of the odd signs are respectively the lords of the 7 signs of the Zodiac commen¬ cing from the odd sign ; and the lords of the 7 parts of the even signs are respectively the lords of the 7 signs of the Zodiac beginning from the 7th sign from the even sign.</p>
+<p>Dasamsa is division of a sign of the Zodiac into 10 equal parts. The lords of the 10 parts of the odd Bigns are respectively the lords of the 10 signs of the Zodiac com¬ mencing from the odd sign, and the lords of the 10 parts of the even signs are respectively the lords of the 10 signs commencing from the 1 Obh sign from the even sign.</p>
+<p>Shodasamsa is division of a sign of the ecliptic into 16 equal parts. The lords of the 1G parts of the odd signs are the lords of the 12 signs commercing from the odd sign together with Brahma, Vishnu, Rudra and Surya; the lords of the 16 parts of the even signs are the lords of the 12 signs comraopcing from the even signs together with Snryo, Rudra, Vishnu and Brahma.</p>
+<p>Shashtyamsa is division of a sign of the ecliptic into 60 equal parts. The 60 parts of the odd signs are those of</p>
+<p>Digitized by ^.ooQle</p>
+<p><em>Scan pages 95–111 of the <a href="https://archive.org/details/wg1079">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p101-1">
+<p>Mercury Jupiter Venus Saturn Lagna</p>
+<p>Total length of life</p>
+<p>120</p>
+<p>7. This Pindayurdaya method has also been treated of by Vishnugupta (a)&gt; Devaswami and Siddhasena. Reject¬ ing the age of 8, the period of Balarishta or early death (6), the main fault in this Pindayurdaya is that iu no case it gives us years less than 20 (c).</p>
+<p>Notes.</p>
+<p>(а) . Vishnugupta is otherwise known as Channkya.</p>
+<p>(б) . To which none of the Ayurdaya rules apply.</p>
+<p>(c). The Commentator considers that this stanza is not the author’s; the objection to Pindayurdaya raised in it ho meets as follows by proving that Pindayurdaya does give years below 20. He takes the following horoscope. The first Navamsa of Aquarius is the Lagna. The Sun, the Moon and Venus occupy their exaltation dcgi ocs; Mercury, Jupiter*</p>
+<p>Digitized by ^.ooQle&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapters-vivii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. Chapters VI–VII">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. Chapters VI–VII
+</div>
+</div>
+</a>
+<a href="ch-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. CH. 8">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. CH. 8
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

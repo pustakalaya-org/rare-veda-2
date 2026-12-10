@@ -1,0 +1,691 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-wg1079-text/ch-26.html">
+<link rel="prev" href="ch-25.html">
+<link rel="next" href="ch-27.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1790a6e2da"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>29. CH. 26 - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#291-ch-26" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+29. CH. 26
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1885 -The Brihat Jataka Of Varaha Mihira (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brihat-jataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+BRIHAT JATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brihat-jataka-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BRIHAT JATAKA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CH. 4
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CH. 5
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Chapter V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CH. 6
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-vivii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Chapters VI–VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CH. 7
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CH. 8
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Chapter VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-ch-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Chapter IX. CH. 9
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-ch-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Chapter X. CH. 10
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-ch-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Chapter XI. CH. 11
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii-ch-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Chapter XII. CH. 12
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-ch-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Chapter XIII. CH. 13
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv-ch-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Chapter XIV. CH. 14
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv-ch-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Chapter XV. CH. 15
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi-ch-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Chapter XVI. CH. 16
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii-ch-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Chapter XVII. CH. 17
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii-ch-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Chapter XVIII. CH. 18
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix-ch-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Chapter XIX. CH. 19
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CH. 21
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. CH. 22
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. CH. 23
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. CH. 24
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. CH. 25
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+29. CH. 26
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="ch-26.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+29. CH. 26
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#291-ch-26" class="md-nav__link">
+<span class="md-ellipsis">
+29.1 CH. 26
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="ch-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. CH. 27
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. CH. 28
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#291-ch-26" class="md-nav__link">
+<span class="md-ellipsis">
+29.1 CH. 26
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-29-ch-26">Chapter 29: CH. 26<a class="headerlink" href="#chapter-29-ch-26" title="Permanent link">&para;</a></h1>
+<h2 id="291-ch-26">29.1 CH. 26<a class="headerlink" href="#291-ch-26" title="Permanent link">&para;</a></h2>
+<p>samsa be the 2nd, the sign occupied bj Jupiter nt Hie time of birth Trill be the 2nd sign from the Prasna Lagn&amp; and so on« t, As Jn pi ter takes 12 years to go found the heavens, if the number of circuits passed through by Jupiter from the time of birth be known, the age of the person ean be at once determined. For instance suppose Jupiter to occupy sign Scorpio at the time of query and sign Taurus at the time of birth, and suppose him to be in his 4th circuit. The age of the person will be3X 12<sup id="fnref:p251-1"><a class="footnote-ref" href="#fn:p251-1">1</a></sup> 216</p>
+<p>If Yenns oconpy the Prasna Lagoa or if the Drekkaoa of Venus rise at the time of query, the Rita is Vasaota (when the San passes through Aries and Taurus). In the case of Mara and his Drekkana the Rita is Greeshma (Gemiui and Ganoer). In the ease of the Moon and her Drekkana, the Rita is Yarsha (Leo and Virgo). Xu the case of Meronry and his Drekkana, the Rita is Sarat (Libra and Scorpio). ] n the oase of Japiter and his Drokkuna, the Rita is Hemanta (Sagittari and Capricorn) In the oase of Saturn and his Drekkana the Rita is Sisira (Aqaarias and Pisces). If two or more planets ocoupy the Prasna Lngna, the Rita of the most powerful planet will bo the Rita of birth-</p>
+<p>(d). Suppose the Ayana determined from stanza 1 to be the Uttarayana so that the month of birth is one between Capri¬ corn and Gemini. Suppose the Prasna Lagna to be occupied by the Moon whose Rita is Yarsha (Leo and Yirgo); in such a case, the Rita of Yetius, the alternative planet of the Moon viz the Yasauta (Aries and Tauras) shall be determined as the Rita of birth as explained in the 3rd stanza.</p>
+<p>3. If the Ritu do not agree with the Ayana then the Ritu of the alternative planet shall be determined as the Ritu of birth of a person (a). The Moon and Yonus are alternative planets. So arc Mercury and Mars (6), and so Jupibor and Saturn. If the iirst half of the rising Drekkana should rise at the time of query, the month of birth will be the first of the two months of the Ritu and if the second half should rise then the 2nd month of the Ritu will be the month of birth. The date of birth shall be determined from the portion of the half Drekkana that has risen above the horizon, (c)</p>
+<p>Notes.</p>
+<p>(а) . This point has been already explained, vide note (d) to the last stanza.</p>
+<p>(б) . According to the oommentator Mercury, Mars and the Sun are alternative planets.</p>
+<p>Digitized by Google toBIHAT JAtAKA*</p>
+<p>.217</p>
+<p>(c). As the halODrekkana which may be rising at the time of query represents all the 80 days of -a month, if just one half of it should have risen above the horizon, the birth roast have occurred just after 15 days of the month, la other words, the date of birth may be determined from the portion of the half eign that has risen above the horizon by proportion. A Drekkaua is 10 degrees; half a Brekkana is 5 degrees and a thirtieth part of it is 10 minutes, so that every lOmiuntes of (he rising half Brekkana represents a day. It will be convenient if the Lagnn ephuta i. e. thoexaot longitude in eigus, degrees and minutes of the point of the ecliptic cut by the horizon be determined in the fiist instance (vide Appendix)*</p>
+<p>4. The Learned Brahmins in the Science of horoscopy say that the number of degrees passed over by the Sun in any particular sign represents the lunar day at the time of birth (a). If the Prasna Lagna be a day-sign the birth will have occurred at night and if it be a night-sign, the birth will have occurred by day; the ghatika of birth shall ho determined from the portion of the rising sign that has risen above the horizon (b).</p>
+<p>Notes.</p>
+<p>(a) . Beginning from the first lunar day in the Moon’s in¬ crease. Suppose the San to occupy the 24th degree of Sngittnri at the time of birth. The lunar day or Tithi at the time of birth is the 24th day from the first day in the Moon’s increase or 24-15 or the 9th day in her wane.</p>
+<p>(b) . The length of the day or night of birth Veing known it is represented by the rising sign and the Lagna Sphuta will give ns the exact proportion of the Sign that has risen above the horizon. By the Rule of Three we cau arrive at the exact time of birth from Sun-rise or Sun set. When this is known Ihn horoscope may be east with the help of the astronomical tables or the Almanao. The fiist four stanzas therefore give us a ompleto process for the disoovery of the time of birth of * crson from UieFrasua Lagna.</p>
+<p>Digitized by ^.ooQle</p>
+<p>[on 26. 213 jmiHAT jataka.</p>
+<p>5. According to some the lunar month of birth shall be determined from the Navamsa occupied by the Moon at the time of query (a)* Again, the sign occupied by the Moon at the time of birth will bo either the Prasna.Lagna or the 5th house or 9th house from it whichever is most powerful. If it be difficult to determine which of the three signs is most powerful} the sign occupied by the Moon will be the sign represented by the part of body of Kalapurusha that may happen to bo touched by a person at the time of query or the sign may be determined from the like indioa* tions occurring at the time of query (5).</p>
+<p>Notes.</p>
+<p>(a). The rule stated in the Text is very vague. What the author meanB is thus explained by the commentator.</p>
+<p>Suppose each Navamsa to be divided into 9 equal parts;</p>
+<p>Beyond the And within the The lunar then/ if at the time of query the place ocoupied by the Moon be month will be</p>
+<p>7th part of the Navamsa of Arios. J (1) . 8th part of the &gt;</p>
+<p>Kartikara.</p>
+<p>vamsa of Taurus</p>
+<p>Cth part of the (2) . 7th part of the &gt; Navamsa of Taurus )</p>
+<p>^ Margasira vamsa of Goimui</p>
+<p>5th part of the (3) . 6th part of the &gt;</p>
+<p>^a" Pousha. Navamsa of Gemini ... &#36;</p>
+<p>vamsa of Oaucer</p>
+<p>4th part of the (4) . 5th park of the &gt;</p>
+<p>Na; Magha. Navamsa of Oancer ••• y vamsa of Leo</p>
+<p>7th part of the (5) . 4th part of the &gt; Navamsa of Leo ... y</p>
+<p>Phalguna.</p>
+<p>vamsa of Virgo vamsa of Libra ... X</p>
+<p>6th part of the Na* (6) . 7th part of the &gt; Navamsa of Virgo ••• &gt;</p>
+<p>Ghaitra.</p>
+<p>5th part of the Na- C Navamsa of Libra ) (7) . 6th part of the &gt;</p>
+<p>Vaisakha.</p>
+<p>vamsa of Scorpio</p>
+<p>4tb port of iheNa-( (8) . 5th part of the &gt; vamsa of Sugitiuri ...</p>
+<p>Jyeshtha. Navamsa of Scorpio ... &gt;</p>
+<p>Digitized by ^.ooQle</p>
+<p>'210</p>
+<p>DRIHAT J AT AKA. (9). 4tli part of the) 3rd part of the Na-C i i Navamwi orSagiltari... y vamsa ot Capricorn ...( (10) . 3rd part of the) 2nd part of the Na- C grftVana N. of Capricorn. ... y vamsa of Aqnarias ... N a vamsa of Aquarius... ) vamsa of Pisces 1 r (11) . 2nd partfof the &gt; 5th pnrfc of the Na-&lt; Bhadrapftda (12) . 5r.h part of the ) 8th part of the Navatnsa of Pisces ••• § vntusa of Aries.</p>
+<p>Aswajnjti.</p>
+<p>(6). Forjnstanoe, if, at the time, oreaturos representing any of the signs of the Zodiao bo seen or their sounds heard, the Moon will oconpy Buoh sign at the time of birth.</p>
+<p>C. The sign occupied by the Moon at the time of birth of a person will be as many signs removed from the sign occupied^by the Moon at the time of query as the Moon is removed from the rising sign at the time of query (a). B at if the rising sign be Pisces, then Pisces will be the sign occupied by the Moon at the time of birth. (In case of doubt), thejbign shall be determined by any articles of food that may be brought, any figures that may appear or by any sounds that may be heard at the time (6).</p>
+<p>Notes.</p>
+<p>fa). For instance, suppose Scorpio is the rising sign ond Pisces the asign ' oconpied by the Moon at the time of query. From Scorpio to Pisces is 5 signs ; the 5th sign from Pisces is Cancer. Cancer will therefore be the 6ign occupied by the Moou at the time of birth of a person.</p>
+<p>(5), From articles having the shape of, or in any way connected with the creatures representing the signs of the Zodiao and from the sounds of the like creature,the sign oooupied by the Moon may be determined. In all these eases, it is assum¬ ed, that an &amp;ll~pervading Intelligent Being helps ail astrologer by various signs and suggestions.</p>
+<p>7. The rising sign at the time of birth will be the Bign of the lord of the rising Navamsa at the time of query (a). Or, the rising sign at the time of birth will be &amp;s</p>
+<p>Digitized by VjOOQle 220 many signs removed from Prasna Lagna as the Drekkana ocoupied by the Sun is removed from the rising Drekkana at the time of query (2/).</p>
+<p>Notes.</p>
+<p>(a). Supposing the rising Navamsa At the time of query to be that of Sagittari, the rising sign at the time of birth is Sagit¬ tari.</p>
+<p>(&amp;). Suppose the rising Drekkana At the time of query to be the 2nd Drekkana of sign Gemini and the Drekkana oocupied by the Sun at the same time to be tire 3rd Drekkana of Sagittari. The number of Drekkauas from the oue to the other is 20. Therefore the rising sign at the time of birth is the 20th sign from Gemini; subtracting 12 from 20 it is the 8th sign from Gemini i. e., sign Capricorn,</p>
+<p>8. Or, multiply the Sphuta (Longitude) of the planet or of the most powerful planet occupying the rising sign by the number of inches iu the length of the shadow of a twelve inch Sanku (a straight rod) placed vertically on a horizontal surface and iu the sun ; divide the product by 12. The remainder will give the rising sign at the time of birth (a). According to others, if the querent be seated at the time of query, the 7th house from the rising.sign at the time will be the Lagna at the time of birth ; if the quereut be tying at the time, the 4th house from the rising sign will be the Lagna at the time of birth ,* if the querent be stan¬ ding at the time, then, the 10th house will be the L?tgna and if he be rising from his seat, then the rising sign itself will bo the Lagua at the time of birth (b)•</p>
+<p>Notes.</p>
+<p>(a.) Suppose the longitude of the planet, or, (whore there are several planets) of the most powerful planet occupying the ribirg sign to be 4 signs 10 degrees and 20 minutes and suppose the length of the shadow to be 4J incites, the product of the two numbers is 10 signs 16 degrees and 30 minutes, This divided</p>
+<p>Digitized by t^ooQle Cff. 26.]</p>
+<p>221 by 12 gives as remainder 7 signs, 16 degrees and 30 minutes- T(ie Lagna nb the time of birth is therefore the 8th sign from Aries, which is sign Scorpio.</p>
+<p>Ib.) According to Subhodhini, the 7th, 4th, 10th and 1st houses are not with reference to the Frasna Lagna as explained by Bhatta Utpala bat with reference to the Lagna obtained from the process given in the first half of the text, that is, from sign Scorpio in the instance quoted in note (a)*</p>
+<p>9. 1£ the rising sign at the time of query be Taurus or Leo, multiply the Ligua Sphuta (the longitude of the ascendant) by 10 ; if it be Gemini or Scorpio, then, multi¬ ply the sphuta by 8; if Aries or Libra, then by 7; if Virgo or Capricorn, then, by 6; and if it be any of the remaining signs, then by the number of such sign from Aries (a). Again, if the planet occnpyiug the rising sign be Jupiter multiply the Lagna sphuta by 10; if it be Mars, by 8; if Venus by 7 ; if any of the remaining planets by 5; if several planets occupy the rising sign, then multiply the Lagna Sphuta by the factor for each of such planets. Add up the several products and Cud the sum (&amp;).</p>
+<p>Notes.</p>
+<p>In this and in the next stanza the author states a process for discovering the Nakshatra (asterism occupied by the Moou) of the querent, his wife, brother, sou and enemy. Tue figures given in the text are known as those of Rasi Gunakara and Graha Guoakara—Zodiacal and Planetary factors, referred to iu the chapter on Ashtakavarga.</p>
+<p>(a.) For instance, if Cancer be the sign, it being the 4th sign from Aries, the factor for Oauoor is 4. The factor for Sagittariis 9; that for Aquarius is 11 and that for Pisoes is 12.</p>
+<p>(b.) Suppose the Lagna sphuta to bo 5* 10° 20' and soppose Jupiter and Venus to ocoapy the rising sign. Now, from the L&amp;nga Sphuta it is evident that the rising sign is Virgo. The factor for Virgo is 5, multiplying 5* 10? 20, by «*&gt;, wc get 26</p>
+<p>Digitized by ^.ooQle 222 21° 40' Dividing Ibis by 12 we get as remainder 2* 21° 40' (R.) Again, the factor for Jupiter is 10 and that for Yenus is 7. Multiplying 6B 10° 20' by 10 we got 53* 13° 20/ Dividing by 12 we got as remainder 5* 18° 20'. Again, multiplying 5* 10° 20' by 7 we get 37* 12° 20'. Dividing by 12 we get I* 12° 20'. Adding this to 5B13° 20' wo get GB 25° 4(P (G&gt; Adding together Rand Q we get 9B 17° 20.</p>
+<p>10. Multiply this sum by 7, add 9 to the product if the rising sign be a moveable sign ; orsubstract 9 from the product if the rising sign be a common one or leave the product as it is if the rising sign be a fixed one (a). Divide the sum or the difference or the produot as the case may be by 27. The remainder will represent the Nakshatra of ibe querent at the time of birth. By a similar process applied to the Splmta of the 3rd, 5th, 6th and 7th houses (5), wo shall get thcNaksluitras of the querent's brother, sou, onomy and wife.</p>
+<p>Notes*</p>
+<p>(a,) According to Bh&amp;tta Utpala, if the rising Drekkana 1)0 the first Drekkana of the sign, 9 is to be added; if it be the 2nd, 9 need neither he added to nor subtracted from the producto and if it ho the 3rd, 9 is to be snbtraotod from the produot.</p>
+<p>(6. If you add 2 signs to the Lagna splmta, you got the splmta of the 3rd house which represents a person's brother ; if you add 4 signs to the Lagoa spliuta, you get the sphuta of the 5th house which represents a person's son; if you add 5 signs to the Ligna sphuta you get the spliuta of the 6th house which represents a person’s enemy and if you add 6 signs to the Lagna spliuta, you get the sphuta of the 7tb house which represents a person’s wife. Multiply the several splmtas by the Zodiacal factors of the several houses and by the factors of the planets; occupying such houses, add the products, multiply the 6um by 7, add or subtract 9 if necessary, divide the sum or remainder by 27, the remainder will give you the Nakshatra of the several persons.</p>
+<p>Digitized by ^.ooQle ch. 26.]</p>
+<p>223</p>
+<p>11. Multiply the earns sunl (a) by 10, 8, 7, 5; add or substract 9 if necessary, as stuted above ; divide the result by their appropriate numbers (6) you will obtain the year, Ritu, Month, Lunar day, day or night,Nakshatrs,the ghatika the rising sign and the rising Navamsa at the time of birth.</p>
+<p>Notes.</p>
+<p>In this and in the following three stanzas, the author states another process for discovering the year, month &amp;o. of the birth of a person.</p>
+<p>(o’) The sum obtained at the end of stanza 9.</p>
+<p>(6.) These and the process of division will bo found explained in the next three stanzas.</p>
+<p>12. From the product of the sum by tO shall be deter¬ mined the year (age), Ritu and month of birth (a) ; and from the product of the sum by 8 shall be determined the Paksha (fortnight) and Tithi (lunar day) (6).</p>
+<p>Notes.</p>
+<p>(o.) This produot is the first of the four products referred to in the Iasi stanza with 9 added to or subtracted from it if necessary. Divide the quantity by 120, the remainder will give the age of. the. person. . Divide the ■ same quantity by G, the remainder will give the Ritu of birth from Sisira. Divide the same quantity.by 2, the remainder will give the first or the second month of the Ritu.,</p>
+<p>(t•) This produot is the seoqnd of the four products referred to in the last stanza with 9 added or subtracted if neoessnry. Divide this quantity by two, the remainder will gjve.thefortnight give the Innar.day. . ,, of birth. Divide the same quantity by 15, the remainder will also the Nakshatra. . ;,<sup id="fnref:p259-1"><a class="footnote-ref" href="#fn:p259-1">2</a></sup></p>
+<p>[CH. 26 f 224</p>
+<p>Notes.</p>
+<p>This prod not lathe 3rd of the four products mentioned in the 11th stanza with 9 added or subtracted if necessary. Divide the quantity by 2, the birth will have occurred by day or night according as the remainder is,one or more tbau one. Divide the some quantity by 27, the remainder will give the Nakshatra from Aswini.</p>
+<p>14. Prom the product of the Sum by 5 shall be deter¬ mined the Ghatika, the rising sign, the Hora and the rising Navauisa at the time of birth.</p>
+<p>J' • Notes.</p>
+<p>This product is the last of the four products mentioned in stanza 11 with 9 added or substrnoted if neoessary. Divide the quantity by the number of Qhatikas in the day or night of birth as the case may be, the remainder will give the Ghatika from Sun-rise or Sun-set at the time of birth. Divido the same quantity by 12, the remainder will give the rising *igu from Aries. Divide the quantity by two, the hora of birth will be the 1st or 2nd according as the remainder is 1 or more than 1. Divide the quantity by 9, the . r^maiuder will give the number of the rising Navamsa from the 6rst Navamsa of the rising sign,,</p>
+<p>Similarly divide the quantity by 12, the. remainder will give the number of the rising Dwadasamsa ; divide the quantity by 3, the remainder will give the rising Drekkana.</p>
+<p>N. B.—In all the above cases, it is evident that the remain¬ der will be in the shape of signs, degrees and minutes. The number representing the stym, is the number representing the particular Nakshatra, year, month, Paksha, Tithi, Ghatika &amp;o at the time of birth—the degrees and minutes only go to increase the number by unity.</p>
+<p>15. Multiply by two the number of Matras in a person’s name ; add the length of shadow to it; divide the sum by 27; the remainder will give the Nakshatra, at the time of birth, from Dhanishta.</p>
+<p>Digitized by ^.ooQle</p>
+<p>225</p>
+<p>Notes.</p>
+<p><em>Scan pages 251–260 of the <a href="https://archive.org/details/wg1079">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p251-1">
+<p>6 or 4*2 years. The cycle of Jupiter can be determined from the appearance of the person—from a rough estimate of his age. In the instance cited above the age of the person ia either 6, or 12 + 6=i8 or 24 + 6=30 dr 36+ 6= 42 and so on. If however the cycle of Jupiter cannot be easily ascertained from the appearance of the person, the number of the cycle shall he determined from the part of body tonched by a person at the time. Io stanza 24 of chapter 70 of the Brihat Samhita, the human body is divided into ten parts, each part corresponding to &amp; Dasa period of 12 years,</p>
+<p>(1) . Feet and ankles.</p>
+<p>(2) . Shanks and knees.</p>
+<p>(3) . The thigh8 and genital organ,</p>
+<p>(4) . The loins and the navel.</p>
+<p>(5) . The belly.</p>
+<p>(6) . The breast and the bosoms.</p>
+<p>(7) . The shoulders.</p>
+<p>(8) . Tho neck and lips.</p>
+<p>(9) . Tho eyes and brows.</p>
+<p>(10) . The forehead and the head. So that if the belley he touched, it may be determined that at the time of query Jupiter is io his 5th round. So that the age of the person will be 4 X12 or 48 years, plus the number of years taken by Jupiter to move from the eign occupied by him at the time of birth to the sign occupied by him at the time of qaory.</p>
+<p>(c). So that if the Sun occupy the Prosna Lagna or if the Drekkana of ths Sun rise at the time of query, the Rilu is Grecshme,</p>
+<p>Digitized by ^.ooQle&#160;<a class="footnote-backref" href="#fnref:p251-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p259-1">
+<p>13.', Front the produot. of the sum by . 7 shall be deter¬ mined whether the birth occurred by day or. by night,, and</p>
+<p>Digitized by t^ooQle&#160;<a class="footnote-backref" href="#fnref:p259-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="ch-25.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 28. CH. 25">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+28. CH. 25
+</div>
+</div>
+</a>
+<a href="ch-27.html" class="md-footer__link md-footer__link--next" aria-label="Next: 30. CH. 27">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+30. CH. 27
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

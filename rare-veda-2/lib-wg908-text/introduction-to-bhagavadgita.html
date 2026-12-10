@@ -1,0 +1,1531 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-wg908-text/introduction-to-bhagavadgita.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="chapter-i.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1790a6e2da"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION TO BHAGAVADGITA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction-to-bhagavadgita_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION TO BHAGAVADGITA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Books Of East (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION TO BHAGAVADGITA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction-to-bhagavadgita.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION TO BHAGAVADGITA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-to-bhagavadgita_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO BHAGAVADGITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-iiiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTERS III–V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-viiix.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTERS VIII–X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xiixiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTERS XII–XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-sanatsugatiya.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO SANATSUGATIYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sanatsugatiya-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SANATSUGATIYA. Chapter
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-anu-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO ANU GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-n-u-g-i-t-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. A N U G I T A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-principal-matters.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PRINCIPAL MATTERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sanskrit-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+SANSKRIT INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-to-bhagavadgita_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO BHAGAVADGITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction-to-bhagavadgita">INTRODUCTION TO BHAGAVADGITA<a class="headerlink" href="#introduction-to-bhagavadgita" title="Permanent link">&para;</a></h1>
+<h2 id="introduction-to-bhagavadgita_1">INTRODUCTION TO BHAGAVADGITA<a class="headerlink" href="#introduction-to-bhagavadgita_1" title="Permanent link">&para;</a></h2>
+<p>It has become quite a borrow the words of Professor Max M tiller in one of his recent lectures—history, in the ordinary sense of the word,</p>
+<p>. And is almost unknown in Indian literature 1 it is certainly a remarkable irony of fate, that we should be obliged make this remark on the very threshold of an introduction to the Bhagavadgita for according to the eminent French philosopher, Cousin 2</p>
+<p>, this great deficiency in Sanskrit literais due, in no inconsiderable measure, to the doctrines ture propounded in the Bhagavadgita itself.</p>
+<p>But however that may be, this much is certain, that the student of the Bhagavadgita must, for the present, go without that reliable historical information touching the author of the work, the at which it was composed, and time even the place desires, when literature, which one naturally occupies</p>
+<p>More especially in entering upon the study of any work. an attempt it mainly like the present, intended as for students of the history of religion, I should have been better this Introduction, have concentrated pleased, if I could, in to a focus, as it were, only those well ascertained historical results, on which is something like a consensus of there opinion among persons qualified to judge.</p>
+<p>But there is no exaggeration in saying, that is almost impossible to lay down even a single proposition respecting any important matter connected with the Bhagavadgita, about which any</p>
+<p>The such consensus can said conclusions exist. arrived at in this Introduction must, therefore, be distinctly<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">1</a></sup><sup id="fnref:p14-2"><a class="footnote-ref" href="#fn:p14-2">2</a></sup> understood to embody individual opinions only, and must be taken accordingly for what they are worth. y The full name of the work is Bhagavadgita.</p>
+<p>In common parlance, we often abbreviate the name</p>
+<p>Gita, and into Sanskrit literature the name occurs in both forms.</p>
+<p>In the works quotations from vSahkara^arya, the</p>
+<p>Gita are introduced, sometimes with the words 'In the Gita,' or 'In the Bhagavadgita,' and sometimes with words which may</p>
+<p>' In the be rendered</p>
+<p>Gitas,' the plural form being used 1 In the colophons to the MSS. of the work, the form current,</p>
+<p>' In the Upanishads sung apparently throughout India, (Gitas) by the</p>
+<p>&gt;Sankara£arya, indeed, sometimes</p>
+<p>Deity.' calls it the ljvara Gita 2</p>
+<p>, which, I believe, is the specific title</p>
+<p>The signification, however, of a different work altogether. of the two names identical, namely, the song sung by the Deity, or, as Wilkins translates it, the Divine Lay. This Divine Lay forms part of the Bhishma Parvan of the Mahabharata—one of the two well-known national epics of</p>
+<p>The Gita gives its name to a subdivision of the India. Bhishma Parvan, which is called the Bhagavadgita Parvan, and which includes, in addition to the eighteen chapters of</p>
+<p>Upon this which the Gita consists, twelve other chapters.</p>
+<p>question has</p>
+<p>Gita a genuine the naturally arisen,</p>
+<p>Is the</p>
+<p>The portion of the Mahabhirata, or is it a later addition ?</p>
+<p>is one</p>
+<p>But</p>
+<p>I cannot question of considerable difficulty. help saying, that the manner in which it has been generally is not altogether satisfactory to my mind. dealt with fore going any further into that question, however, desirable to state some of the facts on which the decision must be based.</p>
+<p>It appears, the royal family then, that of Hastinapura was divided into two branches;</p>
+<p>the one</p>
+<p>The called the Kauravas, and the other the</p>
+<p>Pa/a/avas. former wished to keep the latter out of the share of the kingdom claimed by them</p>
+<p>; and so, after many attempts at<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">3</a></sup><sup id="fnref:p15-2"><a class="footnote-ref" href="#fn:p15-2">4</a></sup> an amicable arrangement had proved fruitless, it was determined to decide the differences between the two parties by</p>
+<p>Each party accordingly collected the arbitrament of arms. its adherents, and met on armies the the</p>
+<p>'holy hostile</p>
+<p>5 mentioned in the opening lines of our field of Kurukshetra,</p>
+<p>At this juncture, Krishna, Dvaipiyana, alias Vyasa, poem.</p>
+<p>and endowed with more than relative of both parties human powers, presents himself before Dhrztarish/ra, the father of the Kauravas, who is stated to be altogether blind. Vyasa asks Dhr/tarash/ra whether his wish look his own eyes on with and on the course of the battle;</p>
+<p>reluctance, Vyasa deputes Dlmtarashfra's expressing his one Sang-aya to relate to DlWtar&amp;sh/ra all the events of the battle, giving to San^aya, by means of his own superhuman powers, all necessary aids for performing the duty. Then the battle begins, and after a ten days' struggle, the first great general of the Kauravas, namely Bhishma, falls comes up</p>
+<p>Sang-aya</p>
+<p>Dhrztarashfra, and point this announces to him the sad result, which is of course a great</p>
+<p>Dhrztarash/ra then makes numerous blow his party. enquiries of San^aya regarding the course of the conflict,</p>
+<p>And among of which</p>
+<p>San^aya duly answers.</p>
+<p>his all earliest answers is the account of the conversation between Krishna and Arg*una at the commencement of the battle, which</p>
+<p>Bhagavadgtta.</p>
+<p>After the constitutes relating Dhrztarash/ra that 'wonderful and holy dialogue,' and after giving an account of what occurred in the intervals of the conversation, San^aya proceeds to narrate the actual events of the battle. With this rough outline of the framework of the story before us, we are now in a position to consider the opposing arguments on the point above noted.</p>
+<p>Mr. Talboys Wheeler</p>
+<p>' But there remains one writes on that point as follows 2 other anomalous characteristic of the history of the great in the Mahabhirata, which cannot is recorded war, as<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">5</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">6</a></sup></p>
+<p>silence; and that be passed over is the extraordinaryabruptness and infelicity with which Brahmanical discourses, such as essays on law, on morals, sermons on divine things, and even instruction in the so-called sciences are recklessly</p>
+<p>. Krishna, and Ai^una grafted upon the main narrative.</p>
+<p>first day of the war, when both on the morning of the are drawn battle-array, and armies out hostilities are about to begin, enter into a long and philosophical dialogue respecting the various forms of devotion which lead to the</p>
+<p>; and emancipation of the soul it cannot be denied that, however incongruous and irrelevant such a dialogue must appear on of Krishna, the eve battle, the discourse the whilst acting the charioteer of Ar^*una, contains most</p>
+<p>Brahmanical the phases essence spiritual teaching, and is expressed in language of such depth and deservedly known it has become sublimity, that the Bhagavad-gM or Divine Song.</p>
+<p>. Indeed no effort has been spared by the Brahmanical compilers to convert the history of the great war into a for Brahmanical vehicle</p>
+<p>; and so skilfully are many of these interpolations teaching interwoven with frequently imposthe that story, narrate the one, without the sible to referring to other, the matter may be to the main however sub-irrelevant ject in hand.</p>
+<p>It appears to me,</p>
+<p>I own, very difficult to satisfactory argument, amounting, as accept that as does, to no more than this—that 'interpolations/ which must in narrating the main story even to needs be referred make to be regarded are nevertheless intelligible,</p>
+<p>5 and the product of a Brahmanical age 1 evidently presumably also a later age, because, forsooth, they are irrele-</p>
+<p>( tastes and ideas * vant and incongruous according to the</p>
+<p>' main story it remembered, when the not of the time, be to have been written, but—of this enlightened is supposed</p>
+<p>The support, too, which may be supnineteenth century. posed to be derived by this argument from the allegation that there has been an attempt to Brahmanize, so to say, the<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">7</a></sup></p>
+<p>to me to be extremely history of the great war, appears</p>
+<p>But that is a point weak, so far as the Gita is concerned.</p>
+<p>to be considered more which have the large will sequel ^While, however, I am not prepared to admit the cogency of Mr. Wheeler's arguments, I am not, on the other hand, to as holding that the Gita must be accepted be understood</p>
+<p>I own that as a genuine part of the original Mahabharata. my feeling on the subject is something akin to that of the great historian of Greece regarding the Homeric question, of painful diffidence regarding the soundness of feeling any</p>
+<p>While not conclusion whatever.</p>
+<p>is impossible doubts about the the serious condition feel critical Mahabharata generally; while, indeed, we may be almost certain that the work has been tampered with from time to to come to a time 2 satisfactory conclusion difficult</p>
+<p>And regarding any particular given section of it must be remembered, also, that the alternatives for us to choose from in these cases are not only these two, that the section in question may be a genuine part of the work, or that ftiay be a later interpolation but also this, as suggested time, by Mr. Freeman 3 recently, though not for the first with reference to the Homeric question, that the section may have been the date of the existence at original epos, and may have been worked by the author of the epos into his own production.</p>
+<p>For that absence of dread, ' either of the law or sentiment of copyright/ which Mr. Freeman relies upon with regard to a primitive Greek poet, was by no means confined to the Greek people, but may be</p>
+<p>The commentator Madhusudana traced amongst us also. Sarasvati likens the Gita to those dialogues which occur in sundry Vedic works, particularly the Upanishads 4</p>
+<p>Possibly—I will not use a stronger word—possibly the Gita may<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">8</a></sup><sup id="fnref:p18-2"><a class="footnote-ref" href="#fn:p18-2">9</a></sup><sup id="fnref:p18-3"><a class="footnote-ref" href="#fn:p18-3">10</a></sup><sup id="fnref:p18-4"><a class="footnote-ref" href="#fn:p18-4">11</a></sup> have existed as such a dialogue before the Mahabharata, and may have been appropriated by the author of the MahabMrata his own</p>
+<p>But yet, upon the purposes 1 whole, having regard to the fact that those ideas of unity set so much store are on which</p>
+<p>Mr. Wheeler and others scarcely appropriate to our old literature to the fact that fits pretty well into the setting given to the Gita it in the Bhishma Parvan feeling of Ar^una, to the fact that the which gives occasion to is not at all inconsistent, but is most consonant, with poetical justice;</p>
+<p>to the fact that there is not in the Gitd, in my judgment, any trace of a sectarian</p>
+<p>' Brahmanizing spirit 2</p>
+<p>, such as Mr. Wheeler and also the late Professor Goldstiicker 3 hold to have animated the arrangers of the Mahabharata</p>
+<p>; having regard, I say, to all these facts, I am prepared to adhere, I will not say without to the theory of the genuineness of the Bhadiffidence, gavadgitci as a portion of the original Mahabharata. The next point to consider is as to the authorship of the</p>
+<p>The popular notion on is pretty well Gita.</p>
+<p>this subject</p>
+<p>The whole of the Mahabharata is, by our tradiknown.</p>
+<p>to Vyasa, whom we have already noticed tions, attributed as a relative of the Kauravas and PaWavas</p>
+<p>; and therefore is naturally affiliated to the same the Bhagavadgita, also,</p>
+<p>The earliest written testimony to this authorship, author. that I can trace, is to be found in Sankara&amp;lrya's commentary on the Gita 4 itself and on the Brzhadara/zyakopani-</p>
+<p>To a certain extent, the mention of Vyasa in the shad 5 body of the Gita would, from a historic standpoint, seem to</p>
+<p>But I have not seen in any militate against this tradition.</p>
+<p>I have had access, any conof the commentaries to which is of the mention in some sideration of this point, as there<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">12</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">13</a></sup><sup id="fnref:p19-3"><a class="footnote-ref" href="#fn:p19-3">14</a></sup><sup id="fnref:p19-4"><a class="footnote-ref" href="#fn:p19-4">15</a></sup><sup id="fnref:p19-5"><a class="footnote-ref" href="#fn:p19-5">16</a></sup><sup id="fnref:p19-6"><a class="footnote-ref" href="#fn:p19-6">17</a></sup> Smrztis and Sutras of the names of those to whom those Smrztis and Sutras are respectively ascribed v We must now leave these preliminary questions, in a from satisfactory, and proceed luckily state far that most important topic—the date when the Gita was composed, and the position it occupies in Sanskrit litera-</p>
+<p>We have here consider external evidence ture.</p>
+<p>the tantalizingly meagre bearing on points, which these and evidence, which perhaps, somew the rhat internal</p>
+<p>And more taking the evidence, the internal full.</p>
+<p>first various items falling under that head may be marshalled</p>
+<p>Firstly, we have to consider the general into four groups. character of the Gita with reference to its mode of handling</p>
+<p>Secondly, there is the character of its style subject. its</p>
+<p>Thirdly, we have to consider the nature of and language.</p>
+<p>And fourthly and lastly, we the versification of the Gitci. must take note of sundry points of detail, such as the attitude of the Gita towards the Vedas and towards caste, its allusions to other systems of speculation, and other matters</p>
+<p>On each of these groups, in the order of the like nature. here stated, we now proceed to make a few observations. And first about the manner in which the Gita deals with</p>
+<p>It appears to me; that the work bears on the its subject. face of it very plain marks indicating that it belongs to an age prior to the system-making age of Sanskrit philosophy.</p>
+<p>\: 'My view is, that In 1875, 1 wrote as follows upon this point in the Gita and the Upanishads, the philosophical part has</p>
+<p>We have fully worked consistently and not been out. there the results of free thought, exercised on different subjects of great moment, unfettered by the exigencies of any foregone conclusions, or of any fully developed theory. is afterwards, it is at a later stage of philosophical progress, stage some thinkers that system-making arises.</p>
+<p>that interpret whole works by the light of some particular doc-</p>
+<p>And the is the development result trines or expressions.</p>
+<p>sects, following the of a whole multitude of philosophical to draw their thinkers, and professing lead of those all<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">18</a></sup> doctrine from the GM or the Upanishads, yet each differing remarkably from the other V</p>
+<p>Since this was written, Professor Max</p>
+<p>Mtiller's Hibbert Lectures have been pub-</p>
+<p>And</p>
+<p>I am happy regards the that lished.</p>
+<p>find, Upanishads, his view coincides exactly with that which</p>
+<p>Professor Max have expressed in the words now quoted.</p>
+<p>' There is not what may be called a philoso- Muller says</p>
+<p>They are in the true phical system in these Upanishads. sense of the word guesses at truth, frequently contradicting in one each yet tending direction 2 .'</p>
+<p>Further other, all corroboration for the same view is also forthcoming.</p>
+<p>Professor Fitz-Edward Hall, in a passage which I had not noticed</p>
+<p>' In the Upanishads, the Bhagavadgita, and before, says 3 other ancient Hindu books, we encounter, in combination, the doctrines which, after having been subjected to modifications that rendered them as wholes irreconcileable, were into what have for an uncertain period, distinguished, at the SMkhya and many ages been the Vedanta.'</p>
+<p>styled We have thus very weighty authority for adhering to the view already expressed on</p>
+<p>But as important this topic. Professor Weber appears to have expressed an opinion 4 intended perhaps to throw some doubt on the correctness of that view, it is desirable to go a little more into detail to fortify it by actual reference to the contents of the</p>
+<p>Gitd, as we the more can thus especially elucidate the true it may character of that work.</p>
+<p>Before doing so, however, out, that the proposition we have laid down is be pointed lies more in a comprehensive review one, the test of which whole</p>
+<p>Gita, than of the the the investigation is necessarily much room for details on which there small difference of opinion. And first, let us compare that indisputably systematized</p>
+<p>, with the BhagavadgM on one work, the current Yoga-sutras 5<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">19</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">20</a></sup><sup id="fnref:p21-3"><a class="footnote-ref" href="#fn:p21-3">21</a></sup><sup id="fnref:p21-4"><a class="footnote-ref" href="#fn:p21-4">22</a></sup><sup id="fnref:p21-5"><a class="footnote-ref" href="#fn:p21-5">23</a></sup> or two topics, where they both travel over common ground. In the Gita, chapter VI, stanzas 33,34 (p. 7 1),we have Ar^-una putting what is, in substance, a question to Krishna, as to how the mind, which is admittedly</p>
+<p>' fickle, boisterous, strong, and obstinate,' is to be brought under control—such control having been declared by Krishna, to be necessary for attaining devotion (yoga)? Krishna, answers by saying that the mind may be restrained by</p>
+<p>' practice (abhyasa) and indifference</p>
+<p>He then goes on to to worldly objects say,</p>
+<p>(vairagya).' that devotion cannot be attained without self-restraint, but that one who has self-restraint, and works to achieve devotion, may succeed in acquiring it.</p>
+<p>Here the subject drops. There is no further explanation of 'practice' or 'indifference of the mode objects,' no exposition in which to worldly</p>
+<p>Contrast now the Yoga-sutras. they work, and so forth. The topic is there discussed at the very outset of the work.</p>
+<p>' Now therefore the Yoga As usual the author begins with is to be taught.' He then explains Yoga by the well-known</p>
+<p>' Yoga is the restraint of the movements of the definition mind.' And then after pointing out what the movements of</p>
+<p>' Their restraint is by means the mind are, he proceeds of practice and indifference to worldly objects V—the very it remarked in passing, which terms, be are used in the BhagavadgM.</p>
+<p>But having come far, the author of thus the Sutras does not drop the subject as the author of the</p>
+<p>He goes on in this wise Gita does.</p>
+<p>'Practice is the effort</p>
+<p>' And that becomes firmly grounded for keeping it steady. when resorted to for a long time, without interruption, and</p>
+<p>So far we have a discussion of the with correct conduct.'</p>
+<p>specified, namely,</p>
+<p>Patan^ali then requisite practice. first goes on to his second requisite for mental restraint. difference to worldly objects is the consciousness of having subdued desires &amp;c. (Vaiikira san^na) which belongs to one having no longing for objects visible and those which are heard of (from Sastras &amp;c, such as heaven and so forth).<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">24</a></sup> He next proceeds to distinguish another and higher species</p>
+<p>5 and then he goes on to point out the</p>
+<p>'indifference, results of that self-restraint which is to be acquired in the</p>
+<p>Now take mode he has expounded.</p>
+<p>That is one instance.</p>
+<p>In chapter VI, stanza 10 and following stanzas, another.</p>
+<p>elaborately the mode the</p>
+<p>Gita forth sets practicallyachieving the mental abstraction called Yoga.</p>
+<p>It need not</p>
+<p>The reader can readily find out how be reproduced here. sundry directions are there given for the purpose specified, but without any attempt at</p>
+<p>Contrast the systematizing.</p>
+<p>In the Sadhanapada, the section treating of Yoga-sutras. the acquisition of Yoga, Patan^ali states in the twenty-ninth</p>
+<p>Then aphorism the well-known eight elements of Yoga. he subdivides these elements, and expatiates on each of mode them them, defining indicating the distinctly, acquiring them, and hinting at the results which flow from</p>
+<p>' That inordinate love of subdivision,' which Dr. F. them. E. Hall 1 has somewhere attributed to the Hindus, appears plainly in these aphorisms, while there is not a trace of it</p>
+<p>In my in the corresponding passage in the Bhagavadgita. opinion, therefore, these comparisons strongly corroborate laid down regarding the unsysproposition we have the tematic, or rather non-systematic, character of the work. the one we have definition, classification, division, and sub-</p>
+<p>In the other we have a set of practical directions, division. without any attempt to arrange them in any very scientific</p>
+<p>In the one you have a set of technical terms with order.</p>
+<p>the other no such precision specific significations.</p>
+<p>In one word, you have in the Gita the germs, yet manifest.</p>
+<p>, and you have and noteworthy germs too, of a system 2 most of the raw material of a system, but you have no system ready-made. Let us look at the matter now from a slightly different</p>
+<p>There are sundry words used in the Bhagapoint of view. vadgita, the significations of which are not quite identical<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">25</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">26</a></sup></p>
+<p>' yoga,'</p>
+<p>Take, for instance, the word throughout the work. which we have rendered</p>
+<p>At Gita, chapter II,</p>
+<p>' devotion.' stanza 48 (p. 49), a is given of that word.</p>
+<p>definition chapter VI, the signification it bears entirely different. And again in chapter IX, stanza still another</p>
+<p>5, there</p>
+<p>' Brahman</p>
+<p>The word in which the word sense is used x</p>
+<p>And one of its too occurs in widely varying significations.</p>
+<p>* Nature meanings, indeed, is quite singular, namely,</p>
+<p>' (see chapter XIV, stanza 3).</p>
+<p>Similar observations, to a greater or less extent, apply to the words Buddhi, Atman, and Sva-</p>
+<p>Now these are words which stand bhava 2 not for ideas in the philosophy of the BhagavadgM. And unimportant the absence of scientific precision about their use appears to me to be some indication of that non-systematic character of which we have already spoken. There is one other line of argument, which leads, I think, to the same conclusion.</p>
+<p>There are several passages in the Giti which it is not very easy to reconcile with one another and no attempt is made to harmonise them.</p>
+<p>Thus, for example, in stanza 16 of chapter VII, Krishna, divides his i men of devotees into four classes, one of which consists of knowledge,' whom, Kr/sh/za says, he considers</p>
+<p>' as his own</p>
+<p>It would probably be difficult to imagine any expresself.' sion which</p>
+<p>Yet could indicate higher esteem.</p>
+<p>stanza 46 of chapter VI, we have it laid down, that the devotee superior not only to the mere performer of penances, but even to the men of knowledge.</p>
+<p>The commentators betray c men of knowledge their gnostic bias by interpreting this latter passage to mean those who have acquired erudition in the .S&amp;stras and their significations.</p>
+<p>This is not an interpretation to be necessarily rejected.</p>
+<p>But there is in it a certain twisting of words, which, under the circumstances here, I am not inclined to accept.</p>
+<p>And on the other hand, it must not be forgotten, that the implication fairly derivable from chapter IV, stanza 38 (pp. 63, 63), would seem to<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">27</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">28</a></sup></p>
+<p>to devotion—is the be rather that knowledge superior higher stage to be reached by means of devotion as the stepping-stone.</p>
+<p>In another passage again at Gita, chapter XII, to knowledge, stanza concentration preferred which also seems to me to be irreconcileable with chapterVII,</p>
+<p>At Gita, chapter</p>
+<p>Take stanza 16.</p>
+<p>still another instance.</p>
+<p>said, that 'the Lord V, stanza 15, it receives the sin or</p>
+<p>Yet at chapter V, stanza 29, and again at merit of none.'</p>
+<p>'the Lord chapter IX, stanza</p>
+<p>24, Krishna, himself calls it may and enjoyer sacrifices and penances.</p>
+<p>How,</p>
+<p>' of all e enjoy' that which well be asked, can the Supreme Being he does not even</p>
+<p>Once more, at chapter X,</p>
+<p>'receive?</p>
+<p>' none stanza</p>
+<p>29, Krishna, declares that to me, is hateful</p>
+<p>And yet the remarkable verses at the close of none dear.' chapter XII seem to stand in point-blank contradiction to</p>
+<p>There through a most elaborate series of that declaration.</p>
+<p>' such a stanzas, the burden of Krzsrma's eloquent sermon is</p>
+<p>And again one is dear to me/ in those fine verses, where Krishna, winds up his Divine Lay, he similarly tells Arg*una,</p>
+<p>And Kr/sh;/a also</p>
+<p>' dear ' to Krishna,. that he, Ar^una, is speaks of that devotee as 'dear' to him, who may publish the mystery of the Gita among those who reverence the</p>
+<p>And yet again, how are we to reconcile Supreme Being the same passage about none being 'hateful or dear'</p>
+<p>his own words at chapter XVI, stanza 18 Krishna,, with</p>
+<p>The language used and following stanzas ?</p>
+<p>in describing</p>
+<p>' demoniac</p>
+<p>' people there mentioned the is not remarkable for sweetness towards them, while Krishna, says positively, ' I hurl down such people into demoniac wombs, whereby they go down into misery and the vilest condition.'</p>
+<p>These</p>
+<p>' as neither persons are scarcely characterised with accuracy</p>
+<p>It seems to me, that hateful nor dear*</p>
+<p>Krishna..</p>
+<p>all these are real inconsistencies in the Gita, not such, perhaps, as might not be explained away, but such, I think, as inditruth, as Professor Max cate a mind making guesses it, rather than a mind elaborating a complete Miiller puts<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">29</a></sup> and organised system of philosophy.</p>
+<p>There is not even a trace of consciousness on the part of the author that these</p>
+<p>And contexts the the various inconsistencies exist.</p>
+<p>in my judgment, that a passages half-truth indicate, struck out here, and another half-truth there, with special reference to the special subject then under discussion</p>
+<p>; but is made no attempt organise the various half-truths, which apparently symmetrical are incompatible, into whole, where the apparent inconsistencies might possibly</p>
+<p>And higher having vanish altogether the synthesis. regard to these various points, and to the further point, that the sequence of ideas throughout the verses of the Gita not always easily followed, we are, I think, safe in adhering is a non-the expressed above, that the Gita opinion to the same systematic work, and in that respect belongs class as the older Upanishads.</p>
+<p>next come style and of the the consideration language of the Bhagavadgita. And that, I think, furnishes a strong argument for the proposition, that it belongs to an age considerably prior to the epoch of the artificial departliterature— the ment epoch, namely, of the of Sanskrit character, the dramas and poems.</p>
+<p>general style its impresses me as quite archaic in its simplicity.</p>
+<p>Compounds, properly so called, are not numerous ; such as there are, are if ever, present any puzzle not long ones, and very rarely,</p>
+<p>The contrast there presented with what in analysing.</p>
+<p>literature, as represented by Bana or called the classical Da^in, not even</p>
+<p>K&amp;lidisa, striking.</p>
+<p>little for compounds pretty the love Kalidasa, doubtless, well subdued, though I think his works have a perceptibly larger proportion of them than the GM.</p>
+<p>But after Kalidasa the love for compounds goes through a remarkable till in later writings it may be said almost to development, in B&amp;na and Dandin, Subandhu</p>
+<p>Even gone mad. have and Bhavabhuti, the plethora of compounds is often wearisome. And the same remark applies to many of the copperwhich have been plate and recently other inscriptions deciphered, and some of which date from the early cen-</p>
+<p>Take again the exuberance of turies of the Christian era. figures and tropes which marked the classical</p>
+<p>There is little or nothing of that in the GM, where style. you have a plain and direct style of natural simplicity, and yet a style not by any means devoid merit aesthetic</p>
+<p>There is also an the style of the</p>
+<p>Sutra like literature. almost complete absence of involved syntactical construcattempt secure sounds, that jingle tions like which seems to have proved a temptation too strong even for Kalidasa's muse entirely to resist.</p>
+<p>But on the contrary, we have of words and phrases, which those repetitions are characteristic, and not only in Sanskrit, of the style of an archaic period 1</p>
+<p>Adverting specially to the language from distinguished the the style</p>
+<p>Gtta, find</p>
+<p>Brahman, some such words of which as Anta,</p>
+<p>Bhasha, in the Sanskrit Index in this volume, which are collected have gone out use the the classical literature</p>
+<p>The they bear the significations respectively</p>
+<p>Gitci.</p>
+<p>' ha/ which occurs once, is worthy of special note. word which the Vedic the equivalent occurs</p>
+<p>'gha,'</p>
+<p>In the form 'ha'</p>
+<p>in the Brahma^as.</p>
+<p>it occurs Sa/^hitas. But it never occurs, I think, in what is properly called the is, indeed, found the Pura^as. classical literature. But that class of works which occupies a very unique is a</p>
+<p>There is a good deal in the Purd/zas that, I think, position. must be admitted to be very ancient 2</p>
+<p>; while undoubtedly is a great deal in them that is very modern. also there is, therefore, impossible to treat the use of 'ha' in that class of works negativing of the inference antiquity any book where the word occurs in Vedic while its use works and its total absence from modern works indicate such antiquity pretty strongly. We may, therefore, embody the result of this part of the discussion in the proposition, that<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">30</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">31</a></sup> the Gita is removed by a considerable linguistic and chro-</p>
+<p>And nological distance from classical Sanskrit literature. so far as it goes, this proposition agrees with the result of our investigation of the first branch of internal evidence. The next branch of that evidence brings us to the character of the versification of the</p>
+<p>Here, again, a survey of</p>
+<p>Gita. Sanskrit verse generally, and the verse of the Gita in particular, leads us to a conclusion regarding the position of the literature, which</p>
+<p>Sanskrit strict accord with Gita the conclusions we have already drawn.</p>
+<p>In the verse of the Vedic Sa/^hit&amp;s, there is almost nothing like a rigidly fixed scheme of versification, no of long particular collocation</p>
+<p>If we attempt and short syllables is absolutely necessary. to chant them in the mode in which classical Sanskrit verse chanted, we invariably come where across lines the</p>
+<p>If we come next to the versichanting cannot be smooth. fication of the Upanishads, we observe some progress made towards such fixity of scheme as we have alluded to above. Though still numerous lines, which cannot be there are smoothly are, on hand, a chanted, there the other not altogether inconsiderable number which can be smoothly the Bhagavadgita chanted.</p>
+<p>further advance, still</p>
+<p>I think, be marked. A visibly though a slight one, may, larger proportion of the stanzas in the Gita conform to the laid down by the writers on prosody, metrical schemes as though there are still sundry verses which do not so conform, and cannot, accordingly, be chanted regular way.</p>
+<p>in the Lastly, we come to the Kavyas and Na/akas—the classical literature. And here in practice we find everywhere a most inflexible rigidity of scheme, while the theory is laid down</p>
+<p>* even masha may be changed to in a rule which says, that of metre masha, but a break should be</p>
+<p>This avoided.' survey of Sanskrit verse may, I think, be fairly treated as showing, that adhesion to the metrical schemes is one test of the chronological position of a work—the later the work, the more undeviating is such adhesion.</p>
+<p>I need not stay out, how here point this view receives corroboration from the rules given on this subject in the standard work of Pingala on the AT/£andas</p>
+<p>I will only conclude</p>
+<p>.Sastra. this point by saying, that the argument from the versification its position as being of the Gita, so far as it goes, indicates prior to the classical literature, and nearly contemporaneous with the Upanishad literature. We now proceed investigate the last group of facts falling under the head of internal evidence, as mentioned above. And first as regards the attitude of the Gita towards</p>
+<p>If we examine the Vedas.</p>
+<p>all the passages in the Gita, in is made to the Vedas, the aggregate result which reference appears to be, that the author of the GM does not throw the Vedas and entirely overboard.</p>
+<p>expresses feels is of a somewhat reverence for them, only that reverence</p>
+<p>He says character.</p>
+<p>effect, that the precepts of special the Vedas suitable to a class of people, of a are certain certain intellectual and spiritual status, so say.</p>
+<p>far</p>
+<p>But if the unwise sticklers their authority is unimpeached.</p>
+<p>claim anything more authority of the Vedas for the for them than</p>
+<p>Gita holds them this, then the author of the</p>
+<p>He contends, on the contrary, that acting to be wrong.</p>
+<p>of the Vedas upon is an the ordinances the obstacle to attainment of the summum bonum 1</p>
+<p>Compare this with</p>
+<p>The coincidence appears the doctrine of the Upanishads. to me to be most noteworthy.</p>
+<p>In one of his recent lectures, Professor Max M tiller uses the following eloquent language</p>
+<p>'Lastly come the Upanishads; regarding the Upanishads 2</p>
+<p>To show the utter uselessness, and what is their object? nay, the mischievousness of all ritual performances (compare to condemn every sacrificial act our Gita, pp. 47, 48, 84 which has for its motive a desire or hope of reward (comp. Gita, p. 119 4</p>
+<p>; to deny, if not the existence, at least the exceptional and exalted character of the Devas (comp. Gita,</p>
+<p>; and to teach that there is no hope of salvation pp. 76-84 5 and deliverance except by the individual self recognising the true and universal self, and finding rest there, where alone</p>
+<p>' (comp. our Git&amp; Translation, pp. 78-83). rest can be found 6<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">32</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">33</a></sup><sup id="fnref:p29-3"><a class="footnote-ref" href="#fn:p29-3">34</a></sup><sup id="fnref:p29-4"><a class="footnote-ref" href="#fn:p29-4">35</a></sup><sup id="fnref:p29-5"><a class="footnote-ref" href="#fn:p29-5">36</a></sup> The passages to which I have given references in brackets</p>
+<p>Professor Max M tiller's words might will show, that all be used with strict accuracy regarding the essential teaching</p>
+<p>We have the Bhagavadgita.</p>
+<p>therefore, another here, in favour of grouping strong circumstance the</p>
+<p>Gita, with</p>
+<p>One more</p>
+<p>Upanishads.</p>
+<p>worthy the point note.</p>
+<p>to the Vedas Wherever the Gita in the somewhat refers disparaging manner</p>
+<p>I have noted, no is taken distinction between portion which ritual and the the to the relates portion which relates to that higher science, viz. the science soul, which Sanatkumara speaks of in his famous of the dialogue with Narada 1</p>
+<p>Gita, chapter</p>
+<p>II, stanza 45, is told that the Vedas relate only to the effects of Ar^-una qualities, which the three effects Ar^*una instructed</p>
+<p>At Gita, chapter VI, stanza 44, Ar^una overcome.</p>
+<p>is told that he who has acquired some little devotion, and then exerts himself for further progress, rises above the Divine word—the Vedas.</p>
+<p>And there are also one or two other</p>
+<p>They all treat the Vedas as passages of the nature.</p>
+<p>like</p>
+<p>They make no reference to concerned with alone.</p>
+<p>ritual any portion of the Vedas dealing with the higher know-</p>
+<p>If the word Vedanta, at Gita, chapter XV, stanza 15 ledge. (p. 113), signifies, as it seems to signify, this latter portion of</p>
+<p>But, from all the Vedas, then that is the only allusion to the passages in the Gita which refer to the Vedas, I am inclined to draw the inference, that the Upanishads of theVedas were composed at a time not far removed from the time of the composition of the Gita, and that at that period the Upanishads had not yet risen to the position of high importance which they afterwards commanded.</p>
+<p>In the passage referred chapter XV, the word Vedantas probably signifies</p>
+<p>Ara/zyakas, which may be regarded as marking the the beginning of the epoch, which the composition of the Upa-</p>
+<p>And it is to the close of this nishads brought to its close.</p>
+<p>Gita, which epoch, that I would assign the birth of the<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">37</a></sup></p>
+<p>of the youngest members of the group probably one which it belongs. It appears to me, that this conclusion is corroborated by in the GM are identical with the fact that a few stanzas</p>
+<p>With some in some of the</p>
+<p>Upanishads.</p>
+<p>stanzas regard to the epic age of Greece, Mr. E. A. Freeman has said that,</p>
+<p>' we must cast aside in carrying ourselves back to that age, all the notions with which we are familiar in our own age about property legal or moral in literary compositions. is plain that there were phrases, epithets, whole lines, which were the common of the whole property epic school to me that we must poetry 1 .'</p>
+<p>appears accept this proposition equally applicable days the early literature, having regard to the common passages Sanskrit which we meet with in sundry of the Vedic works, and also sometimes, I believe, in the different Pura^as.</p>
+<p>If this view is correct, then the fact that the Gtti contains some stanzas the very words which we meet in some with of the indicates, to my mind, Upanishads, that the conclusion already drawn from other data about the position of the to the Upanishads, is not by any means Gita with regard unwarranted, but one to which the facts before us rather seem to point. And here we may proceed to draw attention to another fact connected with the relation of the Gitd to the Vedas. In stanza 17 of the chapter of the</p>
+<p>Giti, only Rik, ninth</p>
+<p>The Atharva-veda Saman, and Yagus are mentioned.</p>
+<p>This omission does certainly seem not referred to at all.</p>
+<p>For is in a passage where the a very noteworthy one. Supreme Being is identifying himself with everything, and where, therefore, the fourth Veda might fairly be expected</p>
+<p>I may add that in commenting on 6ankato be mentioned. raMrya's remarks on this passage, Anandagiri (and Madhusudana Sarasvati also) seems evidently to have been conscious of the possible force of this omission of the Atharva-veda. He accordingly says that by force of the word 'and' in the verse in question, the Atharvangirasas, or Atharva-veda, must</p>
+<p>Contemporary Review, February 1879.</p>
+<p>Are we at liberty to infer from this, that also be included. the Atharva-veda did not exist in the days when the Gita</p>
+<p>The explanation ordinarily given for the was composed ? omission of that Veda, where such omission occurs, namely, that it is not of any use in ordinary sacrificial matters, is one which can scarcely have any force in the present instance;</p>
+<p>' those though it is adequate, perhaps, to explain the words who know the three branches of knowledge,' which occur only</p>
+<p>The a few lines after the verse now under consideration. commentators render no further help than has been already</p>
+<p>I am</p>
+<p>Upon however, while not yet the whole, stated. quite prepared to say, that the priority of the Gita, even to the recognition of the Atharva-veda as a real Veda, may be fairly inferred from the passage in question, I think that is noteworthy as passage pointing in that the direction. But further data omission in explanation of the referred to must be awaited. ^ If the conclusions here indicated about the relative posicorrect, we tions of the Giti and certain Vedic works are can fairly take the second century B. C. as a terminus before</p>
+<p>For the Upaniwhich the Gita must have been composed.</p>
+<p>the Mahabhishya shads are mentioned</p>
+<p>Patan^ali, which we are probably safe in assigning to the middle of</p>
+<p>The epoch of the older Upanishads, therethat century. fore, to which reference has been so frequently made here, may well be placed at some period prior to the beginning</p>
+<p>The Atharva-veda of the second century B. C.</p>
+<p>is likewise</p>
+<p>, and as 'ninefold,' too, be it rememmentioned by Pataryfali 1</p>
+<p>; so that ifwe are entitled to draw the conclusion which bered has been mentioned above from chapter IX, stanza we come to the same period for the date the Gita. Another to note connexion the point this reference to the Sima-veda as the best of the Vedas (see p. 88). That seems fact which capable yielding some</p>
+<p>For the information.</p>
+<p>estimation chronological which that Veda has been held appears to have varied at</p>
+<p>Thus, in the Aitareya-brahma/za 2</p>
+<p>, the glory different times.<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">38</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">39</a></sup> of the Saman is declared to be higher than that of the Rik. In the j&amp;TMndogya-upanishad x the Saman is said to be the essence of the Rik, which &gt;Sankara interprets by saying that the Saman is more weighty.</p>
+<p>the Pra^na-upanishad 2 too, the implication of the passage V, 5 (in which the Saman is stated as the guide to the Brahmaloka, while the Ya^*us the lunar world, and the Rik to the to guide to said</p>
+<p>And we may also human world)</p>
+<p>the same effect mention as on the same side the Nris'wiha. Tapini-upaniin the commentary of shad and the Vedic passage cited *Sankara on the closing sentence of the first khanda, of that</p>
+<p>On the other side, we have the statement in Upanishad 3 Manu that the sound of the Sama-veda is unholy; and the consequent direction that where the sound of is heard,</p>
+<p>We have also the Rik and Ya^*us should not be recited 4 the passages from some of the Pura^as noted by Dr. Muir which work,</p>
+<p>Sanskrit</p>
+<p>Texts, excellent</p>
+<p>Original his</p>
+<p>And we have in the same direction 5 point further the direction in the Apastamba Dharma-sutra, that the Saman hymns the other Vedas are not be recited where should being recited 6</p>
+<p>, as well as the grouping of the sound of the Saman with various and unholy of objectionable classes noises, such as those of dogs and asses.</p>
+<p>It is pretty evident that the view of Apastamba is based on the same theory as</p>
+<p>Now in looking at the two classes of authothat of Manu.</p>
+<p>is plain that the Gita ranges itself rities thus marshalled, more those which with are unquestionably the ancient. And among the less ancient works, prior to which we may place the Gita on account of the facts now under considera-</p>
+<p>Now Manu's date tion, are Manu and Apastamba.</p>
+<p>is not ascertained, though, I believe, he is now generally considered</p>
+<p>But to belong to about the second or third century B. C.7</p>
+<p>Bibl. Ind. ed., p. 221 seq.</p>
+<p>Bibl. Ind. ed., p. 12.<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">40</a></sup><sup id="fnref:p33-2"><a class="footnote-ref" href="#fn:p33-2">41</a></sup><sup id="fnref:p33-3"><a class="footnote-ref" href="#fn:p33-3">42</a></sup><sup id="fnref:p33-4"><a class="footnote-ref" href="#fn:p33-4">43</a></sup><sup id="fnref:p33-5"><a class="footnote-ref" href="#fn:p33-5">44</a></sup><sup id="fnref:p33-6"><a class="footnote-ref" href="#fn:p33-6">45</a></sup><sup id="fnref:p33-7"><a class="footnote-ref" href="#fn:p33-7">46</a></sup> Dr. Biihler, in the Preface to his Apastamba in the present for holding that Apahas adduced good reasons series, is prior to the third century B. C. and we therefore stamba obtain that as a point of time prior to which the Gita must have been composed. The next important item of internal evidence which we have to note, is the view taken of caste in the Bhagavadagain, a comparison</p>
+<p>Here, of the doctrine the gita. Gita with the conception of caste in Manu and Apastamba</p>
+<p>The view of Manu has been is interesting and instructive. already contrasted by me with the Git&amp; in another place 2 I do not propose to dwell on that point here, as the date of Manu is far from being satisfactorily ascertained.</p>
+<p>I prefer now to take up Apastamba only, whose date, as just now</p>
+<p>The division of fairly well fixed by Dr. Biihler. stated, in the Bhagavadgita. castes, then, is twice referred the first passage (p&gt;59)</p>
+<p>it is stated that the division rests on differences of qualities and duties; in the second (pp. r 26, 127) the various duties are distinctly stated according to the dif-</p>
+<p>Now in the first place, noting as we ferences of qualities.</p>
+<p>is nothing pass there in the Gita to indicate along, that whether caste was hereditary, according to its view, whereas Apastamba distinctly states it to be such, let us compare passage of the Gita with the Sutras of Apathe second</p>
+<p>The view enunciated in the stamba bearing on the point. Gita appears to me plainly to belong to an earlier age—to an age of considerably less advancement in social and religious development.</p>
+<p>In the Gitcl, for instance, the duties of a Brahma^a are said to be tranquillity, self-restraint, and so</p>
+<p>In Apastamba, famous they are the six forth.</p>
+<p>duties, namely, study, imparting instruction, sacrificing, officiating sacrifices, making gifts, and receiving</p>
+<p>; and at others'</p>
+<p>gifts three others, namely, inheritance, occupancy, and gleaning it may be remarked en passant, are ears of corn, which,</p>
+<p>The former seem to my mind to point not stated in Manu.<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">47</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">48</a></sup> to the age when the qualities which in early times gave the Br^hma^as their pre-eminence in Hindu society were still</p>
+<p>It will be noted, too, that there is nothing a living reality 1 list of duties which has any necessary that or natural connexion with any as belonging privilege to the caste. The Law lays down these duties, in the true sense of the</p>
+<p>In Apastamba, on the contrary, we see an advance word.</p>
+<p>You have no towards the later view on both points.</p>
+<p>You have to ference to moral and religious qualities now.</p>
+<p>You have under the head do with ceremonies and acts. ' duties</p>
+<p>' not mere obligations, but</p>
+<p>For the duty of rights.</p>
+<p>right, and so is the duty of teaching receiving is a gifts others and officiating at others' sacrifices as we know not merely from the subsequent course of events, but also from a comparison of the duties of Brahma/zas on the one hand, and Kshatriyas, VaLryas, and 6udras on the other, as laid down by Manu and Apastamba themselves.</p>
+<p>Apastamba's the time when the therefore, appear to belong rules, Brahma^as had long been an established power, and were assuming to themselves those valuable privileges which they</p>
+<p>The rules of the Gita, have always claimed in later times.</p>
+<p>the other hand, point to a time considerably prior to this—to a time when the Brahma/zas were by their moral and intellectual qualities laying the foundation of that pre-eminence in Hindu society which afterwards enabled them observations mutatis it over</p>
+<p>These lord all castes. mutandis apply to the regarding the other castes rules</p>
+<p>Here again, while the Gita insists on the inner also.</p>
+<p>still qualities, which properly constitute the military profession, for instance, the rules of Apastamba indicate the powerful influence of the Brahma^as 2</p>
+<p>For, as stated before, officiating at others' sacrifices, instructing others, and receiving presents, are here expressly prohibited to Kshatriyas as</p>
+<p>The result of that is, that the Brahma^as also to Vakyas. become indispensable to the Kshatriyas and VaLsyas, for<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">49</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">50</a></sup><sup id="fnref:p35-3"><a class="footnote-ref" href="#fn:p35-3">51</a></sup> upon both sacrifices, and the duty of study, of offering making gifts and presents</p>
+<p>In his outline of is inculcated. the History of Ancient Religions, Professor Tiele, speaking</p>
+<p>* increasing of the Brahmans,' writes as of the influence</p>
+<p>' Subject at first to the princes and nobles, and follows dependent on them, they began by insinuating themselves it as a religious duty favour, and representing into their</p>
+<p>Meanto show protection and liberality towards them.</p>
+<p>to make themselves indispensable while they endeavoured to them, gradually acquired the sole right to conduct public worship, and made themselves masters of instruction 1/ And after pointing out the high position thus achieved by the Brahmans, and the low position of the iTa^alas and</p>
+<p>' Such castes, he adds others of the position inferior</p>
+<p>; and this serves to explain not could not long be endured its rapid diffusion, and only the rise of Buddhism, but also it brought about V</p>
+<p>To prothe radical revolution which ceed, however, with our comparison of the Gita and Apa-</p>
+<p>The superiority distinctly claimed by the stamba.</p>
+<p>latter is not quite clearly brought out for the Brahma/za in the</p>
+<p>'Holy Brahma^as and devoted saints' are royal</p>
+<p>Kshatriyas while the are bracketed together p. 86;</p>
+<p>to have been the channel of communication bedeclared tween the Deity and mankind as regards the great doctrine of devotion propounded by the Bhagavadgtta.</p>
+<p>That</p>
+<p>Kshatriyas much more the like dicates position for</p>
+<p>, than even that which Apawhat the Upanishads disclose 3</p>
+<p>The fact is further noteworthy, stamba assigns to them. that in the Git&amp; each caste has its own entirely distinct set</p>
+<p>And that</p>
+<p>There is no overlapping, so to say. of duties. is a circumstance indicating a very early stage in the development of the institution 4</p>
+<p>Besides, as already indicated,<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">52</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">53</a></sup><sup id="fnref:p36-3"><a class="footnote-ref" href="#fn:p36-3">54</a></sup><sup id="fnref:p36-4"><a class="footnote-ref" href="#fn:p36-4">55</a></sup></p>
+<p>bhagavadgitA. the duties laid down by Apastamba and Manu as common to Kshatriyas and Vaiiyas are the very duties which make those castes dependent to a very great extent on the Brahis not altogether unworthy of note, that ma/zas.</p>
+<p>Lastly, it in the elaborate specification of the best of every species which we in chapter X, the Brahma/za is not menfind tioned as the best of the castes, there is nothing to indicate later verse, 'The the notion contained in the well-known</p>
+<p>On the contrary, Brahma^a the head of the castes.'</p>
+<p>ruler of men is specified as the highest among men 1 the indicating, perhaps, a state of society such as that described at the beginning of the extract from Professor Tiele's work quoted above. We come now to another point.</p>
+<p>What is the position of the Gita regard of Sakya. Muni ?</p>
+<p>the great reform The question is one of much interest, having regard particularly to the remarkable coincidences between Buddhistic doctrines and the doctrines of the Gita to which we have drawn attention in the foot-notes to our translation.</p>
+<p>But the materials for deciding the question are unhappily not forthcoming.</p>
+<p>Professor Wilson, indeed, thought that there was an allusion to Buddhism in the Gita 2</p>
+<p>But his idea was based on a confusion between the Buddhists and the</p>
+<p>Failing that allusion, we have iifarvakas or materialists 3</p>
+<p>* negative argunothing very tangible but the unsatisfactory ment' based on mere non-mention of Buddhism the is not quite satisfactory to my own</p>
+<p>That argument Gita. mind, although, as I have elsewhere pointed out 4</p>
+<p>, some of is common to the ground occupied by the it with</p>
+<p>Gita. Buddhism, and although various previous thinkers are alluded</p>
+<p>There directly indirectly the</p>
+<p>Gita. however, one view the question, which facts this appears to me to corroborate the conclusion deducible by means of the negative argument here</p>
+<p>The referred<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">56</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">57</a></sup><sup id="fnref:p37-3"><a class="footnote-ref" href="#fn:p37-3">58</a></sup><sup id="fnref:p37-4"><a class="footnote-ref" href="#fn:p37-4">59</a></sup> main points on which Buddha's protest against Brahmanism rests, seem to be the true authority of the Vedas and the</p>
+<p>On most points of true view of the differences of caste. doctrinal speculation, Buddhism still but one aspect of the older Brahmanism The various coincidences to which we have drawn attention show that, if there is need to show it. Well now, on both these points, the Gita, while it does not go the whole lengthwhich Buddha goes, itself embodies a protest against the views current about the time of its composition. The like Buddhism, absolutely reject the</p>
+<p>Gtta does not,</p>
+<p>The Gita does not totally root Vedas, but it shelves them.</p>
+<p>One of</p>
+<p>It places caste on a less untenable basis. out caste. two hypotheses therefore presents itself as a rational theory of these facts. Either the Gita and Buddhism were alike the outward manifestation of one and the same spiritual upheaval which shook to its centre the current religion, the Gita being the earlier and less thorough-going form of or Buddhism having already begun to tell on Brahmanism, the Giti was an attempt to bolster it up, so to say, at its least weak points, the weaker ones being altogether aban-</p>
+<p>I do doned.</p>
+<p>not latter alternative, because accept the see any indication of an attempt cannot in the Gita compromise with</p>
+<p>Hindu attack on powerful the old system</p>
+<p>; while the fact that, though strictly orthodox, the author of the Gita still undermines the authority, as un-</p>
+<p>; and the further wisely venerated, of the Vedic revelation fact, that in doing this, he is doing what others also had in my opinion, done before him or about his time considerable way towards fortifying the results of the</p>
+<p>To me Buddhism negative argument already set forth. perfectly intelligible as one outcome of that play of thought its other, and as we may on high spiritual topics, which in say, less thorough-going manifestations, we see in the Upanishads and the Gita 2<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">60</a></sup></p>
+<p>Brahmanism against protest prior purification its and elevation by the theosophy of the Upanishads, and those remarkable of ancient Indian thought productions become difficult to account for.</p>
+<p>Let us compare our small modern events with those grand old occurrences.</p>
+<p>Suppose our ancestors to have been attached to the ceremonial law of the Vedas, as we are now attached to a lifeless ritualism, the Upanishads and the Gita might be, in a way, comparable to movements like that of the late Raja Rammohun Roy.</p>
+<p>Standing, as far as possible, on the antique ways,</p>
+<p>Raja Rammohun they attempted attempt, these latter days, to bring into prominence and to elaborate the</p>
+<p>Buddhism higher and nobler aspects of the old beliefs. would be comparable further departure from the old traditions which was led by Babu Keshub Chander Sen. The points of dissent in the olden times were pretty nearly</p>
+<p>The the same dissent now.</p>
+<p>the points ultimate motive power also was in both cases identical—a sense of its integrity with what had come down dissatisfaction from encrusted with the corruptions of years.</p>
+<p>old times In this view the old system, the philosophy of the Upanishads and the</p>
+<p>Gita, and the philosophy of Buddha, con-</p>
+<p>But suppose the stitute a regular intelligible progression. turn events took was different, as is supposed by the alter-</p>
+<p>Suppose Babu</p>
+<p>Keshub's native theory indicated above. movement was chronologically prior, and had begun to tell on orthodox then one of the likely, that society.</p>
+<p>the position which Ramorthodox party would take up mohun Roy took ?</p>
+<p>Would he still rely on old authorities, but with sundry qualifications, and yet earnestly assail the</p>
+<p>I do not think so. current forms of orthodoxy?</p>
+<p>I think the</p>
+<p>The true view already stated, very different.</p>
+<p>precepts of Buddha</p>
+<p>Git&amp;, and Upanishads, with the the</p>
+<p>Compare that with the corresponding doctrine in the the existence of the soul.</p>
+<p>It will be found that the two are at one in rejecting the identity of the Gita.</p>
+<p>The Gita then goes on to admit a soul separate from soul with the senses &amp;c*</p>
+<p>Buddhism rejects that also, and sees nothing but the senses. these. appear to me to be the successive 1 embodiments of the spiritual thought of the age, as it became more and more dissatisfied with the system of mere ceremonial then dominant.</p>
+<p>points of much There several other interest in the are Bhagavadgita, such as the reference to the Sankhya and Yoga the place assigned to the M&amp;rgaiirsha month</p>
+<p>; the allusion to the doctrines of materialism</p>
+<p>; the nearly entire coincidence between a stanza of the Gita and one in the Manu Snw'ti.</p>
+<p>But in the present state of our knowledge, I do not think that we can extract any historical results from any dwelling on them any further 2 of them.</p>
+<p>Without as my opinion, only the therefore, that will state Sankhya and Yoga of the</p>
+<p>Gita are not with identical the systems known to us under those names, and that the Manu has probably borrowed from the</p>
+<p>Gitci the</p>
+<p>Smrz'ti stanza common to the two works. We now proceed to a discussion of some of the external evidence touching the age of the Bhagavadgita.</p>
+<p>is, of course, unnecessary to consider any evidence of a date later than the eighth century A. C, that being the date generally received, though not on very strong grounds, as the date of .SankaraMrya, the celebrated commentator of the Gita 3 For the period prior to that limit, the first testimony to conis that of Ba;zabha#a, the author of the Kadambari. sider The date of Ba^a is now fairly well settled as the middle</p>
+<p>The of the seventh century A. C.</p>
+<p>doubt which the late Dr. Bhau Daji had cast upon its correctness 4</p>
+<p>, by impugning the received date of king Harshavardhana, appears to me to have been satisfactorily disposed of by the paper of<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">61</a></sup><sup id="fnref:p40-2"><a class="footnote-ref" href="#fn:p40-2">62</a></sup><sup id="fnref:p40-3"><a class="footnote-ref" href="#fn:p40-3">63</a></sup><sup id="fnref:p40-4"><a class="footnote-ref" href="#fn:p40-4">64</a></sup> my friend Professor R.G. Bha/zafarkar on the Kalukya. dates 1 In the Kadambari, then, we have testimony to the existence of the Bhagavadgita in the middle of the seventh century A.C. For in that work, which, as is well known, abounds with equivoques, we have a passage which compares the royal palace to the Mahabharata, both being 'AnantagitakanzanananditanaramV which, as applied to the royal palace, means * in which the people were delighted by hearing innumerable and</p>
+<p>Mahabharata means songs;* applied the which Ar^-una was delighted at hearing the Anantagita.'</p>
+<p>is evidently only another name here for Bha- Anantagita</p>
+<p>The conclusion deducible from this fact is not gavadgita. merely that the Gita existed, but that it existed as a recognised portion of the Bharata, in the seventh century A. C. Now the Kadambari shows, in numerous passages, in what</p>
+<p>The high esteem the Mahabharata was held its days. queen Vilasavati readings and used attend those expositions of the Mahabharata, which have continued down to our own times</p>
+<p>; and it was even then regarded as a sacred work of extremely high authority, in the same way as is now.</p>
+<p>It follows, therefore, that the Gita must have been several centuries old in the time of Ba/zabha#a.</p>
+<p>in time to Ba^a Prior is the Indian Shakespeare, Kalidasa, as he in Ba^abhazVa's Harsha^arita 3 is referred and also in a copperplate inscription of the early part of the seventh century, as a poet who had then already acquired a high reputation 4</p>
+<p>Unfortunately, not yet possible to fix exactly the date at which Kalidasa flourished. Still, I think, we have pretty satisfactory evidence to show that the middle of the fifth century A. C. is the very latest date to which he can be referred.</p>
+<p>In a small tract (written by me in 1873), discussing Professor Weber's theory about the Ramaya^a, I have pointed out 5 that the Pan^atantra 1 Journal of the Bombay Branch of the Royal</p>
+<p>Asiatic</p>
+<p>Society, xiv, vol. p. 16 seq.<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">65</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">66</a></sup><sup id="fnref:p41-3"><a class="footnote-ref" href="#fn:p41-3">67</a></sup><sup id="fnref:p41-4"><a class="footnote-ref" href="#fn:p41-4">68</a></sup> quotes from Kalidasa a passage which there is good reason to believe formed part of the Pan^atantra when it was translated for king Nushirvan of Persia about the beginning of the sixth century A. C.1</p>
+<p>Allowing for the time required to raise Kalidasa to the position of being cited as an authority^ and for the time required for the spread of the fame of an Indian work to Persia in those early days, I think, that the middle of the fifth century is a date to which Kalidasa</p>
+<p>Now in the works of cannot well have been subsequent. Kalidasa we have some very remarkable allusions to the</p>
+<p>It is not necessary to go through all these Bhagavadgita.</p>
+<p>I will only mention the most remarkable, one allusions. from the Raghuvaw^a, and one from the Kumarasambhava. In Raghu, canto X, stanza 67, the gods addressing Vishnu</p>
+<p>{ There is nothing for you to acquire which has not say</p>
+<p>The one motive in your birth and work is been acquired.</p>
+<p>The the good of the worlds.'</p>
+<p>first sentence here reminds one at once of Gita, chapter III, stanza 22, the coincidence with which in sense as well as expression is very striking. The second sentence contains the words</p>
+<p>' birth and work,'</p>
+<p>; and the idea of the precise words employed at Gita IV, 9 * good of the worlds</p>
+<p>' is identical with the idea expressed in Gita III, 20-24, the words only in which it is clothed being this passage with the one from Kuma-</p>
+<p>Couple different. rasambhava, canto VI, 67, where the seven Rtshis say to</p>
+<p>Himalaya</p>
+<p>'Well thou been mountain, hast called the</p>
+<p>The allusion there to the Vishnu in a firmly-fixed form.' Gita, chapter X, stanza 25</p>
+<p>I venture to think,</p>
+<p>The</p>
+<p>' firmly-fixed word unmistakable.</p>
+<p>identical is identical, and Mallinatha refers both passages</p>
+<p>; the idea to the passage in the Gita as the authority which Kalidasa follows, therefore, that the Gita must be had in view.</p>
+<p>It may be added, that Kali-</p>
+<p>Kalidasa's time. prior cites Manu his Raghu XV, as an dasa authority</p>
+<p>It may be remarked that<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">69</a></sup></p>
+<p>bhagavadgitA. for the proposition that a king must protect all castes and</p>
+<p>Manu, therefore, must have lived all orders or airamas. considerably earlier than Kalidasa, and the Gita, as we have already argued, must be considerably earlier, not only than</p>
+<p>The Gita Manu, but also than his predecessor Apastamba. may, therefore, be safely said to belong to a period several centuries prior to the fifth century A. C. The next piece of external evidence is furnished by the Vedanta-sutras of Badaraya^a.</p>
+<p>In several of those Sutras, references are made to certain Smrztis as authorities for the propositions laid down.</p>
+<p>Take, for instance,</p>
+<p>I, 2, 6, or</p>
+<p>Now three of these Sutras are very 23, and many others.</p>
+<p>The first we have to conuseful for our present purpose.</p>
+<p>The commentators SankaraMrya, sider is Sutra II, 3, 45. Ramanug*a, Madhva, and Vallabha 1 are unanimous in un-</p>
+<p>Gita, chapter XV, stanza 7 (p. derstanding the passage 112), to be the one there referred to by the words of the</p>
+<p>9 Now a glance</p>
+<p>*And it is said in a Smrtt'u Sutra, which are, at the context of the Sutra think, satisfy us that will, the commentators, who are unanimous though representing different and even conflicting schools of thought, are also</p>
+<p>Sutra 43, elliptical language characin the quite right.</p>
+<p>'A part, from teristic of that branch of our literature, says, the statement of difference, and the reverse also</p>
+<p>; some lay down is a fisherman or a</p>
+<p>Sutra 44 runs that cheat.'</p>
+<p>' And also from the words of the Mantra.</p>
+<p>And then thus, comes Sutra 45 as out above.</p>
+<p>plain, that the set Sutra No. 45 indicates an authority for something not specified, being regarded as part of some other thing also not</p>
+<p>Now the discussion in previous Sutras has been specified.</p>
+<p>; so we can have little difficulty in accepting about the soul the unanimous interpretation of the commentators, that the proposition here sought to be made out is that the individual soul is part of the Supreme Soul, which is the proposition laid down in the Gita in the passage referred to.</p>
+<p>The<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">70</a></sup> next Sutra to refer to</p>
+<p>I shall not set forth is IV, i, 10. the other relevant Sutras here as in the preceding case. only commentators,</p>
+<p>Sankara, the three state that manu^-a, and Madhva, agree that the Gita is here referred namely, chapter VI, stanza n</p>
+<p>Vallabha, howseq. ever, I am bound to add, does not agree with this, as he in question and those which precede interprets the Sutra and follow as referring to an entirely different matter. I may be however, permitted to say consider his the not that three interpretation satisfactory</p>
+<p>Lastly, we come to Sutra other and older commentators.</p>
+<p>all the four commentators are IV, 3-19.</p>
+<p>this, again, unanimous, and they say that Gita, chapter VIII, stanza</p>
+<p>And the authority referred seq.</p>
+<p>little doubt that they are think there can be very right. These various pieces of evidence render</p>
+<p>I think, historically certain, that the Gita must be considerably prior to the and that the word Brahma-sutras, which Vedanta-sutras occurs at Gita, chapter XIII, stanza 4 (p. 102), is correctly interpreted by the commentators as not to the referring also called Brahma-sutras, but Vedanta-sutras, which are</p>
+<p>. When were the Vedantato a different subject altogether 1</p>
+<p>The question must at once be admitted sutras composed ?</p>
+<p>I think the following considerato be a difficult one</p>
+<p>; but tions will show that the date of those Sutras must, at the the period which we than latest, be considerably earlier have already reached in this part of our investigation. may take it as fairly well settled, that Bha#a Kumarila, the</p>
+<p>Purva Mima^sa celebrated commentator of the school, end of the seventh century flourished not later than the A. C. 2 A considerable time prior to him must be placed the Mima^sa-sutras, namely, the great commentator on</p>
+<p>If we may judge from the style of his great Sabarasv&amp;min.</p>
+<p>flourished much later than commentary, he cannot have Patang-ali, who may now be taken as historically proved to</p>
+<p>Cf. Weber's Indian Literature,</p>
+<p>See also Lassen's Preface to his</p>
+<ol>
+<li>edition of Schlegel's Gita, XXXV.</li>
+</ol>
+<p>Ramanug-a takes the other view.<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">71</a></sup></p>
+<p>Now a considerable time have flourished about 140 B. C. 1 must have intervened between Sabarasvamin and another whom</p>
+<p>Mima^sa, commentator</p>
+<p>Purva</p>
+<p>Sahara the</p>
+<p>Bhagavan, with highly quotes the honorific the title</p>
+<p>Upavarsha appears from Venerable, namely, Upavarsha. 5ankara's statement to have commented on the Vedanta-</p>
+<p>We have thus a long catena of works from the sutras 2 seventh century A. C, pretty high indicating antiquity for the Vedanta-sutras, and therefore a higher one for the</p>
+<p>The antiquity of the Vedanta-sutras follows Bhagavadgita. also from the circumstance, which we have on the testimony of Ramanu£-a, repeated by Madhava^arya, that a commenwritten by was</p>
+<p>Baudhayana/fcarya 3 tary on the</p>
+<p>Sutras which commentary Ramanu^a says he followed.</p>
+<p>Baudha-</p>
+<p>But he appears to be yana's date is not accurately settled.</p>
+<p>suggested by Dr. older than Apastamba, whose date, as</p>
+<p>The Vedanta-sutras, Biihler, has already been mentioned 4 then, would appear to be at least as old as the fourth cenif the information we</p>
+<p>Ramanu£*a have from tury trusted. A third argument may be may be mentioned,</p>
+<p>In Sutra no bearing on the date of the Vedanta-sutras. of the third Pada of the fourth Adhyaya of Pacini's Sutras, a Parai-arya is mentioned as the author of a Bhikshu-sutra. Who is this Para^arya, and what the Bhikshu-sutra ? luckily Patan^ali gives us no information on this head, nor</p>
+<p>But a note of Professor Taranatha does the Klrika Vrztti.</p>
+<p>is Vyasa, Tarkava^aspati, of Calcutta, says that Para^arya and the Bhikshu-sutra the Vedanta-sutra 5 this correct, the Vedanta-sutras go very far indeed into anti-</p>
+<p>For Pa/zini can certainly not be assigned to a later quity.</p>
+<p>century while that learned date than the fourth<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">72</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">73</a></sup><sup id="fnref:p45-3"><a class="footnote-ref" href="#fn:p45-3">74</a></sup><sup id="fnref:p45-4"><a class="footnote-ref" href="#fn:p45-4">75</a></sup><sup id="fnref:p45-5"><a class="footnote-ref" href="#fn:p45-5">76</a></sup> scholar, Professor Goldstlicker, on grounds of considerable strength, assigned him to a much earlier date 1</p>
+<p>The question thus comes to this, Is the remark of Professor Taranatha, above set</p>
+<p>I find then, from enquiries out, correct ? made of my venerable and erudite friend Ya^ncsvar 5astrin, of the Aryavidyasudhakara, that the the author note Taranatha the works based of Bhattogt Dikshita, Nagqgi Bha//a, and (Jnanendra Sarasvati, who all give the same interpretation of the Sutra in question.</p>
+<p>It is certainly unfortunate that we have no old^r authority on this point</p>
+<p>The interpretation itself not improthan Bha//q^i.</p>
+<p>is certainly by the current tradition 2 called</p>
+<p>Vyasa bable.</p>
+<p>the Vedanta-sutras, and son the author the also</p>
+<p>Nor is Bhikshu-sutra a name too far removed in Parai-ara.</p>
+<p>from though the former sense</p>
+<p>Vedanta-sutra, doubtless name is not now in use, at all events as applied to the Sutras must also be</p>
+<p>Badaraya^a, and though, attributed stated, a Bhikshu-sutra Bhashya Vartika is mentioned eo nomine by Professor Weber as actually in existence at the therefore, we present day 3</p>
+<p>Taking things together, all may provisionally understand the Bhikshu-sutra mentioned by Pacini</p>
+<p>But to be identical with the Vedanta-sutras. even apart from identification, the other testimonies that we have adduced prove, I think, the high antiquity of those Sutras, and consequently of the Bhagavadgita. We have thus examined, at what, considering the importance and not, I trust, be difficulty of the subject, will length, some regarded unreasonable of the principal pieces of internal and external evidence touching the age of the Bhagavadgita and its position in Sanskrit literature. Although, as stated at the very outset, the conclusions we have deduced in the course of that examination are not all such as at once to secure acceptance, I venture to think that we have now adequate grounds for saying, that the various and independent lines of investigation, which we have pursued, converge to this point, that the Gita, on numerous and<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">77</a></sup><sup id="fnref:p46-2"><a class="footnote-ref" href="#fn:p46-2">78</a></sup><sup id="fnref:p46-3"><a class="footnote-ref" href="#fn:p46-3">79</a></sup> essential topics, ranges itself as a member of the Upanishad group, so to say, in Sanskrit literature.</p>
+<p>Its philosophy, its mode of treating its subject, its style, its language, its versification, its opinions on sundry subjects of the highest importance, all point to that one conclusion. We may also, I think, lay it down as more than probable, that the latest ^date at which the Gita can have been composed, must be earlier than the third century B. c, though it is altogether impossible to say at present how much</p>
+<p>This proearlier.</p>
+<p>supported by the position, cumulative strength of too, ^several independent lines of testimony.</p>
+<p>is desirable to add a Before closing this Introduction,</p>
+<p>The word concerning the text of the Bhagavadgita.</p>
+<p>religious care with which that text has been preserved is very</p>
+<p>Schlegel and Lassen x have both declared worthy of note.</p>
+<p>opinion, that we text now almost have their the it was when exactly in the condition in which left the hands</p>
+<p>There the very few author.</p>
+<p>are various real readings, and some of the very few that exist are noted by the commentators.</p>
+<p>Considering that the Mahabharata must have been tampered with on numerous occasions, this is most interesting. preservation of the Gita</p>
+<p>It doubtless indicates that high veneration for it which still felt, and felt, by the Hindus, and which long been is emhas for bodied in the expression used in the colophons of the MSS.</p>
+<p>' Upanishad sung by God V describing the Gita as the view of the facts and deductions forth this essay, set that expression existing does, almost unias, I believe,</p>
+<p>Indian MSS. versally of the</p>
+<p>Gita, not altogether devoid of historical value. Schlegel draws attention to one other circumstance garding the text of the Gita, which is also highly interesting, number namely, that the of the stanzas is exactly 700.<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">80</a></sup><sup id="fnref:p47-2"><a class="footnote-ref" href="#fn:p47-2">81</a></sup> Schlegel concludes that the author must have fixed on that number deliberately, in order to prevent, as far as he could,</p>
+<p>This subsequent interpolations is certainly not unall if the aim of the author was such as Schlegel</p>
+<p>; and likely it has assuredly been thoroughly successful. suggests, the Mahabharata immediately succeeding the chapter the eighteenth chapter of the Gita, the extent of the work</p>
+<p>The in which is distinctly stated.</p>
+<p>verses this</p>
+<p>.rlokas stated do not exist in the Gau^a or Bengal recension, and are doubtless not genuine.</p>
+<p>But, nevertheless, they are reproduce them interesting, and</p>
+<p>'Ke.?ava shall here. spoke 610 j-lokas, Ar^una fifty-seven, San£*aya sixty-seven, and</p>
+<p>Dhrztarash/ra one</p>
+<p>^loka such is the extent of the account is very these Git&amp;.'</p>
+<p>for figures.</p>
+<p>difficult According to them, the total number of verses in the Gita would be 745, whereas the number in the current MSS., and even in the Mahabharata is, as already stated, itself, only 700 2</p>
+<p>I cannot suggest any explanation whatever of this discrepancy. In conclusion, a few words may be added regarding the in the translation contained in general principles followed</p>
+<p>My aim has been to make that translation this volume. as close and literal a rendering as possible of the Gitd, as interpreted by the commentators 6ankara£arya, Sridharasvamin, and Madhusudana</p>
+<p>Reference has also</p>
+<p>Sarasvati. been frequently made to the commentary of Ramanu^a- £arya, and also to that of Nilaka^a, which latter forms part of the author's general commentary on the Mahabharata. In differ among themselves, some places these commentators and then I have made my own choice.</p>
+<p>The foot-notes are mainly intended to make clear that which necessarily re-</p>
+<p>Some of the notes, mains obscure in a literal translation. however, also point out the parallelisms existing between the Gita and other works, principally the Upanishads and the Buddhistic Dhammapada and Sutta Nipata.</p>
+<p>Of the latter</p>
+<p>P. xl (Lassen's ed.)<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">82</a></sup> I have not been able to procure the original Pali</p>
+<p>I have</p>
+<p>But I may here only used Sir M. C. Swamy's translation. note, that there are some verses, especially the</p>
+<p>Salla of Sir M. C. Swamy's book), the Sutta (see pp. 124-127 similarity of which, in doctrine and expression, to some of</p>
+<p>The analothe verses of the Gita, particularly striking. gies between the Gita and the Upanishads have been made</p>
+<p>Those the basis of certain conclusions in this Introduction. between the Gita and these Buddhistic works are at present, to my mind, only</p>
+<p>I am unable say interesting;</p>
+<p>yet whether they may legitimately be made the premises for any historical deductions. There are two indexes the general index first matters, the second containing the principal words in the Gita which may prove useful or interesting philolofor or other kindred purposes. gical, historical,</p>
+<p>Dhrztar&amp;sh/ra said do, O What did my (people) and the Pa^avas when San^aya they assembled together the holy field of Kurukshetra, desirous to do battle ?</p>
+<p>Safi^aya said of the PaWavas drawn up Seeing the army</p>
+<p>Duryodhana approached battle-array the prince<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">83</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">84</a></sup><sup id="fnref:p50-3"><a class="footnote-ref" href="#fn:p50-3">85</a></sup></p>
+<p>learn who distinguished among are most ma;^as us, and are leaders of my army.</p>
+<p>I will name them that you may know them order to you, well. Yourself, and Bhishma, and Kar^a, and Krzpa the victor of (many) battles</p>
+<p>; Aivatth&amp;man, and Vikar/za, of Somadatta, and many other and son the also brave men, who have given up for me, their lives who fight with various weapons, (and all dexare)</p>
+<p>Thus our army which terous in battle.</p>
+<p>is protected by Bhishma</p>
+<p>; while this army of theirs is unlimited</p>
+<p>And is protected by Bhima which is very limited. therefore do ye all, occupying respectively the positions 1 assigned to you, protect Bhishma 2 only/ Then his powerful grandsire, Bhishma, the oldest of the Kauravas, roaring aloud like a lion, blew his</p>
+<p>Duryodhana. conch, (thereby)</p>
+<p>affording delight And then all at once, conchs, and kettledrums, and tabors, and trumpets were played upon</p>
+<p>; and there was a tumultuous din.</p>
+<p>Then, too, Madhava and the son of F&amp;ndu (Ar^una), seated in a grand chariot to which white steeds were yoked, blew their heavenly</p>
+<p>Hrzshikeici 3 blew conchs.</p>
+<p>the</p>
+<p>, and</p>
+<p>Pin/§a^anya 4 Dhanan^aya the Devadatta, and Bhima, (the doer) of fearful deeds, blew the great conch Pau/^ra.</p>
+<p>King Yudhish^ira, the son of Kunti 5</p>
+<p>, blew the Anantavi^*aya, and Nakula and Sahadeva</p>
+<p>(respectively)<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">86</a></sup><sup id="fnref:p51-2"><a class="footnote-ref" href="#fn:p51-2">87</a></sup><sup id="fnref:p51-3"><a class="footnote-ref" href="#fn:p51-3">88</a></sup><sup id="fnref:p51-4"><a class="footnote-ref" href="#fn:p51-4">89</a></sup><sup id="fnref:p51-5"><a class="footnote-ref" href="#fn:p51-5">90</a></sup><sup id="fnref:p51-6"><a class="footnote-ref" href="#fn:p51-6">91</a></sup></p>
+<p><em>Scan pages 14–51 of the <a href="https://archive.org/details/wg908">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p14-1">
+<p>Hibbert Lectures, p. 131.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-2">
+<p>Lectures on the History of Modern Philosophy (translated by O.W.Wight),</p>
+<p>seq. of the second volume, M. Cousin gives a</p>
+<p>i, pp. 49, 50.</p>
+<p>p. 433 vol. general view of the doctrine of the Gita.</p>
+<p>See also Mr. Maurice's and Ritter's Histories of Philosophy.&#160;<a class="footnote-backref" href="#fnref:p14-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>Ex. gr. Sariraka Bh&amp;shya, vol.</p>
+<p>ii, p. 840.</p>
+<p>It is also often cited as a Smr/ti, ibid. vol.</p>
+<p>i, p. 152.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-2">
+<p>See inter alia tfariraka Bhashya, vol.</p>
+<p>ii, p. 687, and Cole-</p>
+<p>i, p. 455, vol.</p>
+<p>; Lassen's edition of the Gita, XXXV. brooke's Essays, vol i, p. 355 (Madras)&#160;<a class="footnote-backref" href="#fnref:p15-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>The whole story is given in brief by the</p>
+<p>late Professor Goldstiicker in the</p>
+<p>See now his Literary Remains, II, Westminster Review, April 1868, p. 392 seq. 104 seq.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>History of India, vol.</p>
+<p>i, p. 293.&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>History of India, vol. i, p. 288</p>
+<p>; and compare generally upon this point the remarks in Gladstone's Homer, especially vol.</p>
+<p>i, p. 70 seq.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>Infra, p. 21 seq.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-2">
+<p>Compare the</p>
+<p>remarks</p>
+<p>the Westminster</p>
+<p>Professor</p>
+<p>late</p>
+<p>Goldstiicker's Review for April 1868, p. 389.&#160;<a class="footnote-backref" href="#fnref:p18-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-3">
+<p>Contemporary Review (February 1879).&#160;<a class="footnote-backref" href="#fnref:p18-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-4">
+<p>Madhusudana mentions the dialogue between Ganaka and Yag-navalkya as a specific parallel.&#160;<a class="footnote-backref" href="#fnref:p18-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>See to this effect M. Fauriel, quoted in Grote's Greece, II, 195 (Cabinet ed.)&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>Compare also Weber's History of Indian Literature (English translation),</p>
+<p>The instruction, however, as to 'the reverence due to the priesthood p. 187.&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-3">
+<p>the military caste/ which is there spoken of, appears to me to be entirely from absent from the Gita;</p>
+<p>see p. 21 seq. infra.&#160;<a class="footnote-backref" href="#fnref:p19-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-4">
+<p>Westminster Review, April 1868, p. 388 seq.</p>
+<p>; and Remains, 1, 104, 105.&#160;<a class="footnote-backref" href="#fnref:p19-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-5">
+<p>P. 6 (Calcutta ed., Samvat, 1927).&#160;<a class="footnote-backref" href="#fnref:p19-5" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-6">
+<p>P. 841 (Bibl. Indie, ed.)</p>
+<p>also tfvetasvatara, p. 278.&#160;<a class="footnote-backref" href="#fnref:p19-6" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>See, as to this, Colebrooke's Essays, vol.</p>
+<p>i, p. 328 (Madras).&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>See the Introductory Essay to my BhagavadgM, translated into English blank verse, p. lxvii.</p>
+<p>See also Goldstiicker's Remains, I, 48, 77;</p>
+<p>II, 10.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>P. 317;</p>
+<p>cf. also p. 338.&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-3">
+<p>Preface to Sankhya Sara, p. 7 (Bibl. Indie, ed.)&#160;<a class="footnote-backref" href="#fnref:p21-3" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-4">
+<p>History of Indian Literature, p. 28.&#160;<a class="footnote-backref" href="#fnref:p21-4" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-5">
+<p>Are we</p>
+<p>infer from the circumstance mentioned in Weber's History of Indian Literature (p. 223, note 235), that the author of these Sutras was older than Buddha?&#160;<a class="footnote-backref" href="#fnref:p21-5" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>Sutra 12, Abhyasa-vairagyabhyaw tannirodhafc.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>In the Preface to his Sankhya Sara, I think.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>This is all that we can</p>
+<p>infer from the few cases of division and</p>
+<p>classifica-</p>
+<p>A subject like that treated of in this tion which we do meet with in the Gita. work could not well be discussed without some classifications &amp;c.&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>In chapter X the word occurs in two different senses in the same stanza (st. 7).&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>Compare the various</p>
+<p>passages, references to which</p>
+<p>in the</p>
+<p>are</p>
+<p>collected Sanskrit Index at the end of this volume.&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>And see, too, chapterVII, stanza 17, where the man of knowledge is declared to be 'dear' to Knshwa.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Compare Muir, Sanskrit Texts, vol. i, p. 5.</p>
+<p>See, too, Goldstiicker's Remains, I, 177.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>This opinion, which I had expressed as long ago as 1874 in the Introduction to my edition of Bhartr/hari's tfatakas,</p>
+<p>is, I find, also held by Dr. Biihler</p>
+<p>see</p>
+<p>to Apastamba in</p>
+<p>Introduction</p>
+<p>series, p. xx seq., note.</p>
+<p>Purawas his</p>
+<p>this</p>
+<p>are mentioned in the Sutta Nipata (p. 115), as to the date of which, see inter alia Swamy's Introduction, p. xvii.&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Compare the passages collected under the word Vedas in our Index.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>Hibbert Lectures, p. 340 seq.</p>
+<p>II, 42-45</p>
+<p>; IX, 20, 21.&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-3">
+<p>XVII, 12.&#160;<a class="footnote-backref" href="#fnref:p29-3" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-4">
+<p>VII, 21-23</p>
+<p>J IX, 23-24.&#160;<a class="footnote-backref" href="#fnref:p29-4" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-5">
+<p>VIII, 14-16</p>
+<p>; IX, 29-33.&#160;<a class="footnote-backref" href="#fnref:p29-5" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>See .KMndogya-upanishad, p. 473, or rather I ought to have referred to the</p>
+<p>superiority and</p>
+<p>is more Mundaka-upanishad, where</p>
+<p>distinctly</p>
+<p>the</p>
+<p>inferiority stated in words, pp. 266, 267.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Haug's edition, p. 68,&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>See also Sutta Nipata, p. 115.&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>Chapter IV, stanzas 123, 124.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-2">
+<p>Bibl. Ind. ed., p. 11.&#160;<a class="footnote-backref" href="#fnref:p33-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-3">
+<p>Vol. iii (2nd ed.), p. 11 seq.</p>
+<p>Cf. Goldstucker's Remains, I, 4, 28, 266</p>
+<p>II, 67.&#160;<a class="footnote-backref" href="#fnref:p33-3" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-4">
+<p>Apastamba (Biihler's ed.) I, 3, 17, 18 (pp. 38, 39 in this series) ; see further on this point Mr. Burnett's Devatadhyaya-brahmarca, Introd., pp. viii, ix, and notes.&#160;<a class="footnote-backref" href="#fnref:p33-4" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-5">
+<p>Professor Tiele (History of Ancient Religions, p. 127) considers the 'main&#160;<a class="footnote-backref" href="#fnref:p33-5" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-6">
+<p>of Manu to be&#160;<a class="footnote-backref" href="#fnref:p33-6" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-7">
+<p>pre-Buddhistic' features&#160;<a class="footnote-backref" href="#fnref:p33-7" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>P. XXXV.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>See the Introductory Essay to my Bhagavadgita in English verse, published in 1875, p. cxii.&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>The remarks in the text will show how little there</p>
+<p>is in the Gita of that&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>Brahmanizing' which has been shortly noticed on a previous page.&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-3">
+<p>As to the Kshatriyas the contrast with Manu's rules is even stronger than with Apastamba's.</p>
+<p>See our Introduction to the Gita in English verse, p. cxiii.&#160;<a class="footnote-backref" href="#fnref:p35-3" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Pp. 129, 130.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>P. 120.&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-3">
+<p>See and compare with</p>
+<p>this Weber's remarks on one of the p. 58 infra; classes into which he divides the whole body of Upanishads, History of Indian</p>
+<p>; Max Muller, See also Muir, Sanskrit Texts, vol.</p>
+<p>i, p. 508 Literature, p. 165. Upanishads, vol. i, p. lxxv.</p>
+<p>; and also Mr. Davids' note on that passage in his&#160;<a class="footnote-backref" href="#fnref:p36-3" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-4">
+<p>Cf. Sutta Nipata, p. 32 Buddhism, p. 131.&#160;<a class="footnote-backref" href="#fnref:p36-4" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>P. 89 infra.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>Essays on Sanskrit Literature, vol.</p>
+<p>iii, p. 150.&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-3">
+<p>See our remarks on</p>
+<p>this point</p>
+<p>in the Introductory Essay to our Gita verse, p. ii seq.&#160;<a class="footnote-backref" href="#fnref:p37-3" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-4">
+<p>Introduction to Gita in English verse, p. v seq. But assume that Buddhism was Cf. Max Muller's Hibbert Lectures, p. 137; Weber's Indian Literature, pp. 288, 289; and Mr. Rhys Davids' excellent little volume on Buddhism, p. 151 and see also p. 83 of Mr. Davids' book.&#160;<a class="footnote-backref" href="#fnref:p37-4" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>Cf. Weber's History of Indian Literature, p. 285.</p>
+<p>In Mr. Davids' Buddhism, p. 94, we have a noteworthy extract from a standard Buddhistic work, touching&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>The word Brahma-nirvana, which occurs so often at the close of chapter V</p>
+<p>at chapter II, 72, seems to me to indicate that nirvana had not yet and also become technically pinned down, so to</p>
+<p>say, to the meaning which Buddhism</p>
+<p>it, as the name of what it deemed thesummumbonum. subsequently gave to Nirvana by itself occurs at VI, 15.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-2">
+<p>See some further remarks on these points in my Introduction to the Gita in verse.&#160;<a class="footnote-backref" href="#fnref:p40-2" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-3">
+<p>Professor Tiele (History of Ancient Religions, p. 140) says tfarikara was born in 788 a. d.; on the authority, I presume, of the Aryavidyasudhakara, p. 226.&#160;<a class="footnote-backref" href="#fnref:p40-3" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-4">
+<p>Journal of the Bombay Branch of the Royal Asiatic Society, vol. viii, p. 350 and see, too, Indian Antiquary, vol. vi, p. 61 (Dr. Buhler).&#160;<a class="footnote-backref" href="#fnref:p40-4" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>P. 182 (Taranatha's ed.)&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>See F. E. Hall's Vasavadatta, p. 14 note.&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-3">
+<p>See Indian Antiquary, vol. v, p. 70.&#160;<a class="footnote-backref" href="#fnref:p41-3" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-4">
+<p>Was the Ramayarca copied from Homer V</p>
+<p>See pp. 36-59.&#160;<a class="footnote-backref" href="#fnref:p41-4" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>Cf. Colebrooke's Essays,</p>
+<p>p. 166</p>
+<p>seq.</p>
+<p>vol. this argument is not affected by the attempt to distinguish the Kalidasa of the</p>
+<p>the work cited tfakuntala from the Kalidasa of the Raghuvamsa.</p>
+<p>Because</p>
+<p>is the Kumarasambhava, which indisputably belongs to the the Pafi£atantra same author as the Raghuvamsa.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>I am indebted to Professor M. M. Kunte</p>
+<p>for a loan of VallabhaHrya's commentary on the Sutras noted in the text.</p>
+<p>it in 1875, when</p>
+<p>I had not seen I last discussed this question.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>See Burnett's Samavidhana-brahmawa, Introduction, p. vi note.&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>The authorities are collected in our edition of Bhartn'hari (Bombay Series of</p>
+<p>See also Buhler's Apastamba</p>
+<p>this Sanskrit</p>
+<p>Classics), Introd. p.</p>
+<p>xi note. series* Introd. p. xxviii.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>See Colebrooke's Essays, vol.</p>
+<p>An Upavarsha is mentioned in the</p>
+<p>i, p. 332. Kathasaritsagara as living in the time of king Nanda, and having Pacini, Katyayana, and VyaJi for his pupils.&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-3">
+<p>See the Ramanug-a Bhashya ; and the Ram&amp;nug-a Darsana in Sarvadarsanasangraha.&#160;<a class="footnote-backref" href="#fnref:p45-3" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-4">
+<p>See Siddhanta Kaumudi, vol.&#160;<a class="footnote-backref" href="#fnref:p45-4" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-5">
+<p>Apastamba, p. xvi.</p>
+<p>i, p. 592.&#160;<a class="footnote-backref" href="#fnref:p45-5" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>See his Pamni</p>
+<p>Biihler's Apastamba</p>
+<p>and see</p>
+<p>Introd.</p>
+<p>also</p>
+<p>this</p>
+<p>series,&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-2">
+<p>The correctness of this tradition is very doubtful. p. xxxii note.&#160;<a class="footnote-backref" href="#fnref:p46-2" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-3">
+<p>Indische Studien I, 470.&#160;<a class="footnote-backref" href="#fnref:p46-3" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>See the latter's edition of the Gita, Preface, p. xxvii.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-2">
+<p>In the</p>
+<p>edition of the Gita" published in Bombay in £aka 1782, there</p>
+<p>is a stanza which says that the Upanishads are the cows, Kr/sh«a the milkman, Arg-una the calf, and the milk is the nectar-like Gita, which indicates the traditional view of the Gita—a view in consonance with that which we have been led to by the facts and arguments contained in this Introduction.&#160;<a class="footnote-backref" href="#fnref:p47-2" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>tfankara's commentary states in so many words that the Gita he used contained only 700 slokas.&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>preceptor, and</p>
+<p>spoke</p>
+<p>(these) words the</p>
+<p>pre-</p>
+<p>this grand army of</p>
+<p>observe</p>
+<p>sons ceptor</p>
+<p>the Pa^u, drawn</p>
+<p>in battle-array by your talented</p>
+<p>Drupada.</p>
+<p>heroes</p>
+<p>son</p>
+<p>are</p>
+<p>the pupil,</p>
+<p>of Bhlma</p>
+<p>and</p>
+<p>bows,</p>
+<p>the</p>
+<p>equals (bearing)</p>
+<p>large Ar^oina in battle—(namely), Yuyudhana, Vira/a, and Drupada, the master of a great car 2</p>
+<p>, and Dhrzshfeketu, A^ekitana, and the valiant king of Kasi, Puru^it and Kuntibho/a, and that eminent man 6aibya; the heroic Yudhamanyu,</p>
+<p>Uttamau^as,</p>
+<p>the</p>
+<p>the</p>
+<p>valiant</p>
+<p>of Draupadf—all</p>
+<p>and son</p>
+<p>Subhadra,</p>
+<p>the sons</p>
+<p>And now, O best of Brahmasters of great</p>
+<p>cars.</p>
+<p>Several of these modes of array are described in Manu VII, 187,</p>
+<p>That of the PaWavas, here like a staff, like a wain, like a boar, &amp;c.</p>
+<p>to have been like the thunderbolt, as to which</p>
+<p>to, appears referred see Manu VII, 191.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>This is a literal rendering</p>
+<p>the technical meaning is&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-3">
+<p>a warrior</p>
+<p>military science, who can</p>
+<p>fight single-handed a thouproficient in sand archers/&#160;<a class="footnote-backref" href="#fnref:p50-3" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>The original word means, according to -Sridhara,&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-2">
+<p>the ways of entrance into a Vyuha or phalanx.'&#160;<a class="footnote-backref" href="#fnref:p51-2" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-3">
+<p>Who, as generalissimo, remained in the centre of the army. Literally, according to the commentators,&#160;<a class="footnote-backref" href="#fnref:p51-3" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-4">
+<p>lord of the senses of perception/&#160;<a class="footnote-backref" href="#fnref:p51-4" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-5">
+<p>Schlegel</p>
+<p>names</p>
+<p>renders</p>
+<p>conchs by Gigantea,</p>
+<p>the</p>
+<p>these</p>
+<p>Gemmi- Theodotes,</p>
+<p>Arundinea,</p>
+<p>and</p>
+<p>Triumphatrix,</p>
+<p>Dulcisona, florea</p>
+<p>respectively.&#160;<a class="footnote-backref" href="#fnref:p51-5" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-6">
+<p>So</p>
+<p>called, par excellence, apparently.&#160;<a class="footnote-backref" href="#fnref:p51-6" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="chapter-i.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTER I">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTER I
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

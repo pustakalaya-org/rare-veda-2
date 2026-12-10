@@ -1,0 +1,759 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-wg1079-text/introduction.html">
+<link rel="prev" href="brihat-jataka.html">
+<link rel="next" href="brihat-jataka-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1790a6e2da"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1885 -The Brihat Jataka Of Varaha Mihira (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brihat-jataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+BRIHAT JATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="brihat-jataka-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BRIHAT JATAKA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CH. 4
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CH. 5
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Chapter V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CH. 6
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-vivii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Chapters VI–VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CH. 7
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CH. 8
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Chapter VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-ch-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Chapter IX. CH. 9
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-ch-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Chapter X. CH. 10
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-ch-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Chapter XI. CH. 11
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii-ch-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Chapter XII. CH. 12
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-ch-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Chapter XIII. CH. 13
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv-ch-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Chapter XIV. CH. 14
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv-ch-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Chapter XV. CH. 15
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi-ch-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Chapter XVI. CH. 16
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii-ch-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Chapter XVII. CH. 17
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii-ch-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Chapter XVIII. CH. 18
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix-ch-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Chapter XIX. CH. 19
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CH. 21
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. CH. 22
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. CH. 23
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. CH. 24
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. CH. 25
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. CH. 26
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. CH. 27
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ch-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. CH. 28
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>garding present events, one or two particulars regarding the immediate future, and no particulars at alt about the distant future. I have known these men and tested the trutli of their statements. These men pretend to be astrologers. Some of them carry no books at all and make amazing statements touching past events ini prose and verse in an extempore sing-song fashion and without the least effort, even though the questioner is a perfect stranger ,* while others show you some huge antique cadjan book and pretend to read from its pages. This was exactly the way in which Col. Olcottls questions were recently an¬ swered by the Brahmin astrologer who pretended to read from the pages of the works of the Great Bheemakavi (vide May, 1885, issue of the Theosophist). I am sure that nei¬ ther Co). Olcottgnor bis intelligent friends ever had a look into the book to see whether what was read out was really written there, and if so, whether the writing was not afresh one. In all these cases the astrologer, if he is one at all, doggedly refuses to allow others to look into his book ; for, be says, he is not1 permitted by the book deity to do so ! There is a more wonderful man in Pondicherry at present. He pretends to read from the works of Nandikeswara. Such astrologers are making vast sums of money. The statements they make are really puzzling ones. But for these and the way in which they are made, the utter want of preparation and the like, I should have been inclined to discard the element of the help of the elemental spirits. Let those who would object to this, examine the matter and then pronounce an opinion.</p>
+<p>Nothing can be more funny than to find young men especially, taking] up astrology as their first subject of attack iu their public utterances. It is a subject to which they pay little or no attention except for purposes of ridi¬ cule- To all your questions, how do you prove this state*</p>
+<p>Digitized by Google</p>
+<p>IKTBODUCTIOlf. meat and how do you prove that: their One ready reply is that their common sense tells them so* They forget that common sense is a sense which changes in its nature as one advances in his study, and it ehanges So much that the common sense of one age is different from the common sense of another age, the common sense of one nation or of one individual is different from the common sense of ano¬ ther nation or individual. Where proof is advanced by a few, it is equally interesting to examine it. The proof is that such and such astrologers made such and such pre-% dictions and that the predictions have failed—and ergo, astrology is no science ! It is evidently taken for granted that the astrologer was really learned in the science, and that there were not those numerous errors of data to mislead him-</p>
+<p>Another objection to the science is that astrologically the fortunes of two persons born at the same moment of time but in the opposite quarters of the globe, must be the same, but that they cannot be and are not the same- Here is an ignorance betrayed regarding the elementary principles of the science. It is true that the planetary positions are nearly the same except for the small matter of parallax. But it is not the planets alone that go to shape one’s fortunes- Time of birth, which is represented by the Lagtia or the rising sign, has a great deal to do with it- In other words, because the local times of the two places are different, the Lagnas must be different,* for when the 20th degree of Leo, for instance, is in contact with the horizon here, the 20th degree of Aquaries will be in contact with the horizon of our just antipodes at the same moment- Our rising sign is their setting sigo, and our setting sign is their rising sign; so that a difference of longitude gives a difference of local time and consequently a difference of Lagoa. But sup¬ pose the* places to have the e&amp;rae longitude. Take two</p>
+<p>Digitized by ^.ooQle jhtboductioit; places for instance on the same meridian and therefore due north and south of each other. Now the question is whether the Lagna is the same for both the places. No. The Lagua is a point iu the ecliptic which is inclined to the equator. The planes of the horizon of the two plaoes are different and they cut different parts of the ecliptic. It therefore follows that a difference of latitude gives a differ* ence in the Lagna. So that places with a difference of either longitude or latitude or with both cannot have the same Lagna at the same time. That Lagna or mere time or space, irrespective of the planets, has a great deal to do with shap¬ ing the fortunes of a native or Jatuki will be a new revela¬ tion to most people. We will come to this subject pre¬ sently. A horoscopio diagram or figure of the heavens represents both local time or Lagna and planetary positions.</p>
+<p>What then is Astrology or Horoscopy P What is its nature and what its bounds P Here is the author’s definition of horqsoopy.</p>
+<p>Ov N</p>
+<p>Horoscopy is stated to be the science of Ahoratri or the science of day and night—these being the broadest visible divisions of time—multiples of which give weeks, months, years, &amp;o., and divisions of which give hours, minutes, seconds, Ac, The first letter A&gt; and the last letterin', having been dropped, the term has assumed the shape of hora&gt; and the author says that hora Shastra treats of the effects of the good and bad deeds of an individual in his previous birth &#36; so that the moment a pei*son is born, it becomes his l&lt;»t to enjoy and suffer certain pleasures and pains for his past good and bad deeds-*seeds east into the cosmic region in</p>
+<p>Digitized by ^.ooQle one birth begin to bear sweet and soar fruits in another birth according to their quality.</p>
+<p>In this connection we limy say a few words touching the long disputed question of fatalism versus free-will. Pelsons of the former school hold that even the minutest events of one^s life are pre-ordained, and that man is completely a puppet in the hands of certain higher agencies* This error has evidently been the result of the observation of a number of well projected efforts in particular directions having been thoroughly discomfited. Again, men of the other school hold that man is a free agent, and that there is nothing impracticable for him if only proper means are employed for the purpose* This error again has been the result of the observation of even ill projected efforts in particular direc¬ tions, proving highly successful—the failures, if any, being accounted for by the insufficiency of the means employed. In the one case man becomes an irresponsible agent) and in the other he not only booltessly grieves over his failures, but repeats his attempts, thus patting himself to trouble, expense and vexation only to fail again. Now, as regards the former position, it is held that man’s pre¬ sent deeds are all the effects of his previous deeds. As free agency of any sort is discarded from the question, it would follow that these previona deeds are the effects of deeds still more previous, and so on, ad infinitum, or till we are brought to a state of cosmic evolution when differences of states and conditions were infused into human souls by the Creator. Such 9 condition of irresponsibility is opposed to reason, opposed to progress, and equally opposed to divine and human law. It is a very pernioious doctrine in the extreme.</p>
+<p>As regards the latter view, if man oao wholly shape bis own fortunes, how are we to account for the phenomena of Buffering virtue and the enjoying vice in certain cases—</p>
+<p>Digitized by ^.ooQle</p>
+<p>IJTTBODUCTIOV, ' for the former reaping no rewards and the latter esca^iog punishment. A satisfactory explanation would point to the former as being the efteots of previous karma, ami the latter as deeds for whioh man will both suffer, and enjoy in his next life. Taking entire human life into consideration, our owu opinion is that man is both a slave of the effects of his past deeds and is a free*-agenfc as regards fresh independent deeds deeds whioh are in no way directed to thwart, to arrest, to. alter or in any way to modify or remould the effects of his past karma. But if he wishes to move along with tho current, he may do so, and the course will become more easy and more smooth. This view will account for three things i (1), the many apparently unaccountable failures of attempts even when the means employed have been good; (2), the easy success that has attended many an effort when the means employed wore even weak ; (&lt;’*), the success whioh in certain oases appears proportionate to labor. In the first cose, the attempt Was one ajmed at moving against the current of fate; in the second case it was one of moving down with the current, and in the third case it was motion on still water, where and where alone free human agency can display itself.</p>
+<p>Having premised so much, we may now proceed a atop further and state that where the current is a weak one running with the course of a Leona, it might be opposed, and such opposition may be either direct or oblique accord¬ ing to the fitness and strength of the means employed, and that the task would become a difficult one, if the course to be resisted should flow with the course of a Tigris. The question is purely a question of karmio dynamics—reflects of past karma as opposed to present karma. To oppose even au opposible force» one must first possess a knowledge of its strength and direction of action, and seoandly* a knowledge of the propea</p>
+<p>Digitized by ^.ooQle nttsoDtrcTioK. meatis to be employed for the purpose, The former know* ledge is supplied to man by astrology* and the latter by such works a9 fcbe K&amp;t-mavipaka Gfr&amp;ndhu. The means prescribed in the latte* consist of gifts, of Japa (psychic training or development) and certain fire cere¬ monies having an occult significance^ It follows whete the current is irresistible,the attempt to oppose it becomes ffttile* How can a person over hope to win success in a field when he is ignov&amp;nt of the direction of attack as Well as the strength of his enemy. Astrology not only points out to him his ene* mtes but his friends as well* whose help he might seek and obtain. By pointing out fields where there are friends and fields where there are foes* astrology indirectly points out to him neutr&amp;l fields where man’s free agency has its full scope of action and where success is proportionate to labor. ' The next important question for consideration is the examination of the connection* if any, between the planets and human fortunes ! where man suffers and enjoys the fruits of his past karmn, the question risked is what part tusplanet&#36; play iu such human suffering and enjoyment. Here again believers in astrology ns a science are divided into two* schools.The one admit active agency for the planets* and the other, denying it, state that the planets blindly and mechani¬ cally indicate the current of human destinies. Iu support of the latter view, it is stated that if human suffering and enjoyment are directly traceable to man’s previous karma* then* to admit , active agency on the part of the planets* becomes not only superfluous, but inconsistent.: if a man loses his son, it is because* they say* he suffers for his karma, which might consist in his having caused n similar affliction to a somebody in his previous birth, and not because Mam occupied the 5th house from the ascendant or Lagoa at the moment of birth* and that therefore t.he planetary positions only indicate and do not bring about</p>
+<p>Digitized by ^.ooQle</p>
+<p>INTRODUCTION* human suffering or enjoyment. These people from a human point of view cannot conceive the possibility of more causes than one for an event—each cause acting .independently and with full force. ^Hindu literature is full'of events, each of which is the immediate effect’ of a*number of causes* This peculiar combination of causes, quite* incomprehensi¬ ble to us, is a feature which distinguishes divine deeds from human deeds. We will quote an instance or^two. Ganga was cursed to pass through a^human incarnation ; the Ashta (eight) Vnsus brought on themselves a similar curse—of the eight Vasns seven’wore allowed to return to Swarga immediately after birth ; Baja Sautanu goes out on a hunting excursion, marries Ganga, whom he finds on the banks of the Ganges, on condition of her being allowed to quit him the moment he opposes her own mode of disposing of the issue of their union. Eight children are bora in nil. The mother throws the first seven of them into the Ganges ; the king puts up with this for the love of the lady* He can bear no more inhuman work of the sort and so he resists ; Ganga quits her lord leaving the babe—the future .Blieeshma of the Muhabharat. Again, King Dasaratha goes out to hunt and enters a dense forest; hearing some gur^ gling sound in his neighbourhood, and mistaking it to be that of a wild elephant in the act of drinking water, the king discharges his arrow in its direction and kills a lad who was dipping liis bowl into the waters of a stream to carry it to his aged parents at some distance. The cries of tie dying lad brought home to the king his error, and the next moment the king himself proceeds to the lad’s father and entreats pardon. This - venerable old man expires on the spot pronouncing's curse on the king—rather reading the king’s fate that in his old age he shall die a similar death from grief on account of his son’s separation. In the meanwhile Yishuu himself draws on his own bead the</p>
+<p>Digitized by ^.ooQle</p>
+<p>INTRODUCTION. curse of a human incarnation, attended with much goffering from separation from wife, from the sage Bhrigu, whose wife he killed when she refused to deliver up to his wrath an Asura who hadr sought her protection. The Devas suffering much from Havana and his giant hosts proceed to Vishnu and .entreat relief. As Brahma had granted to Ravaoa the boon of exemption from death from all except from men and monkeys, and as Dasaratha had prayed td Vishnu for the blessing of a son, Vishnu enters on His human incarnation as Rama, the son of Dasaratha. From family dissensions he quits his kingdom and enters the forest of Dandaka with his bride. Grieved at his son’s separation, Dasaratha dies. Ravana carries away Seela and. Rama is grieved at her separation. He proceeds to Lanka, slays his enemy and recovers his wife.</p>
+<p>Most of the eminent astronomers of tke East and West believed in a double Sun, a double Moon, Mars and other planets—the one is the Sthula or the physical one, and the other is the Sukshma or the astral one. The difficulty in conceiving active agency as possessed by the planets when1 viewed in the light of huge inert balls, will be removed when we suppose that each planet possesses a soul. Besides, there is nothing repugnant to our mind^in the idea that the planets together form a body of executive officers charged with the duty of rewarding and puuishing humanity for their past karma by the command of the Most High, who at the same time allows each man the chance to ijnprove his own condition by making him a free agent in many matters. A man is whipped for theft by the order of the Magistrate. He suffers for his karma—the deed of theft. But the whipping officer is an active agent. Take another instance : A man does a piece of valuable service to the state ,* the sovereign commands a local officer to invest t^e person frith the order of kqighthood; the officer obeys;</p>
+<p>Digitized by ^.ooQle</p>
+<p>INTRODUCTION. the officer no doubt is an active agent, though the honor was the immediate effect of the person’s services. We therefore hold that planets not only indioate human destinies, but bring about such destinies. The world is a mixed field of honor, of punishment and of probation. And the planets are the rewarding and chastising officers, and meddle in no way when man exercises his free will within its own sphere.</p>
+<p>The same idea might be represented in another way planetary activity is the total activity of a number of forces, some for good and some for evil, and while a man’s karma leads him into the one force or the other, there are other forees by a knowledge of whioh man may benefit himself, though it may not be his lot to be drawn into any of them by his past karma. If this were not the correct view of the part played by the planets, a large portion of the soience of astrology, in which man is advised to avail himself of suoh and such planetary positions for particular purposes, would become useless. Tbe planets therefore can be made to do more than the work of jailors and rewarding officers. For .instance, in the fourth chapter (Brihat Jataka) which treats of Nisheka (conception), a man is advised to avail himself of partionlar planetary positions if he desires an excellent issue: * Parasara, who was a great astronomer and astrologer, finding that suoh an hour fob Nisheka had approached, joined a boat¬ man's daughter in an island on the Jumna and the issue was the greut Vedavyasa. A Brahmin astrologer under similar oiroumstanoes joined a potter’s daughter, and the issue was the great Salivahana.</p>
+<p>That man is not altogether a free agent is an idea caught by Shakespeare in one of his well known passages in “ As You Like It.”<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">1</a></sup></p>
+<p>INTRODUCTION.</p>
+<p>Again, while the heavens form the macrocosm, man is the microcosm. In other words, eaoh man is a little world exactly representing the Universe. While all seems quiet without, there is an active world within. Such a world is visible to the inner sight of a Yogi. Occult science treating of this subject says:—</p>
+<p>If the Pranavayu (vital air) oan be taken to the Sushmnanadi, eight sorts of music will be heard, and fire, lightning* stars, the moon and the sun will become visible. Again, in - Chapter IV, already referred to, Varaha Mihira .says that menstrual discharges oobUr in women when Mars and the Moon approach eaoh other. In connection with this sub* ject the author of Saratali says as' follows:—</p>
+<p>Wfiivfts H</p>
+<p>“ The Moon is water and Mars is fire; bile is the result of a mixture of fire and water, and when bile mixes with the blood, menses appear in womeh.”</p>
+<p>So that With (be change that is going on without, there is a1 change going on within, and every element oi1 bit of man’s physical body has its representative in the</p>
+<p>Digitized by t^,ooQle</p>
+<p>INTRODUCTION. heavens* Such being the case, there is a subtle connec¬ tion, imperceptible because subtle, between the conditions of the planets and the stars above and those of man below*</p>
+<p>We shall now say a few words touching the causes of failure of astrological 'predictions: the most important of these we will take up first.</p>
+<p>Astrology rests on astronomy. The latter science was probably in a good condition at the time of Vikramarka. The tables for the calculation of the pl&amp;oes of the planets which were then framed or then in use, were all suited to the time. Owing probably to the wear and tear of the several working parts of the whole machinery of the Solar system, the tables of one age are unsuited to another age. To this truth the ancient Hindu astronomers were keenly aliye. They have accordingly laid down this broad frule for the guidance of the future astronomers.</p>
+<p>Since error in calculation is as sinful as the murder of a Brahmin, the correct places of the planets shall be ascer¬ tained by daily meridian observations.</p>
+<p>And this cannot be done without an Observatory. Ob¬ servatories of some sort did exist in this land ; but owing to foreign invasions and the want of encouragement on the part of rulers, the science has ceased to progress, and the for¬ mer tables for want of corrections have become useless. The calendars therefore prepared by the native astrologers do</p>
+<p>Digitized by ^.ooQle</p>
+<p>INTRQDUCTION. nob give the true plaoes of the planets. The error has been going on for the last 1000 years.</p>
+<p>The nantioal almanacs prepared in Europe and Ame¬ rica give very correct positions of the planets; and Messrs. Bapu DevftSastry of Benares, Lakshmana Chatrai of Poona, Baghunatha Ghariar of Madras, and Vencateswara Deekshitar and Sundareswara Srouty of Combaconum have started almanacs basing their calculation on the correct modern tables. These tables enable ns to ascertain correctly the places of the planets from the Vernal Equinox, one of the two points where the ecliptic cuts the equator. This point is the Western first point of Aries. It has a retrograde motion at the rate of about 50" a year. But the Hindu first point of Aries is the fixed star Bevati (the Yogatara of the group) which is stated to be on the ecliptic. This star is at present about 20° to the East of the Vernal Equi¬ nox. Planetary places from this star are known as the Nirayana Sphutam, and places from the Vernal Equinox are known as the Sayana Sphutam. The little bit of increas¬ ing space between the two points is known as Ayanamsa. Now B[indu astrology rests on the Nirayana Sphutam of the planets, and modern tables give us the correct Sayana Sphutam i so that if the length of the Ayanamsa is oorrectly known, it may be subtracted from the Sayana Sphutam, and the remainder will be the Nirayana Sphutam required. But the exact length of the Ayanamsa is not known, and it cannot be ascertained by direct observation, because the star Bevati has disappeared. I have treated of this subject at some length in the April (1883) issue of the Theosophist. The several almanac publishers already referred to have arbi¬ trarily assumed different lengths of the Ayanamsa, evidently to suit their own convenience. These lengths of the Aya¬ namsa on the 1st January 1883 are :—</p>
+<p>Digitized by ^.ooQle</p>
+<p>INTRODUCTION.</p>
+<p>(1) Bombay</p>
+<p>Almanac</p>
+<p>(2) Madras</p>
+<p>(3) Combooonum j- do ...</p>
+<p>(4) Benares</p>
+<p>(5) Vakhya</p>
+<p>(6) Siddhanta</p>
+<p>I have discovered the true length to range between 20° 23' 8" and 20° 25' 22" on the 1st January 1883. By adopting the mean, namely, 20° 24' 15" the maximum amount of error will only be V 7". Now the difference between the correct Ayanamsa and the various Ayanamsaa above given will be seen from the following.'—</p>
+<p>... — 2 9 65</p>
+<p>(1) Bombay</p>
+<p>... + 1 38 24</p>
+<p>(2) Madras</p>
+<p>(3) Combnconum</p>
+<p>... +1 34 14</p>
+<p>(4) Benares</p>
+<p>... +2 17 29</p>
+<p>... + 0 22 0</p>
+<p>(5) Yakya</p>
+<p>(6) Siddhanta</p>
+<p>To express the same in other words. The Ayanamsa error as it affeots the planetary positions in point of time in the first four almanacs will be found to be as follows:—</p>
+<p>Madras and</p>
+<p>Bombay</p>
+<p>Benares</p>
+<p>Planets.</p>
+<p>Oombaoonnm</p>
+<p>(before)</p>
+<p>(after)</p>
+<p>(after) Bun.</p>
+<p>day.</p>
+<p>day. hour.</p>
+<p>day.</p>
+<p>boar.</p>
+<p>hour. Moon. Mercury. Mars. Jupiter. Venus. Saturn. Moon's node... ...</p>
+<p>Digitized by ^.ooQle</p>
+<p>INTBODBOTIOlf. • So (hat it is evident that horoscopes oonstruoted on the planetary positions as found in the existing almanacs are wrong.</p>
+<p>Again, in the construction of horoscopes, the following wrong table showing the Rasim ana or time of oblique ascen¬ sion of the Zodiaoal signs above the horizon is adopted nearly throughout the land by a great majority of ignorant astro¬ logers. Aries ...</p>
+<p>Libra ...</p>
+<p>Ghatikaa.</p>
+<p>Gbatikas. Taurus</p>
+<p>Scorpio</p>
+<p>Sagittary Gemini Cancer</p>
+<p>Capricorn</p>
+<p>Aquarius Leo . Virgo</p>
+<p>Pisces</p>
+<p>The reader is referred to the Appendix for a correct table for all the places of India*</p>
+<p>A third cause of failure is an ignoranoe of the local time. The present days are days of olooks and watohes, and these are luxuries confined to our towns and do not extend to our villages. Besides, these olooks and watches are rarely made to show the local time. In most of the places of Southern India, the dock shows the Madras time, and where there are no clooks the time is ascertained by a rough calculation applied to the length of a man’s shadow. The corrections due to the latitude of the place and to the position of the sun on the^ecliptio are omitted. At night, if the sky should happen to be clear, the_transit of parti¬ cular constellations over the meridian is observed, and by the application of a rough table beginning with</p>
+<p>TfalTIT^TT.</p>
+<p>“ When Sravana crosses the meridian, Aries has risen by 2} Ghatikas,” an attempt is made to ascertain the local time. In the first place the table is a rough one, and in the</p>
+<p>Digitized by f^ooQle</p>
+<p>INTRODUCTION. second place it applies to the time when the Yogatara or chief star of the group crosses the meridian/ The table there¬ fore becomes useless for times lying between the transit of the Yogatara of one group and that of the Yogatara of the next group. Besides, most men are ignorant not only of the Yogotara bub of the exact position of the meridian ; and turn¬ ing towards the star which might be to the east or west of the meridiany they fanoy* that it is just about to make the transit. If the night happens to be a cloudy one, the time is purely one of guess work. So many errors must of neces¬ sity lead often to an error in the Lagna ; and when this oc¬ curs, it upsets the whole thing. Add to this the errors of the calendar relating to the places of the planets. Cent, per cent, of the horoscopes of the present day are therefore wrong. It is a horoscope of this type that is put into the hands of a person who calls himself an astrologer. In a great number of cases? Indian astrologers are poor men who have betaken themselves to the study of the science as a means of liveli¬ hood. The public would pay them only if they would predict some good fortune ; if he correctly predicts an evil, he is not only not paid anything, but is set down for a soroeror, whom it would not be safe to approach. Thus the astrologer is induced to conceal any unpleasant truths which he might happen to know, and after this the complaint is that the predictions of such and such astrologers have failed ! For want of encouragement the astrologer pays little attention to the study of his subjeot and often has recourse to the help of the black art as already described.</p>
+<p>We shall now say a few words regarding a particular branch of the science known as Prasna or Arudha Shastra, horary astrology. This differs from horoscopy or nativities in this respect, viz., while the latter rests on the motions of the visible planets round the sun, the former rests mainly on the motions of certain invisible planets which are sup-</p>
+<p>Digitized by ^.ooQle</p>
+<p>INTRODUCTION • posed to move round the horizon. Their laws of motion are exceedingly simple* These planets! which are 8 iu num¬ ber, move in the following order; The Sun, Mars, Jupiter, ' Mercury, Venus, Saturn, the Moon and B&amp;hu, at the; distance of a sign and a half, or 45° from one another and take one full day or 24 hours to go round the horizon—the Sun being at the first point of Aries every day at sunrise, the horizon being their eoliptic and divided into 12 equal parts, each part being known as a sign, and Taurus, Leo, Scorpio and Aquarius being respectively the due eastern, southern, west¬ ern and northern signs. The remaining 8'signs occupy the four corners, two for each oorner, one on each side of the oorner point—Aries being situated to the right of the north* eastern point, the order of the signB remaining the same as in the heavens above. The astrologer forms as it were the Sun, round whom the planets revolve. The direction . of (sign ocoupiedby), the querent is noted down as well as the position of the invisible planets at ,the , time. We cannot enter into the details of the process of calculation here. Tho astrologer proceeds to discover the matter ques¬ tion and then makes his predictions with the help of his books. In this he is nssisted by another department of astrology known as Angavidya or Oheshta Sliastra which rests oil the motions of human limbs, Casual words and the like. Angavidya rests on the theory that an All-pervading * Intelligence is pointing out to the astrologer (who is otherwise unable to know it) the minute events oflife in a; hundred ways. (Vide chapter 51 of Varaha Mihira’e Brihat Bamhita). *</p>
+<p>• Horoscopy differs from horary astrology in another, important point * while the former enables one to prodiot} even the distant events of life, the latter refers only to events of the immediate future, and while the one deals with</p>
+<p>Digitized by ^.ooQle</p>
+<p>IHTRODUCTIOIC. events of considerable inportanoe, the latter deals mainly with events comparatively insignificant, such, for instance, as the sort of meal which one would take in the course of a day, the direction of his seat and the like* In such cases the astrologer generally'writes out his an¬ swers in a bit of paper and folds it up asking the questioner to^look into it after the event/for, the course of such minor events of life can be easily altere bdy a previous knowledge* These events of life are the immediate effects of aset of oircumstances in whioh a person has just placed himself, the natural immediate effects of whioh form mutters for the consideration of horary astrology, and do not com© within the scope of horoscopy* • After a person has begun to apply his axe to a tree, it may not bo difficult to predict the direction of its fall, but not before. It would therefore be wrong to conclude from these minor predictions of horary astrology that the minutest events of one’s life are preordained and that man has no control over them.</p>
+<p>It only remains to say a few words about certain books known as Nadigrandhams. These purport to contain a brief account of the lives of all mankind. It would appear on a superficial consideration of the subject that such books oannot at all exist. That they exist is a fact and the ques¬ tion therefore is how came they to exist—how were tjbey prepared.</p>
+<p>The planets occupy particular places on the ecliptic at particular points of time. Every moment their positions are changing. The question then is in what period of time the planets return to their former positions. This is a question of Arithmetic**^ question of the Least Common Multiple of 7 or 8 numbers. These numbers are the</p>
+<p>Digitized by ^.ooQle</p>
+<p>INTRODUCTION • siderial periods of Mercury, Venus, Earth9 Mars, Jupiter and Saturn and of the Moon, via.,</p>
+<p>Mercury</p>
+<p>87-9693 days</p>
+<p>Venns</p>
+<p>&lt;224*7008</p>
+<p>1 MS</p>
+<p>Earth</p>
+<p>865-2564</p>
+<p>Mars</p>
+<p>686-9795</p>
+<p>Jnpiter f99</p>
+<p>4882-5848</p>
+<p>Saturn</p>
+<p>10759-2200</p>
+<p>27 da. 7 hrs.</p>
+<p>45 in.</p>
+<p>Moon</p>
+<p>Now the L. C. M. of the above numbers is the Kalp • of the Hindu Astrouomy is which 4320000000 siderial years. After which the planets all return to the first point of Aries at the horizon of Lanka—a place on the equator whose longitude is 760 E. from Greenwich. A Ealpa consists of 1000 Ghataryngas. A Chaturyuga oon&amp;sts of 4320000 siderial years, of which Ealiynga consists oi 432000 siderial years.</p>
+<p>Dwapara yuga 432000 x 2 = 864000 years. • Treta yuga ... 432000 X 3 = 1296000 „</p>
+<p>Erita yuga. ... 432000 X 4 = 1728000 » *A Ealpa forms Brahma’s day, at the end of which the Mkhitpralaya commences. Again, the number of Basi Chakrums of the Zodiacal representations of the positions of the planets is also limited. How ? Suppose there whs only one planet, say, the Sun. He might occupy any one of the 12 houses; so might Mars and each of the other planets. The 12 places of the Sun combined with the 12 plnoes of Mars will give us 12* or 144 different places for the Sun and Mars. These combined with the 12 places of Jupiter will give 12s X 12 or 12s or 1728 plaoes for the three planets, the Sun, M irs and Jupiter. Similarly 4 planets will give 124 positions and 5 planets will giro 12 s positions, and so on* Now horoscopy deals</p>
+<p>Digitized by ^.ooQle</p>
+<p>INTRODUCTIONS with the positions of the fiver planets Mercury,, Veuus^ Mars, Jupiter and Saturn, us well as the Sunv the Moon* and Baliu (Moon’s asceuding node). *Of these 8 planets,' all, excepting the inferior planets, Mercury and Venus, will give us 126 positions. Now the greatest elongation of Mercury from the Sun is about 19°, and that of Venus is about 47° ; so that when the Sun occupies a particular sign, Meroury will ocoupy either that sign or the sign next after it or, next .before it; similarly Venus will be either in the house occupied by the Sun or in one of the two signs next after it or next before it. In other words, the number already obtained will have to be increased threefold on account of Meroury and fivefold on account of Venus. The . number then is 12® X 3 X 5. Combine with this the 12 Lagnas. The tojtal number of Basi Chakrams therefore is 12* xS x 5 X 12=127X 15 = 537477120. So that while the limit of time is 432,0000000 siderial years, the limit of Basi Chakrams during that period is 537477120. These figures have been stated simply with the object of dispelling certain wrong notions that the number of horoscopic Basi Chakrams is infinite and that the changes go bn,for an infinite period of time. On the o^her hand*it would be wrong to suppose that the scope of a Nadigrandham; extends to the period of a Kulpa or that it treats of so many.chakrams* The ,chakrams themselves cannot be so many in reality, the, number given above expresses the. possible number of positions in which the planets can be conceived to bo placed in the 12 signs of the Zodiac alge¬ braically, But they cannot assume all these positions, for. this simple reason, that they have motions of their own and oan only come to particular positions subject to supb motions. Again, of 537477120 horoscopic Basi Chakrams,,<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">2</a></sup><sup id="fnref:p22-2"><a class="footnote-ref" href="#fn:p22-2">3</a></sup></p>
+<p>INTRODUCTION. reduced, as just pointed out, a very large number refer to animals and plants* (ride Oh. 3 on AniraAl and Vegetable horoscopy). Again, it does not appear that the Nadigrandhams treat of any period of time other than the p»*e»eut Kaliyuga^ and it is probable that those liftman cbakrams that poioted to births in other yugAS have been rejected. Now a mumber of horoscopes, though agreeing iu the broad t Zodiacal divisions of the planetary places, might show great differences where the divisions are more minute ; as the N&amp;vnmsa, Trimsamsa, Hora, Drekkann, Dvadasamsa and the like divisions, and it might be asked whether the Nadi* grnndhatns recognize these divisions, and if not, on what basis these graudhams are built. * The 360 degrees of the ecliptic are divided into 12 equal parts of 30 degrees each, and each division is known as a sign of the Zodiac. Each sign; for purposes of Nadigrandhams is divided into 150 parts known as amsas, and these amsas have particular qames assigned,to them, such as Vasudha,. Vyshnavi, Brahqii, Kola Euta, Ahi, SanJcart, h and so forth* A degree of the ecliptic contains 5 such parts* and eaoh part is divided into two halves known as Poorvabhaga and Uttarabhaga, t. 6., the first half and the second half. for. each half the Nadigraudham contains a life, and this half represents in space 6 minutes, and in time a Vighatika or 24 seconds. So that the mumber of horos¬ copes treated of iu Nadigrandhams as regards the amsas is 3,600. ( Now the first volume of Dhrnvanadi gives a brief account of the lives of persons for the many a visas already referred to. The sketch is quite independent of the posi¬ tion of the planets and holds true with some slight alterations from planetary influences. The points treated of refer to the material points of one’s life. Now in theense of human horoscopy there it a law connecting the amsas with the * positions of &gt; the planets. 1 Jong siispected that suoh a law ‘</p>
+<p>Digitized by ^.ooQle</p>
+<p>INTRODUCTION. of connection roast exist. For otherwise it would not bo possible to describe correctly the positions of the planets several thousaud years hence and for such long ages. I examined the pages of the volume already referred to, and found the author writing in one place os follows</p>
+<p>“ We shall now proceed to state the method of dis¬ covering the places of the planets for the several amsaa for human births." A thrill of joy ran through me whioh wus soon followed by bitter disappointment For the next cadjun leaf whioh ought to have contained the information wanted was missing! Some person, evidently seeing the importance of the information, must have carried away the leaf of the book I examined. Our readers'are requested to examine other copies of the 1st volume of the Dhruvanadi.</p>
+<p>The author of a Nudigrandhnm takes up an arasam and jots down the positions or the several sets of positions of the planets, taking into consideration especially their Zodiacal divisions, and by slightly altering, or adding to, the brief sketch above referred to, for the amaas, finishes his account of a life. The author says that he treats only of about 30 or 40 important points in o&amp;ch life. Now under oue of these accounts a number of persons will fall whoso lives will ■how differences of a more minute nature which the Nadigrandham does not take into account. The Nadigrandhams therefore ore only very brief sketches of human lives. A really learned astrologer can write out an account of a man’s life 10 or 20 times the length of the sketch in a Nadigrandham.</p>
+<p>This perhaps is the proper place for a few words regard¬ ing a common complaint on the part of persons who have consulted the Nadigrandhams, (hat these books are under a curse# that they correotly describe the post events of a</p>
+<p>Digitized by ^.ooQle</p>
+<p>INTRODUCTION. person’s life and err regarding the future events. The fault is not that of the Qrandham ; it certainly would not be pos¬ sible for the author to ascertain before-hand at whnt period of one's life the book would be consulted, and then to give a correct account of such life till that period of time, and then (for such an able astrologerj purposely to err. The fact is that, as already explained, the position of the planets as shewn in the horoscopes do not agree with any given in the Nadigrandhams. The possessor of a Nadi- 4 graudhni examines a number of horoscopes in whioh the planetary positions very nearly approach those shewn by the horoscopes presented to him. The nearer the astrologer approaches the correct horoscope, the more numerous will be the points of agreement between the life suspected os the correct life and the actual life of the person. Now, if while the astrologer reads out from his book, the person oousulting it meets with any past events of his life not tallying with the statements of the book, the pages are set aside and other pages examined. But if no discrepancy is noticed, the person comes hastily to the conclusion that the life picked out is his and goes home satisfied, with a copy of it. Iu such oases, the ohances of disappointment are more numerous than those of success The best plan would be, for a person who wishes to con¬ sult the Nadigraudhams, to have his horoscope prepared with the help of the correct modern tables and the oorreot ayanamsa.*</p>
+<p>As regards the first astrological work taken up for translation, viz., the Brihat Jataka of Varaha Mihira, it is</p>
+<p>"Tills work oan be done at this office lor any person who would let ns know the time and plaoe of his birth for s fee of Bs. 3. fiat we can¬ not undertake to refer to any Hadigrandham as we have no tueh work with us.</p>
+<p>Digitized by ^.ooQle . generally considered as one of the best works pn the soience* .The author himself says of it as follows : . , ,.</p>
+<p>fc For the benefit of those of broken attempts to oross the ocean of horoscopy, I construct this little boat consist¬ ing of a variety of metres* with a multiplicity of meanings*?’ Most of the stanzas are purposely intended to convey several meanings. Four commentaries have accordingly sprung up. The well known one is that of Bh&amp;tta Utpala; another is known as Subodbini &gt; both of these are now .with me; a third commentary is known as. Mudraksuri, in which ic is said that most of the stanzas are interpreted arithmetically—the letters all standing for so many figures and the figures representing the 27 a»terisms, the 12 signs, the 9 planets, and so forth. The fourth commentary is known as Sreepateeyam.. • The author has written a smaller work on astrology known as Lughu Jafcaka. Hence the present work is styled the Briliat Jataka.1 Jatakaor horoscopy is one of the three sections of Jyotis-Sastra ; and the aut hor has treated of all the three branches. The other two branches are Samhita and Astronomy. . Yaraha, Mihira’s work, on the former, known as th'o Brihat Samhita, is now being translated by me, and his astronomical work is known as Panchasindhantika. It was long supposed to have been lost. Fortu¬ nately two copies of this rare work were recently disco¬ vered, and they were purchased by the Bombay Government. M. Thibaut, Phil. Dr. is now preparing an edition and an English translation of the same, assisted by Pundit Suddha- Kerne, now in Ley don, Holland.. kara. Yaruha Miliira has also written a work known as Yogayatra* A manuscript copy of this work is with Dr*</p>
+<p>Digitized by ^.ooQle</p>
+<p>INTRODUCTION.</p>
+<p>I have deemed it advisable to explain and retain tlib use of a number of Sanscrit terms for the convenience of the natives of this country, who must be n^ore familiar with them than with their English equivalents where such exist. It may be well to state here some of the subjects treated of in the work now taken up for translation. The book con¬ tains 28 chapters. The first two chapters relate to defini¬ tions of astrological terms and to elementary principles, The third relates to animal and vegetable horoscopy. The fourth treats of the determination! of the nature of issue—- their physical peculiarities, fortunes, Ac., from the planetary positions at the time of conception. A chapter is devoted to the determination of the description of the place of birth and the other incidents connected with the time of birth from planetary positions with a view to the correct ascertainment of the Lagna. The next chapter treats of early death— Balarishta, and the next is devoted t9 the determination of the length of life of a native—Jataki. A chapter is de¬ voted to the particular avocations of men and to their sources of wealth. Then follow several important chapters on Raja and other Yogas. The chapter on Pravrijya yoga de¬ termines under what planetary aspects a native will turn out an ascetic. The chapter headed Anisbtadbyaya contains a number of malevolent planetary positions, each connected with some evil of human life. A chapter is devoted to women* This is followed by a chapter which describes the particular manner in which a person meets with his death and the nature of his future life. In the next chapter the author lays down rules for the determination of the horoscope of a per¬ son ignorant of his time of birth. The above is not a complete list, and it would be wrong to jjjdge of the inter¬ esting nature of the contents of each chapter from the brief account given above.</p>
+<p>The appendix to the translation will contain numerous</p>
+<p>Digitized by ^.ooQle</p>
+<p>INTRODUCTION. tables and diagrams relating to the construction of horos¬ copes and to the ascertainment of the local time by the sun-dial&gt; by the shadow and, at night, by the transit of the stars over the meridian. We will also state roles for the construction of the plane of meridian by means of fine threads for purposes of observation. The appendix will also contain a few tables, for the calculation of the lengths of the Dasas and Bhnkties.</p>
+<p>We may conclude this Introduction with ■ the" words of Zadkiel and “ advise those who value truth to spend a few days in examining the principles laid down in this work and applying them to their own individual cases before they join the herd of the learned and the unlearned in pledging their words to a false assertion, viz., that Astrology is an unfounded science. ” Madura, 2nd June 1885.</p>
+<p>Digitized by ^.ooQle</p>
+<p>The following list of Astrological terms defined in the first two chapters and arranged alphabetically with the stanzas given opposite 'to each is published for con¬ venience of reference. Agjna (10th house) . I 10</p>
+<p>4 Ch. Stanza* ‘ Ambu (4th house) . I 18 Akokera (Greek name for Maknra, Capricorn). I 8 Angles or quadrants, their strength. I 19 Antyabba (Sign Meenn, Pisces). ... I 8from the ascendant) . ... I 18 Aspects, planetary, . ... II 13. Apoklima (the 3rd, 6th, 9th and 12 houses Astabharana (7th house or setting sign) ... I 18 Atimitragraho, very friendly planets.II 19 Atisatrugraha, very inimical planets.II 19 Benefic planets... ... ... .II. 5 Benefio signs . Ml ess ’ I 11 Biped signs, their strength. I 19 Castes, planetary divisions of.. Centiped signs, their strength. Chara rasi, movable signs ... Chaturasra, 4th and 8th houses ... Chatushpada rasi, quadruped signs ... Cheshtabala, motional strength of planets ... II Clothes, planetary divisions of. Colors, of Zodiacal signs. Colors, planetary divisions of. Common signs ... .... Dakshina rasis,' Southern signs Depression signs and degrees. Devas, planetary divisions of.</p>
+<p>Digitized by ^.ooQle</p>
+<p>ASTROLOGICAL TERMS.</p>
+<p>Gh. Stanza. Dhalus or elements of the body, planetary divisions of... Dik bain, quarterly strength of planets Directions of planets ... ... Dik, direction of planets Drekkanas. their lords... .... Diurnal signs ...</p>
+<p>11 &amp; 12 Drishti, planetary sight or aspect .— Dnschikya, 3rd house..</p>
+<p>15&amp; 16 Dwadasabhava, signification of the 12 houses., Dwadnsamsa, division of a sign into 12 Dwelling . houses, planetary divisions of Dyuna, 7th house . ... Dwipada rasis, biped signs ... Eastern signs ' ... ...</p>
+<p>divisions of ... ' ••• , ••• Elements, dhatus, of the body, planetary Elements, planetary divisions of. ... Exaltation 6igns and degrees. Female signs ... .... Fixed signs ... .... Female planets ... .Flavor, planetary Forms of the signs. ‘Foot, signs that rise with their. Forms of the planets. ... ' ...</p>
+<p>8 to It Friendly planets. ... ... ...</p>
+<p>15 to 18 Garments, planetery divisions of Greek names for Zodiacal signs. ... Guna, temper, planetary divisions of...</p>
+<p>Digitized by Google</p>
+<p>ASTROLOGICAL TERMS.</p>
+<p>'iii</p>
+<p>Ch. Stanza. Heads, signs that rise with their . I 10 Head and tail, sign that rises with its ... I 10 Hermaphrodite planets... ... «... • ... II 6. Hibukrt, 4fch house ... ... ... ..; I IB Hora .* I 9 Houses* their lovds . I ft Horas, their lords .. ... I 11&amp;12 Hridroga. .Greek name for Kumbha, Aquarius. I 8 Immovable signs . ... Inimical planets.</p>
+<p>... II 16 to 18 Jamitra, 7th house Jati, Caste, of the planets Jituma, Qreek name for Mithuna, Gemini Juka, Greek name for Tala, Libra ... Kala, time, planetary lengths of .II 14 Kala bala, periodical strength of planets ... II 19 Kala purusha, planetary divisions of ... II 1 Kala purusha, Zodiacal division of . I 4 Karmasthanam 10th house ... ... ... I 18 Kendra, quadrants or angles, their strength I 17 &amp; 19 Kourpya, Greek name for Vrischika, Scorpio. I 8 Kria, Greek name for Mesha, Aries. I 8 Kulira, Kataka, Cancer. 18 Lagoa, strength of ... ... .. I 18 Leya, Greek name for Simha, Leo ... I 8</p>
+<p>Digitized by ^.ooQle</p>
+<p>ASTROLOGICAL TKRVS. • Malo'planets.II 6 Male signs ••• • • • • . • ••• I II Malefic planets. •••• II 5 Malefic signs .... I 11 Meshoorana, 10th house . I IB Measurement of the Zodiacal signs ... * ... I 19 Metals, planetary divisions of ... ... ... II 12 Mitragraha, friendly planets.II 15 to 18 Moola trikona, signs and their lords. I 14 Motional strength of planets .II 19 Movable signs ... ... ... ••• ... I 11 Movable and immovable signs ... I 11 Names, various, for planets . ii Naisargikabala, natural, relative strength Napumsaka graha, hermaphrodite planets ... ii Natural, relative, strength of planets their lords ... ... .... Neecha, depression signs . i Navamsa, division of sign into 9 parts and Nocturnal signs. Neutral planets ... ... ... ... u 17 &amp; 18 Panaphara signs, 2nd, 5th, £th &amp; 11th houses. P 18 Paparasi, malefic signs . I 11 Papagraha, malefic planets .II 5 Paschima rasi, Western signs . I 11 Pathona, Greek name for Kannya, Virgo ... I 8 Periodical strength of the planets .II 19 Political divisions of the planets .II 1 Positional strength of the planets .II 19 Prak rasis, Eastern signs . I 11 Prishtodayarasis, signs rising with their feet. I 10 Pnrusha graha, male planets. ... II 6 Purusha rasis, male signs. ... ... ... I 11</p>
+<p>Digitized by ^.ooQle</p>
+<p>Q. Ch« Stanza.</p>
+<p>ASTROLOGICAL TERMS* Quadranls, their strength • ... ... ... I 17&amp;19 Quadruped signs, their 8 rength . 1 19 • Quarterly strength of planets ... ..II 19 Basis. Signs, names of. Basis, their lords.</p>
+<p>... II 12 KikBhasandhi, defined. Bitas, planetary divisioi ft of ...</p>
+<p>... II 8 to 11 Bupa, shapes, of signs.• ••• Kupa, shapes, of planets S&amp;magraha, neutral planets.•• •*. II 16,17 Satru graha, inimical planets.II 15 to IS Seasons, planetary divisions of ••• ... II 12 Shadvarga, 6 modes of the division of the Shapes of the signs ... . ... I 5" Sights or aspects ef the planets ... II 13 Shapes of the planets.II 8 to 11 # Signs, names of ... ... ... I 4 * Signs, their lords . . I 6 Significations, oftthe 12 Bigns of Zodiac ... I 15 &amp; 16 head and tail ••• ... ... ••• I 10 Siraprishtodaya rasi, sign that rises with its Sirodaya rasis, signs that rise with their Southern signs ... ... ... ... ... I 11 Sthanabala, positional strength of planets ... II 19 Sthira rasis, fixed Bigns ... ... ..I H Stree rasis, female signs . I ll ' Strength of Lagna . 1 3 9 Streegraha, female planets2. ... II 0 ' Sutabha, 5th house . I 18 Subhagraha, benefio planets.II 5 Sukha, 4th house .... I l8 Swakshetra houses and their lords . I 0</p>
+<p>Digitized by Google</p>
+<p>T. Ch. StauE.</p>
+<p>ASTROLOGICAL TIRKS. Tails, signs tlmt rise with their . I 10 'Tnpas, 9th house ... ... ... ... I 19 Tavuri, Greek name for Yrishabha, Taurus ... ■ I 8 Temper, of planets .II 7. Triangular signs ... . I 6 Trikona, 5th house . I 18 Touksbika, Greek name for Dhanus, Sugittari. I 8 Trikona rasi, triangular signs. ... I 6 Trimsamsa, division of sign into SO parts ... I 7 Tritrikona, 9th house ... ... .. ... I 19 TJbhaya rasi, movable and immovable signs... I 11 Ucoharosi, signs of exaltation with degrees ... I 13 Upachaya or improving signs . I ]5 Uttara rasi, Northern signs ... I 11 Yarua, color of planets . »s* It 4 &amp; 5 Vargottama, defined ... ... ... ... I 14 Varna, color of Zodiacal signs I 20 Yesma, 4th house . 1 18 Vesi, 2nd house from the Sun. . I 20 Western signs. ... I 11</p>
+<p>Digitized by ^.ooQle</p>
+<p>THE Varaha Mihira.</p>
+<p><em>Scan pages 4–34 of the <a href="https://archive.org/details/wg1079">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p12-1">
+<p>All the world is a stage. And all the men and women merely players &#36; They have their exits and their entrances. And one man in his time plays many parts, His acts beiog seven ages.11</p>
+<p>Digitized by ^.ooQle&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>•zeroise any appreciable influence over human affairs. * ,.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-2">
+<p>Uranus, Neptune and other teleaoopio planets are not supposed to</p>
+<p>Digitized by ^.ooQle&#160;<a class="footnote-backref" href="#fnref:p22-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="brihat-jataka.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: BRIHAT JATAKA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+BRIHAT JATAKA
+</div>
+</div>
+</a>
+<a href="brihat-jataka-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. BRIHAT JATAKA (2)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. BRIHAT JATAKA (2)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
