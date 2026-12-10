@@ -1,0 +1,994 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-therigveda-201902-text/index-of-matters-names-and-words.html">
+<link rel="prev" href="notes.html">
+<link rel="next" href="bible-passages.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1790a6e2da"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INDEX OF MATTERS, NAMES, AND WORDS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#index-of-matters-names-and-words_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INDEX OF MATTERS, NAMES, AND WORDS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Rig Veda (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rigveda-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE RIGVEDA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abbreviations.html" class="md-nav__link">
+<span class="md-ellipsis">
+ABBREVIATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INDEX OF MATTERS, NAMES, AND WORDS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="index-of-matters-names-and-words.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INDEX OF MATTERS, NAMES, AND WORDS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index-of-matters-names-and-words_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF MATTERS, NAMES, AND WORDS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="bible-passages.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLE PASSAGES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index-of-matters-names-and-words_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF MATTERS, NAMES, AND WORDS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="index-of-matters-names-and-words">INDEX OF MATTERS, NAMES, AND WORDS<a class="headerlink" href="#index-of-matters-names-and-words" title="Permanent link">&para;</a></h1>
+<h2 id="index-of-matters-names-and-words_1">INDEX OF MATTERS, NAMES, AND WORDS<a class="headerlink" href="#index-of-matters-names-and-words_1" title="Permanent link">&para;</a></h2>
+<p>INDEX OF MATTERS, NAMES, AND WORDS. [Figures refer to pages, Ne Note. Skt. c is placed before j, ¢ and</p>
+<p># afters, r before r. Names of divinities are in heavy type.)</p>
+<p>Agni-Puriipa, N. 26, Abode (see Home, Howse) of the; blessed, righteous, 31, 658, 57,</p>
+<p>Agohyn, 37 with * 61, 60, G0 f., 73, 78, N. 273 1.</p>
+<p>i 13. 270 £., 288.4, etc.</p>
+<p>Ahi, 40, N. 148. Abodes af the Vedic people, 11 £.;</p>
+<p>Abura-Mazda, N. 233 a, Indo-Germ., 11, N. 96.</p>
+<p>Air, region, 34, 35, 87, 80 f.; distinguished from light, 34, N.</p>
+<p>118; gods, 37-40.</p>
+<p>Aitareya-Aranyaka,- Brahmapa,- Accent, 7; Vedic and Greek, N.<sup id="fnref:p192-1"><a class="footnote-ref" href="#fn:p192-1">1</a></sup><sup id="fnref:p192-2"><a class="footnote-ref" href="#fn:p192-2">2</a></sup> 182</p>
+<p>Athwya (Iran.), N. 112d. Anumati, genius, N. 366.</p>
+<p>Atithigva, N. 340. Anovaka, N, 71.</p>
+<p>Atmosphere, 90 (see Air). Apia, N. 350.</p>
+<p>Atreya, Atri (poet), 21, N. 78. Apastamba, N. 10, 1; 23; 230,</p>
+<p>Atri (protegé of the Agvins), 51, 3; 24,3; 25.</p>
+<p>N. 182. Apollo-Rudra, N. 183.</p>
+<p>Aurora, see Usas. Aprisakta, N. 126.</p>
+<p>Autumn, 13, 05. Aptya, N. 1124, 1145 of: Trita.</p>
+<p>Avaricious, 42, 47, 53, 56, N, Aranyaka, 5, N. 16.—Ait-A,, N.</p>
+<p>198, léa, i; 16. N. léa,</p>
+<p>Avesta, N. 91, 100, 142, 226, 246, 4. Kaug.-A., N. 14a, 1. Tuite.</p>
+<p>970, 273, Wia, Wa, 2840,</p>
+<p>285.0, 286.4, 287 a, 298. Aranyan!, hymn to, &#36;3. Arrangement of hymns in the</p>
+<p>Babhru, 81. books, 21 f.; chronological A.</p>
+<p>Balbuja, N. S41. of books, 21, N. 73.</p>
+<p>Ballads, 22; Indo-Germ., N. 85. Army, 17, N.54; both armies, 89,</p>
+<p>Banishment, 18, N. 57. N. 152.</p>
+<p>Barbarians, 30, 43 £., 72; see Ab- Arrow, 19, 47, 80.</p>
+<p>origines. Argeya-Br., N. 14a, 2.</p>
+<p>Barley, Pugan’s food, N. 210. Acts, 14, 20.</p>
+<p>Barter, 14. Aryt, drya, N. 87.</p>
+<p>Battle, 17, 39, 42 f., 44, 46, 71, ‘Aryaman, 61, 73, 75, 76, N. 225,</p>
+<p>78 i. N. Ql, etc. B. of the 227, 250.</p>
+<p>elements, 42, atc. Aryan (etym. N. 87), 44, 72, 78.</p>
+<p>Baudhayana, N. 234, 3; 24, 3; N.54. A.= Indian and Iranian,</p>
+<p>25; 26. ll; = N. 37.</p>
+<p>Beginning of things, 88, 90. Asikui, 12, N. 39.</p>
+<p>Being and not-being, 87 £., N. 369, Aas, N. 341.</p>
+<p>a71. Assembly, 17, 18, 73.</p>
+<p>Belief, Vedic, 52 f.</p>
+<p>14, 72.</p>
+<p>N. M5.</p>
+<p>Bhaga, 75, N. 83 5, 225, 227.</p>
+<p>N. 16.</p>
+<p>Bhagavadgita, N, 4. Agvalayana, N. 234, 1; 94,1; 320.</p>
+<p>Bhagavata-Pariys, N. 26. Acvinf, N. 148.</p>
+<p>Dharadvaja, 21, N. 73.—N. 234, Agvins, 37, 49-52 (N. 171-192),</p>
+<p>68, 72, TA, of: 86.</p>
+<p>Bharata, 70, 80, N. 80, 334, 340. Agfaka, N. 71.</p>
+<p>Bharati, N. 80.</p>
+<p>N.11.</p>
+<p>Bhargava, N. 73. Atharvareda, 4, 6, 86, N. 11-13</p>
+<p>Bheda, 80.</p>
+<p>(AV. 4, 16: 65 £, N. 252).</p>
+<p>Brihm., N. 14a, 5; Grautasi-</p>
+<p>Bhikgu, N. 15.</p>
+<p>Bhygu, 85, N. 120, 2874.</p>
+<p>Bhujyv, 51, N. 189.</p>
+<p>188 Bird, 58, 68, 4, N. 108, 220, 238, 248; see Eagle. B.=San, N. Birth, of 8 gitl, N. 48; ritual, N. 24, of. N. 40. Blessed, 81, 56, 66, 09; see Abode, Blessing, 50, etc.; of reward of sacrifice, N. 349; of instruction, well-doing, 85; of the dead to the living, 70£, N. 285.4, 286¢;</p>
+<p>Chaos, 10.</p>
+<p>Chariot, of Agni, 90; of the Agformulas of B., 86, N. 115, ving, 50, 51, N. 176, 178, 180; Blind, 50 (cf 52), 72, N. 177, 300, of the Maruts, 30; of Pian, Body (see Corpse), in the other world, 69 f., N. 278.</p>
+<p>N. 210; Bond of being and not-being, 00.</p>
+<p>55, N. 206; of Soma, 72; Bonds of Varuya and the Adiof Ugas, 53, N. 107; of Vayu, tyas, 20, 67, N. 295, 255; of</p>
+<p>38, Chariots given to singers, Soma, 72.</p>
+<p>N. 541. C.-race, 19, N. 61.</p>
+<p>Charms, spells, 4, 20, 86, N. 12, Books, of the Rig, arrangement, relative age, 21 f., N. 73.</p>
+<p>254-302, Bow, 78, N. 63, etc.</p>
+<p>Childish conceptions, 27 f,, N. 60, Brhad-Ar., N. 14a, 4; B.&lt;levata,</p>
+<p>Children, blessing of, 30, 52, of. N, 26, 72.</p>
+<p>Gi, 7A, 76, N. 27, 20, etc. Brahma, &#36;, N. 26.</p>
+<p>Chronology, Indian, N. 38. Chro- Bralunacdrin, N. 1.</p>
+<p>nologiesl order of the books, Bralumin (mase.), 84, N. 1, 82. Brihman (neut.), 4, 5, NX. Md,</p>
+<p>Civizaton, Veale 115 history of Brihmaya (nnse.), 31 £., 81 £, N, 110, 332, 349, 374, 375; stages</p>
+<p>C.,, 74, N. 24, 47 £., 317, 321 £.,</p>
+<p>334, 327-390. of B., N. 15; their literary work, N. 27, 76.</p>
+<p>Climate, 12, 37, N. 40, of. 136. Brithmaya (neut.), 5, 2, N. s72</p>
+<p>Clothing, 14, 50, N. 341, etymology, N. 14; importance</p>
+<p>Conds 9, £0, 6, O62 of: Bt and period, 5, N. 14; list of B.,</p>
+<p>Collection of Vedic texts, 2-8, N. N, lia.</p>
+<p>8-26; of hymns, 22, N. 75.</p>
+<p>ti, Brhaspati, ‘2,</p>
+<p>Command, see Ordinance. 87, 731, N. 87, 300-315, 340, 06, 871.</p>
+<p>Commentary, native, 8,9. C. of Brahmaveda, 4.</p>
+<p>Sayaya and Madhava, 8, N. 8, Brahmodya, 56.</p>
+<p>27; of. Tradition, wae aE N. 324; purchased,</p>
+<p>Composition, of the Vedic hymns, Scidge to the other werk, 1.87%,</p>
+<p>11, N. 38; of the Brahmanas,</p>
+<p>N. 14; of the Sétras, N. 17;</p>
+<p>of the commentaries, 8. 274.</p>
+<p>cat</p>
+<p>Decree, see Ordinance. Conjugation, 2, N. 81d.</p>
+<p>Demons, 40-43, of. 86, N. 150. Contests, 19, 81, 86, N. 61.</p>
+<p>Departed, see Ancestors, Death. Corpse, 69, 70 £.; buried and</p>
+<p>Deva, 32, 34. barned, 76, N. 326. Cosmogony, 20, 87 £. Cosmogonic</p>
+<p>Devatadhyliya-Br., N. 14.4, 2.</p>
+<p>Devotion, devout, e.g. 29, 47, 66,</p>
+<p>89; C, hymn, 90. Cow, 13, 27, 81, N. 90, 100, 280,</p>
+<p>70, 73 (see Righteous); haters 341. C. as monetary unit, 14, of D., 47, 48, 81 (see Unsaeri-</p>
+<p>Jficing) ; Lord of D., see Brah- N.40. Cows = clouds, 42. Creation, song of C., 00; theories mapaspati.</p>
+<p>Dharmasitra, -gistra, 8,N.25, 26a. of C., 8 f.</p>
+<p>Dialect, 22; traces of D., N. 73. Creator, 45, 88-01, N. 372, 874,</p>
+<p>Dinskeunsts, 22, of. N. 70, etc. etc. (see Vigeakarman) ; Indra,</p>
+<p>Dice (see Play), 18, 54, 67, 88,</p>
+<p>N. 261; D-.-song, 83 £.</p>
+<p>Dionysos, the Grecian Soma, N.</p>
+<p>292.</p>
+<p>Dioskurol, 49, N. 171.</p>
+<p>Disease, see Sickness,</p>
+<p>Division of the gods and universe,</p>
+<p>34, N.117,118; D. of the year,</p>
+<p>N, 68,</p>
+<p>Divodisa, 8, N. 340.</p>
+<p>Dogs, N. 341, 362; Yama’s, 69 f,</p>
+<p>N. 274, 24a.</p>
+<p>Doubt, doubters, &#36;2, 48, N. 106. Darkness, in the beginning, 90; of night, 33, 50, 52, 71, N. 195;</p>
+<p>Dove, as measenger of death, N. unending D., 71, N. 287, 287 a.</p>
+<p>361.</p>
+<p>Drdha, N. 149. Dasra, N. 172,</p>
+<p>Dragon, 40 f., etc.</p>
+<p>Drahyayana, N. 23.4, 2.</p>
+<p>Dream, N. 105, 217, 261.</p>
+<p>Druhyu, 80, N. 198. Dagaidyu, 80, N. 837.</p>
+<p>Dual divinities, 33, N. 114. Dawn, 28, 52 £., 71, 87; see Upas. Day prolonged into Night, 45. D.</p>
+<p>ga, N. 19.</p>
+<p>Dwelling, see Above, Home, House. and Night, see Night; propi-</p>
+<p>Dyaus, 28, 38, N. 1124. thous days, 31; D. guided by</p>
+<p>Dyttvaprthivi, N. 1120. Varana, 63. Dead, see Ancestors, etc.</p>
+<p>aaa, ™ 148, Death, 61, 06, 67, G9 f., 76 f., N.</p>
+<p>Eat, mother B., 60, 78; BE. as 159, 274; D. before the time, 61, N. 106, 286; D. and Immorregion, 36 7., otc.; as goddess, tality, 80; messenger of D., N.</p>
+<p>N. 11250; hens it E., 78. 361.</p>
+<p>Forma, Vedio, N. &#36;1, 81d.</p>
+<p>Fortune, 80, 76, 85, a a, Hy Elephant, 39, N. 146. Eos, soo Upas.</p>
+<p>wheel of F., 85, N. 854.</p>
+<p>Frarashi (Iran.), see ia Erratic verses, pieces, N. 70 c. Etymology, 6, 7 (ef. the Greek,</p>
+<p>Fathers. Latin, and German words on</p>
+<p>Friend, friendship, 18, 52, 64, N.</p>
+<p>282; Agni, 37; Indra, 47, N. p. 106%). Evolution, 87 £, 90, N. 370-372.</p>
+<p>106; Varuna, 00, 68, etc. Exogesis, Vedic, 0 £., N. 29, 34;</p>
+<p>Frog Song, 81, N. 342, of. N. 140. methods, 9-11, N. 20-34.</p>
+<p>Funeral ceremonies, 71, 76 £., N. Exposure, of new-born children,</p>
+<p>24, 2844; see Burial. 16, N. 40; of the aged, 16,</p>
+<p>Fatare, 0, 70, 77, 85; see Alede, N. 50,</p>
+<p>Blessed, Life. tra-Varuya, 50; of Varupa, N.</p>
+<p>Galita, N. Be. 41; of Night, 53.</p>
+<p>Gandhari, 12. Exour-Veidlam, 1, N. 2.</p>
+<p>Ganga, Ganges, 12, N. 30.</p>
+<p>Garonména (Iran.), N. 283 a. Faith, Genius of F., N. 300.</p>
+<p>Gaupiyana, N. 300. Family, family life, 14, 74 ff,</p>
+<p>Gautama, N. 25, Ti. N. 47; numerous F., see Chil-</p>
+<p>Gayatri, N. 292.</p>
+<p>Genealogy, 80, N. 340. dren.</p>
+<p>Gonins, individual, 25.—G. of Fathor, representative of a dead</p>
+<p>Faith, N. 400; G. of the house, F., 14 Fathers= Ancestors, 70*, 71, 75,</p>
+<p>N. d73d; G. of Night, of the N. ui, 275, 280; of. 263a, woods, 83; G. of the seasons, 286 a; see slncestors.</p>
+<p>JT (wee Rbkus).</p>
+<p>Gena, original G., Gold., 9, Feast, 19, 43, etc. Feet, 46, 53, 57, N. 108, 210, etc.</p>
+<p>88 f.</p>
+<p>Ghanapatha, N. 77. F. of the sun, N. 245.</p>
+<p>Ghoga, 51, N. 188. Feridun (Fran.), N. 1120</p>
+<p>Gifts, 30, 31, 43, ete, N. 108; G. Fettors, 20; see Bonds.</p>
+<p>of princes to singers, 80 1., N. Figures, rhetorical, 23, N. 83 a. Fire, 35, 75, 87; production, 35, atl.</p>
+<p>Gobhila, N. 24, 2 N. 121; F. as original matter,</p>
+<p>Gods, 28 £., #2 1, M74, BE, 88, N. 372; see Agni.</p>
+<p>etc. G.among men, #2, &#36;5; All Fish, 13, 58.</p>
+<p>G., M4, 74, N. 316; older and Flood, legend, N. lia, 4.</p>
+<p>newer, 43 £., N. 114, 300, 371; Food, 14, ote.</p>
+<p>classified, 34, N. 114, 117; va- Footprints of Vignu, 56, rious G. identical, 4, N. 114, Formulaic in language, 23, N.</p>
+<p>138, 874; invisible, 87, 88, N.</p>
+<p>283; anger of G., 36, N. 230, Formulas, liturgical, N. 05; F. of</p>
+<p>261, ete; cup of G., 37 £5 incantation, see Charm.</p>
+<p>88 f.</p>
+<p>N. 79a; wives, 41, N.</p>
+<p>Hirapyahasta, N. 178. 131, 148; mother of the G., N.</p>
+<p>Hirayyakegi, N. 23a, 3. 225, 227; triad, 3, N. 20, 217.</p>
+<p>Historical hymns, 78-81, N. 381- Geld, golden ornament, 14, 55,</p>
+<p>841; H. relations, ibid., of. 11- 57, N. 230, 2830, 341, Gold-</p>
+<p>20, N. 26-00. germ, 88,;</p>
+<p>Horne, 15, 75, 76. TH. of the soul, Gomal, Gomatt, 12, N. 39,</p>
+<p>60 £., N. 275 (see Heaven) ; long- Gopatha-Br., N, lia, 5.</p>
+<p>ing for H., 58. Grhastha, N. 15.</p>
+<p>Honor, 80, 66, oto., see Renown. Grhyastitra, 8; list, N. 24, of: N. 23.</p>
+<p>Horse, steed (seo Mare), 63, 71, Grtsamada, 21, N. 73,</p>
+<p>70, N. 341, etc. Horses of the Grammar, Indian, 6 i, N. 22;</p>
+<p>Acrins, 60, 51; of Indra, 37; of Vedic, N, 81, 84.</p>
+<p>Savitar, 67; of Sarya, 55, N. Grave, 69, 76 £., N.829 (see Burial,</p>
+<p>205; of Upas, 53. Horses’ heads Funeral), as tribute, 80, N. 188; hoof as Guardians of the path, world, 564, spring, 51, N. 165. 65, see Spies.</p>
+<p>Tiouse, 12. Varuna’s H., 68 f.,</p>
+<p>68; H. of the dead, 78, N. 329. Hand, uplifted in prayer, 49, N. 173; Inid on, to heal, 86, N.</p>
+<p>Genius of the H., N. 375d.</p>
+<p>Tuman fashion, 71, N. 221, 261; 858; grsped in marriage, 75,</p>
+<p>H. wisdom, 85, N. 857. N. 823.</p>
+<p>Humorous pieces, 81. Haoma-cult of the Iranians, N.</p>
+<p>Hunting, 13. 293.</p>
+<p>Hymns, 3, 22 f., 26, N. 794, 87, Harlydpiya, 80, N. 338.</p>
+<p>383; form and language, 22 f.; Harvest, 18, see Autumn.</p>
+<p>contents, 24 £.; see Poetry. Tlealing, ceremonies, 86, N. 358, 350, see Medicine, ate.; herbs, 83.</p>
+<p>Immortal, 70£.; poets think them- Heaven, region, 34 f,, 58 f, 87, selves L, 72, N. 292. often. H, as garment of God,</p>
+<p>Imunortality, of the gods, 57, ef: N. 246; home of the soul, 60,</p>
+<p>41, N. 808; I. of the human N. 275; dwelling of the blessed, soul, 31, 57, 68, 09-71, N. 265- 31, 57, 08, 69, 73; personified,</p>
+<p>287, 14a, 4; Iranian, Greek, 28, 33, G1, N. 112; H. and earth,</p>
+<p>Roman, German, Celtic belief, 88 (N. 112), 87 f., often; three</p>
+<p>N. 265, 2730, 276.4, 283, 2574, heavens and three earths, N. 241, 248; of. 279, 288.4.</p>
+<p>316.</p>
+<p>Incantation, see Atharvaveda, Hell, N. 2874; of. p. 71, N. 287. Henotheism, 33, N. 118.</p>
+<p>Charm.</p>
+<p>India, migration into L, 11, ¢f- Herbs, see Plants. Hords, 18, 43, 48, 56, 72, 81, etc.,</p>
+<p>N. 88.</p>
+<p>Indo-Germanic abodes, 11, N. 36; N, 862.</p>
+<p>numbers, N. 65; poetry, N. 12, Hexameter, Homeric, N. 85.</p>
+<p>82, 85. Himilaya, 12, 88.</p>
+<p>187 Indra, 13, 21, 83, 39, 40-49 (N.</p>
+<p>Kalpa, 6, N. 18, 23, 26. 141-170), 72, 70, 80, 85, 80, N</p>
+<p>Kayva, Kanra, 21, N. 73. 87, 181, 211, 214, 224, 227, 374.</p>
+<p>Kinva-cakha, N. 10, 2. Indrani, N. 148, 150.</p>
+<p>Kiigva (protegé of the Agvins), Indus, 12, N. 39.</p>
+<p>N.177. Infinitive, N. 81, 84.</p>
+<p>Kapota, N. 361. Inheritance, 15, 86, N. 352. Law</p>
+<p>Kagu, N. 341. of 1, N. 25; widow's right, N.</p>
+<p>Kapha, Kathaka, N. 10,1.</p>
+<p>Kathenothelem, 33, N. 113. Inspiration of the texts, 5, 24, 25,</p>
+<p>Kityflyana, N. 20, 23, 23, 4; N. 23, 87. Intercalary days, 37%, N. 08;</p>
+<p>Kaagika, N. 24,5; 794. month, 20, G4, N. 68; period,</p>
+<p>Kangitaki-Br., ~Ar., -Upan., N.</p>
+<p>lta, 1.</p>
+<p>Kauthumagakha, N. 9, 23 a, 2. Intercourse of India with the West, 14, N. 46.</p>
+<p>Kaatsa, 10°. Interpolations, 22, N. 79 b.</p>
+<p>Keua-Upan., N. 14a, 2. Trivati, 12, N. 39.</p>
+<p>Khela, N. 150. tea, Totvasya-Upan., N. 10, 2; 16.</p>
+<p>Khila, N. 8, 72.</p>
+<p>King, kingdom, 17, 78-81. Ttihfisa, N. 26.</p>
+<p>Kramapatha, N. 77, Candrabhaga, N. 39.</p>
+<p>Krumu, Karam, Kubha, 12, N.39. Caraya, 3, N. 23.</p>
+<p>Kurugravaya, N. 94, 310. Caranavytha, N. 26.</p>
+<p>Lame, % £., 72, N. 300. Caturantka, N. 241.</p>
+<p>Language of the hymns, 22 f.; Cedi, N, 341, wealth of forms, N. 81 d. Chandas, 6, N. 18.</p>
+<p>Lityayana, N. 23a, 2. Chandogya-Br., -Upan., N. 14a, 2.</p>
+<p>Laugaksi, N. 24, 3. Cinab, N. 39.</p>
+<p>Law (see Ordinance), ideas of L., Cinvat, N. 273 a, 274 a, 283 a.</p>
+<p>18; literature, N. 250. Law- Citra, N. 341.</p>
+<p>books, 8, N. 25. L. in Nature,” Cyavina, 51, N. 183.</p>
+<p>N.o2f.</p>
+<p>Lavirate marringe, N. 51. Jaimintya-Br., N. l4e, 2.</p>
+<p>"| Life, long L., 30, 62, 61, 08, 72, Jajnina, N. 270.</p>
+<p>73, 75, T7, N.108, 230. L. after Jatapatha, N. 77.</p>
+<p>death, 31, 69-71, N. 276-287. Jumna, 12.</p>
+<p>Eternal L., 60 £. Stages of L. JTyotiga, 6, N, 18.</p>
+<p>of the Brihmana, N. 15.</p>
+<p>Light, 20, 34, 35, 57, 62, 70. L. Ka- (kasmai deodya), N. 873.</p>
+<p>and air i HM, N. Kabul, Kabulistan, 12.</p>
+<p>118; L.-region, the bright Kakgivant, 61, N. 185, &#36;41.</p>
+<p>heaven, 34 £., 57, 58, 70, 59; Kalapin, N. 10, 1.</p>
+<p>gods of L. 40-55. Kali, 50, N. 179. 188</p>
+<p>Matoty. 3, N. 9. Lightoing, 82, 41, 45, N. 147,</p>
+<p>Memorizing method, N. 76. ate.</p>
+<p>Merey, 88 (Rudra), 47 (Indra), Lion, 40, N. 146, 160.</p>
+<p>56 (Vignu), 66, 67, 68 (Varuna). Liturgical sanhitds, 3; L. hymns</p>
+<p>Messengers of gods and men, 36; in the Rig, 22, N.126. ~</p>
+<p>Varuya's, 65, 67; see Spies. Lore, charms, 80, N. 362.</p>
+<p>Metempaychosis, 71. Lanar phases, N. 67 (see Nakya-</p>
+<p>Motre, 6, 7. M. of Indo-Germ. tra); L. year, 20.</p>
+<p>poetry, N. 85; of the Vedic</p>
+<p>24, N. 85. Madhava, 0, N. 27.</p>
+<p>Milk, 18, 27, 63, 52, N. 90, 190. Madhyadega, N. 39.</p>
+<p>Mina (w@), 14 Midhyandina, N. 10, 2.</p>
+<p>Miser, see Avaricious. Maiden, Girl, 15, 19, 53, 85, N.</p>
+<p>Mitra, 59, 73, N. 226, 227. 352, of. 349. G. not desired, 16,</p>
+<p>Mitra-Varuna, 50, N. 226, 227, N. 48; maidens given as slaves,</p>
+<p>230, 241; hymns to M., see N. N. &#36;41; M.= Dawn, 51, N. 155,</p>
+<p>227, 1386.</p>
+<p>Mitratithi, N. 340. Mai N. 10,1.</p>
+<p>Mocker, N. 163. Man, 28, 60, 85, N. 280, 276, 351,</p>
+<p>Modes, 23, N. 548. ate. (cf. Human). M. and beast,</p>
+<p>Monarchy, 17. 53, 57, 76, 80, N. 209, 316, etc. Men of olden time (¢f. Fathers,</p>
+<p>Money, 14.</p>
+<p>Monogamy, 15. etc.), N. 285.</p>
+<p>Monotheism, 33, 34, 89, 90, N. Manava, N. 234, &#36;; 24, 8; 26.</p>
+<p>S74.</p>
+<p>Moon, 28, 45, 46, 64, 74 2. 87,</p>
+<p>N. 281, 234, 249, 2860; of Mana, 8, N. 254, 794.</p>
+<p>Sun. Manuga, 26.</p>
+<p>Mountains, 12, 87, 89, 42, 50, 68, Mares, 79, N. 941. M. of the Marats, 39; of Sdrya, 55, N. 205</p>
+<p>89, etc.</p>
+<p>Majavant, 83, N. 289. (see Horte).</p>
+<p>Music, 19, 39.</p>
+<p>QERR Markaydeya-!</p>
+<p>Mythology, Vedio, 34, N. 115. Marriage, 15, N and Sdry&amp; ( r Naigeyn, N. 9. 754. N. 318 brothers</p>
+<p>Nakgatra, N. 67. and sisters, N.</p>
+<p>Narada, N. 25. Maruts, 30 f. (N. 186 £.), £1.</p>
+<p>Nasatya, N. 172. Magaka, N. 23.4, 2.</p>
+<p>Nature, laws, course of N., 28 f., Miatarigvan, 35, N. 14, 874.</p>
+<p>N. 91, 02, 97; phenomena, 28, Mathematical treatises, N. 26.</p>
+<p>29, 38, 40, N. 143; philosophy, Measure, 20. Measuring staff, cord, 36, 63.</p>
+<p>Navigation, 14, Medicine, 20, 38, 39, 60, 66, 72</p>
+<p>Nighagta, N. 19.</p>
+<p>(see Physician, Sickness). Night, 23, 55, N. 68%. N. and Pajra, N. 341. morning, 28, 52, N. 241; N. Sl. and day, 28, 67, 64, 68, 87, 00 Pani, 42, N. 149, 361 (see Day); N. personified, 28, Payini, 7, N. 21, 70. 62, 65, 83; hymns to N., 83, N. Pancanada, 12, 14. 846. Pancavinga-Br., N. 14a, 2. Nirritl, N. 361 Paujab, 12, 14. Nirukta, 7, N. 19 Pantheism, of: N, 225, 375 ¢. Nirukti, N, 10. Paradise, N. 274, 2740, 283, Number, 20, N. 65, 116; play on 287a. N., N. 838; N. of the Paradox, N. 160.</p>
+<p>Paraskara, N. 23; 24, 4; 78a, 50, N.226; gods, N.117; hymna, 21, N. 72; Brihmanas, 5, N. l4a; Upanigads, N. 16. Nuts as dice, 83. Old age, 61, 75, N. 0; 00 Age.</p>
+<p>Parugyi, 12°, 70, N. 39. Omen, 86, of. N. 14a, 2.</p>
+<p>Path of the Adityas, N. 233; Omniacience of the godhead, 80;</p>
+<p>righteous, G1, N. 28; wind, 64; of Varuna, 66 f.</p>
+<p>stars, N. 2800; P. to the next One, the, 85, 10. Ophir, N. 46.</p>
+<p>world, (2,</p>
+<p>Pitha, Pada-, Sanhitd, etc., N. 77. Oral transtnission of the texts, 22,</p>
+<p>Pathikrt, N. 315. N. H, 76. Order (see Nature) of the books,</p>
+<p>Pedu, 61, N. 181.</p>
+<p>Pegasus, N. 185. 21 £.; chronological O,, N. 78;</p>
+<p>Penance, 07, N. 250, 266, 372, 875, O. of the hymns, 211.</p>
+<p>People, 17; ‘Fire Peoples,’ 53, N. Ordinances of Savitar, 67 i; Mitra-Varaya, 50, 71; Adityas in</p>
+<p>108.</p>
+<p>Period, Indo-Tran., 72, N. 93;</p>
+<p>59, 60, N. 224, 228, 234; Soma, 72,73; Varaya, 20,<sup id="fnref:p200-1"><a class="footnote-ref" href="#fn:p200-1">3</a></sup> 190</p>
+<p>Punishment, after death, 70, N. Play, gambler, 18, 67, 83 f.</p>
+<ol>
+<li>Pleiades, 20, 27, 64, N. 67.</li>
+</ol>
+<p>Purayas, 8, N, 26, Poets, 31, 45, 64, 68, 87 (of. Sing-</p>
+<p>Puramdhi, &amp;, 75, N. 178, 322.</p>
+<p>Puru, 80, N. 108. ers), N. 169. P. of the separate</p>
+<p>Pururnitra, 50. books, 21. Poetry, 20, 23, 25, 26. Didactic</p>
+<p>Purtravas, N. 375 f.</p>
+<p>Purugasikta, N. 795, 875 ¢. gnomic P., 84 f.; historical,</p>
+<p>Piisan, 28, 661. (N. 200-212), 69, 78 f.; humorous, 81 f.; Htargi-</p>
+<p>72, N. 272 £. cal, 22, N. 126; philosophical, 87 f.; religious, 26-74; secular,</p>
+<p>Pitakrita, N. 341. 74-01.</p>
+<p>Quail, 51, N. 167. Polygamy, 16. Polytheism, 38, N. 874.</p>
+<p>Rbbus, 37 £. (N. 127-181), 60. Pontifex, 74, N, 315.</p>
+<p>Rta, order, 28, N. 92, 04, 08. Pythivi, N. 112c.</p>
+<p>Rtu, N. 92.</p>
+<p>Rain, 40, 63, 81£, 87, N. 180, 143, Prajapati, 76, N. 872 f.</p>
+<p>eto. Prikrit, 22°.</p>
+<p>Rajanya, N. 375e. Pramanthana, N. 121.</p>
+<p>Ranfyaniya, N. 9, 28a, 2. Prittigtkbyas, 7 (cf: 22), N. 78;</p>
+<p>Rebha, 51, N. 184. list, N. 20.</p>
+<p>N, 20</p>
+<p>Recensions, see Atharva-, Rig-, Praudha-Br., N. 14a, 2.</p>
+<p>Sima-, Yajurveda. Pravrje, N. 341.</p>
+<p>Refrain, 23, N. 88a. Prayer, sacrifice, Soma, without</p>
+<p>Regularity in nature, 28, N. 92. P., 79, N. 883, of. 814; P-</p>
+<p>Religion, significance of the Inbooks, 4; Lord of P., seo Brahdian R., N. 8. mapaspati.</p>
+<p>Religious thought, 27; poetry, 3, Prayers, contents of the P., 20, 07,</p>
+<p>24 £., 26-74. 73; of. N. 06, 166, 102, 209,</p>
+<p>Renown, 58, 782, N. 299, 341, 211, 217, 221, 225, 250, 230, 258, 261, 268, 282, 292, 206 7., 308,</p>
+<p>849, 361.</p>
+<p>Rhetorical figures, 23. 372, 873, etc. Priest, 31, &#36;2, 35, 78 f., 77, 81 £,</p>
+<p>Rich, the, 85, N. 352.</p>
+<p>Riches, 30, 31, 07, 71, 85, etc. 86 (see Brdimana). P-class, 78,</p>
+<p>Riddles, 86, N. 364. of. 31 £.; schools, 81.</p>
+<p>Right, 71, N. 47, 92,932. BR. and Princes, 17, 787,, 80 £., 86, N. 341.</p>
+<p>wrong, 60, 64. R. hand, 75 £., Prometheus, 55 (etym., N. 121).</p>
+<p>TT, N. 822, &#36;24; leading from left to R., 75, N. 322. Prosperity, 20, 75, 85, N. 200, 368.</p>
+<p>Righteous (cf. Blessed), 47, 52, Proverbs, 84 f.</p>
+<p>55; 56, 62, 66, 69, 73, 74, N. Psalms, 62 ff.; of IT.</p>
+<p>288, 289, 274a, 2834, 284a, Woyorourds, N. 212, 221, 272, of.</p>
+<p>287 a. 274, 315.</p>
+<p>191 Rigveda, 3, 21 £. (¢f Hymns, Po-</p>
+<p>Sanhitopanigad-Br., N. 14a, 2. etry). The collection, 21 f., 25,</p>
+<p>Sanskrit, 22, 23. N. 71 £.; time of collection, 22,</p>
+<p>Saparyami, N. 2844.</p>
+<p>Sarama, 42, N. 149; dogs of &amp;., N. 75; time of composition, 11, N. 88; recensions, 21, N. 72, of</p>
+<p>70, N. 274.</p>
+<p>Saramoya, N. 149, 274. N. Ida, 1.—Brahm., N. ha,</p>
+<p>Sarasvati, 11, N. 30, 341. 1; Stra, N. 23a, 1; 24, 1; Pritig,, N.20.— Editions of the</p>
+<p>Sareostemma, N. 288.</p>
+<p>Satlaj, 12. text, N. 8; translations, N. 116.</p>
+<p>Savitar, 28, 60-55 (N. 216-222), —Importanes of the R., 26,91,</p>
+<p>M0, 74, N. 227, 272, 270, 357, of. N. 88.</p>
+<p>870, S. and Sdrya, 56 f., N. Rinameaya, 80 f. Ritual, 5, 8. RB. works, 8, N. 25-</p>
+<p>210-218.</p>
+<p>Savitri, N. 222, 25a.</p>
+<p>Saynya, 6 £., N. 8, 27, 58. Rivers of the Panjab, N. 39.</p>
+<p>School (see Carepa) instruction, Rodaat, N. 148.</p>
+<p>N. 76. Ritach Elohim, N. 372.</p>
+<p>Sciences, 20. Rudra, 38, 38 (N. 133-185), of.</p>
+<p>Sea, ocean, 12 (N. 0), 27, O4, 65, 86. R. ident. with Agni? re-</p>
+<p>80, N. 370-372; both seas, 05. lated to Apollo, N. 133.</p>
+<p>Seasons, 37, 82, 86, N. 68, 127, Rudriya, N. 114, 191.</p>
+<p>211. Genii of the S, N. 1271. Ruler of the Universe, Indra,</p>
+<p>Secret, 61, G4, 65, 66, 73, N, 45 £.; the Adityas, 50 1; Ve rune, 65 f,</p>
+<p>Serpent, 41, N. 146, ate.; S.- smiter, 58. Sabha, N. 50.</p>
+<p>Sheep, 50, N. 341. Sacrifice, 3, 20, 35, 36, 43 £, 58. Rewards of S., 50, of: N. 341,</p>
+<p>Shepherd, 56.</p>
+<p>Ship, 49, 52, 64, N. 162, 273. 5. of 840, 853; place of S., N. 26.</p>
+<p>Pasan, N. 210; of the Phaea Sacrificial carrier, 36; gifts, 30 f., clans, N. 180. 44, 70, N. 16, 333; posts, N.</p>
+<p>Sickness, 20, 50, 07, 72, N. 358, 126.</p>
+<p>800 (see Medicine, Physician). Sahasra, N. 67.</p>
+<p>Sin, G1, 67, 08 f., 73, N. 108, 195, Siman, 3, N. 9.</p>
+<p>231, 225, 258, 260, 201, «te, Samayiciriki-sitra, N. 25.</p>
+<p>Sindh, Sindha, 11, N. 30. Stinaveda, 3; Sanhitis, N. 9;</p>
+<p>Singers (cf. Ports), 31, 48, 88. Brak, N. lta, 2; Stra, N. 234,</p>
+<p>Families of S, 21, 79, 80, N. 2; 24, 2.</p>
+<p>73; speech, 23. Simaridhina-Br., N. lida, 2.</p>
+<p>String, 20, N. 67. Sami, N. 67.</p>
+<p>Steep, 80, N. 297.</p>
+<p>Smwartasdtra, 8, Sanhita, 22, 22, N. 8; S.-patha,</p>
+<p>Sinyti, 8.</p>
+<p>Soil, 12, N. 40. N. 77, 78, 192</p>
+<p>N. 2800; by the gods from the Solar year, 20. Soma, plant, 63, 72, N. 244, 288, sea, N. 371. S. guided by the</p>
+<p>Adityas, N. 281. S.&lt; eye of Mi- 280; drink, 3, 14, 26, 38, 41, 43, tra-Varuna, 50, of. N. 207; of</p>
+<p>Varuya, N. 241. S&amp; represented asa bird, see Bird. How many suns? 87. S. and Moon, 75, N.</p>
+<p>249, 286, 318, 319. Eolipse,</p>
+<p>N. 67. Course of S., 87; charfot, 45, 65, 67. S-god, 87, 50, Songs, see Hymns.</p>
+<p>54 (see Payan, Savitar, Sirya, Sons, desired, 6, 15,76; see Chil-</p>
+<p>Vigpu). Sunrise, 54, 55, 57, etc. Sunset, 55, 56, N. 152. dren. Soul,.54, GO £,, N. 274, 274.4, 275,</p>
+<p>Suri, 14, N. 280.</p>
+<p>Stirya, 28, 54 f. (N. 203-207), 57, 2754; see ome. Speech, goddess of S., N. 375c.</p>
+<p>SO, 78, N. 216-218 (see Savi- Spell, ses Charm.</p>
+<p>far). Spirit life, world, 69 ff. Spirits of</p>
+<p>Sarya, 50, T4£, of. 80; N, 148, the dead, 69.</p>
+<ol>
+<li>Spoils, 19, 30,79, etc. -</li>
+</ol>
+<p>Sugravas, 44,</p>
+<p>Satra, 6, N. 23. Dharma-S., N.</p>
+<p>, Sarya called a S., 55; the Kaityes, N. 230. Spies of Mi-</p>
+<p>25; Grhya-S., N. 24; Qranta-</p>
+<p>S., N. 23a. S.period, N. 17. tra-Varuna, N. 280; of Savitar, 57; of Soma, 78; of Varuya,</p>
+<p>Suvasta, Swat, 12, N. 30. Stars, heavenly bodies, 20, 45, 54,</p>
+<p>Synopsis of Vedic Sanhitas, N. 8. 57, 71, 83, N. 104, 204, 240, 288, a nite Grek 286 a, 300, 341,</p>
+<p>. N. St. State, 16. Steps of Visgu, 56, N. 213.</p>
+<p>Gabala, N, 274, 2744.</p>
+<p>Qakala, 21, N. 72, \~ Stream, 11, 37,48 S. held back and passed over, 44, 79; into a, N. 21. the other world, 69, N. 273.</p>
+<p>Cakha, 3, 21, N. 9, 10, 13, etc. Stronghold, 30, 06, N. 149, 207.</p>
+<p>Qambara, 80, N. 341.</p>
+<p>Qankhfyana, N. 14a, 1; 28a, 1;</p>
+<p>24,1; 72; 320.</p>
+<p>Qarvara, see Gabala.</p>
+<p>Qatar, N. 67.</p>
+<p>Gatapatha-Br,, N. 14a, 4; 236;</p>
+<p>287 «. 54-58, 62, 87, N. 179, 180, 286, 286</p>
+<p>Qaunaka, N. 13, 20, 26.</p>
+<p>Cigru, 80.</p>
+<p>Gikga, 6, N. 18.</p>
+<p>Gimyu, 79.</p>
+<p>198 Gipivista, N. 214.</p>
+<p>Thunderbolt, 40, 41,80, N. 14, etc. Giva, 3, N, 26, 133.</p>
+<p>Timo (see Composition, Period) of Cyiiva, N. 178, the Collection, 22, 26, N. 75; Qraddha, N, 308.</p>
+<p>of Panini, 7, N. 21. Grantastitra, 8, N. 23, 23.4.</p>
+<p>Tirindira, N. 341. Qrati, 5.</p>
+<p>Tytsu, 44, 70, N. 334, 340. Qudra, N. 875¢.</p>
+<p>Tradition, in exegesis, 9 f., N. Culvasitra, N. 23, 26.</p>
+<p>20 i, HM, 373; in ritual, 5, 15, Qunabgepa, 68, N. 203.</p>
+<p>75, N. 24, 317, 821-324, etc. Goya, 40.</p>
+<p>Trnitana, N. 112d. Qutadri, 12¢, 70, N. 39.</p>
+<p>Translations of the Rig, N. 116.</p>
+<p>‘Trasadasyu, N. 340. Sadvinga-Br., N, l4a, 2.</p>
+<p>‘Trayl vidya, 4, N. 11.</p>
+<p>‘Tree, 42, 87, N. 180, 280, 2854, Tacitus, 17, N. 54.</p>
+<p>&#36;27, 341. Taittiriya-Sanh., N. 10,1, etc. T.-</p>
+<p>Tribe, political unit, division, 17. Br,, -Ay,, -Upan, N. Ma, 3;</p>
+<p>Tribes of the Aryans, N. 54; T--Pratig., N. 20.</p>
+<p>of the Dasyus, N. @2. Talatala, N. 287 a.</p>
+<p>Trita, 33. T. Aptya, N. 112d.</p>
+<p>Triumph, songs of T., 78. ’ Talavakitra-Br., -Upan., N. lta,</p>
+<p>Tugra, 51, N. 10. Taylya-Br., N. 14a, 2.</p>
+<p>Turva, N. 341, Tapas, N. 260, 372, 375.</p>
+<p>Turvaca, 45, N. 104 Tense, N. 84).</p>
+<p>Turviti, 44. Texts, Vedic, 2 ff, 6. Editions</p>
+<p>Tvagtar, 38, 41, N. 131, 144, 188. (seo the various classes of</p>
+<p>Twilight, N. 171. works), N. 8-27. T. become unintelligible, 10, 22, N. 373;</p>
+<p>Union in the next world, 41, 70, enlarged, N. 70a, 348. ‘Trans-</p>
+<p>N, 262 £ mission of T., 22, N. 76 £.;</p>
+<p>Unsacrificing, 43, 47, N. 164, 190, oral, 22, N. 64, 76; written, N.</p>
+<p>etc. 76. Forms of T. (pathas), 22,</p>
+<p>Upalekha, N. 77. N. 77.</p>
+<p>Upamagravas, N. 94, 340, Thieves, 18, 42, 54.</p>
+<p>Upanigad, 5, 8; list, number, purpose of the U,, N, 16, Thrietana (Iran.), N. Li2d. Three heavens, three earths, N.</p>
+<p>Urvagi, N. 375 4. 241, 248, of 279, 283a, Nun</p>
+<p>Ugas (cf. Dawn), 28, 52-H1 (N. ber Three in superstitions, N.</p>
+<p>103-202), 57, 50 (N. 223), 4,</p>
+<p>N. 286. Dispute of U. with 117. Threefold division of the uni-</p>
+<p>Indra, N. 195. verse, 34 f., N. 117 f., 2864. Throne, 78, N. 382, T. of Mitra</p>
+<p>Vaiha, vadbar, N. 147. Varuna, N. 280; of Amesho</p>
+<p>Vadhryagva, N. 340. Gpenta, N. 283.4.</p>
+<p>Vadha, N. #41.</p>
+<p>wr per ge</p>
+<p>N. 8; AV., N. 18; SV., N. Vaigya, N. 875¢.</p>
+<p>9. V. repeated, 23, N. S3ae; Vaigvamitra, N. 73.</p>
+<p>crowded out, N. 83 ¢. Vaitinastitra, N. 23a, 5.</p>
+<p>Vetasu, 80, N. 337. Vic, N. 376.</p>
+<p>Vibhvan, N. 127. Vaja, N. 127.</p>
+<p>Victory, 10, 78.</p>
+<p>» N.10, 2; 14a,</p>
+<p>Vijayanagara, 9. 4; 16; 230, 4; 24,4</p>
+<p>Village, 13, 17, 10, 71, N. 59. Vala, 42, N. 149.</p>
+<p>Vilu, N. 149. Valakhilya, N. 72.</p>
+<p>Vimada, 50, N. 178. Varnndeva, 21, 85, N. 73,</p>
+<p>Viptg, 12*, 79, N. 39. Vinaprastha, N. 15.</p>
+<p>Vigpala, 61, N. 180. Vandana, 51, N. 179.</p>
+<p>Vigvakarman, 59, N. 371, 874. Vanga-Br., N. 14a, 2.</p>
+<p>Vigvaritrs, 21, 70, N. 78. Vira bhdr, N. 95.</p>
+<p>Vigve devas, 4, 74, N. 316. Variety in hymns and concep-</p>
+<p>‘Visnu, 3, 56, 83, N. 26, 218-215, tions, 24 f., 26.</p>
+<p>Vignu-Dharmasttra, N. 25; V.- Vartika, N. 187.</p>
+<p>Purana, N. 26. Varuna, 20, 28, 86, 59, 61-69 (N.</p>
+<p>Vitasta, 12, N. 89. 296 £., 241-264), 70, 73, N. 142,</p>
+<p>Vivasvant, 60, N. 269. 266, 874. Eyes of V., N. 241.</p>
+<p>Vika, N. 187. V. and Indra, 83, 62, N. 114,</p>
+<p>Vreivant, 80. 242. V. and Mitra, 59-61, 71, N, 205-240, 241. V. and Yama, 60 £., N. 276. Varunatnf, N. 148, Vasigtha, 21, 79, N. 336.</p>
+<p>Wanderer, 49, 58 (the sun, 28). Vasigtha, N. 73. —N. 25.</p>
+<p>War, 10, 43 £, 78 £. Vastogpati, N. 375d.</p>
+<p>Warmth, cosmogonic force, 90. Vasu, N. 114, 131.</p>
+<p>Water, waters, 15 £., 31, 40, 41, Vaca Agvya, N. 341.</p>
+<p>63, 65, 80,90, N. 248. W. loosed Vigkala, N. 72.</p>
+<p>by Indra, 41; guided by Va- Vata, Vaya, 33, 38, 72, N. 72.</p>
+<p>runa, 63. W. as original mat Vayya, 63.</p>
+<p>ter, 87 £. Veda, 2 ff.; see Atharea-, Rig,</p>
+<p>Way, of the gods, 74, N, 283.— Sima-, Yajurceda.</p>
+<p>N. 211 (see Path). Veda, N. 102.</p>
+<p>Weapons, 19; W.-song, N. 63. Vedinga, 6-9.</p>
+<p>Wearing, 14, 56, 58. Vedinta, 6, of. N. 16.</p>
+<p>Wicked, place of the W. in the other world, 71, N. 287, 287 a.</p>
+<p>Widow, 16, 77, N. 51; right of inheritance, re-marriage, burnperiod, 11, N. 38, ing, N. 51, 528. Verses interpolated, 22, N. 794,</p>
+<p>Wife, 15, 16, 75, 77, N, 47. 83¢. Index of first lines, RV.,</p>
+<p>195 Wind, 87, 38, 40, 52, 68, 64, N.</p>
+<p>Yajnaralkys, 8,N. Ma, 4; 25, 79, 248, 872. Wine, 14, N, 261,</p>
+<p>Yajurveda, 4, N. 10. Black Y., Winged steeds of the Agvins, 50,</p>
+<p>N. 10; 144, 8; 20; 28a, 3; 24, 51, N. 189.</p>
+<p>&amp; White Y., N. 10,2; lia, 4; Winking of an eye, 50, 64, 06.</p>
+<p>20; 230, 4; 24, 4. Wisdom, Wise, 63, 69, 90, ete,</p>
+<p>Yajus, 3. Song of W., 85, N. 348, 8754.</p>
+<p>Yakgu, 80. Wish, 29, 70, N. 96,</p>
+<p>‘Yama, 60, 70, 78, N. 200, 275, 278, Wolf, 52, N. 187,</p>
+<p>270, 280, 374, Yama’s dogs, 69, Woman, 16, 71, 85, N. 351.</p>
+<p>N. 274, 2740; his bright realm, Word, formation, 23, N. 81d.</p>
+<p>70. Y¥.and Yami, N. 875a. Play on words, 23, N, 835.</p>
+<p>Yami, see above. World, worlds, 28, 42, 45 £, 40, 60,</p>
+<p>Yamuna, 12,<sup id="fnref:p206-1"><a class="footnote-ref" href="#fn:p206-1">4</a></sup> ‘Yapdrys, “Y8dowys, “Y8pasirns, fat, N. 120, 2870. "Yqaris, N. 39. xiuee, N. 65. iasBun, N. 15. dxeavds, N. 145. Cantabas, N. 39. Lares, Manes, N. 270, 2834, Contam, N. 65. 285.0. Credo, N. 266. Mars, N. 133. Depontani, N. 50. Mille, N. 65. Dexterarum junctio (p. 75), N Pontifex, N. 315.</p>
+<p>822. Ratas, N. 92. Diespiter, 33. Semi, N. 65. Flimen, N. 8. N. 2644.</p>
+<p>Tausend, N. 65.</p>
+<p>Wetter, N. 147.</p>
+<p>Waotan, N. 182,</p>
+<p>O. Norse, brag-r, Bragi, N. 82.</p>
+<p>Goth, fairguni, Fitrgyn, N. 189</p>
+<p><em>Scan pages 192–207 of the <a href="https://archive.org/details/TheRigVeda_201902">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p192-1">
+<p>a; verbal, N. Sid.</p>
+<p>Upanizad, N. lia, 1. Adbhuta-Br., N. l4a,2; 70a.</p>
+<p>Aja, SD. Adhvaryu, 82 *.</p>
+<p>Alexander the Great, 4, N. 30, 50,</p>
+<p>All gods, #4, 74, N. 316. Adhyfiya, N. 71. Aditi, 50, 61, 70, N. 225, 250, 282,</p>
+<p>Altar, 75, N. 75.</p>
+<p>Amesha Cpenta, N. 226, 283 a. 300. Aditya = Varuna, 61, 68, N. 225.</p>
+<p>Ancestors, 71 (sec Fathers); Yaa, Adityas, the, 08-60, N. 246-264;</p>
+<p>N. 276, 280.</p>
+<p>Ancestral worship, cult, 70 f.; names, N. 227; number, N.</p>
+<p>Tranian, Greek, and Roman, N. Adoption, 16, N. 48,</p>
+<p>283 a, Ha. Age, 20 (N. 108), 41, 43, of. 38,</p>
+<p>Andra (Iran.), N. 142. N. 150; of: Life, long; Dewth,</p>
+<p>Anger, N. 201; of the gods, 06,</p>
+<p>07, 73, 74, N. 242, 250, 201. before the time; relative A. of the Mandalas, N. 78,</p>
+<p>Angiras, 42, N. 114.</p>
+<p>Angirasa, N. 73. Aged, 43; their treatment, 16</p>
+<p>Animals, 53, 56, etc. (seo Man); with N. 50. Agnhyt, N. 145.</p>
+<p>A. and plants, N. 200.</p>
+<p>Animate and Inaniinate, N. 206. Agni, 35-37 (N. 110-126), 70,&#160;<a class="footnote-backref" href="#fnref:p192-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-2">
+<p>f.; often in the Notes, N.</p>
+<p>Anniversary, 71, N. 287 a. 183 (Rudrat); N. 300 (Byhas-</p>
+<p>Anga, N. 227. pati 7), 874, etc.; production of</p>
+<p>Ann, 80, N. 198,</p>
+<p>Anukramayi, N, 26, 85, A., 35,&#160;<a class="footnote-backref" href="#fnref:p192-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-1">
+<p>Graeco-Aryan, N. 54d, 65, 05.</p>
+<p>Phallus-worshippers, N. 62. 62, 04, 66, 70, N. 249. Origin of things, gods, 88 i.</p>
+<p>Philosophical poetry, 87-01.</p>
+<p>matter, 87 £, N. 370, 372.</p>
+<p>Phonoties, 7, 22. Ornament, 14, 53, 75, 77, N. 341,</p>
+<p>Physician, 38, 50, 83; of. N. 44,</p>
+<p>872 (of. Meclieine, Sickness). etc.</p>
+<p>Pijavana, N. 340.</p>
+<p>Pitaras, N. 270 (see Fathers). Outcast, 18, 00, N. 57.</p>
+<p>Piace of torment, see Hell. Owl as messenger of death, N.361.</p>
+<p>Planets, 20, N. 67. Padapatha, N. 77, 78.</p>
+<p>Plants, 37, 45, 63, 72; healing</p>
+<p>plants, 20, 83. Paippaladigakha, N. 18.&#160;<a class="footnote-backref" href="#fnref:p200-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-1">
+<p>£., 65, N. 92, 167, 168, 214,</p>
+<p>Yiska, 7, 10, N. 19, 28, 244, eto.; W. of the righteous,</p>
+<p>Yavyavatt, 80, N. 338. 66, 69 (see Abode, Righteous).</p>
+<p>Year [Skt.] Autumn, Seasons), 37, Writing, 20, N. 04. Texts com-</p>
+<p>40, 82, 86, N. 231, 372. mitted to W., N, 77.</p>
+<p>Yapa, N. 120. Yadu, 45, N. 108, 341.</p>
+<p>Zeus anid Hera, N. 318.</p>
+<p>Geol warpio., N. 2854.</p>
+<p>"Duow, N. 149,</p>
+<p>"Ivés, N. 89.</p>
+<p>lw Bdpns, "Twpdrys, N. 39.</p>
+<p>KipBepos, N. 2744.</p>
+<p>rAdos dgfirov, N. 95. Zeds, 38, N. 1124. yer, N. 65. hpa dépar, N. 95.&#160;<a class="footnote-backref" href="#fnref:p206-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="notes.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: NOTES">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+NOTES
+</div>
+</div>
+</a>
+<a href="bible-passages.html" class="md-footer__link md-footer__link--next" aria-label="Next: BIBLE PASSAGES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+BIBLE PASSAGES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
