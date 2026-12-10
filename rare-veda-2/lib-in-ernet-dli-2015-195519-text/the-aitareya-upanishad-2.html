@@ -1,0 +1,641 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-195519-text/the-aitareya-upanishad-2.html">
+<link rel="prev" href="the-aitareya-upanishad.html">
+<link rel="next" href="the-taittiriya-upanishad.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1790a6e2da"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. THE AITAREYA UPANISHAD (2) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-the-aitareya-upanishad-2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. THE AITAREYA UPANISHAD (2)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Aitareya And Taittiriya Upanishads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sri-sankaras-commentary.html" class="md-nav__link">
+<span class="md-ellipsis">
+SRI SANKARA’S COMMENTARY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aitauega-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE AITAUEGA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aitareya-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE AITAREYA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. THE AITAREYA UPANISHAD (2)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-aitareya-upanishad-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. THE AITAREYA UPANISHAD (2)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-the-aitareya-upanishad-2" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 THE AITAREYA UPANISHAD (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-taittiriya-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE TAITTIRIYA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-vvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTERS V–VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-viiiix.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTERS VIII–IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chapter X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-brahmananda-valli.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE BRAHMANANDA VALLI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-iiiiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTERS III–IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-vvi-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Chapters V–VI (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER VII (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-shiksha-valli.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE SHIKSHA VALLI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER II (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER VII (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CHAPTER VIII (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CHAPTER IX (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. CHAPTER X (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-the-aitareya-upanishad-2" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 THE AITAREYA UPANISHAD (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-the-aitareya-upanishad-2">Chapter 2: THE AITAREYA UPANISHAD (2)<a class="headerlink" href="#chapter-2-the-aitareya-upanishad-2" title="Permanent link">&para;</a></h1>
+<h2 id="21-the-aitareya-upanishad-2">2.1 THE AITAREYA UPANISHAD (2)<a class="headerlink" href="#21-the-aitareya-upanishad-2" title="Permanent link">&para;</a></h2>
+<p>&#36;l)e IVitarega</p>
+<p>KHANDA I.</p>
+<p>aiRtir ?r i jirRf^st I B</p>
+<p>^ IH II (All) this was only one Atman at firet. There wae nothing else active. He thought “ I shall create worlds.” (1) C(m.--Atma7i is from the root which means ‘ to obtain,’ ‘ to eat,’ or ‘ to enjoy;</p>
+<p>’ or ‘to pervade all.’ The Atman, is the highest, omniscient, omnipotent, devoid of all the attributes of Samsdra, such as hunger etc., naturally eternal, pure, intelligent and free, unborn, undecaying, immortal, fearless and without a second. Jdaw,— the universe already stated and diversified with the distinctions of name, form and Karma, was the one Atman alone. before the creation of the universe.</p>
+<p>la he not now the same, the one entity ? Not that he ie not. Why then is it said it waft? Though even now he is surely the one entity still there is a distinction. The distinction is that before the creation the universe, with no manifested difference of name and form and one with the Atman, was denoted by the word ‘</p>
+<p>At'i^n * alone; but now, owing to the manifestation of the difierence of name and form, it is denoted by many words and also by the one word Atman. Just as foam, which, before the separate manifestation of its name and form, from that of water, was capable of being denoted only by the word ^ water;* but when it becomes manifested by its difference of form and name from that of water, the same substance, water, is denoted by more than one word, i.e., * water ’ and * foam’, and foam is denoted by the one word ‘ foam.’ Ndnyatlcinchaiui, — nothing else. Mishat, — active ; something else, like the pradhdna of the Sdnkhyas, independent and material (not spiritual) and like the atoms of the followers of the school of Kandda, there is not here any entity other than the Atman. But there was the Atman alone, this is the meaning. He, omniscient by nature, the one Atman, thought ‘I shall create worlds.’ Howcould he have seen (thought) before the creation, being devoid of the organs of activity ^ This is no fault;</p>
+<p>because of his being omniscient by nature ; so the Mantravarna also says</p>
+<p>WITH SRI Sankara’s commentary. “ Having neifch«r hands nor feet, he is quick in his movements and grasps (things) etc.” With what purpose is explained: — ‘ I shall create worlds, named, Amhhah etc., the places for the enjoyment of the fruits of Karma by living beings’.</p>
+<p>3»rT: II II He created these worlds — Amhka/by Markhih^ Maram and Apah ; the Amhhah beyond the Dif uloka, its support ; Markhayah (rays) being the Antarihha ; Mara, the earth and below the earth the waters {dpah), (2). Com. — Having thus thought over, he, the X^matt, created these worlds. Just as an intelligent carpenter etc., constructs palaces etc., after having thought over within himself “1 shall make them thus and thus.” Well, we can understand that a carpenter etc., furnished with materials, builds, palaces etc.; but how could it be said that the Atman having no materials creates worlds ? This is no objection ; name and form, one with the unmanifested Atman, and denoted by the same word Atman can well be the material causes of the manifested universe, as water and foam in their un manifested state being water alone become the causes of the manifested foam. Therefore the Omniscient created the universe with name and fornv one with himself, as the material causes. There is^ thus no iiif^nsistency.</p>
+<p>Or else, it may he ynore properly said, that just as an intelligent jn^^ler without any other material cause creates himself in another form as travelling in the air, so the omniscient and the omnipotent Atmav, the great conjurer, creates himself as other than himself the form of the universe. In this case, the theories ' ^intaining the unreality of the cause or the effect or both, are untenable and are easily refuted. What worlds he created is next stated, Amhhas etc. Having created the globe in the order of the Al&gt;’dsa etc., be created the worlds, Ambhas etc. Here the 8ruit itself declares what these worlds Amhhas etc., are. The world denoted by the word Amhha&#36; is past the Lyulola. It is denoted by the word Amhhas because it contains w'ater that supports life. The Dyuloica is the support of the world known as Ambhas, The interspace below the Dijuloka is called Markhayah. On account of its permeating various localities, it is called Marichayah in the plural, though being one (it should be singular). Or it may be .. ^beeaueOi of its connection with the rays {Manchihhih). .‘The Eafflhrjs, called Mara because all beings die (Mn- ' yante) here, jfhe Vorlds below the Earth are called</p>
+<p>WITH SRI SANKARA’S COMMENTARY. Apah^ from the root dp meaning ‘ to obtain.’ Although the worlds are composed of the five elements, still from the preponderance of water, they are called by nan&gt;e6 meaning water such as Arnhhas etc.</p>
+<p>II II He thought “These indeed are the worlds; I shall create the protectors of the worlds.” He gathered the Panisha from out of the waters only and fashioned Oom,— Having thus created the four worlds, the places where all living beings were to enjoy the fruits of their action, He, the Lord, thought again, “Indeed these worlds, Ambhas etc., created by me would perish without protectors. Therefore I shall create protectors of the worlds for the protection of these.’ Thus thinking, he from out of the waters alone, i.e., from the five elements the most important of which waa water arid from which he created the worlds Ambhan •etc., gathered the Parusha, i.e., one in the form of a man having head etc., just as a potter gathers a lump of clay from the earth, and fashions })im by giving</p>
+<p>3T1^: ^</p>
+<p>Pltfv^clf Wf-</p>
+<p>^t^5Rc^5^«VRIcJ cW ^FJrfR#Iwi ??r-</p>
+<p>»pra«i^ ?rn*i-</p>
+<p>5r(«n aiqCTsqRi^: %w?- He brooded over him. Of him so brooded over, the mouth came forth, just as is the case with an egg when it is hatched;</p>
+<p>from his mouth, speech ; and from speech, fire. Then his nostrils came forth;</p>
+<p>from his nostrils, Prana ; and from Prdna^ air. His eyes came forth;</p>
+<p>from his eyes, sight; from sight, the sun. His ears came forth;</p>
+<p>from his ears, sound ; and from sound, the cardinal' points (disah). His skin came forth ; from the skin, hair ; from the hair, herbs and big trees, the lords of the forests. His heart came forth ; from the heart, the mind ; and from the mind, the moon. The navel came forth;</p>
+<p>from the navel, the A^dm, and from Aimna^ death. His generative organ came forth ; from the generative organ, semen ; and from semen, water. (4). Gom^ — He brooded over the lump intending to give it the form of a man, i.e., he thought over it. According to the Srati “ His activity lies in knowing and thinking.” Of the form so brooded over by the Lord, the mouth came out, {.e., a cavity in the form of</p>
+<p>WITH SRI Sankara’s commentary. 28 the mouth was produced ; just as the egg of a bird bursts. Of the mouth so formed, the sense of speech was produced ; and from thence, the fire, the presiding deit}" and the protector of speech. So the nostrils were formed ; from the nostril, Pmna and from Prana, air. Thus in all cases the organ, the sense, the deity, these three were gradually evolved ; the e^es, the ears, the skin, the heart which is the seat of the mind, the mind, the navel which is the seat of all vital energies ; the lower orifice of the bowels is called Apd^na because of its connection with the vital energy, Ai^ana, The presiding deity of this is death. As in the case of the other organs the generative orgar», i.e,, the organ intended for procreating, w'as formed. Semen to be secreted from it and waters from the semen.</p>
+<p>Here ends the first Part.</p>
+<p>KMANDA II.</p>
+<p>I m i^spwwra^ jRiJft^ «#i-</p>
+<p>3RiR^r^ II ^ II These powers thus created fell into this great ocean; that (first man), he subjected to hunger and thirst. They said to Him (the Creator) “ Ordain for us a place where settled, we may eat food.” (1). Com, — These powers, fire etc., created by the Lord as protectors of the worlds fell into this great ocean of SamsdrA, having for its waters the miseries , resulting from ignorance, desire and Karma^ .full of the crocodiles of chronic diseases, old age and death, beginningless, endless, shoreless, affording no place for support, affording onlj’ the relief consisting in the small joy produced by the contact of the senses and their objects, full of the high waves of hundreds of evils produced by the agitation of the wind of desii'e for the objects of the five senses, roaring with the noise and cries of ha ! ha ! ! etc., proceeding from the numerous hells, such os, mahdrourava etc., furnished with the raft of knowledge, which is stored with</p>
+<p>WITH SRI Sankara's commentary. the provisions of the good qualities of the heart such as truth, simplicit}^ liberality, compassion, non^ injury, control over the internal and external activities of the senses, determination etc., having good •company and renunciation for its track and eman- •cipation for its other shore. The meaning intended to be conveyed here is therefore that even the attainment of that state, already explained, of becoming one with the deities such as fire etc., that state which is the result of the practice of knowledge and action combined does not suffice to put an end to all the miseries of Samsara. This being so, i.«., having known this, one should know the highest Brahman to be his Atman and the Atman of all living things, now treated of and to be particularly described in the sequelae the cause of the creation, support and destruction of the universe, for the cessation of all the miseries of Samsdra, U’herefore what is referred to in the passage “ This is the road, this is the thing to be done, this is Brahman^ this is truth” is the knowledge of the Paramdtman, as we know from the mantra “ there is no other road to •emancipation.” That Purusha^ the first-born, the seed of place, sensory organs, and the deities, the self with a form ; He, the Creator, subjected to hunger and thirst. Now, because this first-born was subjected to the faults of hunger efc., even ih^ Bevas, his progeny, were Subject to hunger and thirst etc. The Dei-aSf therefore, afflicted by hunger and thirst said to this father of their father, the Creator, “ make for us an abode, sitting where, we shall, being able, eat food.”</p>
+<p>arp?! ^</p>
+<p>I II ^ n He brought a cow to them. They said “ This is not enough for us.” He brought a horse to them. They said ** This is not enough for us.” (2)* Com, — Thus addressed, the Lord showed to them, the deities, a tangible body having the form of a cow, gathered as before from the waters. But they, seeing the form of the cow. said “This body is not enough for our abode and eating food.” Alam means ‘ sufficient;’ The meaning of the whole is ‘ unfit to eat.^ When the cow was thus rejected, he brought a horse for them. They said as before *’ This is not enough for us.” ^ I fir II li To them he brought a man. They said “ Well done indeed. Man indeed is the abode of all good actions” He said to them “ Enter into your respective abodes.” (3).</p>
+<p>WITH SRI Sankara’s commentary. Com, — When all were thus rejected, he broup^ht to them the Farusha, their progenitor. Delighted at the sight of the Purusha, their cause, the deities said “ This is indeed a beautiful abode.” Therefore pimisha certainly, is righteousness itself being instrumental to all virtuous Karma ; or he is said to be Sulritamt. because he was created by his own self through his mysterious powers.” Thinking that this abode was liked by them, as all like the causes from which the}' spring, the Lord said to them “ Therefore enter each of you into the abode, suitable for his activity such as the mouth etc.”</p>
+<p>nrqi urf^5i^r m nr-</p>
+<p>II « II Fire becoming speech entered the mouth ; Air becoming Prana entered the nostrils ; the Sun becoming sight entered the eyes ; the Cardinal Points becoming sound entered the ear ; Herbs and Lords of the forests becoming hair entered the skin ; the Moon becoming mind entered the heart ; Death becoming Apana entered the navel ; Water becoming semen entered the generafive organ. (4); Com.— As commanders enter into a town at ther word of the sovereign, so having obtained sion of the Lord and saying “ Be it so”, Fire the ding deity of speech becoming speech itself entered th# mouth, its source. Similarly the rest is explained. Air entered the nostrils; the sun the eyes; the cardinal points the ears; herbs and lords of the forest the skin; the Moon the heart; the death the navel; the waters the generative organ. Hunger and Thirst said to him “ Allot to us a station.” To them he replied “ I assign you a place in these deities and make you sharers with them. Therefore when oblations are offered to any deity whomsoever, Hunger and Thirst become sharers therein. . (5). Com. — When the deities had stations assigned to them, Hunger and Thirst to which stations had not been assigned said to the Lord ** Assign to us a station.” Thus addressed, the Lord said to Hunger and Thirst ** As you are but sensations, it is not possible for</p>
+<p>WITH SRI Sankara’s commentary. you to beconio eaters of food without your depending upon some intelligent being. Therefore I bless you by giving, you a share with these deities, Fire etc, both in the body and the eternal world made up of the five elements, in their respective functions. I shall make you sharers in the shares allotted to these respective deities, such as oblations of clarified butter etc."* As the Lord so ruled at the beginning of the creation, therefore, even now. Hunger and Thirst are sure to become sharers in the oblations of cooked rice and ground rice offered to propitiate any deity.</p>
+<p>Here ends the second Part.</p>
+<p>KHANOA III. He thought ** these indeed are the worlds and the protectors of the worlds. Let me create food for these.” (!)• Cowl.— The Lord thus thought: “These worlds and the protectors of the worlds have been created by me and subjected to Hunger and Thirst. Hence these cannot live without food. Therefore, I shall create food for the protectors of the worlds.” The power of these Lords in this world in the matter of favouring and chastising their men is unimpeded. So also the power of the great Lord, the Lord of all, in the matter of rewarding and chastising all, is surely boundless. 3.0 &gt; 3</p>
+<p>IR II He brooded over the waters and from the waters so brooded over issued a form. The form that so issued is indeed food. (2). Com, — The Lord wishing to create food brooded over the waters already mentioned. From the waters so brooded over as the material cause, something having a form and solid and able to support both immoveable and moveable came out. The form which was so produced is verily food,</p>
+<p>1 « q|[q5rqrsq|«i?fq5qi«?? II x n</p>
+<p>WITH SRI Sankara’s commentary.</p>
+<p>II ^ h</p>
+<p>?R^s^rf^^5iRr^R^ ’^^3’!. I l^tF^rqa^ II vs n</p>
+<p>II &lt; II ^ q|^^q|«lf|?J3q IqRqqcWFI. II II</p>
+<p>I %%S9W This food so created wished to run away. By speech he wdshed to catch it. By speech he could not catch it. If he had caught it by speech, then one would be satisfied by merely talking of food. (3). By Prdna or breath he wished to catch it. By Frdna he could not catch it. If he had caught it by Prdna&gt;f then one would be satisfied by merely smelling food. (4). By the eye he wished to catch it. By the eye he could not catch it. If he had caught it by the eye, then one would be satisfied by merely seeing food. (5). By the ear he wished to catch it. By the ear he could not catch ft. If he had caught it by the ear, thei&gt; one would be satisfied by merely hearing of food. (6). By touch he wished to catch it. By touch he could not catch it. If he had caught it by touch, then one would be satisfied by merely touching food. (7). By mind he wished to catch it. By mind he could not catch it. If he had caught it by mind, then one would be satisfied by merely thinking of food. (8). By the generative organ he wished to catch it. By the generative organ he could not catch it. If he had caught it by the generative organ, one would be satisfied by excreting food. (9). By the Apdna he would have caught it and he caught it. It is this Apdna which catches food. This Apdna it is which has its life in food. (10).</p>
+<p>Com, — This food created for the worlds and, the protectors of the worlds wished to. go beyond their reach, i.e., began to run away from them, thinking they were its death as its devourer, just as rats etc., do at the sight of cats etc. Knowing this intention of the food, that tangible form, the embodiment of worlds and their protectors, both cause and effect in itself, being the first-born, and seeing no other food-eaters wished to catch the food by the action of his mouth, but was not able to &lt;Jatch it by the action of the mouth. If that first-born embodied Being had caught it by</p>
+<p>WITH SRI Sankara’s commentary. epeech, all the world, being its effect, would be satisfied by merely talking of food. But it is not so. Hence we infer that even the first-born was not able to catch it by speech. The subsequent portions are similarly explained. Being unable to catch it by Prana, by the eye, by the ear, by touch, by mind and by the generative organ, with their respective activity, he at last wished to catch it by apana through the cavity of the mouth and thus ate the food. Therefore this apdna is the catcher of the food. This is that vital energy which is well known as having its life in the food. nlesfr qRisiHsqiifT =q^ sg qf^- Slgoi ^ ^ 5Tn=qqrfqq qi^ i^gqq #35/^1% || =,&lt;, || He thought “ how can this live without me ?” So he thought “ by which (way) shall I enter it ? ” He again thought “ if speaking be conducted by speech, living by Prana, seeing by the eye, hearing by the ear, touching by skin, thinking by mind, eating by Apdna, and discharge by the generative organ, then who am I ?” (11). Com, Having thus made the combinations of worlds and Lords of worlds to exist, depending on food, like the existence of a city, its inhabitants and protectors, He like the ruler, thought. Katham nu^ means, ‘ thinking by which mode.’ Madrite means, hoUhoiit me, the builder of the city.'* How will this combination of causes and effects, to be hereafter described, be without me, existing, as it does, for another ? All this speaking by speech etc,, will be useless, like offerings and encomiums proffered by subjects and court bards (Vandis) on behalf of the ruler of the city in his absence. Therefore, I should, like the king of a town, be the supreme ruler, the president, the witness of commissions, omissions and their consequences, and the Enjoyer. If this combination of effects can exist for another, without me, the intelligent beneficiary, like the city and its inhabitants without its master, then who am I, of what nature, or lord of whom ? If I do not enter into this combination of causes and effects, and enjoy the fruit of what is spoken by speech etc., like the king entering into the town and taking note of the commissions and omissions of the officers of the city, none will know or care to know me, as existing or as of such and such a nature. Otherwise, I shall be known as a being, who knows the nature of speech, and for whom the functions of speech etc., combined, exist;</p>
+<p>just as the pillars, the walls etc., combined to form palaces &amp;c..</p>
+<p>WITH SRI Sankara’s commentary. 35 •exist for the benefit of something not connected with their parts. Having thus thought, he thought again *how shall I enter it ?’ The fore-part of the foot and the erown of the head are the two ways of entrance into this body, the collection of several parts. By which of these two ways shall I enter this city, this bundle of causes and effects ?</p>
+<p>SRI I 1^-</p>
+<p>1 5R mr srin ^ II ‘ So having cleft this end, he entered by this door. This is the opening known as vidriti or ‘ the cleft.’ This is the place of bliss. He has three abodes (in the body)— -three states of sleep, — this abode, this abode, and this. (12). Com. — I shall not enter, by the fore-part of the feet, the ways by which my servant Prdm is authorized to act in my behalf in all matters; but I shall enter through the other gate of the head, as the only other alternative. So thinking, like one in the world who does what he has thought of, the Lord and the Creator, ■cleft the head where the hair ends, and entered into this bundle of causes and effects, by the way thu* made. This entrance is well-known by the perception of taste &amp;o., when the crown of the head is dipped in oil &amp;c., (for some tinae). This is the celebrated entranceknown as Vidriti (the cleft.) The other entrances such as ear &amp;c., being the common ways of those, occupying the position of servants, are not perfect and are not aources of delight. But this is the entrance of the one Lord of all. Therefore this is called Ndudana, (productive of joy). The elongation o^ the vowel ‘ ^</p>
+<p>’ is a Vedic license. This is called Nmdana, because one going through it, revels in the highest Brahman of him, who thus created and entered the creation, as an individual soul (jtva), just as a king enters a city, there are three abodes— the right eye, during the waking state; the inner mind, during the dreaming state; and the cavity of the heart, during sound sleep. Or the following may be the three abodes— the body of thefather, the womb of the mother and one’s own body. The three states of sleep, means, the waking, the dreaming and the sleeping states. It may be urged, the waking state being the state of knowledge, cannot be dream. Not so. It is certainly a dream. How ? Because there is no realization of one’s true Atman, and because one sees there unreal things, as in a dream. This abode, the right eye, is the first. Inside the mind, ft the second ; the cavity of the heart is the third. ‘This abode ’ &amp;c., is only a repetition of what has been</p>
+<p>WITH SRI Sankara’s commentary. already said. Living in these abodes alternately, as the Atman^ He sleeps long with his self-born* consort Ignorance and does not awake, in spite of repeated experiences of heavy thrashings with the pestle of grief arising from many hundreds of thousands of calamities huddled together.</p>
+<p>^ 11 u 11 He being born knew and talked only of the BhiUxs, How should he speak of any other ? Then did he see the Pimisha, the Brahman, all-pervading. He said ‘ this have I seen.’ (13). Com, — He being born, i,e., having entered the body in the form of jira (the individual soul) knew and talked of the Bhiilas. When, however, some preceptor possessing great compassion beat at the root of his ears the kettle-drum of the Mahdvdhjas or key notes of the Veddnta, whose sound wakes up the knowledge of the Atman, he saw his Self as the Brahman, the Creator dwelling in the body, yet all-pervading like the Aids, The word fatamam, having another letter ta dropped, should be latatamam, meaning all-pervading. He ciied “ I have seen this Brahman, the real essence of my Atman. Wonder ! The elongation, in iti of the vowel is according to the sulm “ Viehdru'ndrthii plutih ie., a word suggesting deep deliberation gets its vowel elongated.</p>
+<p>I qwFCT i% ?qr: i ^ % in » II Therefore ho is called fdmidra. Idandra is the well-known name of God. Him, though Idandra^ they call Indr 11 indirectly, for the gods are fond of being incognito, as it were. (14). Com. — As he saw the all-permeating Brahman directly as an object/ as ‘ idam ’ or this, therefore, the Paramdtman is called Idandra. The Lord is well-known in the world as Idandra. The knower8ofi?ra/iWja?i called the Brahman who is really Idandra^ by the name Indra^&amp; word denoting some object beyond the range of vision; so that, it may be freely talked about, being afraid of calling him by his real name, as he is regarded as most venerable. For, the Devas (deities) are fond of assuming names denoting invisible objects. Much more^ so, should be, therefore, the Lord of all, the deity of all the deities. The repetition is to show that this chapter has its end here.</p>
+<p>Here ends the third Part.</p>
+<p>WITH SRI SANKARAS COMMENTARY. Sanlc ara's simmhig of the substance of the fourth</p>
+<p>Adhydya. The purport of this fourth chapter is this : — The Brahman, Creator, Supporter, and Destroyer of the Universe, not subject to /Samsdra, Omnipresent, Omnipotent, Knower of all, having created all this Universe beginning with the Ahds in due order, without the aid of any other entity than itself entered for its own realization all the bodies having life, &amp;c. And having so entered, it realized its own real Self directly thus *T, Brahman, am all this.” Therefore he alone is the one Atman in all bodies and there is none else. Another text also says “ He, Brahmun • is my Self, I am Brahman'^ and “ all this was the Atman alone in the beginning.” It has also been said “ Brahman is all-pervj^ding.’’ Similarly also elsewhere. If seeing that there is not so much as the point of a hair unoccupied by the Brahman the all-pervading Atman of all, it be asked how it entered cleaving the head as the ant enters a hole, we say, this is a small matter fpr question and there is much here worth questioning. That he saw, having no sensory organs, that he created the worlds unaided by anything else, that he gathered the Purusha from the waters and fashioned him, that from his contemplation, the mouth and other organs were distinctly formed, that from the mouth &amp;c., the protectors of worlds, Fire &amp;c., were produced that they were affected with hunger, thirst &amp;c., that they asked for an abode, that the forms of a cow &amp;c., were shewn to them, that they entered into their respective abodes, that the food created began to run away, that he desired to catch it by speech &amp;c., all this is questionable, quite like the cleaving of the head and the entry by that way. If it be urged “ Let all this be incongruous,” we say ‘No.’ Here, as the only fact intended to be conveyed is the realization of the Atma7if all this is but attractive hyperbole and there is thus no fault, or it seems to be more reasonable that the Lord, Omniscient, Omnipotent, the great Conjurer, did, like a conjurer, do all this illusion to facilitate explanation, as well as, comprehension, as stories, although false, are easily explained and understood. by all. It is well-known that there is no good to be attained by the knowledge of the narrative of the creation, (as it is false) ; and it is well established in all the Upanishads, that the end attained by the conception of the unity of the real Self is immortality. This is also stated in the GUa and other Smr'dis by the text “ The Lord of all seated alike in all living beings ” etc. But here one may say, “ There are three Atmans. The first is the Jiva, the enjoyer, the doer, and subject to changes well-known to all the world and the Sdstras.</p>
+<p>WITH SRI Sankara’s commentary. 41 The second Aiman^ Intelligent, Lord of all, Omniscient, Creator of the Universe, is inferred from his creating worlds and animal bodies with numerous suitable places for the enjoyment of the fruits of Xama by divers beings, just as by seeing the construction of towns and palaces, the author thereof, having knowledge and capacity on that subject, such as carpenter &amp;c., is inferred. The third, is the Purnslidj spoken of in the U panifihcids well-celebrated in the Sdsttus as being * not this, not this.’ From whom speech falls back. Thus these three Atmans are dissimilar to one another. How then could it be known that there is only one Atman, without a second and not subject to change ? How, if so, is the Jha (individual soul) known ? IjVerily he is known as the hearer, seer, speaker of articulate speech and maker of inarticulate sound and having theoretical and practical knowledge. If so, is it not contradictory to say of him who is known as hearer &amp;c., that he the thinker, is unthinkable ; he, the knower is unknown ? It is also said in the Srutis. “ You should not try to know the thinker of thought and the knower of knowledge.” To this we reply it is certainly contradictory, if he is directly perceived like joy &amp;c., but it is such direct knowledge that is negatived by “ don’t try to think the thinker of thought &amp;c.” Hence as he is known by such indicative marks as hearing &amp;c., where then is the contradiction ? Again, it is asked how th&amp; Atman is known b)^ the indicative mark of hearing &amp;c ? For, when the Atman is hearing the sound to be heard,, then being engaged solely in the act of hearing, there is no possibility of its thinking of, or knowingabout itself or anything else; similarly also as regards other thoughts &amp;c. ; for, all activity of hearing etc., is directed only to its objects, (and not towards its source). It is not possible for the thinker to think of anything other than the thinkable. It may also be urged that everything ' (even the Self itself), should be thought of by means ' of the mind. To this we reply, ‘it is perfectly rights I but all that is thinkable cannot be thought of except by the thinker or the Self, mind being only an instru- ' ment in his hand. If so, what would be the result f This would be the result. That which thinks of all will only be the thinker and never the thinkable and there is not another thinker of the thinker when the Atman is to be thought of by the Atm in^ then the thinker of the Atman, and he that is thinkable by the^ Atman, will become two distinct Atmans (which is absurd.) Or, the one and the same Atmuu should be divided into two forms as the thinker and the think-<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">1</a></sup> one cannot be the enlightened And the other the lightenei*) both being equally illumining, similarl}" here. Nor has the fthinkerany time left to think of himself as he is always engaged in thinking of the thinkable. Even when tj^e thinker thinks of himself by the indicative marks, still the result is what has been already stated i,e.f that there are two Atmans^ one to be thought of by the indicative marks, and the other, the thinker of it. If it be said that the same Atman divides himself into two, the inconsistency has been already pointed out. If the Atman cannot be directly known, or known by inference, how is it said that one should know Him to be his Self or how that the Atmaui^ the hearer, the thinker etc.? It is well-known that the Atman has the capacity of hearing and of not hearing etc. What is it you find inconsistent in it? At this the opponent replies ‘ It appears to me to be inconsistent, although to you there appears nothing inconsistent.’ How is that ? When he is the hearer he is not the thinker and when he is the thinker he is not the hearer. This being so, he is in one view both hearer and thinker and in another view neither hearer nor thinker. Similarly in respect of other attributes. If this be so, how do you find no incossistency, when you are landed in doubt as to whether the Atman has the capacity of hearing etc., or has not the capacity of hearing etc ? When Devadatta goes, he is going and not staying ; when he stands still, he is staying and not going. Then alone he is going and staying alternately ; but not always going and staying. Similarly here. Here again the followers of Kanelda etc., argue thus. The Mman is spoken of as the hearer, the thinker etc., only on account of its being the thinker and the hearer occasionally. They say that knowledge is the product of the connection (between the mind and the sensory organs) and that is why there is no simultaneity of the knowledge of the impressions received through the various sensory organs. They also quote instances of men saying “My mind was elsewhere engaged. I did not see that ’’ etc. It also stands to reason that the impossibility of this simultaneity of knowledge through various sensory organs is an indication of the existence of the mind. Let this be so, what do you lose ? If this can be so, let it be so, if it pleases you ; but the meaning, of the Srntis will be set at naught. Is it not then the meaning of the Sruiis, that the Atman is the hearer, the thinker etc. Not so; for the texts say also, he is not the hearer, thinker etc. But have you not replied to the argument by the theory that the Atman •is hearer and not hearer &amp;c., alternately. No ; for we hold that the Atman is always the heaver etc., for the Sruii declares “ The hearing of the hearer knows n&lt;</p>
+<p>WITH SRI Sankara’s commentary. destruction.” If it be so, if it is held that he is always the hearer etc, then simultaneous knowledge through all the senses, a thing contradicted by experience, would result and the absence of ignorance in the /(tmau would hive to be admitted ; and that U not real. Neither of these two faults would result;</p>
+<p>for the Sruti declares that the Atman is both the hearing and the hearer. Just as the light of the fire depending on the contact with dried hay etc., is not eternal, so the sight etc., of the transient arid gross senses such as the eye etc., having the capacity to come in contact with, and remain separate from objects, is transitory. But there is no possibility of the Atman, eternal, formless, and neither connected nor isolated, assuming transient attributes as the seeing produced by contact. 8o the Sruti declares “The sight of the seer knows no destruction etc.’* Thus there are two kinds of vision, that of the eye which is transient and that of the Atman which is eternal. Similarly also two kinds of hearing, that of the ear which is transient and that of the Atman which is eternal, Similarly two sorts of thought and knowledge, external and internal. It is only on this view that the Sruti “ He is the seer of yght, hearer of the hearing etc” becomes explicable, ffhe transient nature of the vision of the eye is well-</p>
+<p>-known in the world, for during the disease of the eyo and after removal of the disease, people say respectively “The sight is lost” and “ the sight is gained.” Sach is also the case with hearing and thinking. The eternal nature of the vision &amp;c., of the Self, is also well-known in the world. A person whose visual organ has been removed says “I just saw my brother in a dream.” So one who is really deaf, says “ I have heard to-day the niantra in a dream.” If the eternal vision of the Atman were produced by the contact of the eye with an object, it would be destroyed when the eye is destroyed. Then one whose visual organ has been removed would not see in a dream anything, blue, yellow' etc.* Also the Srutis “ The sight of the seer knows no destruction,” “ That is the eye in the Purnslia by which he sees in dreams,” would be contradicted. The eternal vision of the At^nan is the percipient of the external and transicni vision. As the external vision, having the attributes of transient things, increases, decays etc., it is perfectly reasonable, that its percipient, the vision of the Atman, should also appear, through the mistaken notion of men transient like it, just as the sight of a whirling object, such as a fire brand, seems itself to whirl. Accordingly the also says “ It seems to think and to move.” Therefore the vision of the Atman being eternal, there can be no simultaneity of impressions, or want of it. The false notion about the vision of the Atman, is explicable, in the case of men of the world, by their subjecting themselves to the condition of the external and transient vision, and in the case of the nationalists, by their disregard of the Sdsiras and traditional teachings. The supposition of difference among the Jiva, the Isvar.i and the Paramdtman is certainly due to that. Similarly also is the perception of difference in the eternal, illimitable vision of the Atman, where all differences speakable and thinkable, such as “ it is,” “ it is not,” are merged into one entity. He who perceives any matter for differentiation in that entity which is beyond all speech and thought, as existent or non-existent, one or many, conditioned or unconditioned, intelligent or dull, active or passive, fruitful or fruitless, produced or causeless, happy or miserable, inside or outside, negative or posifive, distinct or otherwise from me, would, indeed, get even the sljy to cover his person, like the skin, climb up to the sky with his feet like a flight of steps, and trace the foot-prints of fish in water and of birds in the air for the Srutis declare ; “ It is not this,” “ It is not that,” “ From which all speech returns ” and also “ Who could know the Atman ?” How can it then be known as my Atman ? Tell me by what means I can know that to be the Atman in me. On this point there is an ancient anecsdote. Some ignorant man, having committed a fault, waa thus reviled by some, “ Shame upon you ! you are no man.’^ He being ignorant, approached another man t;o make himself sure that he was a man and addressedt him “ Tell me who I am.” The person addressed knowing him to be a stupid, sdid “ I will enlighten you gradually.” So having disproved that he was anything immoveable etc., he resumed silence after saying “ you are not hot-man.” The stupid man again asked him you who set about enlightening me are silent. Why do you not enlighten me?” Quite like this, is what you say. He who being told that he is not not-man does not understand that he is a man, how could he know that he is a man, even though he be told that he is A man ? So the Atman can be known only in the manner inculcated by the Sdstras and not otherwise. It is well-known that dried hay etc., consumable by fire cannot be consumed by anything other than fire. Similarly therefore, only the Sdstras setting about inculcating the entity of the Atman concluded with saying “It is not this,”<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">2</a></sup><sup id="fnref:p61-2"><a class="footnote-ref" href="#fn:p61-2">3</a></sup></p>
+<p>wITHV^jR| Sankara’s commentary. 49 Ae long as a man does not know the Atma^i thus described, so long he knows one, regarding the external and transient names and forms as the Atman, atid^fegarding from ignorance the attributes of the conditions, as belonging to the Atman, travels in Samsdra under the sway of ignorance, desire and Karma, rotating again and ^in in various grades of creation, from the down to the worm, such as the Devas, animals and men. Thus travelling in Samsdra he leaves the body and the sensory organs once assumed and takes others. What experiences does a person thus travelling in a continuous stream of births and deaths, as with the current of a stream, undergo, the Sruti now declares in order that men may get freedom from desire. First indeed the germ is in the man. That which is semen is the vigour drawn from all his limbs. His Self he bears in himself. When he sheds it into the woman he then gives it birth. That is its first birth. (1). Com, The same individual with his ignorance, desires and liking for Karma performs Karma, like sacrifices Ac., reaches the moon, leaving this world,</p>
+<p>Tflm AlTABEY^ UPAN18H4i&gt;. / , th^ugl the path of smoke, returns, alter his 'Karv^a is ie;2Ctmpti^ to this Wi^rid, through rain etc., and beeom* Ifig fdoolpB offered as an oblation in the fire of men. The text states that this traveller in Smmm becomes incorporated with the man, first in the form of Semen in him, I through the rasas (u., blood, flesh etc;) and this semen is the essence drawn from all the component parts of this body, the outcome of food. It is called the because it is the essence of the man. He supports this Atman, being himself conceived in the form of the semen, in his Atmanf ie., body. Tat] semen. y«d41 when, his wife arrives at the proper season. Striydm'] in the fire of the woman. Sinchati] sheds uniting in love with her. Then the father gives birth to it, conceived by him in the form of semen. This coming out of its place in the form of semen at the time that the semen is shed, is the first birth of the person travelling in 8ams(lra, i.e,, his first manifested state. This has been dready stated by the texts “ This At^nan (piirusha), oSers that Atman (semen) to that Atman (woman).</p>
+<p>W rW I It ?ns^OTWiT»?5i jjs II ^ || It becomes one with the wonian, as her own limb. Therefore ,it does not hurt her, ^</p>
+<p>She nourishes his (the husband’s) Self come into her. (2).</p>
+<p>8A^«KAHa^S C0M3lENTARy.</p>
+<p>^^.^The seifnen ah«d in the woman becomes indiV tiiiguishable from her as in thecaAe of the Uke her own limb, such as her breast etc; and ®that reason, the fetus does not injure the mother, as a carbuncle etc.,* would. The meaning is that because it becomes a part of herself like her limb such as her breast, it does not therefore hurt her. The pregnant woman, knowing that her husband’s Self had entered her womb, nourishes it by rejecting foods etc., injurious to the fetus and by taking such as are favorable to it.</p>
+<p>?rr a aftai? fin# am am^rrcaFraa a?[m^ aasir aaar # She, being the nourisher should be nourished. The woman bears the fetus. He nourishes it just before and after its birth. In nourishing the babe just before and after its birth he nourishes himself alone, for the continuation of these worlds ; for,Jthu8 are the worlds continued. This is his second birth. (ij). Com, — She the nourisherof the husband’s self concei-. ved in het* womb, should be nourished by the husband-; for no relation in^is world between one person and another is possible, without reciprocity of benefits. The w^tnan noorisliefi thd fetus by such meAna aa are enjoined for iihe jjU ouriah men fe of th e fetu a. • A gre] before birth. The faUlOT Aouriahea the child just before and after birth by the performance of natal ceremonies etc. The father in nourishing the child juat before and after ^ birth, by the performance of natal ceremonies (JdtakaA'ma)ietc„ nourishes enly himself. For it ia only the fatheFa self that is born in the shape of the son. It is accordingly said ** The husband enters the wife etc.” If it ia asked why he produces himself in the shape of the son and nourishes him, it is answered “for the continuation of these ^worlds;” for these worlds will not continue if nCne in the world procreates sons etc. Thus becanae these worlds continue as a stream, because of the continuance of such acts as the procreation of sons etc., therefore that should be done for their continuation, and not for* emancipation, This coming out of the mother’s womb in the form of a babe of the person subject to Sambdra is his second birth, i.e., his second manifested condition re-lativity to his form as semen.</p>
+<p>g |3: qjisika</p>
+<p>II « II</p>
+<p>WITH SRI Sankara's : COMMENTARY. This Atman. of bis,' is made his substifeate fordoing virtuous deeds. Then the other self of his, (the father's self) having accomplished his purpose and reached old age, departs. Departing from hence, he is indeed born agaiji. That is his third birth. (i). Com, — The meaning is, that this Aiman of the father, ie„ his son, is made by him a substitute in his stead for the performance of all virtuous deeds enjoined by the l:^dstras and performable by him. Accordingly it is said in the Vdjasaneyika also, in the portion treating of making the son the substitute for the father: “He admits ‘ I who am enjoined by my father, am Brahman^ am sacrifice etc.” Then having entrusted his burden to the son, the other self of the son, i.e., the father, having accomplished its purpose, i.e^^ being released from the three-fold debt incurred by him and having become spent with age, dies. Departing from this world, Le., leaving this body, he takes, like the caterpillar, another body formed by his Karma and is born again. The birth, which he is to take after his death, is his third birth. Now, the first birth of the person subject to Samsdra is from the father; the second birth of the same person has been stated to be that from the mother in the form of a child, • When the third birth of the same person has to be explained, how is it said that the re-birth of the father after hisdeath is H THE third birth ? Thb is no fatilt;</p>
+<p>for, it i« intended to hiy down that the father and the son are the same 80H. . Th^aon also having entrusted the burden to hie son, departs and is born again, like the father. The 8ritti means, that what is said in one place is in effect said in another place, the father and the son being one self;</p>
+<p>1 3n?r *ir 3^ flr ll &lt; || Here it has been stated by the sage : “ While in the womb, I knew all the births of the gods. A hundred strongholds, as if ironmade, guarded me ; (Like) a hawk, I burst through them With speed.” So spoke Vdmadeva while even lying in the womb. (5), Com.— While thus travelling in Samsdra in rotation, in these three manifested conditions, subject to the bonds of birth and death, every one in the world, hurled iiM^o the ocean of Saiksdra, does in some stage realise with effort the Atman, as described in the SirutU, Then at once being freed from all the bonds oi Samsdra, he becomes like one whose purpose is accomplished. This fact is explained in this mantra by the si^e. While lying in the womb of the mother,</p>
+<p>. WITH SRI SANKARA'S COMMENTARY. 1 kndw all the births of all the DevaSf such as speech, fire etc*, because of the fructifyiug of ray meditations in ray many previous births. This is the meaning. Hundred'] many. Purah] bodies impenetrable, like those made of iron, guarded me from extricating myself from the meshes of Samsdra. Adha] down. Like a hawk bursting down through the net, I have come out of it with speed by dint of the strength due to my knowledge of the Atman. Wonder ! That Vdmadeva^ even while living in the womb, spoke thus.</p>
+<p>II ^ II He thus knowing, and becoming one with the highest Self, soaring aloft, on the dissolution of the body, attained all desires in that world of heaven and became immortal, became immortal. (6). Com. — He, Vamndeva, the seer, having thus known the Atman as described, on the dissolution of the body; i.e.f on the final ceasing of the continuity of the stream of embodied existence, created by ignorance, impenetrable like a thing of iron and infested by hundreds of various miseries such as births, deaths, etc.^by dint of the strength acquired by drinking the nectar of the knowledge of the ParamdtmanJ e., by the destruction of the body in consequence of the destruction of ignorance etc., the seed of embodied ■ existence, becoming one with the ParamdMan, soaring from below, i.e., from Sumsdraf having attained oneness with the Atmm of all, enlightened and purified by knowledge, became immortal in his own self, i.e., became extinguished like a light in the self, already described as undecaying, deathless, immortal, fearless, omni8cient,beginningles8[, secondless, endless, all-pervasive, sweet with the unalloyed nectar of knowledge. Having obtained all desires] that is, having, even while living, obtained all desires by the knowledge of the Atman, The repetition is for the purpose of showing the end of the knowledge of the Atman with its fruit and its illustration.</p>
+<p>Here ends the commentary on the fourth Part.</p>
+<p>WITH SRI SANKARA’S COMMENTARY. 57 wgqiwi qRR: snm ^ m w!^ ^ «tr sjoitfe ^ m jpkthiI^ Sr RqiR sqiqiSr^^qr rit Whom shall we worship as the Atman ? Who is th^ Atmant Whether he by whom one sees, or he by whom one hears, or he by whom one smells the smell, or he by whom one speaks the speech or he by whom one discerns sweet and w^hat is not sweet. (1). Com. — The Brahmins of the present time desirous of emancipation, and wishing to acquire the fruit of becoming the Atman of all ; by means of the knowledge of Brahman^ enlightened by the traditional teachings of the preceptors, Vdmadeva and the rest, wishing to know the Brahman and desirous of turning away from the bondage of Samsdra^ ephemeral and characterised by causes and effects, ask each other to inquire ‘ who is this Atman^ and how shall we directly worship that Alynan, as this Atman, and who is that Atman ? should like to worship the very Atman whom Vdmadeva worshipped as the Atmay^Mrectly, and became immortal. Who may that Atman be ? In them, who thus questioned each other with a desire to know, arose the recollection, produced by the impression of teachings previously heard, respecting the two particular Atmans already explained. “ The Brahman entered the Purnsha through the forepart of the feet.” He cleft the head S8 T^E AITARBYA L’PAKISHAD. &gt; End entered the Puru^ by this passage.” “ Two BraJu ifUms in opposition to each other have entered here.” They are both the Atman of this body ” One of them must be the Atman to be worshipped. Thus they again ‘ questioned each other for the purpose of clearly determining who the Atmnn was. In them, who thus inquired, arose another thought, respecting the differentiation of these two. How ? Two entities are known to exist in this body. One, by whom, with the aid of various senses, differing in many ways, anything isperceived and another who is known as one who re-members the impressions of objects perceived with the aid of other senses. Here, that by which one knows cannot be the Atman. By’^ whom is it then known ? We reply : that by which being the eye, one sees form, that by which being the ear, one hears sound, that by which being the nos®, one smells the smell, that by which being the organ of speech, one utters speech, consisting of names such as cow, horse, good, bad, etc., or that by which being the tongue, one discerns what is sweet and what is not.</p>
+<p>JIf R W</p>
+<p>I 5ifRw ii This which 'is known as the heart, this mind.</p>
+<p>WITH SRi SAJNKARA’S COMMENTARY. conaciousness, diacriniination. wiidom, reason, perception, steadiness, thought, acuteness, quickness, mSmory,^ volition, decision, strength, desire and control, all these are indeed the names of wisdom. t/OWi.— ^ hat is that sense which though ously differentiated, is now explained. What has been already stated “ The essence of creatures is the heart, the essence of the heart is the mind ; by the mind iscreated the W'aters and Fianma, the Lord of waters. b rom the heart comes the mind and from the mind, the^ moon Such only is this heart and this mind, one appearing diverse. By this one mind becoming the eye, one sees form. By his becoming the ear, one hears. By this becoming the nose, one smells ; by this becoming speech, one speaks j by this becoming the tongue, one tastes. In its deliberative aspects, it deliberates and in the form of heart it determines. ' Therefore thia sense, having all other senses and objects for its play of activity, is the means whereby the knower knows everything. Accordingly also, the KaushtUiM texts say “Reaching the organ of speech by wisdom, one )btain8 all names by speech. Reaching the eye by wislom, one sees all forms by the eye ” etc. It is jaid in the Vajasauei/iJca also “One sees by the mind done and hears by the mind, one knows forums by the leart” etc. Therefore it is well-known that that which il named&lt; as the. heart and the mind^ is the means of the perception of all objects ; and Prana is essentially that. : The Brdhrmm says “ what is called Prana is .wisdom and what is called wisdom is Pnlna^ In the beginning of the discussion about P'dna we have said that Prana is the combination of the senses. Therefore the Brahman which entered by the feet cannot possibly be that entity, the Brahman to be worshipped, because it is an adjunct, being only a means of perception to the knower. The only other entity, i.e., that knower, to whom the functions, hereafter described, of the sense called the heart or the mind, are the means of perception, can alone be the Atman fit to be worshipped by us. So they decided. The functions of the mind, consisting of external and internal objects, and serving as a means of perception to the all-wise Brahman^ the knower, resting upon the condition of the mind, are thus explained. Samjndna'] consciousness. Ajndna'] directing, the state of being the lord. Vijndna'] the acquirement of the different branches of knowledge &amp;c. Prajndnd] wisdom. Medhd] power of retaining the import of books. Drlshtih'] perception of all objects through the senses. DhritiK] steadiness by which the drooping body and the senses are kept up ; for, they say By steadiness, they support the body.” Matih] thought. Mantshd] independent power of thinking. Jutih] distresaof mind under disease etc. recollections. Sav^l^lpaK] the thinking of forms, as white, black etc, Kratuli] application, any pursuit for the maintenance of life etc. Kama] desire for any objects not at hand. Vasah] desire for the company of women. These and the othjsr functions of the mind, being the means of perception to the knower who is mere consciousness become conditions to the Brahman with his pure consciousness ; and Samjndnam and others, all these become the names of Brahman, the pure consciousness, when subjected to these conditions and not directly in its unconditioned state. Accordingly it has also been said “ while only moving, it is called Prdna” etc.</p>
+<p>^ qsr</p>
+<p>=w srr^-</p>
+<p>S#r ,=q qg I 355,. fi^ as/ii nf^fga Rpqqr Jinr «R}gr m 11 This Btahman, this Ivdra, this Creator, all these gods, these five great elements, earth, air, ether, water, fire, and all these small creatures, these others, the seeds of creation and these egg-bom, womb-born, sweat-born, aprout-born, horses, cows, men, elephants, and whatever ^2 AltABEYA UP^OTAp. f which breathed and moves »iid ^ies and is immoveable ; all this is guided by wisdom and is supported by wisdom ; the universe has wisdom for its guide ; wisdom is the basis ; wisdom is Brahman, (3). Com.— This Atman in the form of consciousness, 18 the lower Brahman^ called Biranyagarhha or Prdna, the living principle of all bodies, that has •entered into the conditions of the mind like the image of the Sun reflected on various waters. This is none else than Lidra, according to his (previously-mentioned) characteristic, or the lord of the Devos. This is none else than the Prajd;pati, the first born who has a body and from whom all the protectors of the world, fire etc., were born, from the cavity of the mouth etc. This is that Prajdpati and this also in all these gods, fire etc. These five great Bhtdas also, earth etc., the material causes of all bodies, known as the eatable and the eater ; as also these creatures intermingled with small creatures such as serpents etc., (the word iva has no meaning) ; and these and these seeds of creation divided under two heads. Whattheseare is explained: Egg-born] birdsetc. Womb-born, born of the womb, such as men. Sweat-born] lice ^c. Sprout-born] trees etc. Horses, cows, men, ele-<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">4</a></sup> iss also all that is ,untt)oving. All this is Prajnd-neiram, Ftajnd is consciousness, that is Brahman. Netram that by which it is guided. That which is guided by Prajnd netram. All this is attached to Prajnd, % e., depends on Brahman during creation, preservation and destruction. Prajndruetrobkah'] as already explained ; or, it may mean all the universe has wisdom for its eye. Wisdom is the basis of all the universe. Therefore wisdom is Brahman. This (entity) being devoid of every sort of condition, unstained, untainted, passive, self-content, one without a second, knowable by eliminating all distinguishing attributes, as ‘ not this ’, ‘ not this ’ etc., and beyond all word and thought, becomes, by its connection with the condition of extremely pure wisdom. Omniscient, Lord of all, soul and guide of the common seed of the entire unmanifested universe and is called as Antarydmi, being the (universal) controller. This also becomes what is called Hiranyagarhha, characterised by its notion of self in t|je intelligence, which is the seed of all the manifested universe. This also becomes the Virdt, known as Frajd/pati, who, springing from within the cosmic egg, first conditions himself with a body. This becomes what is known as Devatd, the offspring of the same cosmic egg having the name of fire etc. Similarly^ the Brahman receives diverse names and forms under 64s conditions of different bodies from Brahman down to the worm. That one being, who is beyond all conditions, is known in all ways by all living beings as well as by the nationalist and is diversely thought of ; as stated in the Smriti : “ This, some call fire ; others, Manu the Creator ; others yet, Indra ; others yet, Prdna and others the eternal Brahman, etc. By means of this wisdom, i.e,, self, he, soaring from this world, obtained in Heaven all desires and became immortal, became immortal. (4). Com.—He, Vdmadeva or any other sage, knew Brahman in the way explained, by that wise self, by which wise self, knowers previously became immortal. Similarly that sage too by means of the same wise self rising above this world (this has been already explained) ; going beyond this world, getting all desires fulfilled in that world of heaven, became immortal. Here ends the commentary upon the fifth Part. Thus ends the sixth Chapter of the Commentary upon the second ifranyaka of the Aitareya Upanishad.</p>
+<p><em>Scan pages 30–77 of the <a href="https://archive.org/details/in.ernet.dli.2015.195519">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p55-1">
+<p>able, just as a bamboo is split into two;</p>
+<p>in such a case the Self is to have a form, which is absurd. So incon-</p>
+<p>sistency results in both cases. Just as of two lights,.&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>It is not that ” etc., as the anecdote concluded by teaching that he was not not-man. The Sdstras also say&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-2">
+<p>This -Ximan is neither internal nor external,” “This self is Brahman, the knower of all ; this is the injunc-</p>
+<p>tion,” “ Thou art that,” “ But when to him all become his Atman, then whom could he see and by whom ?” etc.&#160;<a class="footnote-backref" href="#fnref:p61-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>phants and whatever other living thing ; what is that? Which is moving] i.e., which moves or goes by the feet; also which flies, ie., which is capable of flying in the air;&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-aitareya-upanishad.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. THE AITAREYA UPANISHAD">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. THE AITAREYA UPANISHAD
+</div>
+</div>
+</a>
+<a href="the-taittiriya-upanishad.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. THE TAITTIRIYA UPANISHAD">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. THE TAITTIRIYA UPANISHAD
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

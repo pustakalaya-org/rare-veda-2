@@ -1,0 +1,939 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-148792-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="book-i-india-previous-to-alexander-the-great.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1790a6e2da"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Phases Of Indian Civilization (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="phases-of-indian-civilization.html" class="md-nav__link">
+<span class="md-ellipsis">
+PHASES OF INDIAN CIVILIZATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="book-i-india-previous-to-alexander-the-great.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BOOK I. INDIA PREVIOUS TO ALEXANDER THE GREAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-iiiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTERS II–IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i-india-previous-to-alexander-the-great-chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BOOK I. INDIA PREVIOUS TO ALEXANDER THE GREAT · CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i-india-previous-to-alexander-the-great-chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. BOOK I. INDIA PREVIOUS TO ALEXANDER THE GREAT · CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i-india-previous-to-alexander-the-great-chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. BOOK I. INDIA PREVIOUS TO ALEXANDER THE GREAT · CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i-india-previous-to-alexander-the-great-chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. BOOK I. INDIA PREVIOUS TO ALEXANDER THE GREAT · CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i-india-previous-to-alexander-the-great-chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. BOOK I. INDIA PREVIOUS TO ALEXANDER THE GREAT · CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-india-after-the-period.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BOOK II. INDIA AFTER THE PERIOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-india-after-the-period-chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. BOOK II. INDIA AFTER THE PERIOD · CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-india-after-the-period-chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. BOOK II. INDIA AFTER THE PERIOD · CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-india-after-the-period-chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. BOOK II. INDIA AFTER THE PERIOD · CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-india-after-the-period-chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. BOOK II. INDIA AFTER THE PERIOD · CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-india-after-the-period-chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. BOOK II. INDIA AFTER THE PERIOD · CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-india-after-the-period-chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. BOOK II. INDIA AFTER THE PERIOD · CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-india-after-the-period-chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. BOOK II. INDIA AFTER THE PERIOD · CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-india-after-the-period-chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. BOOK II. INDIA AFTER THE PERIOD · CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-india-after-the-period-chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. BOOK II. INDIA AFTER THE PERIOD · CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-india-after-the-period-chapter-i-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. BOOK II. INDIA AFTER THE PERIOD · CHAPTER I (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-india-after-the-period-chapter-ii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. BOOK II. INDIA AFTER THE PERIOD · CHAPTER II (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-india-after-the-period-chapter-iii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. BOOK II. INDIA AFTER THE PERIOD · CHAPTER III (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-india-after-the-period-chapter-iv-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. BOOK II. INDIA AFTER THE PERIOD · CHAPTER IV (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-india-after-the-period-chapter-v-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. BOOK II. INDIA AFTER THE PERIOD · CHAPTER V (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-india-after-the-period-chapter-vi-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. BOOK II. INDIA AFTER THE PERIOD · CHAPTER VI (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>“ To the cast a lovely country wide extends,</p>
+<p>India, whose borders the wide Ocean bounds</p>
+<p>On this the Sun, new rising from the main, fjiA^</p>
+<p>Smiles pleased, and sheds its radiant beam.**</p>
+<p>India, the land of gold and sunshine, has eVer been regarded as a region of Romance.</p>
+<p>In the tales of childhood magicians and jugglers move amid our scenes oppressed by the luscious scents, gay with the flowers, and sparkling with the precious gems and abrios of is the mysterious boom</p>
+<p>In the classic page, India India. to which point the fabulous expeditious of Bacebus and Sesostris j and when history emerges from primeval base, we see India as the gorgeous eastern boundary of Earth, where princes enthroned on elephants offer tribute in solid</p>
+<p>Nor is there less romance in India’s natural history gold. and geography; in the golden ant-hills of Herodotus, in the tree he notes as sheltering ten thousand troops, or his</p>
+<p>Romance is rivers too wide for the eye to reach across, inherent in the country, steeping even the science, metaphysics, and mythology of this wonderful country in its rainbow-tinted hues.</p>
+<p>The name India is not that by which it is knowti to its own inhabitants, but first met with in Herodotus and other Greek writers.</p>
+<p>It comes from the Sanskrit, Sindhu,</p>
+<p>First, the name was transferred from the ocean to ocean.</p>
+<p>river, and then to the country and the people borderthe river, on the banks of which the first Hindu seting the tlements were made.</p>
+<p>Indus, Ind, or Sindh, therefore signifies the river and adjacent country forming the western</p>
+<p>The Persians wrote the word with an boundary of India. H, but the Greeks omitted the aspirate; and at present we use both forms, only geographers and historians consider it more correct to limit Hindustan to that part of the country which lies to the north of the Vindhya Mountains, and to apply the name of India to the country north and south, from the Himalaya to Cape Comorin.</p>
+<p>The Arabians, not aware that Sindh and Hind were the same word different languages, thought they were two descendants of Noah, who extended their settlements in this direction, and gave each his name to his own respective territories.* To the north, India is bounded by the Himalaya Mountains, to the west by the Indus, and to the east by the Brahmaputra, but not strictly, for some of the Bengal pro-<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">1</a></sup><sup id="fnref:p18-2"><a class="footnote-ref" href="#fn:p18-2">2</a></sup> vinces stretch beyond ; to the south is a peninsula jutting out into the ocean.</p>
+<p>This vast territory is exceedingly varied^ and details of its physical features^ inhabitants^ and governments^ would furnish most interesting subjects for investigation ; but a very slight sketch is alone admissible at present, and, in making this, we find it an assistance to separate India into four sections. I. The Punjaub, Sindh, Rajputana, Malwa, Guzerat, and the Nerbudda River. II. The Peninsula.</p>
+<p>III. Plains of the Ganges. IV. Bengal. This must be acknowledged to be a somewhat arbitrary proceeding, but it has the advantage of introducing earliest haunts of the</p>
+<p>Sanskrit-speakers; first, to the earliest known to Hindu cond, to the coasts and forests scenes of most commerce and to the third, literature; ancient Brahmanical celebrity ; and fourth, to the focus of modem British wealth and government.</p>
+<p>It might assist us in remembering these divisions, if we imagined India sketched out as the mde outline of a human figure ; such a figure as that, for instance, of Orion or Aldebaran, in the maps of the stars. The Himalaya Moun-</p>
+<p>Sindh, Malwa, etc. would be a tains would be the head; bare right arm, with projecting ornaments and weapons; the Peninsula would give the bony legs, partially visible, as the Ghats of Southern India ; the basin of the Ganges would represent smooth folds of drapery falling over the left arm ; and, lastly, Bengal, with the Ganges divided into many streams, would be the hand of our figure, with extenebd fingers.</p>
+<p>1. The Pdnmub down to the Nerbudda. We begin then with the Punjaub, the border-land between India and many other countries;</p>
+<p>as India and As-</p>
+<p>Persia, India and Bactria, and, we may syria, India and</p>
+<p>At the present almost say, between India and</p>
+<p>Tartary. day it is occupied by a border population, made up pf many races, with a mixed religion, half Hindu and half Moham-</p>
+<p>The name Punjaub comes from panj, five, told ah, medan. waters,—five rivers flowing through this district.</p>
+<p>Below the Punjaub the five streams unite as the Indus, which flows through Sindh, attended by a border of fertility, and forming a productive delta at its junction with the sea.</p>
+<p>Barren sand is however the characteristic not only of Sindh but</p>
+<p>Here we of the contiguous countries towards the East. find Jessalmere shining out as a green favoured island, and the fertile strip of Cutch stretching like a bridge between</p>
+<p>A salt Sindh and</p>
+<p>Guzerat.</p>
+<p>river, called the Looni, riches Marwar, and, after a course of three hundred miles, is lost in the Run of Cutch, a fen formed by its deposits and those of other salt streams from the desert of Dhat. This Run, or marsh, which is a hundred and fifty miles in length and about seventy in breadth, has but one green spot for the refreshment of travellers or their camels. the dry season it is one great glaring sheet of salt, full of quicksands, and subject to mirage, called winter castles” by the Rajpoot inhabitants.</p>
+<p>During the rains the dazzling crystal mdts, and a dreary presents spectacle of dirty, water, throi^h which the camels wade, even to their saddle-girths.</p>
+<p>To the eastward deserts we i^;ain these find the Aravalli Hills, and immediately in front of the broadest part stands the noble mountain of Aboo, rising as abruptly from the sandy plain,” says Mr. Fergusson, “ as an island</p>
+<p>It seems,” he continues, “ one vast bubble from the ocean. of granite, that has boiled up from the bottom of what then was the sea, the summit of which, in cooling, has sunk back on itself, forming a valley on its summit, six or eight miles long, which offers a most enchanting contrast to the deserts</p>
+<p>Our author doubts, if the whole world below.”</p>
+<p>indeed, contains another spot so exquisitely beautiful as the little “ Jewel Lake” on the summit of Mount Aboo.* Sir John Malcolm has gathered lands immeall the eastward of Sindh into a group, which he diately calls</p>
+<p>It comprehends Central</p>
+<p>India.</p>
+<p>nearly eight degrees of latitude and nine of longitude, and has a superficial area</p>
+<p>Jessalmere and Marwar are the of 350,000 square miles. level portions, whilst Ajmcre, Oodeypore, and Malwa, etc., form a table-land 2000 feet above the level of the sea, of which the Aravalli Hills are the western and the Vindhyas</p>
+<p>This lofty plateau has two declivithe southern rampart. ties; one from west to cast, towards the Betwa River, and the other from south to north, towards the Jumna.</p>
+<p>Tlie Aravalli chain, so distinguished a feature in Central India, is remarkable for its peaks of rose-coloured quartz, and the dazzling slates and schists, which furnish roofs for houses hills in the same district are and temples.</p>
+<p>The insulated ironstone and formed of sandstone, capped with basalt. Sangor, Chittore, Ajmcre, are natural fortresses of etc., this description, requiring little aid firom art b^ond a low parapet round the top ; and sandutone is so abundant, that<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">3</a></sup> whole towns may te seen in which the poorest houses are built of pure white fireestone. The climate of this lofty region is remarkable for salubrity, the air dry and invigorating, and the precious annual</p>
+<p>From the rains secured by intercepting hills and towns. earliest times Malwa has produced luxuriant crops of cotton, wheat, sugar, vegetable oils, and ginger ; and to these may now be added tobacco and opium.</p>
+<p>In 1847-8 the ^oduce of opium was 1,638,000 lbs., and in 1848-9 this quantity</p>
+<p>But ivas nearly doubled, or about three million pounds.* many as are the attractions of Central India, it was until</p>
+<p>Bishop Heber found many parts lately but little known. destitute of roads, or, if any road had been attempted, it was a mere track, impassable for wheeled earriages, and leading through such deep gullies and steep ravines, as rendered</p>
+<p>The perpetual warfare and lawless conroads impossible. dition of its inhabitants presented yet greater difficulties to and the country was becoming year by year traveller; more desolate, until, in 1818, Sir John Malcolm undertook</p>
+<p>Then within five years the whole aspect its govemmenl.</p>
+<p>\: " it was made worth while to acquire of things changed industrious habits,” and, says Bishop Heber, ^‘from a wilderness it was changed into a garden.” The same happy effect has followed from good government in Mairwara, a district of Ajmeie, lying in the Aravalli Hills, to the north of Mount Aboo.</p>
+<p>About one hundred miles in length and twenty-five or thirty in breadth, Mairwara, though small, has become justly celebrated as the theatre of noble and successftd experiments.</p>
+<p>When first it came into the poss^on of the British, it was the abode and</p>
+<p>M*Cu31ocb*» Oammereial Dictionary, article Opium*</p>
+<p>INDIA.</p>
+<p>freebooters,—a place in which female inresort of lawless fants were destroyed, wives and widowed mothers sold by husbands and sons, and where life and property required of arms the and protection unequal fortifications. portions it was divided between the East India Company, Jodpore, and Oodcypore, and the consent of the two native States was necessary before it could be placed under British management.</p>
+<p>Happily this was obtained, and Colonel Hall was appointed to the charge of the district in</p>
+<p>His first measure was to form a local battalion, in 1822. which the youthful Mairs learned discipline, and to attach themselves to a Government which treated them with confidence and kindness.</p>
+<p>This body of native troops, ready to coerce the refractory, added materially to Colonel Hallos good influence ; predatory habits were reformed, infanticide ceased, and the slavery of women greatly decreased. One of Mairwara’s was misfortunes chief deficiency water ; having no river, it depends entirely upon the annual rains, which come down from the</p>
+<p>These hills in torrents. were soon exhausted, and the crops, in consequence, most</p>
+<p>To remedy this evil. Colonel Hall had seven precarious. great tanks made or repaired ; but in 1835 his labours were interrupted by ill-health, and he quitted India.</p>
+<p>His successor was Colonel Dixon, under whose beneficent superin-</p>
+<p>He intendence improvements have yet more abounded. duced the people to sink wells, to throw earthen embankments across hollows, to erect stone dykes to retain the rain-water on the sod, and to cultivate waste lands. Within twelve years jungles were cleared, one hundred and six new hamlets located in their place, a town called Nya Nugger built as a mart for commerce, an annual fair established, and wells and waterworks innumerable completed, some of</p>
+<p>The these being works of considerable skill and expense. contiguous little state of Ajmere has shared in these improTements, sympathy becoming established between the ceasing, and authorities and the cultivators, litigiousness so that in 1848 Ajmeer was industry generally prevailing; no longer an abode of banditti, but bidding fair to rival</p>
+<p>The minute attention Mairwara in peace and prosperity. here bestowed upon these districts is out of all pro^rtion to the momentary glance given to laiger territories; but is, that Malwa under Sir John Malcolm, the temptation and Mairwara under Colonel out as most</p>
+<p>Dixon, stand encouraging examples of what Anglo-Saxon government and Christian civilization can effect in the wildest parts of India. We must now proceed to Guzerat, a province conside-</p>
+<p>The eastern coast of Kattiwar rably varied in appearance. is strewn with boulders of rounded as by the granite, action of water ; amongst these some light-coloured granite peaks arise, which are supposed to mark the site of the celebrated missing city of Valabhi.</p>
+<p>After flourishing under the Gupta kings for some centuries since our era, it was swallowed up by the sea, and, owing to volcanic action, its remains are now discovered farther inland than its original site. Trees are deficient in this sandy district, the chief produce of which is the coarse kinds of grain, upon which horses thrive, the Kattiwar horses being much in demand for the British</p>
+<p>In the western portiwi of this cavalry. peninsula v^tation is luxuriant, and the banyan-trees gigantic, especially that famous specimen called the Cubb^r Burr, which has a circumference measuring eighteen hun-</p>
+<p>Mangoes are abundant, and particular ledges of dred feet. rock at Gimar are named the “ One Thousand ” and the ‘‘ Hundred Thousand, from the numbers of their mango-</p>
+<p>Guzerat is also rich in cities and in a sea-coast fatrees. vourable to commerce, and has such resources, that in the reign of the Emperor Akber</p>
+<p>(a.d. 1556 to 1586)</p>
+<p>it maintained 67,375 cavalry and 8900 infantry. We have now arrived at the scenes of most interesting in the Mahratta is very tempting wars, and incidents to touch upon modem history, but we must refrain ; Ancient India is our appointed subject, and our present ramble is merely permitted as an introduction to the country in which old Veda worshippers, venerable Brahmans, and</p>
+<p>We want original Buddhists once lived and flourished.</p>
+<p>features, and must not at present to learn geographical therefore omit to note that the lord of the floods in Cenis the Chumbul, which, rising in Malwa, flows tral India</p>
+<p>It is at first much impeded by rocks and toward the north. shallows, but, after breaking through the Mokundra range it becomes a fine deep stream, and runs a into Harrowti,</p>
+<p>Malwa is bounded to course of above five hundred miles. the south by the Vindhya Hills, which stretch all across the centre of India, separating the peninsula from Hindustan. This mountain-chain seldom rises higher than 2000 feet, and several cities in Malwa have been built nearly at this height, Indore being 1998 feet above the level of the sea, and Neemutch 1476 feet ; but at the south the declivity is precipitous, and gives the hills the character of a buttress or rampart protecting Malwa, at the bottom of which flows</p>
+<p>(or Narmada, firom noma, the river Nerbudda pleasure,</p>
+<p>This is a beautiM stream, with and da, she who bestows). wild romantic banks of white marble, sandstone, and other craggy rocks, which sometime impede its course and send is much</p>
+<p>The Nerbudda it foaming down cataracts. loved by the Hindus, and not being navigable, the superstitions attached to it remain unshaken by the tide of com-</p>
+<p>Colonel Sleeman, who was long resimercial enterprise. dent at Jubbulpore, observed a marked diflPerence b^ween the degree of enlightenment of the natives worshipping the Nerbudda and those living near the Ganges, and observed that, whilst the Ganges yearly loses somewhat of its sacred the Nerbudda gains increase of constantly character, sanctity, and the stories told seventy years ago by Forbes are repeated by Sleeman as the favourite traditions of the</p>
+<p>One of these is not without beauty and present period. interest, as exhibiting the playful fancy and vivid personification pervading the religious conceptions of the r^ion. It is briefly as follows</p>
+<p>Sone. courted the Nerbudda in the high lands The river</p>
+<p>The of Omerkuntuk, in which they both take their rise. rivers slowly advanced to meet each other, when the Nerbudda, getting impatient, sent the little stream Jhola, the report upon the appearance of the barber’s daughter, to</p>
+<p>The Sone supposed bridegroom.</p>
+<p>Jhola to be the bride, and fell in love with her accordingly, whereat the Nerbudda became enraged, and turning short round to the west, has flowed ever since in that direction, forming splendid cataracts sometimes four hundred feet in depth ; at times she expands into a broad stream, and then i^ain contracts herself within walls not more than a hundred feet apmrt. she approaches the sea her turbulence is calmed, and, flowing placidly through Guzerat, she reaches the ocean in the Gulf of Cambay ; whereas had she joined her false suitor, the Sone, she would with him have joined the Ganges near Patna, and thus have made her way to the Bay of Bengal. This river is still talked of and thought of by Hindus as a real being,—“ not,” Colonel Sleeman observes, “ as a representation of Deity, but as itself a power and intelligence and,^' he adds, “ it is only in India that we can understand how eveiry individual of a whole community of many millions can address a fine river as a living being, a sovereign princess, who hears and understands all tl^ey say, and exercises a kind of local superintendence over their afiFairs, without a single temple in which her image is worshipped, or a single priest to profit by the delusion,”* Both the Vindhya and the lower range called the Satpoora Hills contain extensive beds of coal and iron beneath sandstone, thus offering facilities for the spirit of engineer-</p>
+<p>The valleys are rich with a ing that distinguishes our era.</p>
+<p>basalt, much of which is unfortunately soil of decomposed washed away each year by the rains and lost in the sea.</p>
+<p>II. The Peninsula.</p>
+<p>We have now entered upon our second section or division, the whole country below the Vindhya Hills being reckoned by geographers as the Peninsula.</p>
+<p>This is called by the Hindus themselves Dekkan, meaning in</p>
+<p>Sanskrit</p>
+<p>; but in common European discourse the south (Dakshin) word Dekkan is now more frequently to the restricted high table-land, the centre of the peninsula between the</p>
+<p>This peninsula, or Dekkan, river Tapti and the Kistnah.<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">4</a></sup> is divided from the north by well-marked boundaries. We have already noticed the Vindhya Hills, and the river Ner-</p>
+<p>To the south of the Nerbudda rise budda at their base.</p>
+<p>Hills, and to the south of this second range the Satpoora river Tapti, thus completing the fourfold girdle flows the</p>
+<p>The Satpoora Mounthrown around the waist of India.</p>
+<p>scarcely so lofty as the Vindhya, and are similar tains are in geological structure, but have a bolder outline, fiipd rise into peaks, the highest of which, “ about 2500 feet above the sea, consists of amygdaloid and greenstone (which composes more than half the hill), and at the top basalt.”* This same formation of basalt, obtruded into older strata, extends firom the Aravalli</p>
+<p>Hills, a little south of Agra, through Central India and the Peninsula, down to Cape Comorin. It is a marked feature of Southern India that the coast on each side is bordered by lofty mountains, from 4000 to 6000 feet in height.</p>
+<p>They rise with abrupt declivities one above another, like a succession of walls or terraces, with bold well-defined</p>
+<p>This appearance of gigantic outlines. steps leading from the table-land of the interior down to the sea-coast, has given the hills the name of Ghats, because they resemble the handsome flight of steps called Ghats which are built on the banks of rivers and tanka for the convenience of Hindu daily worship. On the western ccMst the Ghats are higher, and here they approach within forty or fifty miles of the sea.</p>
+<p>The narrow strip of country thus left along the coast is divided into several distinct districts. From Surat to a distance below Bombay it the Northern and</p>
+<p>Southern</p>
+<p>Concansj below these we find<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">5</a></sup> Canara^ containing the famous Portuguese settlement this point, midway between Cambay Goa.</p>
+<p>is about and Travancore, that the hills attain their greatest elevation of 6000 feet; and in the alpine region of Coorg, above Mangalore, grows the finest sandal-wood, equally prized in modern as in ancient times.</p>
+<p>The Sandal is an elegant tree, which can be cultivated in the plains, where it attains a size, but the wood is inferior, and has considerable little scent compared with that produced upon the hiUs. To the south of Canara the Malabar coast extends until it is lost in the district of Cochin ; sometimes indeed the whole western coast is called Malabar, but not when aim-</p>
+<p>The climate of this ing at geographical accuracy.</p>
+<p>coast is delightfully cooled by sea-breezes ; and Baroche, Surat, Bombay, Mangalore, Teilicherry, etc. are, in consequence, favourite places of European residence.</p>
+<p>Calicut and Ponani, in the south, are among the towns from which considerable exports are made, chiefly of pepper, which is exthe vines being trained over mango tensively cultivated, and jack-fruit trees on the lower ledges of the hiUs.</p>
+<p>In the plains rice is grown, and far up the mountains, at a height of from 2000 to 4000 feet, grows the best teak timber, far above any town or village, and difficult to remove after</p>
+<p>The woodcutters arc obliged to spend the has been felled. winter and the early part of the year in these lonely forests, that the timber may be ready for the rains of June and July, this being the only period at which the mountain-</p>
+<p>A break ocit down. streams are sufficiently full to float curs in the hills at Ponani, through which the river Pouani takes its coarse, and is joined by many smaller streams and torrents which come directly from the teak district.</p>
+<p>The same forests produce a variety of other large timber-trees the names and qualities of which are not fully hnown^ although some of them are occasionally used by the Calicut ship-builders; but the present opinion is that teak alone fully repays all the difficulty and expense of export to other countries.</p>
+<p>South of Ponani the Ghats again rise, extending their chain through Cochin and Travancore to the cxtreihe point</p>
+<p>The scenery of this southern of Cape Comorin.</p>
+<p>district is generally beautiful, but of Anjengo and Quilon Forbes* writes in perfect raptures</p>
+<p>\: the hills, the woods, the flowers, all contributing to the enchantment, and even the abundance of land-crabs and of lizards, with bright scarlet caps,</p>
+<p>Amongst flowers assisting to give it a peculiar character. Forbes particularly mentions the Gloriosa miperba as growing everywhere like a weed which cannot be exterminated. This magnificent creeper found the forests of the Western as well as of the Eastern Ghats its flowers, when first blown, are of a pale greenish colour, which the next day changes to a splendid</p>
+<p>Although a lily, with scarlet. reflex petals like the Turk’s-cap, it climbs to the tops of trees, and is one of the most striking objects in an lofty Indian forest. The ports of Cochin and Allapee chiefly important ai’c owing to their ship-building and exportation of teak timber. These are the only towns of any consideration in the extreme south, over which great forests full of elephants and other wild animals appear and spread ; but less is known of this comer of the land than even of other parts of Tndia- Returning then to Ponani, we dhall find that whem the<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">6</a></sup> Western Ghats break away from the south they retreat, as it were, backwards, and join the hills which have come down the eastern coast of the peninsula, as if Ponani had once been intended to be the southern limit of India, or as if an earthquake had broken off Cape Comorin and patched it on again below the Nilgherry and Wynaad Mountains, which form the southern extremity of the Eastern Ghats. These hills are further removed from the sea than those on the west coast, and leave room for the plains of the Carnatic, which are hotter than any other place in India ; but as they present a peculiarly favourable for the cultivation of soil rice, they were early inhabited by Hindus from Northern India, and the whole country is rich in ruins of ancient magnificence, which existed many centuries before the unfortunate Nabobs of Arcot and Nellore had commenced the acquisition or display of that distinguished wealth which caused their ruin.</p>
+<p>the the island of south-east</p>
+<p>Carnatic the lies Ceylon, said to be composed almost exclusively of primitive rocks, and to show no traces of a volcano;</p>
+<p>it abounds in rivers, and is celebrated for its cinnamon gardens and for</p>
+<p>The the size and profusion of its cocoas and talipot palms.</p>
+<p>roses, mignonette, and pinks climate is so moderate that are almost as sweet as in England, whilst all the splendid lilies of the tropics grow wild.</p>
+<p>Coffee plantations succeed well, and cofiee-trees of great age and size are numerous into the island by the Dutch, and they were introduced were at first cultivated for their flowers.</p>
+<p>In the earliest days Ceylon was celebrated for its pearlfishery, the pearls being whiter than those in the Gulf of Ormuzd ; but for eight years past there have been no pearls, and apparently consequence of what was intended as</p>
+<p>Between Ceylon and the a boon.</p>
+<p>coast of India runs a reef of rocks, some of which being below water, allow unloaded ships to sail over them ; but since it was very inconvenient to unload and reload, or to make the circuit of the island, instead of going through</p>
+<p>Straits of Manaar, the it was proposed to blast the rocks and deepen the passage. Tliis commenced, and the oysters appeared to receive it as a signal to quit, for never since have pearls been found on Rama’s Bridge ; but a more matter-of-fact interpretation is that the fisheries had been too frequent, and the exhausted oysters ceased in consequence to form pearls.</p>
+<p>Three years is ascertained to be the shortest allowable interval ; and so long as this rule is adhered to, it is not believed that the passage of ships through the</p>
+<p>Straits will at all interfere with the prosperity or productiveness of the oyster colony.</p>
+<p>To the north of Madras and Nellore is the mouth of the Kistnah, the river upon which Haiderabad is placeil ; and above this flows the Godavery, the source of which is far away on the other side of India, making the town of Nassik a place of peculiar sanctity.</p>
+<p>To the north of Godavery extends the province of Orissa, in which we shall find the black pagodas and the temple of Juggunnat; and to the west of Orissa, on the high land between the Ghats, is the province of Gondwana, a great part of which consists of dense forests yet unreclaimed.</p>
+<p>Prom Gondwana we pass into Bundelkund, a division of Allahabad, and thus we arrive at the third of our arbitrary sections of India. But before entering upon the more open, dviliaed, and cultivated lands of Upper India and Bengal, we must notice the remnants of primitive inhabitants which still linger in</p>
+<p>FIRST INHABITANTS. the woods and fastnesses of Central India and the Penin-</p>
+<p>Schlegel observes that “ in the background of old, sula.</p>
+<p>civilized nations we can almost always trace mighty, and the primeval inhabitants of the country, who, dispossessed of their territory, have been reduced to servitude by their conquerors, or have gradually been incorporated with them. These primitive inhabitants, when compared with their later or more civilized conquerors, appear in general rude and barbarous ; thoi^h we find among them a certain number of ancient customs and arts which by no means tend to confirm the notion of an original and universal savage state of</p>
+<p>Such people may still be seen in India, sometimes nature.” half hidden by the hills and forests, “ hanging like a fringe,” as Professor Lassen says, “ upon the borders of the cultilittle eyes and</p>
+<p>Small in stature, with vated plains.”</p>
+<p>flat noses, they have no caste, although extensively divided and subdivided into clans and tribes, and no idols, although their</p>
+<p>They are not without industry superstitions are various.</p>
+<p>possess a and ingenuity, and their mountain-huts often</p>
+<p>They are a people without a air of comfort. considerable and, having been history and without a formed language; obliged to recede before the superior force and intelligence of the Hindus, or Aiyan race, they have taken refuge in dense forests or on barren rocks, and have fallen in many cases fer below the grade to which they had previously at-</p>
+<p>"niis race is now widely scattered and divided, and tained. the Gonds, the Bheels, the Koolies, and the other people of whom it is composed, have nothing in common, and cannot</p>
+<p>The Koolies in understand each other’s dialect or jargon.</p>
+<p>The particularly blaiA. Guserat are a athletic race tall, Bheels in Midwa are also black, but short in stature, with</p>
+<p>The Bheela are the moat thick ragged hair and bearda. important and numerous of all the aboriginal tribes, and are mentioned by Sir John Malcolm* with much consideration. He r^ets that their dispersion over " ragged mountains, their extreme ignorance and prejudices, and their re-pugnance to confidential intercourse with all but their own tribe,” have prevented our obtaining any full or correct</p>
+<p>When conquered anp driven knowledge of their history. south by the Rajputs, some became desperate fireel^ters live now amongtt their but others quietly submitted, and conquerars, partly as cultivators of the soil and partly as village watchmen.</p>
+<p>Their chief religion seems to consist in propitiatory offerings and sacrifices to the minor Hindu deities, whom they especially invoke to save them from small-pox. They eat the flesh not only of buffaloes, but also of cows when it can be obtained, and are particularly fond of intoxicating drinks j often however both food and drink are wholly derived ftom the flowers and fruit of the Mahua-tree latifolia), a timber-tree of moderate {Basria size, which abounds in the forests of Malwa.</p>
+<p>The flowers are of a pale pink colour, and when dried resemble raisins in flavour and</p>
+<p>The fruit—a small nut, containing an astrinappearance. pnt oil—is palatable when roasted, and the fleshy calyx is pressed and fermented into a s^^tuous Uquor.f</p>
+<p>The Bheels have among themselves many traces of former importance, and assert that their leaders have been as much distinguished as by character</p>
+<p>At Keemudi, wealth. Bishop HebCT say^ the Rajputs virtually ai^wledge that most of thrir princi|nl cities and fortresses were feamded<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">7</a></sup></p>
+<p>Bhed chiefs ; and a custom is said to vhick exists a Rajput on is marked in the attaining power or office heel or thumb of a fordhead with blood taken from the</p>
+<p>Owing to various changes in their condition thqr Bheel. are now divided into several classes, more or less civilized. Some lead a half-savage life, shooting from amongst the long grass with bows and arrows, which they hold with</p>
+<p>Their bows are made of split bamboos, and the their feet.</p>
+<p>of bamboos arrows are the same, but with iron heads; also th^ construct their huts, with neat projecting roofr, and doors with hinges similar to the lid of a basket. though very uncultivated, and often a drunken, thievish set. Sir John Malcolm gives them for some virtues in credit their word polished Hindus are deficient which the more to be depended on, and the position of their women</p>
+<p>In all the recent reforms the Bheel women is superior. have acted a prominent part, and have invariably been the</p>
+<p>In Guzerat Bheds and advocates of order and industry.</p>
+<p>service of the for the uniformly Koolies are preferred as dunoans to watch at the gates of gentlepolice, and</p>
+<p>Bheels and</p>
+<p>There also mend's are houses gardens. Candeish, south of the Nerbudda ; and this tribe had the</p>
+<p>1835, to be under the fortune, between 1825 and good influences of Colonel Outram, who, after sufficivilizing cient severity to convince them of British strength, went enthuriasm amongst them and their unarmed, exrited skill and activity in hunting ; and lastly, in conby his i, junction with Colonel Ovens, he taught them to ob^ law, I and submit to trained into a r^ularly oiganized local tniliria.</p>
+<p>In Gondwima and south of the Nerbudda we fiim wie €k&gt;nds, who inhabit the rocky banks of rivers and forests</p>
+<p>They are jet&gt;black, which are almost inaccessible.</p>
+<p>dirty, and forbidding in appearance, short in stature, with small lips, broad foreheads, and little deep-set red noses, thick ^es, black teeth and hair, which is described as in some cases long and and black, but almost occasionally red, woolly ; making a near approach to the N^ro type of the Anstral-indians and the natives of the Andaman</p>
+<p>Islands. Some of the Gonds are quite uncovered, others, living in the neighbourhood of a more advanced people, become a little civilized ; but in general they lead a life of poverty, dwdling in miserable huts, surrounded by their swine, and if so fortunate as to possess them, and poultry, buffidoes</p>
+<p>They are said to be a in the rearing of which they excel. quiet people, inoffensive, with the exception of their occasional custom of child-stealing;</p>
+<p>their rude perverted notion of rriigion seeming to consist in nothing beyond the worship of demons, to whom children were supposed to be a neces-</p>
+<p>They have no priests, and pay no reverence sary offering. to Brahmans. Gondwana vei^ on Orissa, parts of which are inhabited tribes of Aborigines,—Khonds, three different</p>
+<p>Kolcs,</p>
+<p>With the Khonds of the hills the British and Sonrahs. Government iSrst came into close contact in 1835, when</p>
+<p>When wagii^ war with the rebellious Bajah of Goomsur. the war ceased. Captain Macpherson was employed to make surveys; and being at a subsequent period appointed to suppress human sacrifices amongst the</p>
+<p>Khonds, he was enaUed to acquire accurate and detailed information concerning their dieadful superstitious, and this he has embodied in a valuable contribution</p>
+<p>Royal the</p>
+<p>Asiatic Society’s Journal, published in the spring of 1852.</p>
+<p>Captain Macpherson takes away all the softening veils which ignorance usually interposes between ourselves and the religious customs of rude heathens, and exhibits human sacrifice and female infanticide as parts of a long-established worship ; recognizing first a Supreme Deity, and secondly, a female spirit created by the Supreme Deity, but which had turned evil, had herself, and had induced rebelled mankind to rebel, and to worship her with human sacrifice. The victims offered to this evil goddess are called Meriahs those who they must be the absolute property offer them, and are usually or bought whilst children stolen, from other aboriginal tribes, or from impoveiished Hindus ; but some instances occur in which the Khonds them-</p>
+<p>The victims are selves sell their children.</p>
+<p>led blindfold into the village, and lodged at the house of the chief—^in fetters, if grown-up, but if children they are allowed to go usually so many of them as to give free ; and there are each a reasonable hope that he may never be reqTJured in</p>
+<p>These unfortunate youths are reared with every sacrifice. indulgence, being considered as more divine than human, and few cases occur of their attempting to escape; because whilst the chances are fearfully against success, th^ are taught that if they die as victims they are certain of happiness hereafter, but if they escape they are certain to die by dire disease and to have no future bliss.</p>
+<p>These horrid sacrifices are only made on occasions of unusual calamity th^ are accompanied by drunken feasting and frantic</p>
+<p>** in some parts of GkKimsur where this pracdances ; and tice prevails, small rude images of beasts and birds in day and wood are made in great numbers for this fei^val and on poles,—a practice the origin or meaning of nrhich is not at all clear/'*^ The " Meriahs,” or victims, may be either boys or girls, and of any race, except. Captain Maqpherson thinks, Brah&gt; mans, who are supposed to have been already devoted to the</p>
+<p>Many of the pleasing, intdligent little girls in Mrs. gods. Wilson’s Orphan Eefuge School, near Calcutta, had b^ rescued by the British army from this dreadful fate, and ^e</p>
+<p>One daring escape of others has been the theme of song. sect amongst the Ehonds abhors human sacrifice, but equally with the other tribes believes in Boora Pennu, the supreme god; and in Tari Pennu, the perverse earth-goddess, who is jealous of the human race, impedes the government of Boora Pennu, causes every description of evil, and must be invoked with deep awe and reverence. More gentle are described as inhabiting forest tribes</p>
+<p>Mr. Taylor, of the southern extremity of the Peninsula. Madras, mentions several in the Bindigul district who possess bows and arrows, but appear to live chiefly on roots, honey, and reptiles; and the eminent botanist Roxburgh alludes to equally poor denizens of the neighbouring Wynaad hills, whose clothing is made from the bark of a tree named</p>
+<p>But the most interesting and</p>
+<p>Sterculia gutiata.f all the Indian pleasing of aborigines are the Tudas, habiting the Nilgherry Hills, where they were discovered</p>
+<p>The imwholesome jni^le at the about thirty years ago. base of these hills probably prevented thdr being earlier explored, for although in 1819 Mr. Lesc^ienltault sueoeeded in asc^ding from the Coimbatmee side to the w^t PcHiani, he of the route speaks as scarody practicald^ owi^ to thorny shrubs, bean, and wild tigers, degs.<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">8</a></sup> Having once got tbrougli these savage lines of defence, he no sooner found himself in the upper regions than he was astonished, as aU other travellers have been, by the noble race of natives” inhabiting the Naad district.</p>
+<p>They are called Tudas, or Tomwars, or Thodawars.</p>
+<p>They are a tall, athletic people, with fine symmetric features, described jRoman, but some amongst them are said to have a</p>
+<p>Dwelling at a height of 7000 Jewish cast of features.'*^ or 8000 feet above the level of the sea, in an atmosphere cooled and refreshed by the monsoon, they enjoy a climate of perpetual spring ; and the consequent great salubrity is to account, in some d^ree, for superior supposed thrir physical appearance, which is unexampled amongst tribes not boasting of Sanskrit (Aryan or Hindu) origin.</p>
+<p>Unforis very small, and constantly diminishtunately the tribe number above six hundred ing, and does not appear</p>
+<p>They keep flocks and herds, the men attending to men. the dairy; and they till the ground, raising crops of wheat, barl^, oats, and several other kinds of grain.</p>
+<p>Other travellers speak of the Tudas as having laige full parted pleasing form, and long fine hair, speaking eyes, falling on sides in naon the crown of the head and all grave, com)posed bearing, cheerful temper, locks, a tural</p>
+<p>The Chola and other NUgherry and herculean strength.f tribes look up to the Tudas as their lords and superiors are a wretched-looking people, and the Curumbars, who said to of small stature, thin hair, and watery eyes, are in race, and to derive their present abject be nearly ai^earance from misery caused by the oppression of more</p>
+<p>The Curumbars thus exhibit the condifortunate tribes. tkm of a pet^le follen from compwrative civilixatioii, which</p>
+<p>Haritnm.<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">9</a></sup> is the worst fate that history depicts^ for people thus fallen are usu^ly exhausted and hopeless; and this is in general</p>
+<p>One peculiatrue of all the aboriginal tribes in India. rity observed amongst the Tudas is their tumuli, of which</p>
+<p>\: some of these we shall have occasion to speak hereafter are marked by circles of rude stones on a level with the larger, and whilst around others the stones are ground, raised two or three feet ; similar tombs are often met 's^ith, is no remnant of either people or towns to where there which they can be traced, and we can only suppose that they are monuments of races in some degree allied to the yet existing Gonds and Tudas.</p>
+<p>There are still current in the Peninsula of India several languages which, although largely intermixed with Sanskrit terms consequence of Hindu conquest and civilization, are nevertheless of a dis-</p>
+<p>They are chiefly the Tamul, the tinct family of language. Telinga, the Kamata, and the Malaya:</p>
+<p>collectively they called Tamul languages</p>
+<p>; and the growing opinion of are ethnology and our guides in philoligy is, that the rude remnant of hill and forest tribes, and the comparatively inhabitants of Nagpore and the Malabar civilized coast, etc., may be classed tegether as people who did not speak Sanskrit, and had not the Aryan and Indo-European oonfiwjt, more nearly allied with Scythe fiMrmation; people, in than with Hindus.</p>
+<p>Ill- Plains of the Gances. But we are lingering too long in woods and wilds, and must hasten to travel up to the open country intervening between the Himalaya and the Vindhya Hills, where lie the fertile plains, which we ventured represent as smooth folds of drapery, covering the left arm of our ideal India. These rich plains are well watered by the Ganges, its allies and tributaries, and are free comparatively from wood or jungle; although they have been under cultivation probably two thousand years, they luxuriant, and are their still little aid from</p>
+<p>Amongst the productiveness requires art. crops now are wheat and rice, indigo and rsdsed ginger, sugar and cotton, roses, jessamine, and sweet grasses ; and the trees are the oleander, magnolia, Butea frondoaa, Erythrina, and others innumerable, of equal scent or beauty. In these highly favoured plains, we do not look in vain for signs of ancient India’s most prosperous towns, some of which were on sites now occupied by Oude, on the river Oogra j Kanoge, sixty-five miles west-north-west from Lucknow;</p>
+<p>Delhi, on the Jumna; and Allahabad, at the point where the Jumna and the Ganges join ; and then descending the Gauges, we come to Benares, early celebrated as a school of learning, and a little lower down to Fatna (the ancient Palibothra), not far from the junction of the Sone with the Ganges, and to Rajagriha in Bahar, a district famous for</p>
+<p>One hot springs and holy shrines throughout Hindustan. chief attraction of a town or</p>
+<p>^'illage is a laige and handsome tank, haring in the centre of each side a wide flight</p>
+<p>The porticoes are lofty of steps, surmounted by a portico.</p>
+<p>gates, and with attached covered the steps are called Ghats, mid are not only ornamental, but almost necessary to Hindu worship.</p>
+<p>Worshippers are required to bathe daily cur oftener, and after being exposed in the water to once the full rays of a vertical sun, they seek the shdtm^ of the</p>
+<p>To the Ghat also women portico to recite their prayers.</p>
+<p>their water-jars; and come at noon and eventide, to fill here they eongr^te, and enjoy a daily laugh and chat, so that a Ghat in India might almost be said to represent the vUlagc-green of England, as the place at which the neighbourhood holds its social gatherings or conversations. mongst the singularities of Indian produce are the water-plants, which overspread the lakes and tanks; one of these, flowering in the rainy season, is called Singhara ;* it has long stringy leaves and pure white flowers, which, like fhe Victoria regina, only expand late in the afternoon. The ndts or seeds of this plant are wholesome food, and so highly esteemed by the natives, that tanks in which it grows let or ^14 per annum.</p>
+<p>The birds and flowers, the for mountains, the animals, the rivers and the boats belonging region, are scarcely less interesting than its to this tirees</p>
+<p>The and towns.</p>
+<p>little flycatcher sparkles in the sunshine as though its feathers were a glossy fabric shot with green and gold;</p>
+<p>peacocks flock into every cornfield, and in the same scene with birds of brilliant plumage, splendid flowers, trees, we have the elesweet-scented grasses, and colossal phant and the rhinoceros, the camel and the bufialo, and we might add the lizard, and the monkey.</p>
+<p>tortoise, the In the middle ground of our landscape stretches a dense line of forest, beneath which the fantastic epiphytes and air-plants sport their fairy forms ; and above the forest, rising apparently in endless ranges, are seen the summits of the perpetual snowy mantles from Himalaya, bearing their 20,000 to 30,000 feet above the level of the aea.'f<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">10</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">11</a></sup></p>
+<p>IV. Bengal. Ghraditally the plains of Hindustan lose their dry, free, open character.</p>
+<p>In Bengal, the Bajmahal Hills intrude, piquets in advance of their main body, the standing like Yindhya range ; and here also the Ganges separates into several streams, three of which, the Jellinghy, the Bhagirathi, and the Martabanga, required at one time the constant attention of an en^neer, who was called “ Superintendent of the three Rivers,” and whose annual oecupa-</p>
+<p>The tion it was to repair the damage caused by the nuns.</p>
+<p>is, indeed, one of the most varying courses of the rivers</p>
+<p>In the rainy seastriking features of Indian geography. son a boat may sail over fields which but lately produced crops of cotton or indigo, and which the next season will probably produce the same; lands to inundation subject is run for indigo-crops, although risk are even preferred rains may come too soon and wash the whole that the</p>
+<p>Moisture, as well as heat, promotes the growth of away.</p>
+<p>trefoil; but the perfection of its seed requires this little a drier atmosphere than that of Bengal, and planters axe in the habit of using seed ripened in the more westerly</p>
+<p>Below the Rajmahal Hills, Bengal is a perfect provinces. dat ; and strictly speaking this district is not included in Hindustan, but still less does it belong to the Dekkan.</p>
+<p>soil, through which the Ganges flows is a moist, alluvial in innumemblc separate streams, one of these being the</p>
+<p>All around the Bay Hoogly, upon which Calcutta stands. of Be^, for forty or fifty miles inland, the general chathe country is that of marshes, through which the racter</p>
+<p>But the Ganges pour themselves into the sea. mouths these marshes are not like marshes in Europe merely over-</p>
+<p>\: the reeds of the Sunderbunds grown with reeds and rushes are bamboos, seventy feet high, lightly featherii^ above lofty trees of rich and heavy foliage, and thickly hemmed in below by an overgrown brushwood, infested by tigers.</p>
+<p>is cleared for the manufacture In some parts the ground of saltpetre and common salt, with which the whole Isoil is strongly impregnated, the basis being sand, with a stib-</p>
+<p>Advancing stratum of clay and inland, plantations salt.</p>
+<p>appear, and the rivers, branching into rice begin numerous streams called Nullahs, make it easy to lay the and periodically under give the water, irrigation fields is most</p>
+<p>All vegetable produce necessary for rice-crops. abundant, and tamarind, the lofty cocoa-nut, jack-fruit, and many others, daily food, grow yielding the natives</p>
+<p>The plantain, with its broad leaves freely by the wayside. torn by the wind,* and the picturesque custard-apple, surround the native huts, whilst melons, gourds, and French beans overgrow the thatched roofe, and cover them with</p>
+<p>In Hindustan the native huts are built on open flowers. ground in compact towns or villages, and with tiled roofe but in Bengal the roofs are covered with thatch, and whilst each cottage is separate, the whole village usually stra^les through a jungle or thicket, the approach to which is by a narrow winding path, with high banks and hedges on each side, keeping out the little air that may be stirring, but so contrived apparently in order to prevent intrusion. These huts are very picturesque when seen singly, peeping from amoi^st their plantains and papaws and roseapples; etc.</p>
+<p>but in the outskirts of Calcutta, where they</p>
+<p>CaDcd by the Arab*, ostrich feather*. are necessarily crowded together, they look poor and comfi)rtless, and are subject to continual conflagrations, which may be seen in the hot weather, illuminating the sky for seven or eight miles’ distance. Bengal is little mentioned in ancient Sanskrit literature for the earliest Hindu merchants had their seaports on the eastern coast, and the earliest learned Brahmans held their schools or fixed their huts within sight of the mighty Ilimavat.</p>
+<p>Bengal cannot therefore boast of ancient buildings ; but it has both temples and ruins in abundance, loi a very few years will suffice to produce venerable-looking ruins in so moist an atmosphere ; and these temples, some extensive, and consisting of a single shrine, some others shining in white plaster nt the head of steps leading down river, and others placed in the the picturesque seclusion of a grove, add greatly to the beauty of Bengal, which is a province by no means interest; but as deficient it claims no special attention to archaeology or ethnology, mineralogy or zoology, it leaves us free to note in passing</p>
+<p>The most beautiful, the noble character of Indian trees. and one of the best beloved both in ancient and modem times, is the Joneaia Asoka, which grows all over Hindustan, but may be seen in several gardens near Calcutta, and in the Botanic (hardens, opposite the highest perfection is the height of a moderate horse- Garden Reach.* chestnut, thick in foliage, and literally covered with heads only the colour w flowers resembling the Ixora of fed<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">12</a></sup> more brilliant than even that of the Iscora, for it is not a fixed red, but every petal shades fitnn sesrlet into orange, and from the centre of each floret issue long red tassel-</p>
+<p>The flowers are fragrant at night, whidh the like anthers. Hindu poets do not fail to note, and they are so pre-eminently radiant, that for a gem to sparkle as the asoka-flower is not an uncommon image in Sanskrit poetry. Another tree common all over India, bearing delic^iouscalled by the</p>
+<p>Bakula, scented white natives flowers, botanists Mimmops grows in many and by gardens near Calcutta, and also on the noble</p>
+<p>Barrackpore road made by Lord Wellesl^, where splendid spwamens of flowering-trees may be seen on either side.</p>
+<p>The as the largest tree the world pro- Adansonia, celebrated duces, may also be seen in the Calcutta Botanic Gardens, a tree not more than old was where twenty-five years</p>
+<p>These eighteen circumference.</p>
+<p>bear long trera feet flowers, snowy white, shaped like the Datura, but laiger, which look most lovely, hanging as they do from the thick branches of a prodigious tree of soft wood, and of such awkward and clumsy aspect that the natives it ffudd call</p>
+<p>The teak, the sandalwood, the mahogany, and (donkey). most of the trees for which India is fomed, may be seen within the compass this beautiful ^trden ; but none these timber-trees are indigenous in Bengal, and it seems doubtful whether so moist a climate will evar</p>
+<p>{ntidaoe timber equal to that grown on</p>
+<p>Bengal is not, the hills. however, deficient in v^etation ; and a Flora Bengalenus would be rich in trees and flowers all Shapes and nses, frm passion-flowem little laigmr than a wafinr, np to the Dilkma, which may be said to kx^ as a Spanish chestnut</p>
+<p>TREES. might if oorered with a shower of magnificent white waterlilies.* The banyan, which perhaps more than any other tree, characteristic of India, grows as freely in Bengal as elsewhere its branches are usually the haunt of monkeys and the large bats called flying foxes, which feed upon its</p>
+<p>A recollection of evening in Bengal brings these berries. creatures to one’s mind, flying in a single heavy file about a mile in length across the transient glow succeeding sun-</p>
+<p>The Peepal-tree is also of the fig tribe {JPleug religi- 8et.t Ota), and is scarcely less noble in appearance.</p>
+<p>The leaf is heart-shaped, with a long taper point and a slender leaf-</p>
+<p>The roots of the peepal spread stalk, rustling in the wind. horizontally near the surface of the ground, and old peepaltrees often exhibit a great extent of bare roots, owing to the grotmd having been washed away ; the trunks also lose their roundness with age, and become so fall of ridges as to lo(dc like several trunks united this tree is remarkable for the fricility with which its seeds germinate, springing up in every crevice of brickwork, to which, if not speedily removed, their rapid growth causes great destruction. India, in consequence, ruins and the peepal are as much assodated in the mind as ruins and ivy are in England. And not &lt;mly in brickwork does it spring unbidden, but its sprouts are often seen on other trees, and espedally on for the flowering of the tree», and obBerre the many IMb mlch and endleia raiietiea of Tegetation, i» one of the best pleasures of Ufo in CWbutt% espedaily for those who the happiness of knowing hate had the late Dn WaUidii« and hare enjoyed the pririlcge of rbiting the Botanic Oerdetis in Us odmpany they might be oMuaUy mistaken for a ilij^ d rooks f JU a m mk bngth of wing is much greater, dx tot hmg scmietfaiim the measure twtwieen the eatended pouats. the summit of the palmyra, where its berries or seeds are</p>
+<p>The peepal then sends frequently dropped by birds.</p>
+<p>its roots down outside the palmyra stem, round which they at length nothing is seen of gradually form a case, until the palmyra except the head, which appears to be growing</p>
+<p>When this occurs the joint in the midst of a peepal tree.</p>
+<p>sacred object, modem</p>
+<p>Hindus tree becomes a very</p>
+<p>Trees in India also ^w garding it as a divine marriage. together by simple contact, and trees half peepal and Wlf banyan, or half peepal and half mango, are by no means uncommon ; and in some cases the union is even purposely effected,—a notion at present prevailing in the central parts that the fruit of a new mango plantation must of India, not be tasted until an imaginary marriage has been performed between the mangoes and some other tree'j and money must be spent and feasting carried on to as great tm extent as if the marriage were a real one.* Let us now imagine one of our countrymen making his first voyage to these Eastern territories, his mind well hints and informed with the story-telling of all that the</p>
+<p>As he enters the Bay classic and Indian history afford. ^ Sleentftn’a ^Bambles and BecoUections,’ vol. L pp. 4lHkd.</p>
+<p>The Peepal (Mcus and the India-rubber tree</p>
+<p>{Ficu&#36; elated) resemble the Banyiin (which is</p>
+<p>Indiea) in haying a power of throwing out roots ism the stem and branches.</p>
+<p>In the banyan these roots usually |»nooeed from the outer brandies, reach the ground and become supports, giting occasumaliy to a single tree the efflsct of a little forest ; in the peepal thcf are oftener seen dangling from the main stem i but both these and the India-rubber are alike in thdr tendency to throw out roots from the main stem as well as fifom the branches, ai^ in the tendem^ whidi these roots hare to nm down the surfiioe of the trunk and cohm either with it or with each other, giving a sculptural appearance which is mdremely piciuresfiie. Tbk is described l^tiielate lammitedbotaimt, Mr. Griffith (of the Bast India Compafiy’s medical service), in a veiy intereiting report on the caoutehoue of Bengal he looks eagerly for the submei^ed city of Bali, and about thirty-five miles to the south of Madras a beautiM pagoda stands out upon a little peninsula of land. In passing the coast of Orissa be sees black specks, which he knows to first, the Temple of Juggimath, and sesee the more condly, the Black Pagoda ; and he longs to interesting and more ancient Temple of Bobaneswar, within fifteen miles of the town of Cuttack.</p>
+<p>The next land which meets the eye of the voyager is the island of Saugor, and then he knows that he has entered the broad mouth of lines on the horizon the river Hoi^ly, and that the dark are the heavy woods which fringe its banks.</p>
+<p>Immediately life ; scenes of a play, or he feels transported into unreal dreams of Arabian passages from</p>
+<p>Nights,</p>
+<p>Scripture,</p>
+<p>He sees Bebecca seem to be enacting in his presence.</p>
+<p>the shepherd, two women the well, the sheep following Ending at one mill, etc.</p>
+<p>Presently signs of British wealth and energy appear : on his left hand the Botanic Garden, dear to all lovers of flowers as having been the residence of Boxbuigh and WalHdij for a short time also of the lamented Grifiith, and now of Dr. Thomson.</p>
+<p>Immediately<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">13</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">14</a></sup> above these gardens stands the Bishop’s Coll^^ of which the learned Dr. Mill was Principal ; and now the opposite hank is adorned with the heantifnl villas of Garden Beach then passing Eidderpore, the plain called the Maidan and its shaded^ well-watered roads, to whidi every imaginable description of vdiide—^barouche, palki, hn^y, mail-coach, krsnchy—bring their owners to enjoy the evening brejeze,</p>
+<p>Nor less varied or "eat the in native phrase.</p>
+<p>air,” the boats, the panchways, dinghies, bodgerows, schoondrs, cutters, steamboats, through which a ship firom England makes (or used to make)</p>
+<p>its way, until the impatient passengers at length escaped, and, if they arrived in sunshine, were carried in palanquins up the stqps of Chandpaul Ghat, having already caught sight of Government House, the Town-hall, the Cathedral, and the Ochterlony monument. A former Governor- General is said to have declared that he had learned more of India during the one day q)ent in sailing up the Hoi^ly, than in all his previous years of Eastern study ; and no doubt there is in India an atmosphere of richness, producing a tranquillity which can neither be expressed nor imparted.</p>
+<p>Quietude is as characteristic of the Hindu as activity of our northern racra. smoke the semi-intoxicating is to them hang, or datura, the highest happiness,—a professional with story-teller, dreamy ^e, often entrancing the attention of a redining audience, all smoking or chewing betd.</p>
+<p>Merchants, possessing stores of wealth, sit aU day upon their shop-counters smoking hubble-bubbles.</p>
+<p>Native noblemen go about dothed in two wide strips of muslin, or rather they fga little about, but sleep and smoke, and enjoy incense and pei^fumes within unfurnished palaces and formal gardens, ocmtent without newspapers or current Uterature, and often ignorant of political changes, even when living at the very seat of government.</p>
+<p>After dwelling for a time in India, it is discovered that although great capacity inherent lies the Hindu character, and is shown at times in individuals, Hindus have not usually ready sympathy with Europeans and European modes of thought ; and that the learned and gwierous Bammohun Roy, and the sagacious and openminded Dwarkanath Tagore, are no more average specimens of Hindus than Robert Bums or Robert Bloomfield are of British ploughmen.</p>
+<p>The mass of the people appear inert, without wants and without energy, and a strange is tempted to believe that their ideas have been stereotjrped from generation to generation fot countless ages past; but he remembers that these same Hindus are the people whose heroism was admired by Alexander the Great, and whose philosophy and manufactures are celebrated by Greek historians. He remembers also what he has read of the Sanskrit language and literature ; and as soon as the dream of delight attending his first ariival has subsided, he eagerly to learn which of aU the motley groups around are real Hindus of ancient classical descent.</p>
+<p>Not the Mohammedans,—that point is easily determined, as tiieir first incursion into the country was no earlier than a.i&gt;. 1000, a date too recent to admit of mystification.</p>
+<p>The same re- |mark applies to those of Portuguese descent, at present I numerous in Calcutta, and also to the Chinese; but be- ;«ides these, some thidc-featured, black-skinned peopte may seen wmHking in sewers, or serving as boats’ crews, who d}m%ine8 from the hills and forests ; and, with these ^ceptuKts, he is tdd that all the native pcqpnlatbn he beholds may be considered</p>
+<p>Hindus.</p>
+<p>as genuine generally Tiie Baboos, or native merchants, are Hindus; the Buare Hindus; and the Zemindars and or bankers, neahs, Byots, who are respectively owners and cultivators of land, —the soldiers, and the Rajputs, and the upsepoys, or country men who stand in pink or red turbans as, djiipraus and chokeedars at the gates of gentlemen’s hou8e8,-^the8e are all Hindus, and so also are Brahmans of every ^^e; those of highest rank who live in learned ease, those less wealthy or weU-bom who officiate in temples, and those still poorer who b^ for a subsistence, are all descendants of the original Hindus,—the people who possess a language and a history, and whose ancestors at some remote and unknown period brought the rdigion of the Yedic Hymns</p>
+<p>But to trace the thread of from lands beyond the Indus. Hindu history, from the present period through the interto be a task which Hindus mediate labyrinths, was found themsdves had not performed.</p>
+<p>Their genius ever increases the volume of the labyrinthine mazes, but gives no clue</p>
+<p>Nor did whereby to reach the solution of the mystery.</p>
+<p>, French, the Dutch, or the Portuguese, our predecessors, the much concern and themselves about antiquity;</p>
+<p>consequent when in the middle of the last century the East India Company’s foctories became settled in Bengal, vety little more was known of the country than had bemi rdated by the Greeks three hundred years before the Christian series of labours which then commenced we era ; to the must now apply our best attontfon.</p>
+<p>The first inquires were little more than pioneam breaking up the ground for those who followed.</p>
+<p>Bnined mties, temples, and most astonudiiog excavatiims ware disoovared, the origin of which tradition Timely hinted at as lost in</p>
+<p>The gods and goddesses of periods too remote for history. the existing idolatry were vainly compared with those of Greece and Egypt, and many theories were erected, to be as quickly overthrown ; everywhere curiosity was excited, but nowhm'e could .it meet with</p>
+<p>Chronicles satisfaction. and records were discovered, but they were all in Sanskrit, and Sanskrit was</p>
+<p>^'the language of the gods,’^ which was sacrS^ to communicate to foreigners and heretics. Added raised by superstition, was to the difficulty thus that of the very complex structure of the Sanskrit tongue but difficulties only increased the ardour of the studious, and Adelung mentions that, in thirty years, seven hundred works were published upon this new subject.*</p>
+<p>But these did not resolve the difficulty, and, although the labours language was attained and the records explored, the search for history was baffled ; in vain Sir William Jones and his dates and harmonize strove to reconcile fellow-labourers events, and it was at length discovered that, as a fancy artist deals with towns or churches, trees or hills, and places them near or far according to pictorial effect, so had the Hindu annalist treated events j and whilst picturesque re-moteness was granted to one sovereign, the deeds of his</p>
+<p>The study of Smiposterity were grouped around another. skrit was not however abandoned, for the rdigious writings, although inaccurate in dates and names, gave indications</p>
+<p>The law-books bore internal evidence of of suldimity. antiquity, and offered most interesting pictures of manners tod customs; the hm&gt;ic poems shared this merit, and also proved themsdves rich in poetry j the dramas and later effu-<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">15</a></sup> sions glittered with ftnciiiil imagery, and only works comparatively modem were found encumbered by impure idolatiy or puerile extravagance.</p>
+<p>It is not surprising that, in the first enthuraasm of these discoveries, the merits of Sanskrit literature should have</p>
+<p>Many learned Europeans expected a re-been exaggerated. generation in letters similar to that produced by th(B revival of Greek in the fifteenth century ; others hoped ^r the happiest effects from its religious spirit ; and others hgain fixed their admiration rather on the language than on the</p>
+<p>One scholar after another proved it contained. literature its dates fictitious, and its facts enveloped in fable ; but it dawned upon them that the very construction of the language itself would afford a date or fixed point, firom which the successive variations of its forms and alphabets might be contemplated. This hope has not been disappointed, for by researches into the stracture and affinities of lat^uage, the learned have not only been assisted in their labour of marshalling Sanskrit writings into chronological groups, but they have become convinced that the Sanskrit language is the parent</p>
+<p>Somewhere in Central Asia of all other classic tongues. they place a primeval nursery, or great cradle, in which</p>
+<p>From age to age infant nations lisped iti infant Sanskrit. emigrants or colonies wandered forth from this depdt, and, as centuries rolled on, were fashioned into Greeks, Latins, Slaves, Celts, etc., each developing its own peculiar languid</p>
+<p>At length Persians and from the original Sanscrit germ. Hindus alone were left to cultivate their emumon language, and bear the name of Atyun,—a name whiidi the PersiaiM long retained, as may be seen in the inscriptions at Kakshi</p>
+<p>Lastly, the Hindus quitted the original Aryaoeerta, Bostam. or home of Aiyans, travelled to the East, and settled themselves in India.</p>
+<p>Some years ago the possessors of the oldest Aryan language would have been allowed undisputed claim to the earliest civilization; but now Egypt claims a pre-Mosaic history, and Scythic Nineveh dates her prosperity v&amp;prevwiu</p>
+<p>India must therefore limit her pretensions to 2231 to being the earliest heathen nation in the field of litera-</p>
+<p>Sanskrit hymns are extant iu rude and ru^ed lanture. guage, which the Pentateuch alone surpasses in antiquity cut away firom the mainland of Hindu literature, these collected hymns, called V^a?, loom out of the distance, like headland rocks which the sea has separated fix)m the neigh-</p>
+<p>Much beauty or snblimily must not be bouring coast. expected in this unearthed, insular kind of literature, but it tells of customs and modra of wordiip nowhme else exit is therefore indi^nsable to a right apjareplained, and ciation of the genius of antiquily. Upon leaving the Vedas we must leap over several centuries, and then plunge into the Brahmanicid literature so much admired by Sir William Jones.</p>
+<p>The ancient Brahmans are well known to have shown no small fisvour to class selfish they were philosophic, full interests; but although of deep thought, poetry, and a sublime belief in immortality. Beneath their jealous inflhence kings had little power, villages governed themselves, learning and the industrial arte flourished, and even religion possessed a fi^edom and enmgy unknown to India’s later days.</p>
+<p>This subject will be treated in sttooessive chapters, elucidating life in old Brahmanfeal In^, by a reference to the literature which preoeded the Hacedoaian invasion.</p>
+<p>Book 11. treats of Buddhism, a religion which bears an external perverted kind of resemblance</p>
+<p>Christianity, giving a peculiar interest to the circumstances under which it was developed.</p>
+<p>Originating in India as a reform, it produced no general sensation until about three centuries after the death of its founder, when, during one long prosperous</p>
+<p>To Brahrjians reign, it was adopted as the state religion. however we it was shall find utterly repulsive;</p>
+<p>throbgfa their influence it was ultimately banished from its native and to this day is rejected by every Aryan country, nation. Book III. returns to Brahmanism, giving a notice of the Poems, Dramas, and Puranas,—beautiful, absurd, fandful, —which were produced subsequent to the era of Alexander</p>
+<p>This brings our review down to the time when the Great. the Mohammedans began their conquests in the country, at which period this Work concludes, after a short inquiry as to the success which attended Brahmanical r^ulations and Buddhist theories.</p>
+<p><em>Scan pages 17–56 of the <a href="https://archive.org/details/in.ernet.dli.2015.148792">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p18-1">
+<p>Lsgsen,&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-2">
+<p>Induclie Alterthunukunde,’ vd.</p>
+<p>2, 8.&#160;<a class="footnote-backref" href="#fnref:p18-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>[Skt.] ‘Ancient Ai'clutecture of Hinduetan/ p. 89.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>SMubke and BecoUeotions, vol. i di. a.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>l[smilton’» Quettear, v&lt;A il p. 510.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Oriental Mesum.’</p>
+<p>I'oriieR,&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>Itfaloolm’t Gentnl ladis. t Eiphitutone's Hittot; of India, pp. 6, 198.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>i. B.A.S.Toi.zai.put2,p.S«7.</p>
+<p>t Boxb. tvl M. p. tia&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>Hva^’s tsMsw, p. 68.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>Mn. Herrejr notices these plants as growing for</p>
+<p>together, in tlio</p>
+<p>&lt;rf Kashmir. lakes</p>
+<p>Niag, she says, means</p>
+<p>horn, these</p>
+<p>water&gt;nutt</p>
+<p>being homed:—Adventures in Tartaiy, voL i pp. 284-0.</p>
+<p>2Vd^ biqrinoMt, Booth,, voL i. p. 428.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>Bambks and Bec«dlections,’ vol. t Sleeraan’s</p>
+<p>i. p. 101.&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>Mr. Fwtoae, in his awond voyage to the East, aaw the Jonana AatSca</p>
+<p>it more even tlum in the Botanic Garden of Gatentta, and admired</p>
+<p>the i^leadid JmSurMot and ia sure that, were it well known in Bn^ud, fine</p>
+<p>flower-ahows. —Tea ajwoinene wmiM be produced</p>
+<p>at our</p>
+<p>metropolitan IMftriotB of China, p. 8W.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>Veiy gmaeally” he says, “ this epeciee, ae well as some tree of Aeeam. others, vegetatos in other trees,” the nxRs desemd and form a network round the tore j “and at last a nearly solid and exceseiTely firm &lt;ylinder is formed, whudi endoses, as it were in a case, the tree which originally [Skt.]&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>unoe</p>
+<p>in such a case the ^-txee has no trunk } tectedtiie young neadUng; what anawera the purpose of a trank “ is an aggregation and ooherenoe of</p>
+<p>One may readily im^^ e«^ roots, or fpnmth in a deaoendii^ direction.</p>
+<p>if th^ regetate on a tree sixty feet from ita trees omix^jni^ i&gt;ther8, for</p>
+<p>it is at moo obvious that this distance is an actual gain in beif^t base,</p>
+<p>Sudh instances are parfai^ the onfy &lt;»&gt;*» in whnA</p>
+<p>ill the ethm.</p>
+<p>One</p>
+<p>deaferey die ]^ts on wWoh they grow.”</p>
+<p>tittse treea ^ijdqrtea taeasmed seventy-four feet round Uie trunk, end wee about one hundred feet in height.-/. A. 8. B., Feb. ista&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>.* Hict. SIwteb of Smiamt Literatuw.</p>
+<p>(Talbogn, Of&amp;itA.)&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="book-i-india-previous-to-alexander-the-great.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. BOOK I. INDIA PREVIOUS TO ALEXANDER THE GREAT">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. BOOK I. INDIA PREVIOUS TO ALEXANDER THE GREAT
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
