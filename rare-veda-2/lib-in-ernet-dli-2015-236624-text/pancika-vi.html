@@ -1,0 +1,963 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-236624-text/pancika-vi.html">
+<link rel="prev" href="pancika-v.html">
+<link rel="next" href="pancika-vii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. PANCIKA VI - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-pancika-vi" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. PANCIKA VI
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rig Veda Brahmanas (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translation-of-the-aitareya-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATION OF THE AITAREYA BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pancika-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PANCIKA I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pancika-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PANCIKA II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pancika-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PANCIKA III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pancika-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PANCIKA IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pancika-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PANCIKA V
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. PANCIKA VI
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="pancika-vi.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. PANCIKA VI
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-pancika-vi" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 PANCIKA VI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="pancika-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PANCIKA VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pancika-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. PANCIKA VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translation-of-the-kausitaki-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATION OF THE KAUSITAKI BRAHMANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adhyaya-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ADHYAYA I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sanskrit-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+SANSKRIT INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-pancika-vi" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 PANCIKA VI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-pancika-vi">Chapter 6: PANCIKA VI<a class="headerlink" href="#chapter-6-pancika-vi" title="Permanent link">&para;</a></h1>
+<h2 id="61-pancika-vi">6.1 PANCIKA VI<a class="headerlink" href="#61-pancika-vi" title="Permanent link">&para;</a></h2>
+<p>not smite away evil. To them said Arbuda Kadraveya, the serpent seer, the maker of spells, ‘One Hotr’s office has not been performed by you, that will I perform for you; then will you smite away evil. They said ‘Be it so’. At each midday he crept out for them ; he praised the pressing stones; therefore at each midday they praise the pressing stones in imitation of him. The way by which he crept out is now called the creeping out of Arbuda. Them the king made drunk; they said ‘It is a poisonous snake that looks at our king; come, with a turban let us bind his eyes’, ‘Be it so’ (they said); with a turban they bound? his eyes; therefore winding round a turban they praise the pressing stones in imitation of him. The king still made them drunk ; they said ‘ With his own spell he praises the pressing stones; come, let us mingle the spell with other verses,’ ‘Be it so’ (they said); with other verses they mingled his spell; then he did not make them drunk. In that they mingle his spell with other verses, verily (it serves) for expiation. They smote away evil; in accordance with their smiting away the serpents smote away evil; having smitten away evil they lay aside their old worn out skin and go on with a new one. He smites away evil who knows thus.</p>
+<p>vi, 2 (xxvi. 2), They say ‘With how many verses" should he praise?’<sup id="fnref:p262-1"><a class="footnote-ref" href="#fn:p262-1">1</a></sup> ‘With a hundred’ they say; man has a hundred (years of) life, a hundred strengths, a hundred powers; verily thus he places him in life, in strength, in power. ‘Or with thirty-three’ they say; ‘he smote away the evils of thirty-three gods; thirty-three were the gods for him.’ With an unlimited number should he praise; Prajapati is unlimited. The Hotr function of the Gravastut is Prajapati’s; in it all desires are won. In that he praises with an unlimited number, (it serves) to win all desires. All desires he wins who knows thus. Therefore should he praise with an unlimited number only. They say ‘How is he to praise?’ ‘By syllables?’ ‘ By sets of four syllables?’ ‘By Padas?’ ‘By half-verses?’ ‘By verses?’ By verses does not fit, nor again does by Padas fit; as to by syllables or sets of four syllables, the metres would be broken up so, many syllables would so be omitted. By half verses only should he praise, for support. Man has two supports, cattle four feet; verily thus he makes the sacrificer with two supports find support in four-footed cattle. Therefore should he praise by half verses only. They say ‘Since it is at the midday only that he praises the pressing stones, how is the praising at the other pressings performed by him?’ In that he praises with Gayatri verses, and the morning pressing is in Gayatri, thereby (is the praise accomplished) at the morning pressing ; in that he praises with Jagati verses, and the third pressing is in Jagati, thereby at the third pressing. So by him who knows thus, although he praises the pressing stones only at the midday, is praising accomplished in all the pressings. They say ‘Seeing that the Adhvaryu directs the other priests, then why does he undertake this without a direction?’ The office of the Gravastut is mind; mind requires no direction ; therefore he undertakes this without a direction.</p>
+<p>vi. 3 (xxvi. 1). The Subrahmanya is speech ; its calf is Soma the king: when Soma the king has been bought, they summon the Subrahmanya, just as one summons a cow; with this as calf it milks all desires for the sacrificer. All desires speech milks for him who knows thus. They say ‘Why has the Subrahmanya its name?’ ‘It is speech’, he should reply; ‘speech is the holy power and the good holy power (su-brahma).’ They say ‘Why then do they call him that is male female as it were?’ ‘ Because the Subrahmanya is speech’ he should reply, ‘for that reason.’ They say ‘Seeing that the other priests perform their priestly functions within the altar, and the Subrahmanya without the altar, how is his function performed within the altar?’ ‘From the altar they throw up the rubbish heap; in that standing on the heap he calls’, he should reply, ‘for that<sup id="fnref:p263-1"><a class="footnote-ref" href="#fn:p263-1">2</a></sup> reason. They say ‘Then why does he stand on the heap when calling the Subrahmanyi?’ The seers performed a sacrificial session; to the tallest? of them they said ‘Do thou call the Subrahmanya; from nearest wilt thou summon the gods.’ Verily thus they make him the tallest; moreover thus he delights the whole of the altar. They say ‘ Why do they drive up a bull as the fee for him?’ ‘The bull is male, the Subrahmanya female; that is a pair; for-the propagation of this pair’ (he should reply). Inaudibly * the Agnidh utters the offering verse for the cup for (Tvastr) with the wives; the cup for (Tvastr) with the wives is seed; sced is poured inaudibly as it were. He does not say the second vusat (thinking) ‘The second vasat call is a completion; let me not bring seed to completion.’ The incomplete state of seed is perfect; therefore he does not say the second vasat. Seated on the lap of the Nestr he partakes; the Nestr represents the wife ;* Agni places seed in the wives for propagation ; verily thus by Agni he places seed in the wives for propagation. He is propagated with offspring and cattle who knows thus. After the fees the Subrahmanya is completed; the Subrahmanya is speech; the fee is food; verily thus in proper food and speech at the end they establish the sacrifice.</p>
+<p>ADHYAYA II The CGastras of the other Hotrakas at Sattras and Ahinas.</p>
+<p>vi. 4 (xxvii. 1). The! gods performed a sacrifice; as they were performing it the Asuras came up to them (saying) ‘We will make a confusion of their sacrifice.’ From the south they approached them, where they thought was the thinnest part of the sacrifice. The gods perceiving this put Mitra and Varuna around on the south; by means of Mitra and Varuna on the south at the morning pressing they smote away the Asuras and the Raksases. Verily thus also the sacrificers by means of Mitra and Varuna on the south at the morning pressing smite away the Asuras and the Raksases. Therefore the Maitravaruna recites (the litany) to Mitra and Varuna at the morning pressing, for by means of Mitra and Varuna the gods smote away the Asuras and the Raksases on the south at the morning pressing. Smitten off at the south the Asuras entered<sup id="fnref:p264-1"><a class="footnote-ref" href="#fn:p264-1">3</a></sup><sup id="fnref:p264-2"><a class="footnote-ref" href="#fn:p264-2">4</a></sup> the sacrifice in the middle, The gods perceiving this placed Indra in the middle; they with Indra in the middle smote away the Asuras and Raksases at the morning pressing. Verily thus also the sacrificers with Indra in the middle smite away the Asuras and the Raksases at the morning pressing. Therefore the Brahmanacchansin at the morning pressing recites (a litany) to Indra, for with Indra in the middle the gods at the morning pressing smote away the Asuras and the Raksases. The Asuras, smitten off in the middle, entered the sacrifice from the north. The gods, perceiving this, put Indra and Agni around on the north; with’ Indra and Agni on the north at the morning pressing they smote away the Asuras and the Raksases. Verily thus also the sacrificers with Indra and Agni on the north at the morning pressing smite away the Asuras and the Raksases. Therefore the Achavaka at the morning pressing recites (a litany) to Indra and Agni, for with Indra and Agni on the north at the morning pressing the gods smote away the Asuras and the Raksases. The Asuras smitten off on the north ran round to the front in battle array. The gods perceiving this placed Agni around in front at the morning pressing; with Agni in front at the morning pressing they smote away the Asuras and the Raksases. Verily thus also the sacrificers with Agni in front at the morning pressing smite away the Asuras and the Raksases. Therefore the morning pressing is connected with Agni. He smites away evil who knows thus. The Asuras, smitten off in front, having gone round to the back entered. The gods, perceiving this, put the All-gods, as their self, around behind at the third pressing; they with the All-gods, as themselves, behind at the third pressing smote away the Asuras and the Raksases. Verily thus also the sacrificers with the All-gods, as themselves, behind at the third pressing smite away the Asuras and the Raksases. Therefore the third pressing is connected with the All-gods. He smites away evil who knows thus. So the gods smote away the Asuras from the whole of the sacrifice. Then the gods prospered, the Asuras were defeated. He prospers himself, the evil rival who hates him is defeated, who knows thus. The gods with the sacrifice so ordered smote away the Asuras, the evil, and conquered the world of heaven. He smites away the evil rival who hates him and conquers the world of heaven who knows thus and who knowing thus orders the pressings.</p>
+<p>vi. 5 (xxvii. 2). They make the strophe the antistrophe of the strophe! at the morning pressing; verily thus they make one day the counterpart of the other; verily thus by the preceding day they lay hold of the subsequent day. But this is not the case at the midday (pressing); the Prsthas are prosperity; they have not the position? for the purpose of making the strophe the antistrophe of the strophe. By reason of the same distinction they do not at the third pressing make the strophe the antistrophe of the strophe.</p>
+<p>vi. 6 (xxvii. 3). Next as to the commencing verses.’ ‘ With true guidance ‘for us, let Varuna’ is that of the Maitravaruna? (containing) ‘Let Mitra lead us knowing’; the Maitravaruna is the leader of the Hotrakas; therefore this (verse) contains the word ‘leader’. ‘Indra for you on all sides’ is that of the Brahmaniacchansin,® (containing) ‘ We invoke for men’; verily with this (verse) day by day they invoke Indra, When they invoke in competition no other appropriates Indra, where a Brahmanacchanhsin knowing thus day by day recites this (verse). ‘What time, when the Soma was pressed, men’ is that of the Achavaka;* ‘invoked Indra and Agni’ (it continues); verily with this (verse) day by day they invoke Indra and Agni. When they invoke in competition no other appropriates Indra and Agni, where an Achaivaka knowing thus recites this (verse) day by day. They are ships which carry over to the world of heaven; verily with these (verses) they cross to the world of heaven.</p>
+<p>vi. 7 (xxvii. 4). Next as to the concluding verses. ‘May we be thine, O god Varuna’ is that of the Maitravaruna;' ‘Sap and light may we obtain’ (it ends); ‘sap’ is this world; ‘light’ is yonder world; verily with this (verse) they lay hold of both worlds. ‘He hath traversed the atmosphere’ is that of the Brahmanacchansin,’ a triplet, containing the word ‘apart’; verily with these he puts apart the world of heaven for them. ‘In the joy of the Soma the worlds, when Indra broke Vala’ (he says); the consecrated ones are eager to win; therefore this (verse) contains the word ‘ hole’ (vala).</p>
+<p>‘He drove out the cows for the Aiigirases,</p>
+<p>Revealing them that were in secret,</p>
+<p>Headlong he hurled Vala ;’ verily with this (verse) he wins booty. ‘By Indra the spaces of the<sup id="fnref:p266-1"><a class="footnote-ref" href="#fn:p266-1">5</a></sup> sky’ (he says); the spaces of the sky are the world of heaven; by Indra (they)</p>
+<p>‘ Are made firm and established</p>
+<p>The firm are not to be moved away’; verily with this (verse) day by day they continue to find support in the world of heaven. ‘I seek of those with Sarasvati’ is that of the Achavaka;* Sarasvati is speech; verily thus he says ‘of those with speech’; ‘Of Indra and Agni the aid’ (he says); speech is the dear abode of Indra and Agni; verily thus he unites these two with their dear abode. With a dear abode does he prosper who knows thus.</p>
+<p>vi. 8 (xxvii. 5). There are two kinds of concluding verses of the Hotrakas, at the morning and at the midday, those of the Ahina and those of the one day rites. The Maitravaruna concludes with those of the one day rite only ;! thereby he departs not from the world. With those of the Ahina the Achavaka,? to obtain the world of heaven. Both are used by the Brahmanicchansin ;3 thereby grasping both he goes to this and to yonder world; moreover he goes grasping both, the Maitravaruna and the Achavaka, the Ahina and the one day rite, the year and the Agnistoma. Now at the third pressing the concluding verses of the Hotrakas are those of the one day rite only;* the one day (rite) is a support; verily thus at the end they establish the sacrifice on a support. Without taking a breath he should say the offering verse at the morning pressing; save for one or two (verses) he should not recite beyond the Stoma,’ (thinking) ‘That is as if one were to give quickly to one neighing and thirsting; moreover I shall swiftly give proper food and Soma drinking to the gods.’ Swiftly he finds support in the world. (He uses) an unlimited number at the two latter pressings; the world of heaven is unlimited; (verily it serves) to obtain the world of heaven. At pleasure the Hotr may recite whatever the Hotrakas may recite on the previous day; or the Hotrakas<sup id="fnref:p267-1"><a class="footnote-ref" href="#fn:p267-1">6</a></sup><sup id="fnref:p267-2"><a class="footnote-ref" href="#fn:p267-2">7</a></sup><sup id="fnref:p267-3"><a class="footnote-ref" href="#fn:p267-3">8</a></sup><sup id="fnref:p267-4"><a class="footnote-ref" href="#fn:p267-4">9</a></sup><sup id="fnref:p267-5"><a class="footnote-ref" href="#fn:p267-5">10</a></sup><sup id="fnref:p267-6"><a class="footnote-ref" href="#fn:p267-6">11</a></sup> what the Hoty may recite; the Hotr is the breath, the Hotrakas the limbs; in common does this breath go through the limbs. Therefore at pleasure the Hotr may recite what the Hotrakas recite on the previous day, or the Hotrakas what the Hotr (recites). The Hotr keeps concluding with the ends of the hymns, Moreover the concluding verses of the Hotrakas are the same at the third pressing; the Hotr is the body, the Hotrakas the limbs; the ends of the limbs are the same; therefore the concluding verses of the Hotrakas at the third pressing are the same.</p>
+<p>ADHYAYA III</p>
+<p>The Castras and other Recitations of the Hotrakas.</p>
+<p>vi.9(xxviii.1). ‘Let! the bays carry thee hither’ he recites at the morning pressing for the (goblets) being filled, (verses) containing (the words) ‘strong’, ‘drink’, ‘ pressed’, and ‘be drunk’ and so perfect in form. They are (verses) to Indra which he recites ; the sacrifice is connected with Indra. They are Gayatris which he recites; the morning pressing is connected with the Gayatri. Nine small ? (verses) he recites at the morning pressing; in what is small is seed poured ; ten at the midday he recites; seed poured in the small having attained the middle part of the woman becomes most firm ; nine small (verses) he recites at the third pressing: from what is small are offspring born. In that he repeats the whole of the hymns, verily thus he propagates the sacrificer as an embryo from the sacrifice as the womb of the gods. Some recite seven verses each, seven at the morning pressing, seven at the midday (pressing), seven at the third pressing; saying ‘The offering verses should be as many as the invitatory verses ;* seven eastward say the offering verses, seven say the vagat call; these are the invitatory verses of those’. That he should not do so; they injure the seed of the sacrifice and morever the sacrificer himself, for the hymn is the sacrificer. By nine (verses) the Maitravaruna carries him from this world to the world of the atmosphere, by ten from the world of the atmosphere to yonder world, for the world of the atmosphere is the longest, with nine from<sup id="fnref:p268-1"><a class="footnote-ref" href="#fn:p268-1">12</a></sup><sup id="fnref:p268-2"><a class="footnote-ref" href="#fn:p268-2">13</a></sup><sup id="fnref:p268-3"><a class="footnote-ref" href="#fn:p268-3">14</a></sup><sup id="fnref:p268-4"><a class="footnote-ref" href="#fn:p268-4">15</a></sup><sup id="fnref:p268-5"><a class="footnote-ref" href="#fn:p268-5">16</a></sup> yonder world to the world of heaven, They cannot bear the sacrificer to the world of heaven who recite sets of seven. Therefore as wholes should he recite the hymns.</p>
+<p>vi. 10 (xxviii. 2). Further he says ‘ Seeing that the sacrifice is for Indra, then why do two only at the morning pressing use as offering verses for the Prasthita (libations) verses manifestly addressed to Indra, namely the Hotr and the Brahmanacchansin: ‘This Soma drink for thee’ is the offering verse of the Hotr,! ‘O Indra, thee as a bull we’ is that of the Brahmanacchansin.? The others use (verses) to various deities ; how are their verses connected with Indra?’ The Maitraivaruna® uses as offering verse ‘ Mitra we hail’; ‘Varuna for the Soma drinking ’ (he says); whatever Pada contains (the word) ‘drink’ is a symbol of Indra; thereby he delights Indra. The Potr* uses as offering verse ‘O Maruts, in whose dwelling’; ‘ He is best protected of men’ (he says); the protector is Indra; this is a symbol of Indra ; thereby he delights Indra. ‘O Agni, bring hither the wives’ the Nestr &gt; uses as offering verse; ‘Tvastr to the Soma drinking’ (he says); Tvastr is Indra; this is a symbol of Indra; thereby he delights Indra. ‘To him whose food is the ox, whose food the cow’ the Agnidh® uses as offering verse ; ‘Soma-backed, the creator’ (he says); the creator is Indra; this is a symbol of Indra; thereby he delights Indra.</p>
+<p>“Come hither with those that move at dawn,</p>
+<p>The gods, ye that have excellent wealth,</p>
+<p>Indra and Agni, to the Soma drinking’; is the offering verse of the Achivaka,’ being in itself perfect. So are these verses to Indra; in that they are addressed to various deities, thereby he delights the other deities. In that they are in Gayatri, thereby they are connected with Agni; these three with them he obtains.</p>
+<p>vi. 11 (xxviii. 3). ‘There’ hath been pressed the divine Soma juice mingled with milk’ he recites at the midday for (the goblets) being filled, (verses) containing (the words) ‘ strong ’, ‘ drink ’, ‘ pressed’, and ‘ be drunk’ and so perfect a form. (The verses) which he recites are addressed to Indra; the sacrifice is connected with Indra; they are Tristubh verses which he recites;<sup id="fnref:p269-1"><a class="footnote-ref" href="#fn:p269-1">17</a></sup><sup id="fnref:p269-2"><a class="footnote-ref" href="#fn:p269-2">18</a></sup><sup id="fnref:p269-3"><a class="footnote-ref" href="#fn:p269-3">19</a></sup><sup id="fnref:p269-4"><a class="footnote-ref" href="#fn:p269-4">20</a></sup><sup id="fnref:p269-5"><a class="footnote-ref" href="#fn:p269-5">21</a></sup><sup id="fnref:p269-6"><a class="footnote-ref" href="#fn:p269-6">22</a></sup><sup id="fnref:p269-7"><a class="footnote-ref" href="#fn:p269-7">23</a></sup> the midday pressing is connected with the Tristubh. They say ‘Seeing that (the word) “be drunk” is a symbol of the third pressing, then why does he recite verses containing (the word) “be drunk” and why do they use such verses as offering verses?’ At the midday the gods become drunk as it were ; they also at the third pressing become drunk together ; therefore at the midday he recites (verses) containing the word ‘be drunk’ and they use such (verses) as offering verses. All of them at the midday use for the Prasthita libations ? verses manifestly addressed to Indra. Some use verses containing (the words) ‘penetrate towards’. The Hotr® uses as offering verse ‘Drink the Soma towards which O dread one thou hast penetrated’. The Maitravaruna ‘ uses as offering verse ‘ Drink it, thou that art impetuous, penetrating’. The Brahmanacchansin® uses as offering verses ‘Do thou drink as of old ; let it delight thee’. The Potr ° uses as offering verse ‘ Come hither ; Soma lover they call thee’. The Nestr’ uses as offering verse ‘Thine is this Soma; do thou come hither’, The Achavaka® uses as offering verse ‘For Indra the Soma draughts found aforetime’. The Agnidh ® uses as offering verse ‘ Filled is his cup; hail!’ Of these those contain (the words) ‘ penetrate towards’; Indra was not victorious at the morning pressing; with these (verses) he penetrated towards the midday pressing; in that he penetrated towards, therefore do these verses contain (the words) ‘penetrate towards’.</p>
+<p>vi. 12 (xxviii.4). ‘Come?! hither, O sons of strength’ he recites at the third pressing for (the goblet) being filled, (verses) containing (the words) ‘strong’, ‘drink’, ‘press’, and ‘be drunk’ and so perfect in form. They are addressed to Indra and the Rbhus. They say ‘Since they do not chant (verses) to the Rbhus, then why do they call it the Arbhava Pavamana?’ Prajapati as father having made immortal the Rbhus being mortal gave them a share in the third pressing; therefore they do not chant (verses) to the Rbhus, but they call it the Arbhava Pavamana. Further he says ‘Seeing that in the two first pressings he recites according to the metre, Gayatri verses at the morning pressing, Tristubhs at the midday pressing, then why does he recite Tristubh verses at the third pressing which is connected with the Jagati?’ 2 For the Prasthitas, see ACS. v. 6.19; OCS. ® RV. iii. 36.2; AGS. v. 5.19; OCS. vii. 17.</p>
+<p>vii. 17. 6-11; Caland and Henry, pp. 286, 10. AQS. inverts the order of the pre-</p>
+<p>287. ceding and this. 5 RY. vi. 17. 1: this and the next two contain * RV. iii, 82. 15; AQS. v. 5. 19; QOS. vii.</p>
+<p>forms of abdhi-trd AGS. v. 5. 19; OS. vii. 17. 11.</p>
+<p>17.5. Cf. GB. vii. 21. 1 For the filling of the goblets to RV. iv. 85<sup id="fnref:p270-1"><a class="footnote-ref" href="#fn:p270-1">24</a></sup><sup id="fnref:p270-2"><a class="footnote-ref" href="#fn:p270-2">25</a></sup><sup id="fnref:p270-3"><a class="footnote-ref" href="#fn:p270-3">26</a></sup><sup id="fnref:p270-4"><a class="footnote-ref" href="#fn:p270-4">27</a></sup> ‘The third pressing has the sap sucked out; the Tristubh metre is one with the sap not sucked out but full of pure juice; (therefore it serves) to make it full of sap’ should he reply; ‘Moreover he thus gives Indra a share in the pressing’. Further he says ‘Seeing that the third pressing is connected with Indra and the Rbhus, then why does he, the Hotr, alone at the third pressing use for the Prasthita libations? what is manifestly (a verse *) to Indra and the Rbhus “O Indra with the Rbhus, full of strength, the well blended”, while the others use (verses) to various deities, and how are these (verses) connected with Indra and the Rbhus’. The Maitravaruna ‘ uses as offering verse ‘O Indra and Varuna, drinkers of the pressed this pressed (juice)’; in ‘Your chariot the sacrifice for the enjoyment of the gods’ he mentions many ; that is a symbol of the Rbhus. The Bralhmanacchansin * uses as offering verse ‘ With Indra, O Brhaspati, drink the Soma’; in ‘ Let the drops well formed enter you’ he mentions many ; that is a symbol of the Rbhus. The Potr ® uses as offering verse ‘ May the steeds, swift speeding, bring you hither’; in ‘Swiftly leaping, come ye forward on their backs’ he mentions many; that is a symbol of the Rbhus. The Nestr? uses as offering verse ‘As at home come ye to us, swift to listen’; in ‘Come ye’ he mentions many; that is a symbol of the Rbhus. The Achavaka‘ uses as offering verse ‘O Indra and Visnu drink of this sweet drink’: in ‘The sweet Soma juices of you two have come’ he mentions many; that is a symbol of the Rbhus. The Agnidh® uses the offering verse ‘This praise to Jatavedas who doth deserve it ; in ‘ Like a chariot let us magnify with devotion’ he mentions many ; that is a symbol of the Rbhus. So are these verses addressed to Indra and the Rbhus. In that they are addressed to various deities, thereby he delights the other deities. In that they consist mainly of Jagati verses,!° and the third pressing is connected with the Jagati, verily (they serve) to make perfect the pressing.</p>
+<p>vi. 13 (xxviii. 5). Further he says ‘Seeing that some of the Hotr’s offices have litanies and others have no litanies, how are they all made by him to have litanies, and be equal and perfect?’ In that naming them together ! they call them Hotr’s offices, thereby are they equal. In that some of the Hotr’s offices have litanies and others not, thereby are they different. So they all become for him possessed of litanies, equal and perfect. Further<sup id="fnref:p271-1"><a class="footnote-ref" href="#fn:p271-1">28</a></sup><sup id="fnref:p271-2"><a class="footnote-ref" href="#fn:p271-2">29</a></sup><sup id="fnref:p271-3"><a class="footnote-ref" href="#fn:p271-3">30</a></sup><sup id="fnref:p271-4"><a class="footnote-ref" href="#fn:p271-4">31</a></sup> he says ‘The Hotrakas recite at the morning pressing and recite at the midday pressing ; how do they recite at the third pressing?’ ‘In that at the midday they recite two hymns apiece’, he should reply, ‘for that reason. Further he says ‘Seeing that the Hotr has two litanies, how have the Hotrakas two litanies?’ ‘In that they use as offering verses (verses) addressed to two deities’, he should reply, ‘ for that reason.’</p>
+<p>vi. 14 (xxviii. 6). Further he says ‘Seeing that these three Hotr’s offices are possessed of litanies, how have the others litanies?’ The Ajya is the litany of the Agnidh’s office, the Marutvatiya of the Potr’s, the Vai¢vadeva of the Nestr’s; these Hotr’s offices contain the characteristics accordingly.1 Further he says ‘Seeing that some Hotrakas have one direction only given to them, then why has the Potr two directions given, and the Nestr two??’ When the Gayatri yonder having become an eagle brought the Soma, Indra having cut off the litanies of these Hotyr’s offices gave them to the Hotr (saying) ‘You have called to me; you have known this’. The gods said ‘With speech let us strengthen these two Hotr’s offices’. Therefore have they two directions. By speech they strengthened the Agnidh’s office; therefore his offering verses are one verse larger. Further he says ‘ Sceing that the Maitraivaruna gives directions to the Hotr with ‘Let the Hotr say the offering verse; let the Hotr say the offering verse’, then why does he give directions with ‘Let the Hotr say the offering verse; let the Hotr say the offering verse’ to the Hotracansins who are not Hotrs?’ The Hotr is the breath ; all the priests are the breath; verily thus he says in effect ‘ Let breath say the offering verse; let breath say the offering verse’. Then he says ‘Is there a direction for the Udgiatrs, or is there not?’ ‘There is’ he should reply. In that the Pracastr, after muttering, says ‘Do ye chant’, this is their direction. Further he says ‘Is there a choosing‘ of the Achivika? Or not?’ ‘There is’ he should reply. In that the Adhvaryu says to him, ‘O Achavaka, say what is to be said by you’, this is the choice of him. Further he says ‘Seeing that at the third pressing the Maitravaruna recites (a litany) to Indra and Varuna, then why are the strophe and antistrophe addressed to Agni?’ With Agni as their head the gods smote away the Asuras from the litanies; therefore its strophe and antistrophe are addressed to Agni.’ Further he says ‘Seeing that the Brahmanacchansin recites (a litany) to Indra and Brhaspati at the third pressing,<sup id="fnref:p272-1"><a class="footnote-ref" href="#fn:p272-1">32</a></sup><sup id="fnref:p272-2"><a class="footnote-ref" href="#fn:p272-2">33</a></sup> and the Achivaka one to Indra and Visnu, how are their strophes and antistrophes addressed to Indra*?’ Indra drove away the Asuras from the litanies; he said ‘ With me who?’ With‘I’ and ‘I’ the deities followed after; in that Indra was the first to drive away, therefore their strophes and antistrophes are addressed to Indra; in that with ‘I’ and ‘I’ the deities followed after, therefore do they recite to various deities.</p>
+<p>vi. 15 (xxviii. 7). Further he says ‘Seeing that the third pressing is connected with the All-gods, then why are these hymns to Indra in Jagati recited as the commencement at the third pressing?’ ‘Verily laying hold of Indra by them they proceed’ he should reply. Moreover in that the third pressing is connected with the Jagati, it is for desire’ of the Jagati. Whatever metre is recited thereafter, it is all in the Jagati if these hymns to Indra in Jagati are recited as the commencement at the third pressing. Then at the end the Achavaka recites a hymn in Trisfubh ? ‘ With the rite’; the rite which is to be praised he refers to. ‘With sap’ (he says); sap is food ; (verily it serves) to win proper food. ‘With safe paths furthering us’ (he says); verily thus he recites for safety day by day. Further he says ‘Since the third pressing is connected with the Jagati, then why have they concluding verses in Tristubh?’ The Tristubh is strength; verily thus at the end they keep finding support in strength. ‘This speech of mine hath reached Indra, Varuna’ is that of the Maitravaruna ;* ‘ May Brhaspati protect us around behind’ that of the Brahmanacchansin ;* ‘Both have conquered’ is that of the Achavaka,® for they two are victorious; ‘They are not conquered, he is not conquered’ (he says), for neither of them has conquered.</p>
+<p>‘What time, O Visnu, with Indra ye did strive</p>
+<p>Then did ye two divide in three the thousand’ (he says). Indra and Visnu fought with the Asuras; having conquered, them they said ‘ Let us make an arrangement’. The Asuras said ‘Be it so’. Indra said ‘So much as Visnu three times traverses, so much be ours; let the rest be yours’. He traversed these worlds, then the Vedas, then speech.<sup id="fnref:p273-1"><a class="footnote-ref" href="#fn:p273-1">34</a></sup><sup id="fnref:p273-2"><a class="footnote-ref" href="#fn:p273-2">35</a></sup> They say ‘What is the thousand?’ ‘These worlds, these Vedas, moreover speech’ he should reply. ‘Did ye divide’ the Achaivaika repeats in the Ukthya, for he is then the last; the Hotr at the Agnistoma and the Atiratra, for he is then the last. ‘Should he repeat at the Sodacin? Or should he not repeat?’ ‘He should repeat’ they say ; ‘Why should he repeat in the other days and not at this?’ Therefore he should repeat.® vi. 16 (xxviii. 8). Further he says ‘Seeing that the third pressing is connected with the Naracansa, then why does the Achavaka at the end recite in the Cilpas verses without reference to the Naracansa.' The Naracansa (hymn) is a development; some seed is developed as it were; this is already developed and so propagated. Again the Naracansa hymn is soft and slipping; but the Achavaka is the last; (they think) ‘We shall establish it in something firm for the sake of firmness’. Therefore the Achavaka at the end in the Cilpas recites (verses) without reference to the Naracansa (thinking) ‘We shall establish it in something firm, for the sake of firmness ’.</p>
+<p>ADHYAYA IV</p>
+<p>The Sampata and other Iynms.</p>
+<p>vi. 17 (xxix. 1). The strophe of the next day they make the antistrophe, at the morning pressing ' for the continuity of the Ahina (sacrifice). Just as the one day. (rite) pressing, so the Ahina; just as the pressings of the one day (rite) as a pressing keep united, so the days of the Ahina keep united. In that they make the strophe of the next day the antistrophe at the morning pressing for the continuity of the Ahina, verily thus they continue the Ahina. The gods and the seers planned ‘ With what is the<sup id="fnref:p274-1"><a class="footnote-ref" href="#fn:p274-1">36</a></sup><sup id="fnref:p274-2"><a class="footnote-ref" href="#fn:p274-2">37</a></sup> the Pragithas the same,? the beginnings* the same, the hymns‘ the same. Indra is a house frequenter; where Indra goes first, then he returns again; verily (it serves) to secure Indra in the sacrifice.</p>
+<p>vi. 18 (xxix. 2). These Sampatas Vigvamitra first saw; them seen by Vicgvamitra Vamadeva created,! ‘Thee, O Indra with the thunderbolt’ ; ‘That which of ours Indra rejoiceth in and desireth’, and ‘How? of what Hotr hath he made great?’ To them he swiftly moved; in that he swiftly moved (samapatat), that is why the Sampatas have their name. Vigvamitra considered ‘The Sampatas which I saw Vamadeva has created; what hymns now can I create as counter Sampatas?’ He created these hymns as Sampatas their counterparts.? ‘Straightway on birth, the bull, the youngling,’ ‘Indra, breaker of citadels, overcame the Dasa with his beams,’ ‘This offering do thou make attain, ‘Thy comrades, Soma-loving, desire thee,‘ Ordering the bearer hath gone to the grandson of the daughter’, and ‘Like a carpenter, have I fashioned a thought.’ ‘Who alone is to be invoked by mortals’ Bharadvaja* (saw). ‘With sharp horns, like a terrible wild beast’, and ‘ Praises have been offered in desire of glory’ Vasistha‘* (saw). ‘To him the eager, the impetuous’ Nodhas* (saw). Having recited at the morning pressing the strophes of the six-day (rite), at the midday they recite the Ahina hymns. These are the Ahina hymns; ‘Let the true one come hither, the bounteous, he of the Soma lees’ the Maitravaruna ® (recites) containing (the word) ‘true’. ‘To him the cager, the impetuous’ (this hymn) containing (the word) ‘prayer’ in ‘To Indra the prayers most truly given’ and ‘O Indra, these prayers have the Gotamas made’ the Brihmanacchansin 7 recites. ‘Ordering the bearer’ (this hymn) containing (the word) ‘bearer’ in ‘They have produced the bearer’ the Achavaka * recites. They say ‘Why does the Achavaka recite this hymn containing (the word) “bearer” both in the days that go away and those that come up again?’<sup id="fnref:p275-1"><a class="footnote-ref" href="#fn:p275-1">38</a></sup><sup id="fnref:p275-2"><a class="footnote-ref" href="#fn:p275-2">39</a></sup><sup id="fnref:p275-3"><a class="footnote-ref" href="#fn:p275-3">40</a></sup><sup id="fnref:p275-4"><a class="footnote-ref" href="#fn:p275-4">41</a></sup><sup id="fnref:p275-5"><a class="footnote-ref" href="#fn:p275-5">42</a></sup><sup id="fnref:p275-6"><a class="footnote-ref" href="#fn:p275-6">43</a></sup><sup id="fnref:p275-7"><a class="footnote-ref" href="#fn:p275-7">44</a></sup><sup id="fnref:p275-8"><a class="footnote-ref" href="#fn:p275-8">45</a></sup> The knower of many Res is powerful; the hymn contains (the word) ‘bearer’; the bearer bears the yoke to which it is yoked. Therefore the Achavaka recites in both cases this hymn containing (the word) ‘ bearer’, both in the days that go away and in those that come up again. These are on five days, the Caturvinga, Abhijit, Visuvant, Vi¢vajit and Mahavrata; these days are Ahinas, for nothing in them is left out; these days go away without recurring ; therefore they recite them on these days. In that they recite them, (they hope) ‘ Let us obtain the worlds of heaven without defect, with all forms, with all perfection. In that they recite them, they invite Indra with them, like a bull to a cow. In that moreover they recite them, it is for the continuity of the Ahina; verily thus they continue the Ahina.</p>
+<p>vi. 19 (xxix. 3). These three Sampata (hymns) the Maitravaruna recites one by one day by day, alternating their order;' on the first day (he recites) ‘ Thee O Indra, with the thunderbolt’, on the second ‘That which of ours Indra rejoiceth in and desireth’, on the third ‘How? of what Hotr hath he made great?’ Three Sampatas the Brahmanacchansin recites one by one day by day, alternating their order,? on the first day ‘ Indra, breaker of citadels, overcame the Dasa with his beams’, on the second ‘Who alone is to be invited by mortals’, on the third ‘ With sharp horns, like a terrible wild beast’. Three Sathpatas the Achavaika recites one by one, day by day, alternating their order,’ on the first day ‘This offering do thou make attain’, on the second ‘Thy comrades, Soma-loving, desire thee’, on the third ‘Ordering the bearer hath gone to the grandson of the daughter’. These number nine; there are three to be recited every day;* these make up twelve; the year has twelve months; Prajapati is the year; the sacrifice is Prajapati; thus they obtain the year and Prajapati; thus they continue day by day to find support in the year, in Prajapati, in the sacrifice. Between them they should insert an insertion, Viraéj verses and verses® by<sup id="fnref:p276-1"><a class="footnote-ref" href="#fn:p276-1">46</a></sup><sup id="fnref:p276-2"><a class="footnote-ref" href="#fn:p276-2">47</a></sup><sup id="fnref:p276-3"><a class="footnote-ref" href="#fn:p276-3">48</a></sup><sup id="fnref:p276-4"><a class="footnote-ref" href="#fn:p276-4">49</a></sup><sup id="fnref:p276-5"><a class="footnote-ref" href="#fn:p276-5">50</a></sup><sup id="fnref:p276-6"><a class="footnote-ref" href="#fn:p276-6">51</a></sup> and verses by Parucchepa’ on the sixth. Morcover on those days which have great Stomas the Maitraivaruna® should insert ‘What friend of man to-day, god-loving?’, the Brahmanacchansin,® ‘He who hath been placed as it were in the forest delighting, and the Achivaka’ ‘Come hither, standing on thy chariot seat’. These are the insertions; by means of these insertions the gods, the seers, conquered the world of heaven. Verily thus also the sacrificers by these insertions conquer the world of heaven.</p>
+<p>vi. 20 (xxviii. 4) ‘Straightway on birth the bull, the youngling’ the Maitravaruna' recites day by day before the hymns. That hymn is heavenly ; by this hymn the gods conquered the world of heaven, by this the seers. Vorily thus also the sacrificers by this hymn conquer the world of heaven. It is by Vicvamitra; Vigvamitra was the friend of all; all becomes friendly to him who knows thus and to those for whom a Maitravaruna, knowing thus, recites this before the hymns day by day. It contains (the words) ‘ bull’ and ‘cattle’; (it serves) to win cattle. It is of five verses; the Pankti has five Padas; food is the Pankti; (it serves) to win proper food. ‘Praises have been offered in desire of glory’ the Brahmanacchansin ? recites day by day the hymn containing (the word) ‘praise’ and so perfect. This hymn is heavenly; by this hymn the gods conquered the world of heaven, by this the seers. Verily thus also the sacrificers by this hymn conquer the world of heaven. It is by Vasistha; by it Vasistha went to the dear abode of Indra, he conquered the highest world. He goes to the dear abode of Indra, he conquers the highest world who knows thus, It has six verses; the seasons are six ; (it serves) to win the seasons. He recites it after the Sampatas. Having obtained thus the world of heaven the sacrificers find support in this world. ‘Like a carpenter have I fashioned a thought’, the Achivaika? recites day by day, containing (the word) ‘ towards’ and a symbol of continuity. ‘ Pondering on the dear (days) to come’ (he says); the days to come are dear; verily thus they proceed pondering on, laying hold of, them. The world of heaven is to come as compared with this world ; verily thus he alludes to it. ‘I long to see the sages, with wisdom’ (he says), our seers who are departed are the sages ; verily thus he refersto them. It is by Vigvamitra; Vigvamitra was the friend of all; all becomes friendly to him who knows thus. That which he recites has no deity mentioned and is connected with<sup id="fnref:p277-1"><a class="footnote-ref" href="#fn:p277-1">52</a></sup><sup id="fnref:p277-2"><a class="footnote-ref" href="#fn:p277-2">53</a></sup><sup id="fnref:p277-3"><a class="footnote-ref" href="#fn:p277-3">54</a></sup> Prajapati. Prajapati is he whose name is not mentioned; (it serves) to obtain Prajipati. Once‘ he mentions Indra; thereby he departs not from the Indra form, It is in ten verses; the Virdj has ten syllables; the Viraj is food ; (it serves) to win food. As to its being of ten verses, the breaths are ten; verily thus they obtain the breaths, they place breaths in the body. He recites it after the Sampatas; verily thus having obtained the world of heaven, the sacrificers find support in this world.</p>
+<p>vi. 21 (xxix. 5). ‘Who, O Indra, him that hath thee as his wealth’, ‘ What newest of praises’, and ‘What hath not been wrought by him’ are the Pragathas? containing the word ‘who’ which are recited day by day at the beginning. Prajapati is Who; (verily they serve) to obtain Prajapati. Moreover in that they contain (the word) ‘who’ and who is food, (they serve) to win food. Moreover as to their containing (the word) ‘who’, day by day they praise employing the Ahina hymn, duly appeased, and it is by the Pragathas containing (the word) ‘who’ that they appease them. Appeased they bring them prosperity (ku); appeased they carry them towards the world of heaven. The beginnings of the hymns which they recite should be in Tristubh ; these some recite before the Pragathas, calling them inserted verses. That he should not do so. The Hotr is lordly power, the Hotracansins are the people; verily thus they would make the people refractory to the lordly power which is a confusion. He should know ‘These my hymn beginnings are Tristubhs’. Just as men set sail on an ocean so set they sail who perform the year or a twelve day (rite) ; just as men desiring to reach the other shore mount a ship well found,” so do they mount the Tristubhs. That metre having made them go to the world of heaven does not fail, for it is the strongest of all. He should not utter the call for these (verses) (thinking) ‘The metre is the same ; moreover let me not make them inserted verses.’ In that they recite these (verses), (they think) ‘Let us mount the hymns with the recognized beginnings of the hymns.’ In that they recite these (verses), verily with them they summon Indra, like a bull to the cow. Moreover in that they recite them, (it serves) for the continuity of the Ahina; verily thus they continue the Ahina.</p>
+<p>vi. 22 (xxix. 6). ‘O Indra drive away all our enemies in front’ the Maitravaruna ’ recites day by day before the hymns:<sup id="fnref:p278-1"><a class="footnote-ref" href="#fn:p278-1">55</a></sup><sup id="fnref:p278-2"><a class="footnote-ref" href="#fn:p278-2">56</a></sup></p>
+<p>‘Drive away those behind, O overpowering one,</p>
+<p>Drive away those to the north, O hero, those below to the south</p>
+<p>That we may delight in thy wide protection ’ (he says) ; it is a symbol of freedom from fear; for he desires as he proceeds freedom from fear. ‘Those yoked with prayer, I yoke with prayer’ the Brahmanacchansin? recites day by day ; in ‘I yoke’ it contains (the word) yoke, since the Ahina is yoked as it were; (therefore) it is a symbol of the Ahina. ‘To wide space thou leadest us after knowing’ the Achivaka® recites day by day; since the Ahina goes as it were, (the words) ‘Thou leadest after’ are a symbol of the Ahina; (the words) ‘Thou leadest’ are a symbol of the proceeding of the sacrificial session. These are recited day by day. They should conclude with the same verses;* Indra is a homegoer as regards their sacrifice ; as a bull to the cow, or as a cow to its well-known place of pasture, so does Indra come to their sacrifice. He should not conclude with the ‘ Prosperity let us invoke’ verse * the Ahina (hymn); the Ksatriya departs from his kingdom ; his rival he then summons.</p>
+<p>vi. 23 (xxix.7). Then follows the yoking and releasing of the Ahina (rite), with ' ‘He traversed the atmosphere’ he yokes; with ‘So Indra’ he releases; with ? ‘I of the two connected with Sarasvati’ and ‘Surely this of thee’ he yokes the Ahina ; with * ‘ Let us be thine, O god Varuna’ and ‘Chant yo’ he releases. He is worthy to weave the Ahina who knows how to yoke and to release it. In that they are yoked on the Caturvinga day is the yoking; in that they are released before the concluding Atiratra is the releasing. If on the Caturvinga day they were to conclude with (the verses) of the one day (rite), they would conclude the sacrifice, and would not make it an Ahina ; if they were again to conclude with the concluding verses of the Ahina, the sacrifice would perish, just as one wearied and not being released perishes. With both sets should they conclude.t That is as if one were to go a long journey unyoking from time to time; the sacrifice becomes continuous, and yet they release (it). He should not over-recite the Soma by<sup id="fnref:p279-1"><a class="footnote-ref" href="#fn:p279-1">57</a></sup><sup id="fnref:p279-2"><a class="footnote-ref" href="#fn:p279-2">58</a></sup><sup id="fnref:p279-3"><a class="footnote-ref" href="#fn:p279-3">59</a></sup><sup id="fnref:p279-4"><a class="footnote-ref" href="#fn:p279-4">60</a></sup><sup id="fnref:p279-5"><a class="footnote-ref" href="#fn:p279-5">61</a></sup> more than one or two verses at the two pressings®; when a Stoma is overrecited by many verses then come into existence long stretches of wild; he may use an unlimited number at the third pressing; the world of heaven is unlimited ; (it serves) to obtain the world of heaven. He grasps the Abhina continuous and firm who knowing thus performs the Ahina.</p>
+<p>vi, 24 (xxix. 8). The gods saw the cows in a cave; they sought to win them with the sacrifice; they obtained them with the sixth day. At the morning pressing with Nabhaka’s (hymn) they tore open (nabh) the cave ; in that they tore it open, verily thus they loosened it. On the third pressing having destroyed the cave with the Valakhilyas as the thunderbolt and (the verse) of one Pada as the hammer of speech, they drove out the cows. Verily thus also the sacrificers tear open the cave at the morning pressing with Nabhaka’s (hymn); in that they tcar it open, verily thus they loosen it. Therefore the Hotrakas at the morning pressing recite triplets! by Nabhaka. ‘When supporting the summits’, the Maitravaruna, ‘O Indra, ancient arc thine addresses’, the Brahmanacchansin ; ‘ The middle of conflicts’, the Achavaka. At the third pressing having destroyed the cave with the Valakhilyas as the thunderbolt and (the verse) of one Pada as the hammer of speech they obtain the cows. First he transposes by Padas? the six hymns of the Valakhilyas, by half verses the second time, by verses the third time. When transposing by Padas he should place (a verse) of one Pada in each Pragitha; that is the hammer of speech. There are five (verses) of one Pada; four from the tenth day, one from the Mahavrata. There are the Mahanaimni Padas of eight syllables; he should recite as many of these as he requires to complete; he should disregard the others. When transposing by half verses he should recite these (verses) of one Pada, and these eight-syllable Padas of the Mahanaémnis. When trans-<sup id="fnref:p280-1"><a class="footnote-ref" href="#fn:p280-1">62</a></sup><sup id="fnref:p280-2"><a class="footnote-ref" href="#fn:p280-2">63</a></sup><sup id="fnref:p280-3"><a class="footnote-ref" href="#fn:p280-3">64</a></sup><sup id="fnref:p280-4"><a class="footnote-ref" href="#fn:p280-4">65</a></sup> posing by verses, he should recite these (verses) of one Pada and these eight-syllable Padas of the Mahanémnis. In that he transposes for the first time the six hymns of the Valakhilyas, verily thus he transposes breath and speech; in that for the second time, thus he transposes eye and mind; in that for the third, thus he transposes ear and self. Thus is the desire in the transposition obtained, in the Valakhilyas as the thunderbolt, in (the verse) of one food as the hammer of speech, in the arrangement of the breaths. For the fourth time he recites the Pragithas without transposition ; the Pragithas are cattle; (they serve) to win cattle. He should not here insert (the verse) of one Pada; if he were to insert (the verse) of one Pada, by the hammer of speech he would strike off cattle from the sacrificer. If a man were to say to him then ‘ You have struck off cattle from the sacrificer, you have made him without cattle ’, it would certainly be so. Therefore he should not insert (the verse) of one Pada. He inverts the last two hymns; thisis their transposition. This to Saubala Sarpis Vatsi recited; he said ‘I have secured * the most abundant cattle in this sacrifice; not the least will come to me.’ To him he gave (fees) as to great priests. That recitation is rich in cattle and heavenly ; therefore he recites it.</p>
+<p>vi. 25 (xxix. 9), He mounts the difficult mounting; the explanation of this has been given.! In (a hymn) to Indra? should he mount for one desiring cattle; cattle are connected with Indra. It should be in Jagati; cattle are connected with the Jagati; it should be a great hymn; verily thus he establishes the sacrificer in most numerous cattle. In (a hymn) by Baru should he mount; it is a great hymn and in Jagati. In (a hymn) to Indra and Varuna ® should he mount for one desiring support. This Hotr’s office has these as deities, and has support in these; in that (the offering verse is) addressed to Indra and Varuna,‘ verily thus he establishes it in its own support as the end. As to (his mounting) in (a hymn) to Indra and Varuna, there is here a Nivid; by a Nivid are desires obtained. If he mounts in (a hymn) to Indra and Varuna, it should be in (a hymn) by Suparna. Thus is obtained the desire in (the hymn) to Indra and Varuna, in (the hymn) by Suparna.<sup id="fnref:p281-1"><a class="footnote-ref" href="#fn:p281-1">66</a></sup><sup id="fnref:p281-2"><a class="footnote-ref" href="#fn:p281-2">67</a></sup><sup id="fnref:p281-3"><a class="footnote-ref" href="#fn:p281-3">68</a></sup><sup id="fnref:p281-4"><a class="footnote-ref" href="#fn:p281-4">69</a></sup> Or should he not recite together?’ ‘He should recite together’ they say, ‘Why should he recite together on the other days and why not recite together on this?’ Or rather they say ‘He should not recite together. The sixth day is the world of heaven; the world of heaven is not w place where all meet; only certain ones meet in the world of heaven’. If he were to recite together, he would make it common; in that he does not recite together, it is a symbol of the world of heaven. Therefore he should not recite together. Again as to his not reciting together, the strophe is the body, the Valakhilyas the breaths; if he were to recite together, from these deities he would sever the breaths of the sacrificer; if one were to say of him then ‘From these two deities he has severed the breaths of the sacrificer; breath will leave him’, it would certainly be so. Therefore he should not recite together. If he should reflect ‘I have recited the Valakhilyas; let me recite together before the difficult mounting’, he should not on any account so desire. But if pride scizes him, let him recite many hundreds after the difficult mounting; therein is obtained that in desire of which he does so. The Valakhilyas are addressed to Indra; they have Padas of twelve syllables; therein is there obtained the desire that is in the Jagati (hymn) to Indra. Morcover there is this hymn to Indra and Varuna,’ and a closing verse for Indra and Varuna; therefore he should not recite together. They say ‘As is the Stotra, so the Castra; the Valakhilyas are recited transposed, is the Stotra transposed or not transposed?’ ‘Transposed’ he should reply, ‘A twelve-syllable within eight-syllable + (Padas).’ They say ‘As is the Castra, so the offering verse; three deities are praised, Agni, Indra, Varuna, but he uses (a verse) to Indra and Varuna as offering verse; how is it that Agni is not omitted?’ Varuna is Agni, this also is declared by a seer.’ ‘Since thou, O Agni, art born as Varuna’; thus in that he uses (a verse) to Indra and Varuna as offering verse, Agni is not omitted.</p>
+<p>ADHYAYA V</p>
+<p>The CGilpas.</p>
+<p>vi. 27 (xxx. 1). They recite the Cilpas.1 These are the works of art of the gods; in imitation of these works of art here is a work of art accomplished ; an elephant, a goblet, a garment, a gold object, a mule chariot are<sup id="fnref:p282-1"><a class="footnote-ref" href="#fn:p282-1">70</a></sup><sup id="fnref:p282-2"><a class="footnote-ref" href="#fn:p282-2">71</a></sup> works of art; a work of art is accomplished in him who knows thus. As to these ‘works of art’ (Castras), the Cilpas are a perfection of the self; verily by them the sacrificer perfects himself as composed of the metres. He recites the Nabhanedistha* (hymn) ; the Nabhanedistha (hymn) is seed; thus he pours seed; he recites it without mention (of the deity); without mention is seed secretly poured in the womb. He becomes mingled with seed: ‘ United with earth he sprinkled seed’ (he says); verily (it serves) to perfect seed. He recites it with the Naracgansa*® (hymn); man is offspring, praise speech ; verily thus he places speech in offspring, therefore offspring are born speaking. Some recite it before saying ‘Speech has its place in front’; others after saying ‘Speech has its place behind’; in the middle should he recite it; speech has its place in the middle; in a place nearer the end; speech is nearer the back as it were. It the Hotr having poured in seed form hands over to the Maitravaruna,‘ (saying) ‘Do thou provide the breaths for it’.</p>
+<p>vi. 28 (xxx. 2). He recites the Valakhilyas;! the Valakhilyas are the breaths; verily thus he provides breaths for him. He recites them transposed ; these breaths are transposed, expiration (linked) with inspiration, cross breathing with inspiration. He transposes by Padas the first two hymns, by half verses the second two, by verses the third two. In that he transposes the first two hymns, thus he transposes breath and speech; in that the second two, thus he transposes eye and mind; in that the third two, thus he transposes ear and self. Some transpose, putting Brhati verses and Satobrhati verses in twos together; then the desire that is in transposition is obtained, but Pragathas do not come about. He should transpose with intermingling ; thus are Pragathas produced. The Valakhilyas are to be Pragathas ; therefore should he transpose with intermingling; as to his intermingling, the Brhati is the body, the Satobrhati the breaths; he recites<sup id="fnref:p283-1"><a class="footnote-ref" href="#fn:p283-1">72</a></sup><sup id="fnref:p283-2"><a class="footnote-ref" href="#fn:p283-2">73</a></sup><sup id="fnref:p283-3"><a class="footnote-ref" href="#fn:p283-3">74</a></sup> the Brhati, it is the body, then the Satobrhati, it is the breaths; then the Brhati, then the Satobrhati; thus he continues to strengthen the body with the breaths around. Therefore should he transpose with intermingling. Again as to his intermingling, the Brhati is the body, the Satobrhati cattle; he recites the Brhati, it is the body, then the Satobrhati, it is cattle ; then the Brhati, then the Satobrhati; thus he continues to strengthen the body with cattle around. Therefore should he transpose with intermingling. He inverts the two!last hymns ;? this is their transposition. The Maitravaruna having made the breaths for it hands it over to the Brahmanacchansin (saying) ‘Do thou propagate it’.</p>
+<p>vi. 29 (xxx. 3). He recites the Sukirti! (hymn); the Sukirti hymn is a birthplace of the gods; thus he produces the sacrificer from the sacrifice as a divine birthplace. He recites the Vrsikapi? (hymn); the Vrsaikapi is the body; verily thus he makes a body forit. He recitesit with the sound 0; the sound o is food; thus to it on birth he gives food as the breast to a child. It is in Pankti verses; man is fivefold and arranged in five divisions, hair, skin, flesh, bone, marrow. As great as is man, so great does he make the sacrificer. Having produced him the Brahmanacchansin hands him over to the Achivaka (saying) ‘Do thou fashion a support for him’.</p>
+<p>vi. 80 (xxx. 4). He recites the Evayamarut ! (hymn); the Evayaémarut (hymn) is a support; verily thus he makes a support for him. It he recites with the sound 0; the sound o is food; verily thus he places food in him. It is in Jagati or Atijagati; all the world is connected with the Jagati or Atijagati. It is addressed to the Maruts; the Maruts are waters, food is water; verily thus in order he places proper food in him. These they call the accompanying (hymns), the Nabhanedistha, the Valakhilyas, the Vrsikapi, the Evayamarut. These he should recite together or not recite together; if he recites them separately; that would be as if one were to divide in two a man or seed; therefore he should recite them together or not recite them together. Bulila Agvatara Agvi being Hotr at the Vigvajit meditated ‘Of these Cilpas two are liable to be performed at the midday in the Vicvajit in the year (rite); come, let me here have recited the Evayémarut (hymn)’. He then had recited the hymn. When it was being recited thus, Gaucla came up; he said ‘O Hoty, how is that your (astra is wandering without a wheel’. ‘What has happened’ (he 2 AB. vi. 24. 15. 2 RV. x. 86. See ACS. viii. 3. 4-6; GGS. xii.<sup id="fnref:p284-1"><a class="footnote-ref" href="#fn:p284-1">75</a></sup><sup id="fnref:p284-2"><a class="footnote-ref" href="#fn:p284-2">76</a></sup> replied). ‘The Evayamarut is being recited further on’;* he replied, ‘ the midday is connected with Indra; why do you seek to draw Indra away from the midday?’ ‘I do not seek to draw Indra away from the midday; he said. ‘But this text is not appropriate for the midday ; it is Jagati or Atijagati; all this is connected with the Jagati or Atijagati; it also is addressed to the Maruts; do not recite it’ (he replied). He said ‘Stop, O Achavaka’; then he sought instruction from him.’ He said ‘ Let him recite (a hymn) to Indra‘ with a reference to Visnu; then do thou, O Hotr, after the inserted verse to Rudra‘ and before (the hymn) to the Maruts insert this (Evayamarut) hymn. He caused the recitation to be made so; now to-day it is thus performed.° vi, 81 (xxx. 5). They say’ ‘Seeing that in the Vigvajit, in the Atiratra form,’? and so on the sixth day the sacrifice comes into order, the generation of the sacrificer comes into order, how is it that here, while the Nabhanedistha hymn is not recited, the Maitravaruna recites the Valakhilyis; they are the breaths; sced comes first and then breath. So the Brahmanacchahsin while the Nabhanedistha is not recited, he recites the Vrsikapi; it is the body; sced is first, then the body ; how then is the sacrificer produced? How are the breaths not confused?’ ‘By means of the whole sacrificial rite they prepare the sacrificer; like an embryo in the womb, so he lies growing. Not at once in the beginning does it come into being whole; separately each member comes into being as it comes into being’ (is the reply). If they perform all on the same day, the sacrifice comes into order, the generation of the sacrificer comes into order. Moreover the Hotr recites at the third pressing the Evayamarut (hymn); verily thus at the end he establishes him in a support.</p>
+<p>vi. 32 (xxx. 6). When the metres had been obtained by the sixth day the sap poured over; Prajapati was afraid ‘This sap of the metres going away<sup id="fnref:p285-1"><a class="footnote-ref" href="#fn:p285-1">77</a></sup><sup id="fnref:p285-2"><a class="footnote-ref" href="#fn:p285-2">78</a></sup><sup id="fnref:p285-3"><a class="footnote-ref" href="#fn:p285-3">79</a></sup><sup id="fnref:p285-4"><a class="footnote-ref" href="#fn:p285-4">80</a></sup><sup id="fnref:p285-5"><a class="footnote-ref" href="#fn:p285-5">81</a></sup><sup id="fnref:p285-6"><a class="footnote-ref" href="#fn:p285-6">82</a></sup><sup id="fnref:p285-7"><a class="footnote-ref" href="#fn:p285-7">83</a></sup> will go over the worlds. It he grasped around from above with the metres, that of the Gayatri with the Naracansi, that of the Tristubh with the Raibhi, that of the Jagati with the Pariksiti, that of the Anustubh with the Karavya. Thus he placed again the sap in the metres. He sacrifices with metres full of sap, with metres full of sap he extends the sacrifice who knows thus. He recites the Naracansi (verses)'; men are offspring, praise is speech ; verily thus he places speech in offspring; therefore offspring here are born speaking (for him), who knows thus. As to the Naragaasis, by reciting the gods and the seers went to the world of heaven; verily thus also the sacrificers by reciting go to the world of heaven. These he recites taking apart,’ as (he recites) the Vrsikapi (hymn); for it is connected with the Vrsikapi; thus it follows the rule of the Vrsikapi. In them he should not say the sound 0; he should accent specially,* for it is their sound 0. He recites the Raibhi (verses)*; the gods and the seers making a noise went to the world of heaven; verily thus the sacrificers making a noise go to the world of heaven. These he recites taking apart, like the Vrsakapi, for it is connected with the Vrsékapi; thus it follows the rule of the Vrsékapi. In them he should not say the sound 0; he should accent specially, for it is their sound o. He recites the Pariksit® (verses); Pariksit is Agni, for Agni dwells around (puri kselz) these creatures; for round Agni these creatures dwell; he attains union and identity of form and world with Agni who knows thus. As to these being Pariksit (verses), Pariksit is the year, for the year dwells round these creatures, for round the year these creatures dwell. He attains union and identity of form and world with the year who knows thus. These he recites taking apart, like the Vrsakapi, for it is connected with the Vrsékapi; thus it follows the rule of the Vysikapi. In them he should not say the sound 0; he should accent specially, for it is their sound o. He recites the Karavya® (verses). Whatever good thing they did, the gods obtained with the Karavyas; verily thus also the sacrificers obtain with the Karavyas whatever good thing they do. These<sup id="fnref:p286-1"><a class="footnote-ref" href="#fn:p286-1">84</a></sup><sup id="fnref:p286-2"><a class="footnote-ref" href="#fn:p286-2">85</a></sup><sup id="fnref:p286-3"><a class="footnote-ref" href="#fn:p286-3">86</a></sup><sup id="fnref:p286-4"><a class="footnote-ref" href="#fn:p286-4">87</a></sup><sup id="fnref:p286-5"><a class="footnote-ref" href="#fn:p286-5">88</a></sup> he recites taking apart, like the Vrsakapi, for it is connected with the Vrsaikapi; thus it follows the rule of the Vrsikapi. In them he should not say the sound 0; he should accent specially, for it is their sound 0. He recites the orderings of the quarters;’ verily thus he puts in order the quarters; five he recites; these quarters are five, four transverse, one upwards. In these he should not say the sound 9, nor should he accent specially * (thinking) ‘ Let me not make to move these quarters’. These he recites by half-verses, for support. He recites the man-ordering (verses) ; ® the man-ordering (verses) are offspring; verily thus having put in order the quarters he establishes offspring in them. In these he should not say the sound o nor accent specially (thinking) ‘Let me not make to move these offspring’. These he recites by half-verses, for support. He recites the Indragathas '°; by the singing against them of the Indragithas, the gods overpowered the Asuras; verily thus also the sacrificers by singing the Indragithaés against the hated rival overpower him. By half-verses he recites these, for support.</p>
+<p>vi. 33 (xxx. 7). He recites the prattle of Aitaca!; Aitaca, the sage, saw the life of Agni ; ‘the unwearied part of the sacrifice’ say some. He said to his sons ‘My boys, I have seen the life of Agni; I shall chatter it ; whatever I say do not disregard’. He began ‘ These horses float up to Pratipa Pritisatvana’; (his son) Abhyagni Aitaciyana, having come, arriving at a wrong moment, seized his mouth (saying) ‘ Our father has become out of his mind’. He said to him ‘Go hence; thou hast been a sluggard in spoiling my speech ; I was about to make the cow of a hundred (years of) life, man of a thousand (years of) life; worst of all do I make thine offspring since thou here hast fastened on me’. Therefore they say ‘The Abhyagnis Aitagayanas are the least of the Aurvas’. Some recite it of longer length; he should not prevent it; ‘Recite as much as is desired’ he should say; the prattle of Aitagapa is life; verily thus he prolongs the life of the sacrificer who knows thus. 4s to there being the prattle of Aitaga; the prattle of Aitaga is the sap of the metres; verily thus he places sap in the metres. He sacrifices with metres full of sap and with metres full of sap he extends the sacrifice who knows thus. Again as to the prattle of Aitaga; the 7 AV. xx, 128. 1-5; RVKh. v. 12; QOS. xii. and 15 occur in GOS, xii. 15.5; 16. 1.</p>
+<p>20. 2.1, 8, 2, 4, 5. 1 AV. xx. 129.1 seg. See KB. xxx. 5; Vait.<sup id="fnref:p287-1"><a class="footnote-ref" href="#fn:p287-1">89</a></sup><sup id="fnref:p287-2"><a class="footnote-ref" href="#fn:p287-2">90</a></sup><sup id="fnref:p287-3"><a class="footnote-ref" href="#fn:p287-3">91</a></sup> prattle of Aitaca is freedom from exhaustion and unfailingness ; (he thinks) ‘Let there be freedom from exhaustion in my sacrifice, unfailingness in my sacrifice’. He recites the prattle of Aitaga, taking it by Padas, like a Nivid. He says om with the last Pada as in the case of a Nivid. He recites the riddle verses.2 The gods having confounded the Asuras with the riddles overcame them; verily thus also the sacrificers having confounded the hated rival with the riddles overcome him. These he recites by half verses, for support. He recites the Ajijfiasenya (verses) ;* by means of the Ajijiaseny&amp; verses the gods recognizing the Asuras overcame them ; verily thus also the sacrificers by means of the Ajijfiasenya (verses) recognizing the hated rival overcome him. These he recites by half verses, for support. He recites the Pratiradha;* by the Pratiradha the gods overpowered the Asuras and overcame them; verily thus also the sacrificers overpower the hated rival and overcome him. He recites the Ativada ;° by means of the Ativada the gods outspoke the Asuras and overcame them ; verily thus also by means of the Ativada the sacrificers outspeak the hated rival and overcome him. These by half verses he recites, for support.</p>
+<p>vi. 84 (xxx. 8). He recites the Devanitha ;! the Adityas and Aiigirases disputed as to the world of heaven. ‘ We shall go first, we’. The Aigirases first saw the Soma pressing on the next day for the world of heaven. They dispatched Agni—Agni is one of the Aigirases—(saying) ‘Go, tell the Adityas of our pressing to-morrow for the world of heaven’, The Adityas having seen Agni saw the pressing on the same day for the world of heaven. To them he said on his arrival ‘ We announce to you the pressing to-morrow for the world of heaven’. They said ‘ But we announce to thee the pressing on this day for the world of heaven ; with thee for Hotr we shall go to the world of heaven’. ‘Be it so’ he said and returned with his reply. They said ‘ Didst thou announce?’ ‘I announced’ he replied; ‘moreover they gave me a reply’. ‘No: surely thou didst not respond ?’ (they said). ‘I did respond’ he replied; ‘With fame he? approaches who approaches with the priestly function ; if one were to refuse him, he would<sup id="fnref:p288-1"><a class="footnote-ref" href="#fn:p288-1">92</a></sup><sup id="fnref:p288-2"><a class="footnote-ref" href="#fn:p288-2">93</a></sup><sup id="fnref:p288-3"><a class="footnote-ref" href="#fn:p288-3">94</a></sup> refuse fame; therefore I did not refuse’. If one desire to refuse (to officiate at a sacrifice) on account of (another) sacrifice? should he refuse it. But if (the offerer) is one for whom it is not suitable to sacrifice, spontancous refusal is appropriate.</p>
+<p>vi. 35 (xxx. 9). The Aiigirases sacrificed for the Adityas ; to them as sacrificing for them, they gave this earth full of fees ; being accepted it caused them to burn; they cast her away; she becoming a lioness with gaping jaws assailed men. Of her as she burned came forth thin fissures which are now upon her ; aforetime she was all even, as it were. Therefore they say ‘He shall not accept a gift laid aside’, (thinking) ‘Let it not, being pierced with heat, pierce me with heat.’ But if he should accept it, he should give it to a hated rival; he is ruined. Now as to yonder sun: he having tuken the form of a white horse with its body bound with a horse halter went (to them) (saying) ‘This we bring (as a fec) for you.’ Thus is the Devanitha' recited, _</p>
+<p>‘The Adityas, O singer, brought a fee to the Angirases;</p>
+<p>This, O singer, they did not approach ’; for they did not approach the (earth).</p>
+<p>‘But this, O singer, they did approach ’ for they did approach yonder (sun).</p>
+<p>‘This, O singer, they did not accept,’ for they did not accept this (earth).</p>
+<p>‘But this, O singer, they did accept,’ for they did accept yonder (sun).<sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">95</a></sup><sup id="fnref:p289-2"><a class="footnote-ref" href="#fn:p289-2">96</a></sup><sup id="fnref:p289-3"><a class="footnote-ref" href="#fn:p289-3">97</a></sup> Verily thus they sought acceptance of their gift.</p>
+<p>‘This gift, great and broad,</p>
+<p>Let the gods give as a boon,</p>
+<p>Let that be pleasing to you,</p>
+<p>Given be it day by day,</p>
+<p>Do ye accept it.’ Verily thus they accepted * it. He recites this Devanitha taking it by Padas like a Nivid ; he says om with its last Pada as in the case of a Nivid.</p>
+<p>vi. 36 (xxx.10). He recites the Bhatechads'; by means of the Bhutechads the gods assailed the Asuras with battle and with craft. The gods, having obscured by the Bhitechads the might of the Asuras, overcame them ; verily thus the sacrificers having obscured by the Bhiitechads the mightof the hated rival overcame him. These he recites by half verses, for support. He recites the Ahanasya (verses) ;? from this organ is sced poured, from seed offspring are Lorn; verily thus he secures propagation. Ten he recites; the Viraj has ten syllables ; the Viraj is food; from food is seed poured ; from seed offspring are born ; verily thus he secures propagation. In them he inserts the sound 0; the sound o is food; from food is seed poured, from seed offspring are born; verily thus he secures propagation. In ‘I have celebrated Dadhikravan’ he recites the Dadhikra (verse) ;? Dadhikra is the divine filter; herein he has said a speech full of impurity ; thus speech he purifies with the divine filter. It is in Anustubh ; the Anustubh is speech ; thus with its own metre he purifies speech. In ‘The most sweet draughts are pressed ’ he recites (verses) to Soma, the purifying ;* (verses) to Soma, the purifying are a divine filter; herein he has said a speech full of impurity ; thus with the divine filter he purifies speech. They are in Anustubh ; the Anustubh is speech ; verily thus with its own metre he purifies speech. In ‘The drop hath mounted Ancgumati’ he recites a triplet to Indra and Brhaspati ;°</p>
+<p>‘The hosts, godless, as they attacked,</p>
+<p>With Brhaspati to aid, Indra overwhelmed ’<sup id="fnref:p290-1"><a class="footnote-ref" href="#fn:p290-1">98</a></sup><sup id="fnref:p290-2"><a class="footnote-ref" href="#fn:p290-2">99</a></sup><sup id="fnref:p290-3"><a class="footnote-ref" href="#fn:p290-3">100</a></sup> (he says); the Asura folk were rebellious towards the gods; Indra with Brhaspati as companion smote away the Asura hue when attacking; verily thus also the sacrificers by means of Indra and Brhaspati as aid smite away the Asura hue when attackiny. They say ‘Should he recite together® on the sixth day.’ Or should he not recite together?’ ‘He should recite together’ they say, ‘why should he recite together on the other days and not recite together on this?’ Or rather they say ‘He should not recite together ; the sixth day is the world of heaven; the world of heaven is not a place where all meet; only certain people meet in that world. If he were to recite together, he would make it common, In that he does not recite together, that is a symbol of the world of heaven ; therefore he should not recite tovether, Avain as to his not reciting together; the litanies here are the Nabhinedistha, the Valakhilyés, the Vrsikapi and the Evayamarut ; if he were to recite together, he would loose the desire that is in these. The Vrsikapi is connected with Indra; the prattle of Aitaca is all the metres; herein is the desire obtained which is in (the hymn) in Jagati to Indra; moreover the hymn is addressed to Indra and Brhaspati; the concluding verse is addressed to {ndra and Brhaspati ; therefore he should not recite tovether. § With the normal form, RV. i,57; AB. iii, 7 Ie, RV, viii. 96 (n. 5),</p>
+<p>50, This explains Vait, xxii. 39 which —* Cf, above AB. vi. 26.</p>
+<p>Caland has not identified,</p>
+<p>SUPPLEMENTARY MATTER AND THE RAsastyva.</p>
+<p>ADHYAYA I</p>
+<p>The Division of the Sacrificial Animal. vii. 1 (xxxi.1). Now! regarding the division of the sacrificial animal; we</p>
+<p><em>Scan pages 262–291 of the <a href="https://archive.org/details/in.ernet.dli.2015.236624">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p262-1">
+<p>For the activity of the Gravastut see KB. 881, 882; Cf. Lévi, La doctrine du sacrifice, xxix. 1; his part is described in full in pp. 142, 148. [Skt.] v. 12; GOS. vii. 15. His special ? A place according to Siyana: Aufrecht Arbuda hymn is RV. x. 94 with x 76 supplies yajie ; a man, BR, and x. 175 before the last verse; these ° Apinahyus is a wholly anomalous and inare preceded by RV. i. 24. 8; v. 81. 1; correct form ; probably merely a blunder. viii. 81. 1; 1.1; Eggeling, [Skt.] xxvi. vi. 2.3 Ie. of the Pavamin! verses which</p>
+<p>he is to use.&#160;<a class="footnote-backref" href="#fnref:p262-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-1">
+<p>For the Subrahmanya formula see CB. iii. Caland and Henry, L’Agnistoma, pp. 65</p>
+<p>8. 4. 17 seq.; TA. i, 12. 8,4; LOS. i. 8; seq. ; Oertel, [Skt.] xviii. 34.&#160;<a class="footnote-backref" href="#fnref:p263-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-1">
+<p>‘Eldest’ Sayana and Haug, but ‘tallest’ ‘ For this Séyana cites TS. vi. 5. 8. 6. Cf.</p>
+<p>above gives a reply to the question of the also QB. iv. 4. 2.17; O(S. viii. 5, 3, 4.</p>
+<p>use of the Utkara. 1 This chapter merely gives explanations of&#160;<a class="footnote-backref" href="#fnref:p264-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-2">
+<p>For the omission of the anuvagathdra see the origin of the several Qastras of the</p>
+<p>[Skt.] v. 5. 21. three Hotrakas. ? The point is that the Gastras of the Hotrakas not be done at the other pressings because are made up at the morning pressing of -_ the Stotras there (Prstha and Uktha) do the Stotriya (taken from the correspond- not from day to day remain in the same ing three Ajya Simans) and as Anurapa ritual form. The idea occurs in AB. vi. the Stotriya of the next day. This can- 17, See [Skt.] vii. 2.2 seg. Cf. GB. vii. 11.&#160;<a class="footnote-backref" href="#fnref:p264-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-1">
+<p>Aufrecht with Siyana and Haug and the !I.e. after the Stotriyas and Anuripas of Anand. ed. read tatsthandni : Weber AB. vi. 5 in sacrifices of a series of days. (Ind, Stud. ix. 295) suggests the alteration 2 RV. i. 90. 1; [Skt.] vii. 2. 10; [Skt.] xii. 2.14. tasthandni, quoting the precise parallel [Skt.] RV. i. 7. 10; [Skt.] vii. 2. 10. with yad in QB. xii. 5. 1. 1-8, but thisis * RV. vii. 94. 10; [Skt.] vii. 2. 10. Cf. [Skt.] no doubt wrong: cf. Eggeling, [Skt.] xii. 2. 19. xxvi, 242, n. 1; KB. xxvi.8: etatsthdne vi. 7. ' RV. vii. 66. 9. +e» asydya, 2 RV. viii. 14. 7-9,&#160;<a class="footnote-backref" href="#fnref:p266-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-1">
+<p>RV. viii. 38, 10. midday pressing the same (RV. vii. 28, 6).&#160;<a class="footnote-backref" href="#fnref:p267-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-2">
+<p>Te. at the two Savanas of morning and ‘ Viz. RV. vii. 84.1; x. 438.1; vi. 69.1; see</p>
+<p>midday ho uses the same concluding [Skt.] viii. 2.16; 8.84; 4. 8.</p>
+<p>verse (the plural being prayogabahutvd- [Skt.] The sense as taken by Sayana and Haug</p>
+<p>pekgam) they are RV. vii. 66. 9 and iv. 16. seems that meant; cf. AB. vi. 23. 10 for&#160;<a class="footnote-backref" href="#fnref:p267-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-3">
+<p>(cf. AB. vi. 28). See [Skt.] v. 10. 28; the same use : Weber (Ind. Stud. ix. 296)</p>
+<p>16.1; vi. 18. 5. objects on grammatical grounds to the&#160;<a class="footnote-backref" href="#fnref:p267-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-4">
+<p>RV. viii. 88. 10 and vii. 94.9; RV. ii. 11. wording and prefers the normal ‘He&#160;<a class="footnote-backref" href="#fnref:p267-4" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-5">
+<p>(AB. vi. 23) and iii, 80. 22 are those should use one or two verses, but not</p>
+<p>for the Ahina and Ekiha respectively. over recite the Stoma’; but this is really&#160;<a class="footnote-backref" href="#fnref:p267-5" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-6">
+<p>This means that at the morning pressing he not consistent with the context in vi. 28</p>
+<p>used different verses in the Ekaha and and [Skt.] vii. 18. 2 expressly says that</p>
+<p>Ahina (RV. viii. 98.8; 14. 9), but at the there is atigazsana in one or two verses.&#160;<a class="footnote-backref" href="#fnref:p267-6" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-1">
+<p>This chapter, in part, like KB. xxviii. 2and nine is small; or defective.&#160;<a class="footnote-backref" href="#fnref:p268-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-2">
+<p>deals with the Maitravaruna’s recita- ° I.e. at the Prasthita offering ; see [Skt.] v.</p>
+<p>tions at the three pressings, which are 5. 15-18; [Skt.] vii. 4. 2-10; Caland and</p>
+<p>RV. i. 16 [Skt.] v. 5. 14), vii. 21, and iv. Henry, L’ Agnistoma, pp. 209, 211, 212.&#160;<a class="footnote-backref" href="#fnref:p268-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-3">
+<p>complete in each case as against the ‘ Sdyana treats this as if it were antariksalokad</p>
+<p>alternative of sets of seven verses. dhi: the world meant is in his view the&#160;<a class="footnote-backref" href="#fnref:p268-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-4">
+<p>The argument is that as ten is the norm, ndkaprstha.&#160;<a class="footnote-backref" href="#fnref:p268-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-5">
+<p>[#.0., as]&#160;<a class="footnote-backref" href="#fnref:p268-5" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-1">
+<p>RV. viii. 65. 8; [Skt.] v. 5.18; [Skt.] vii. 4. vi. 11. 1 This chapter gives the hymn for the</p>
+<p>8. Of. KB. xxviii. 8; GB. vii. 20. filling of the goblets and the Prasthita&#160;<a class="footnote-backref" href="#fnref:p269-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-2">
+<p>RV. iii. 40. 1 3_AQS. v. 5. 18; [Skt.] vii. 4. 7. libations ; forthe formersee [Skt.] v. 5. 14;&#160;<a class="footnote-backref" href="#fnref:p269-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-3">
+<p>RV. i. 28. 4; [Skt.] v. 5. 18; [Skt.] vii. 4. 6. 13.11; [Skt.] vii. 17.8; it is merely alluded&#160;<a class="footnote-backref" href="#fnref:p269-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-4">
+<p>RV. i. 86.1; [Skt.] v. 5. 18; [Skt.] vii. 4. 8. to in KB, xxix.2. The hymn is RV. vii.&#160;<a class="footnote-backref" href="#fnref:p269-4" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-5">
+<p>RV. i. 22.9; [Skt.] vy. 5. 18; [Skt.] vii. 4. 9, 21: the word gorjika is quite uncertain;&#160;<a class="footnote-backref" href="#fnref:p269-5" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-6">
+<p>RY. viii. 48. 11; [Skt.] v. 5. 18; [Skt.] vii. ‘dont la fléche est la vache’ is Caland and</p>
+<p>4. 10. Henry’s rendering L’ Agnistoma, p. 284.&#160;<a class="footnote-backref" href="#fnref:p269-6" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-7">
+<p>RV. viii. 88.7; [Skt.] v. 7.6; QOS. vii. 7.2.&#160;<a class="footnote-backref" href="#fnref:p269-7" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-1">
+<p>RV. vi. 17.2; [Skt.] v. 5.18; [Skt.] vii. 17.6. see [Skt.] v. 5. 14; [Skt.] viii. 2.8 ; Caland&#160;<a class="footnote-backref" href="#fnref:p270-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-2">
+<p>RV. vi. 17.8; [Skt.] v. 5. 19; QOS. vii. 17. 7. and Henry, L’Agnistoma, pp. 845, 346.&#160;<a class="footnote-backref" href="#fnref:p270-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-3">
+<p>RV. i. 104.9; [Skt.] v. 5.19; [Skt.] vii. 17.8. It is merely referred to in KB. xxx. 1.&#160;<a class="footnote-backref" href="#fnref:p270-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-4">
+<p>RV. iii. 85.6; [Skt.] v. 5.19; [Skt.] vii. 17. 9. Cf. GB. vii. 22.&#160;<a class="footnote-backref" href="#fnref:p270-4" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-1">
+<p>For the Prasthita libations see [Skt.] v. 5. [Skt.] RV. i. 85.6; [Skt.] v. 5. 19; [Skt.] viii. 2. 8,</p>
+<p>19; OS. viii.2.4-12; Calandand Henry, 7 RV. ii. 86. 3; [Skt.] v.5. 19; OS. viii. 2. 9.</p>
+<p>pp. 346-849, _ [Skt.] RV. vi. 69. 7; [Skt.] v. 5. 19; QOS. viii.&#160;<a class="footnote-backref" href="#fnref:p271-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-2">
+<p>RV. iii. 60.5; [Skt.] v. 5,19; GOS. viii, 2. 5. 2. 10.&#160;<a class="footnote-backref" href="#fnref:p271-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-3">
+<p>RV. vi. 68. 10; [Skt.] v. 5. 19; COS. viii °° RV. i941; [Skt.] v. 5. 19; [Skt.] viii. 2. 11.</p>
+<p>2. 6. 10 Weber compares praya in [Skt.] vii. 26. 6.&#160;<a class="footnote-backref" href="#fnref:p271-3" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-4">
+<p>RV. iv. 50. 10; [Skt.] v. 5, 19; [Skt.] viii, 1 Weber (Ind. Stud. ix, 298) suggests as an</p>
+<p>2.7, alternative ‘ iibereinstimmend ’.&#160;<a class="footnote-backref" href="#fnref:p271-4" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-1">
+<p>The offering verses of the three priests con- * The Agnidh has an extra verse RV. iii. 6.</p>
+<p>tain references to Agni, the Maruts, and 9; [Skt.] v. 19.7; [Skt.] viii. 5. 1.</p>
+<p>the All-gods., 4 There is no formal Pravara ; see [Skt.] v.&#160;<a class="footnote-backref" href="#fnref:p272-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-2">
+<p>Iie. at the Rtuyajas of the twelve Praisas, 3. 12.</p>
+<p>the Potr number 2 and 8, the Nestr 3and 5 RV. vii. 82 and 84 are the (astra; vii. 16.</p>
+<p>Y. The text is given in full in Schefte- 16-18; 19-21 are the Stotriya and</p>
+<p>lowitz, Die Apokryphen des Rgveda, as v. 7. Anuripa.&#160;<a class="footnote-backref" href="#fnref:p272-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-1">
+<p>RV. i. 57; x. 68 and 48 are the Castra ; viii. mitrakrtyd in AB, iii. 4. 6 is not probably 21. 1-2; 9-10 are the Stotriya and a parallel, but dhdyaskdmyd occurs in a Anuripa of the Brahmanacchansin ; ii. Kanva passage of the QB., cited by 13; vii. 100; i. 156; vi. 69; and viii. Eggeling, [Skt.] xxvi. 42, n. 2. 98. 7-9; 13. 4-6 are the verses of the 2 RV. vi. 69, Achavika referred to. All these arethe [Skt.] RV. vii. 84. 5. Qastras of the Hotrakas at the third ‘4 RV. x. 43. 11 (not 42,11 as Haug, the last pressing in the Ukthya; see [Skt.] vi. hymn being x. 48). 1. 2; [Skt.] ix. 1-4; AB. iii. 49, 50. 5 RV. vi. 69. 8; cf. OB. iii. 8. 1.18; Eggeling,&#160;<a class="footnote-backref" href="#fnref:p273-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-2">
+<p>Cf. KB. xxx. 2, 8 and see also Vait. xxxii. 85, [Skt.] xxvi, 62, n. 2. The form jagatkaémyaé is very abnormal; same, let us continue the sacrifice; they saw this similarity in the sacrifice,&#160;<a class="footnote-backref" href="#fnref:p273-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-1">
+<p>The last four syllables are repeated ; see</p>
+<p>needs no further aid and as the Achavika [Skt.] vii. 1, 12,</p>
+<p>is late in the ritual it is developed when</p>
+<p>it reaches him. Secondly the hymn is&#160;<a class="footnote-backref" href="#fnref:p274-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-2">
+<p>Saiyana explains the term Naracahsa as praise of men like the Rbhus or Angi-</p>
+<p>soft and so a bad ending. Tho term rases. In vi. 82 the N&amp;rigatsi verses</p>
+<p>Naracansa occurs in yet another use of</p>
+<p>the cups of the libations (Caland and (Danastutis) are mentioned. Cf. however the Naragansa hymn, RV. x. 62 in</p>
+<p>Henry, L’Agnistoma, p. 220: the con-</p>
+<p>nexion with Naracansa and the manes is AB. vi. 27; KB. xxiii. 8. There can be no real doubt that the real reference is</p>
+<p>discussed by Oldenberg, [Skt.] liv.49 seq. to RV. x. 62 with its generative reference.</p>
+<p>and Hillebrandt, Vedo Myth, ii. 102), but The reply to the objection is twofold;</p>
+<p>this is not here in place. in the first place the seed when developed</p>
+<p>vi, 17,) Cf. above AB. vi. 5.&#160;<a class="footnote-backref" href="#fnref:p274-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-1">
+<p>See [Skt.] vii. 4 6; see below AB. vi. 21. 6 RV. iv. 16; [Skt.] vii. 4.9; CS. xii. 3. 18,&#160;<a class="footnote-backref" href="#fnref:p275-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-2">
+<p>See [Skt.] vii. 4.7; below AB. vi. 22. 14, ‘Not the ahinasiklani as Sayana but the 7 RV. i. 61: 1d and 16 are referred to.</p>
+<p>aharahahgasyini ; see [Skt.] vii. 4,8 and9; &amp; RV. iii. 81; [Skt.] vii. 4.9; [Skt.] xii. 5. 16,</p>
+<p>AB. vi. 20. Mokahsivi he sovs a ext. 17. This is repeated both on the days of&#160;<a class="footnote-backref" href="#fnref:p275-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-3">
+<p>RV. iv. 19, 22, 28; [Skt.] vii. 5. 20. the Sadahas and also on the days, which&#160;<a class="footnote-backref" href="#fnref:p275-3" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-4">
+<p>RV. iii, 48, 84, 36, 30, 31, 88; [Skt.] vii. 5. once past do not recur, here specified ; for&#160;<a class="footnote-backref" href="#fnref:p275-4" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-5">
+<p>omits iii, 48 and iii. 88; see AB. vi. its use on the Sadahas, see AB. vi. 19. 4.</p>
+<p>20. _ The term Ahina is here a quite peculiar&#160;<a class="footnote-backref" href="#fnref:p275-5" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-6">
+<p>RV. vi. 22; [Skt.] Vii. 5. 20, one, the days being single days’ in se. The&#160;<a class="footnote-backref" href="#fnref:p275-6" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-7">
+<p>RV. vii. 19, 28; [Skt.] vii. 5. 20 omits vii. order is (1) strophe and antistrophe ; (2)</p>
+<p>28; see AB. vi. 20. It is really not a the Kadvant Pragitha; (8) the Aram</p>
+<p>Sathpita proper. bhaniya; (4) the aharahahcasya; (5) the&#160;<a class="footnote-backref" href="#fnref:p275-7" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-8">
+<p>RV. i. 61; [Skt.] vii. 4.8; QOS. xii. 4, 17, Ahina for the Maitrivaruna ; (4) and (5)</p>
+<p>18. being inverted for the other two; see</p>
+<p>[Skt.] vii. 4. Vimada without repetition of o on the fourth day, [Skt.] verses on the fifth,&#160;<a class="footnote-backref" href="#fnref:p275-8" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-1">
+<p>RV. iv. 19; iv. 22; iv. 28. viparydsam pre- day of the Sadaha; the verses by sumably means that on the last three</p>
+<p>Vimada are not an alternative as sugdays of the Sadaha they are repeated in</p>
+<p>gested by Séyana (ekah paksah .. . pakgdn-</p>
+<p>taram) but an addition, and the Anand. the same order. These hymns replace the Alina hymns of the special days (AB.</p>
+<p>ed. reads vaimadig ca caturthe (which is of vi. 18, n.8). See [Skt.] vii. 5. 21,22; cf.</p>
+<p>course palaeographically practically the</p>
+<p>same as thereading vaimadig caturthe). The Vait. xxxi. 25.&#160;<a class="footnote-backref" href="#fnref:p276-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-2">
+<p>RV. iii. 34; vi. 22; vii. 19.</p>
+<p>verses are RY. x. 28. 1-7; the first three&#160;<a class="footnote-backref" href="#fnref:p276-2" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-3">
+<p>RV. iii. 36; iii. 80; iii. &#36;1.</p>
+<p>verses in each case go to the Maitraé-&#160;<a class="footnote-backref" href="#fnref:p276-3" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-4">
+<p>See for these AB. vi. 20.</p>
+<p>varuna; the Brahmanéacchahsin has 3-&#160;<a class="footnote-backref" href="#fnref:p276-4" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-5">
+<p>RV. vii. 22. 5-8; vii. 81. 10-12; seo KB. 5; the Achivika 5-7. See [Skt.] vii. 11. xxix. 6 where they are called Cilpas. 84 seg. ; Vait. xxxii. 7. These are made into three tripletsand [Skt.] RV. i. 29. 1-7; [Skt.] vii. 11.39. Cf. [Skt.] inserted by the three priests on the fourth xii. 56.12; Vait, xxxii. 8.&#160;<a class="footnote-backref" href="#fnref:p276-5" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-6">
+<p>[=.0.8. a8]&#160;<a class="footnote-backref" href="#fnref:p276-6" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-1">
+<p>RV. i. 181. 1-7; [Skt.] vii. 11.40. Cf [Skt.] 9 RV. iii. 43; [Skt.] vii. 12.1.</p>
+<p>xii. 8.12; Vait, xxxii. 9. 1 RV. iii. 48. Cf. [Skt.] vii. 4. 8&#160;<a class="footnote-backref" href="#fnref:p277-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-2">
+<p>RV. iv. 25; [Skt.] vii. 12. 1; Vait, xxxiii, ? RV. vii. 23. Cf. [Skt.] vii. 4. 9; GOS. xii.</p>
+<p>18; GB. xi. 1. These are used for the 4.3.</p>
+<p>Chanvomas as the Stomas increase in size. 3 RV. iii, 88. Cf. [Skt.] vii. 4.9; QOS. xii.&#160;<a class="footnote-backref" href="#fnref:p277-2" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-3">
+<p>RV. x. 29; [Skt.] vii. 12.1; Vail. xxxii. 10; 5. 3.</p>
+<p>GB. xi. 2.&#160;<a class="footnote-backref" href="#fnref:p277-3" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-1">
+<p>RV. iii. 38. 10. RV. iv. 16; vii. 23; iii. 88; then the&#160;<a class="footnote-backref" href="#fnref:p278-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-2">
+<p>RV. vii. 82. 14 and 15; viii. 8. 18 and 14; concluding verses; AB. vi. 18, n. 8 ex- 66.9 and 10. In this chapter the order plains the order of iii. 48 and iv. 16 (for of the various parts of the litanies agrees the opposite order see AB. vi. 18 and 20), clearly with that in [Skt.] vii. 4 (mis- Agantant may be read. interpreted by Haug, ii. 412, n. 8); viz. ? Cf. below AB. vii. 18; BR. vii. 1199. the Pragithas ; then the Tristubh verses; vi. 22. RV.x. 181.1. Cf. [Skt.] vii. 4.7; [Skt.] then RV. iii, 48; i. 61; iii. 81; then xii. 8.5; KB. xxix. 4,&#160;<a class="footnote-backref" href="#fnref:p278-2" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-1">
+<p>RV. iii. 85.4. Cf. [Skt.] vii. 4.7; GOS. xii. 2 RV. viii. 38, 10; ii. 11. 21 (the Achavaka);</p>
+<p>4.2. _ the second refers to the release.&#160;<a class="footnote-backref" href="#fnref:p279-1" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-2">
+<p>RV. vi. 47.8. Cf. [Skt.] vii. 4.7; [Skt.] xii. * RV. vii. 66. 9; iv. 16. 21 (the Maitrava-</p>
+<p>5. 2. runa) ; the first refers to the joining.&#160;<a class="footnote-backref" href="#fnref:p279-2" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-3">
+<p>Viz, RV. iv. 16. 21 (Maitravaruna); vii. 4 I.e. the Maitr&amp;varuna with those of the</p>
+<p>28. 6 (Brihmandcchansin) ; ii. 11, 21 one day rite only; the Achavaka with</p>
+<p>Achivaka) ; see AB. vi. 23. those of the Ahina; the Brahmani-&#160;<a class="footnote-backref" href="#fnref:p279-3" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-4">
+<p>RV. iii. 88.10. See [Skt.] vii. 4. 10. cchahsin with those of the Ahina in&#160;<a class="footnote-backref" href="#fnref:p279-4" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-5">
+<p>RV. viii. 14. 7-9; vii. 28. 6 (the Brahmana- the morning and those of the one day</p>
+<p>echahsin), for the morning and mid- rite at the midday pressing: above AB.</p>
+<p>day pressings as concluding verses. Cf. vi. 8.</p>
+<p>GB. xi. 5.&#160;<a class="footnote-backref" href="#fnref:p279-5" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-1">
+<p>Cf. AB. vi. 8.5; here an unlimited number</p>
+<p>syllable verse is added, viz. indro vigvasya is allowed for the third pressing only, a</p>
+<p>gopatih; indro vigvasya bhiipatih; indro view which really is not consistent with</p>
+<p>vigvasya rdjati ; indro vigvasya cetati; indro</p>
+<p>vigvans virdjati ; further the eight-syllable that view; cf. [Skt.] vii. 12. 5 with comm,</p>
+<p>Padas of the Mahanamnis are added (from&#160;<a class="footnote-backref" href="#fnref:p280-1" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-2">
+<p>RV. viii. 41. 4-6; 40. 9-11; 3-5; [Skt.] vii.</p>
+<p>AA. iv. pracetana pra cetaya, &amp;c.) yo far as is 2. 17. They follow the Anuripas or Tristubhs.</p>
+<p>needed to fill up the number of Pragathas,&#160;<a class="footnote-backref" href="#fnref:p280-2" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-3">
+<p>The mode of recitation is given by [Skt.]</p>
+<p>The transposition of half verses follows in viii. 2. 19-21. The first six hymns (RV.</p>
+<p>precisely the same way, thus viii. 49. la viii. 49-54) are recited by Padas, half</p>
+<p>and b; [Skt.] and d; that by verses viii.</p>
+<p>49.1; 50.2, &amp;c. [Skt.] viii. 2,28 says that verses, and verses; the order is first Pada of first verse of first hymn, then</p>
+<p>the Mahandmnis yield with the purisas second Pada of second verse of second&#160;<a class="footnote-backref" href="#fnref:p280-3" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-4">
+<p>sets of eight syllables to fill up the 28 hymn ; first Pada second verse second</p>
+<p>Pragithas of the six Valakhilya hymns. hymn, second Pada first verse first hymn</p>
+<p>Below in AB. vi. 28 two other ways of and so forth. The Pragithas are made</p>
+<p>the recitation are referred to. up of two verses; this done, an eight-vi. 26 (xxix. 10), They say ‘Should he recite together! on the sixth day ?&#160;<a class="footnote-backref" href="#fnref:p280-4" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-1">
+<p>Cf. AB. vi. 35, n. 8. iii, 12, 14) given as an alternative by&#160;<a class="footnote-backref" href="#fnref:p281-1" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-2">
+<p>See AB. iv. 21; KB. xxx.5. The Dirohana Sayana. This is given as the hymn in</p>
+<p>follows the Valakhilyas and the subse- [Skt.] viii. 2. 18-15 in which the Dirohana</p>
+<p>quent hymn, before its last verse. is to be performed (see AB. vi. 26). Cf.&#160;<a class="footnote-backref" href="#fnref:p281-2" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-3">
+<p>RV. x. 96; it begins pra vo mahe; but Sayana COS. xii, 11. 17.</p>
+<p>sees here in mahdsikia the same use asin 4 RV, vi. 68. 11; see [Skt.] vi. 1. 2.</p>
+<p>AA. ii, 2.2, Cf. OS. xi. 14. 10, 26. vi. 26. 1 I.e. the question is whether the&#160;<a class="footnote-backref" href="#fnref:p281-3" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-4">
+<p>RV. viii. 59 by Suparna is clearly meant ordinary Qastra is to be performed or not</p>
+<p>and not the hymn pra dhara yantu [Skt.] with the Dirohana. Cf. AB. vi. 36.&#160;<a class="footnote-backref" href="#fnref:p281-4" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p282-1">
+<p>Le, RV. iii. 51. 1-3 [Skt.] vi. 1. 2; [Skt.] 4 The Stotra is prepared on the Dvipada</p>
+<p>ix. 8. 8) is to be omitted in favour of verses, RV. v. 24, 1-3.</p>
+<p>the RV. vii. 84; see [Skt.] viii. 2.16. [Skt.] RV.v.3. 1.</p>
+<p>The sense of vi+i as sever (from) seems ! Cf. KB. xxix. 5 for a different view of the</p>
+<p>necessary ; cf. PB. xiv. 6. 6. word ; the parallel is xxx. 4, They are&#160;<a class="footnote-backref" href="#fnref:p282-1" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p282-2">
+<p>RV. vii. 84. said at the 38rd pressing normally on the</p>
+<p>6th day of the Prsthya Sadaha.&#160;<a class="footnote-backref" href="#fnref:p282-2" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-1">
+<p>RV. x. 61; v. 5 is referred to. See [Skt.] and the Maitrivaruna using only the viii. 1.20. Cf. above AB. vi. 16, Brhati hymns ; sev [Skt.] viii. 4, 4-12.&#160;<a class="footnote-backref" href="#fnref:p283-1" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-2">
+<p>RV. x. 62. It is inserted after RV. x. 61.25; 4 [Skt.] viii. 2. 5 sey. (cf. [Skt.] xii. 6. 12 sey.) see [Skt.] viii. 1. 20. gives the modes of reciting here men-&#160;<a class="footnote-backref" href="#fnref:p283-2" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-3">
+<p>The Gilpas of these priests have two forms, tioned as two, the Mahavalabhid, adopted the vihrta at the third pressing of the</p>
+<p>in AB, vi. 24. 5 wherein all the six hymns sixth day, at the Vicvajit, and ‘if the</p>
+<p>are recited in the three ways, and the Siman chanters use Dvipadds at the</p>
+<p>two Haundinas in which the hymns are third pressing of any Ukthyaday ; this is</p>
+<p>divided into three sets of two each (so the form contemplated in AB., save in vi.</p>
+<p>KB. xxx. 4); the first of the Haundina 80,31; in the case that the sixth day or the</p>
+<p>methods uniting the Brhatis and the Vigvajit is an Agnistoma or the Dvipadas</p>
+<p>Satobrhatis in twos, while the other is are not used, then a simpler form of Gil-</p>
+<p>here preferred, and unites on the basis pas appears at the midday pressing, the</p>
+<p>of vi. 24. Achivika discontinuing his Evayamarut&#160;<a class="footnote-backref" href="#fnref:p283-3" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-1">
+<p>RV. x.181. Cf. KB. xxx.5, It follows the 13. 1.</p>
+<p>strophe and antistrophe, RV. x. 157. 1-5 ; vi. 80.1 RY. v. 87; see [Skt.] viii. 4.2; [Skt.]</p>
+<p>vi. 17.5; see [Skt.] viii. 3. 3; [Skt.] xii. xii. 26.10. Cf. AB. v. 15.</p>
+<p>18. 1.&#160;<a class="footnote-backref" href="#fnref:p284-1" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-2">
+<p>[a.0.8, 26]&#160;<a class="footnote-backref" href="#fnref:p284-2" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-1">
+<p>‘North’ is Siyana’s version, i.e. by the&#160;<a class="footnote-backref" href="#fnref:p285-1" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-2">
+<p>This refers to the Vigvajit in a Sattra where Achavika, whose altar is north of the</p>
+<p>the Nabhanedistha of the Hotr is ay usual Hotr’s.</p>
+<p>in the Vaigvadeva Castra in the third&#160;<a class="footnote-backref" href="#fnref:p285-2" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-3">
+<p>Sdyana takes ise = ichami and makes this a</p>
+<p>pressing. The (astras of the Maitraquotation obviously in error. Weber</p>
+<p>varuna and the Brahmanacchansin then (Ind, Stud. ix. 803) corrects the version of</p>
+<p>loose their special predecessor ; being Sayana which takes gavsista as third</p>
+<p>transferred to the midday ritual, in the person sing.</p>
+<p>Agnistoma form ; cf. KB. xxv. 12-14. The&#160;<a class="footnote-backref" href="#fnref:p285-3" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-4">
+<p>RV. vi. 20: v. 2 refers to Visnu; see [Skt.]</p>
+<p>answer is that all the Cilpas are perviii. 4. 10; [Skt.] xii. 6. 14.</p>
+<p>formed though not in the same order,&#160;<a class="footnote-backref" href="#fnref:p285-4" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-5">
+<p>RV. i. 48.6; see Caland and Henry, L’Agni-</p>
+<p>the Evayimarut being also found in the stoma, pp. 878, 875.</p>
+<p>Hotr’s recitation.&#160;<a class="footnote-backref" href="#fnref:p285-5" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-6">
+<p>I.e, at the Vigvajit, the other two Qilpas&#160;<a class="footnote-backref" href="#fnref:p285-6" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-7">
+<p>I.e. as an Ekaha, and also on the sixth being transposed to the midday ; see</p>
+<p>day, an Ukthya (read uAthyasamsthatvena [Skt.] viii. 4. 7-9; [Skt.] xi, 15. 10.</p>
+<p>incomm.). Cf. [Skt.] viii. 4. 5, 6.&#160;<a class="footnote-backref" href="#fnref:p285-7" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-1">
+<p>All these are to be recited by the Brihma- ° The Ninarda is a species of accent described nacchanhsin (see AB, vi. 29). The whole in [Skt.] viii. 3. 9 seq. ; Vait. xxxii. 14-17. is the Kuntapa, referred by Séyana to It affects the second vowel of the third a book called the Kuntapa being a Khila,</p>
+<p>Pada, the normal place of the Nyaiikha. See AV. xx. 127. 1-3; RVKh. v.8; (8.</p>
+<p>The first vowel is pronounced as anudatia, xii. 14.1-3,. See also [Skt.] viii. 8. 10 seq.;</p>
+<p>the second as uddtia, the next ekagruti. Vait. xxxii. 19 seg. Cf. KB. xxx. 5-7.</p>
+<p>The Pratigara is othaémo daivom.&#160;<a class="footnote-backref" href="#fnref:p286-1" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-2">
+<p>I.e, pausing at each Pada. In [Skt.] 8 above&#160;<a class="footnote-backref" href="#fnref:p286-2" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-3">
+<p>AV. xx. 127. 4-6; RVKh. v. 9; [Skt.] xii. the words yad eva ndardgansth should go</p>
+<p>15.1; 14.4,5. Cf. Vait. xxxii, 19. with the next clause, as in [Skt.] 13 and 14.&#160;<a class="footnote-backref" href="#fnref:p286-3" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-4">
+<p>AV. xx. 127, 7-10; RVKh. v. 10; [Skt.] xii. For the Nara&amp;gahsts (distinct from the</p>
+<p>17. 1. 1-4. Nar&amp;gahsa in AB. vi. 16 and 27) see&#160;<a class="footnote-backref" href="#fnref:p286-4" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-5">
+<p>AV. xx. 127, 11-14; RVKh. v. 11, [Skt.] xii. Vedic Index, i. 445, 446; [Skt.] xiii. 690 seg.</p>
+<p>15. 2-4. v. 12 occurs in AB. viii. 11. 5.&#160;<a class="footnote-backref" href="#fnref:p286-5" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-1">
+<p>naivaiva is read by Siyana but it is very odd xxxii. 20; GB, xi. 12 seq. [Skt.] viii. 3.</p>
+<p>to have two eva’s thus used ; it is natural 14 prescribes 70 Padas or 18, viz. 1-Sa;</p>
+<p>to suppose iva is once meant as above it 15 d-17b; 17a; 18b/ See RVKh. v. 15;</p>
+<p>is always ni viva nardet, (17x 442); GOS. xii. 18 2. 1-9; 1. 11-&#160;<a class="footnote-backref" href="#fnref:p287-1" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-2">
+<p>AV. xx. 128, 6-11; RVKh. v. 18; [Skt.] xii. 18 has eight of the verses. Cf. [Skt.] viii.</p>
+<p>21. 2. 1-6, 8. 14 seg. for the following; Bloomfield,&#160;<a class="footnote-backref" href="#fnref:p287-2" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-3">
+<p>AV. xx. 128, 12-16; RVKh. v. 14; 12, 18, Atharvaveda, pp. 98 sey.&#160;<a class="footnote-backref" href="#fnref:p287-3" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-1">
+<p>AV. xx. 183. 1-6; RVKh. v. 16; (OS. xii. 1 AV. xx. 185. 6 seg.; RVKh. v. 20; [Skt.] xii.</p>
+<p>22.1-6; Vait. xxxii.21, Govindasvamin 19, 1-4; Vait. xxxii. 28; see [Skt.] viii. 8.</p>
+<p>and Sayana take pruvaliya as=cheating 26. Cf. KB. xxx. 6 ; Lévi, La doctrine du</p>
+<p>with fair words. sacrifice, pp. 65, 66.&#160;<a class="footnote-backref" href="#fnref:p288-1" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-2">
+<p>AV. xx. 184. 1-4; RVKh. v. 17; [Skt.] xii. 2 The offerer, rather than as S&amp;yana, the</p>
+<p>28. 1. In Vat. xxxii. 22 and 28 these priest. tam is naturally masculine and</p>
+<p>and the next are confused. yajtiam is not very easily to be supplied.&#160;<a class="footnote-backref" href="#fnref:p288-2" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-3">
+<p>AV. xx. 185. 1-3; RVKh. v. 18; [Skt.] xii. Cf. CB. iii. 5. 1. 18-17. no... 2a above</p>
+<p>28, 2. is overlooked by Delbriick, Altnd. Synt. o AV. xx. 185. 4; RVKh. v. 19; COS. xii, 23. p. 544.</p>
+<p>4; Vait. xxxii. 26 (ativida).&#160;<a class="footnote-backref" href="#fnref:p288-3" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-1">
+<p>Lest the days be without discrimination ’ he is the discriminator of the days.</p>
+<p>‘Without a leader? the sacrifices’ the fee is the leader of the sacrifices ; just as in this world a wagon without a leader comes to harm, so the sacrifice without a fee comes to harm; therefore they say ‘ At the sacrifice a fee should be given, if but a small one.’</p>
+<p>‘White and swift of motion,</p>
+<p>And most rapid of foot,</p>
+<p>Swiftly it accomplisheth its purpose;</p>
+<p>The Adityas, Rudras, Vasus praise thee,</p>
+<p>This gift do thou accept, O Angiras’;&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-2">
+<p>This must be the sense, as Sdyana takes it: ix. 306) suggests ned asann ‘that they</p>
+<p>asmat [Skt.] drivijyat. may not be’ in this and the next case,&#160;<a class="footnote-backref" href="#fnref:p289-2" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-3">
+<p>The text is the same in its variants save 7? Again the text is hopeless, Haug as before</p>
+<p>that [Skt.] has deta and yajvid. The text is renders ‘he being carried away’, the</p>
+<p>hopeless; Haug renders ‘ he being carried wise men were without a leader (from</p>
+<p>away’, neta(h) =nilah. Weber (Ind. Stud. Siyana). Read below atyalpikapt.&#160;<a class="footnote-backref" href="#fnref:p289-3" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-1">
+<p>Sayana clearly read ajagrabhaisan which in *° AV. xx. 187. 3; RV. iv. 39. 6; RVKh. v. sense is right, despite Aufrecht. In AB. 22.138; cf. KB, xxx. 8; Vait. xxxii. 38. vi. 24 occurs paryagrahaisam. The most The sense of vydhanasyém is not quite probable reading is ajigrabhisan with 7 as certain, as though Siyana takes it vigista, elsewhere (Whitney, Sansk. Gr. [Skt.] 1031; still vi ‘without’ might do. ef. [Skt.] 801 [Skt.] unless we allow ai as an ‘ RY. ix. 101. 4-6; [Skt.] viii. 3. 832 (reading abnormality for . ca tisrah for cutasrah); [Skt.] xii. 25. 2;&#160;<a class="footnote-backref" href="#fnref:p290-1" title="Jump back to footnote 98 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-2">
+<p>AV. xx. 135. 11-18; RVKh. v. 21; [Skt.] Vait. xxxii. 38. xii. 16. 4,5, 3; Voit, xxxii, 80, 5 RV. viii, 96. 18-15 ; AV. xx. 137. 7-9; [Skt.]&#160;<a class="footnote-backref" href="#fnref:p290-2" title="Jump back to footnote 99 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-3">
+<p>AV. xx. 186, 1-10; RVKh. v. 22, 1-10; viii. 8. 88; [Skt.] xii, 25. 2. uddcarya is Vait, xxxii. 81; [Skt.] viii. 8. 80-82; cf. corrupt ; Weber (Ind. Stud. ix. 307) sug- KB. xxx. 6; [Skt.] xii. 24.2; 25.1. gests “cdri; BR. v. 1412 uddcarya,&#160;<a class="footnote-backref" href="#fnref:p290-3" title="Jump back to footnote 100 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="pancika-v.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. PANCIKA V">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. PANCIKA V
+</div>
+</div>
+</a>
+<a href="pancika-vii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. PANCIKA VII">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. PANCIKA VII
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
