@@ -1,0 +1,871 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-2545121-text/book-iii-bhrigu-valli.html">
+<link rel="prev" href="book-ii-anandavalli-or-brahma-valli.html">
+<link rel="next" href="../lib-ic-2546730-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. BOOK III (BHRIGU-VALLI) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-book-iii-bhrigu-valli" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. BOOK III (BHRIGU-VALLI)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Taittiriya Upanishad (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-taittiriya-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE TAITTIRIYA UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-taittiriya-upanishad-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE TAITTIRIYA-UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i-sikshavalli-or-samhiti-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BOOK I (SIKSHAVALLI OR SAMHITI-UPANISHAD)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-anandavalli-or-brahma-valli.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BOOK II (ANANDAVALLI OR BRAHMA-VALLI)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. BOOK III (BHRIGU-VALLI)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="book-iii-bhrigu-valli.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. BOOK III (BHRIGU-VALLI)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-book-iii-bhrigu-valli" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 BOOK III (BHRIGU-VALLI)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-book-iii-bhrigu-valli" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 BOOK III (BHRIGU-VALLI)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-book-iii-bhrigu-valli">Chapter 3: BOOK III (BHRIGU-VALLI)<a class="headerlink" href="#chapter-3-book-iii-bhrigu-valli" title="Permanent link">&para;</a></h1>
+<h2 id="31-book-iii-bhrigu-valli">3.1 BOOK III (BHRIGU-VALLI)<a class="headerlink" href="#31-book-iii-bhrigu-valli" title="Permanent link">&para;</a></h2>
+<p>INVESTIGATION OF BRAHMAN</p>
+<p>THE PEACE-CHANT. ee eg ae Are ae AN Hate trey ar Patera 1 9 ech: ena: aM A</p>
+<p>May Brahman protect us both!</p>
+<p>May He give us both to enjoy !</p>
+<p>Efficiency may we both attain !</p>
+<p>Effective may our study prove !</p>
+<p>Hate may we not (each other) at all !</p>
+<p>Om ! Peace ! Peace! Peace ! *<sup id="fnref:p738-1"><a class="footnote-ref" href="#fn:p738-1">1</a></sup></p>
+<p>CHAPTERI.</p>
+<p>HOW TO INVESTIGATE BRAHMAN.</p>
+<p>The purpose of the sequel.</p>
+<p>Having created the universe from akdésa down to the physical bodies (annamaya) and then entered into that very unjverse, Brahman, ‘“‘the Real, Consciousness, and the Infinite,” manifests Himself in the form of so many individual beings as it were ; so that one should know “I am that very Brahman, that Bliss, who is quite distinct from all created objects, who is invisible” and so on ; and it is with a view to produce this (knowledge) that He is spoken of as having entered into the very objects which He created. When a person knows thus, good and evil deeds do not lead him to any more births. This is the main drift of the teaching of the Ananda-vallf. The Ananda-valli has treated of that knowledge which is identical with the inherent Consciousness of Brahman, the Real, Consciousness, the Infinite, the True Inner Self—that inherent knowledge of Brahman which alone, penetrating the mind that has been prepared to receive it by the teaching of the sruti, can eradicate the root of ignorance.—{S). And there ends the Brahma-vidyé. Now, then, with 2 view to teach what the means to Brahma-vidy4 is, the sruti proceeds in the sequel to treat of devotion (tapas), as also of the updsanas of the Annamaya and the like. It is true that in the Simhiti-upanishad (sikshd-vallt) works and contemplation were spoken of as means to Brahma-vidyaé ; but they are comparatively remote and indirect means (babiranga-sadbana) to Brahma.-vidy4. As the vichara or investigation of Brahman, which is the proximate means to Brahma-vidyé, ‘was not treated of in the Siksh4-valli, the present section proceeds to treat of the subject. The process of investigation of Brahman being treated of, the subsidiary processes of manana (reflection), etc, will also have been treated of,</p>
+<p>The bearing of legends in the Upanishads. With a view to extol Brahma-vidyd, the sruti starts with a story as follows eat aah: seer fregrera aie ara</p>
+<p>WETS I</p>
+<p>1. Bhrigu, that son of Varuna, approached Varuza, his father, saying ‘Sir, teach me Brahman”</p>
+<p>‘That’ shewsthat Bhrigu was a celebrated personage.</p>
+<p>There was 2 Maharshi (great sage), Bhrigu by name, the founder of a family (Gotra-pravartaka), He wasa celebrated personage often referred to in the mantra and the brahmaaa portions ofthe Veda. “The descendants of Bhrign and 794 INVESTIGATION OF BRAHMAN. {Bhrigu-Valkt. Angires'shall consecrate Fire addressing Him ‘I consecrate Thee, O Lord of sacrifices, for the. sacrifices of the Brig and the Angiras.'” * . Seeking to know Brahman, He approached. Varuna, uttering the mantra “adhthi bhagavo brahma,” which ‘ means, “Sir, teach me Brahman.” ey</p>
+<p>He who seeks for the knowledge of the Supreme Brahman should approach the Master, the Guru, with faith and devotion, pure in mind, and uttering the dppropriate mantra. With a feeling of revulsion from all pleasures ranging below the bliss of moksha, Bhrigu asked Varuna, ‘“Teach me the Supreme Brahman.”—(S). fn</p>
+<p>The story speaking of the master and his pupil points to ‘the truth that Brahma-vidyd can be acquired only through a master (guru). The sruti says elsewhere ,‘‘That knowledge alone which is learnt from a teacher leads to real good.” + —{S).</p>
+<p>That one should go to a teacher for Brahma- vidys i is taught in the sruti as follows</p>
+<p>“For a knowledge of That One, he should go to a Guru alone.” " The mantra means: Ponder well over Brahman, i. é. 4 Ponder over Brahman in mind and teach me. ' ‘The story given here serves to éxtol Brahma‘vidya, igaying that it was imparted by, ‘the .father., to; his dear: son, J : . Ce ere</p>
+<p># Tai, Brip. 114, ¢ ChhA Up 488, 2.00 a3 That such stories are intended to extol Vidya had been established by discussion in the Vedanta-sitras :—</p>
+<p>(Vedanta-sttras, III. iv. 23—24.} (Questton):—During the Asvamedha or horse-sacrifice, the Adhvaryu, the chief priest, should assemble at nights the king (the sacrificer) and bis family and tell them some Vedic legends and other chaste stories. This narration is called the Jarigiava. Now a question arises as to whether the legend of Yajxavalkya and his two wives, the legend of Janaka and his assembly of sages, and other such legends occurring in the Upanishads, are meant for the péviplava enjoined in the sruti. (Prima facie view) :—They must have been meant for the paripiava. If meant for that purpose, the legends in the Upanishads would subserve the purposes of ritual; and this is to serve a better purpose than the mere extolling of Vidya or knowledge. (Conclusion) :—The legends of the Upanishads cannot have been meant for the périflava, inasmuch as the legends to be so narrated are specified: the legend to be recited on the first day shall be about Manu, the king, son of Vivasvat; on the second day, about Yama, the king, son of Vivasvat;and so on. Ifthe legends in the Upanishads are explained as meant to extol the Vidyas with which they are connected, then there will be a unity of purpose running through the legends and the Vidyas, which are treated of together in the same sections. Therefore we conclude that the upanishadic legends serve the purpose of extolling the Vidy&amp;s. 706. INVESTIGATION OF BRARMAN. [ Bhrigu-V allt,</p>
+<p>Gateways to the knowledge of Brahman.</p>
+<p>The Sruti proceeds to show how Varusa taught his son the way to the knowledge of Brahman.</p>
+<p>SAT I, ATT Sree It ey: att wah ara Rt</p>
+<p>2. To him he said this: Food, life, sight, hearing, mind, speech.</p>
+<p>When the son approached the father in due fashion, the father taught the son in the following words : food, life, sight, hearing, mind, speech. - That is to say, he referred to the food or the body, to the life within the body, ¢ ¢., the eater, as also to the organs of perception such as sight, hearing, mind and speech,—he referred to these as the gates to the perception of Brahman. ' Food: the upAdana or material cause of the physical body. Life: Préwa, the vital air functioning in five different ways. Sight, etc., are the organs of perception.—(S).</p>
+<p>Food, life, etc., are mentioned here with a view to point out an easy way to knowledge, namely, the method of anvaya-vyatireka, 4. ¢., of “conjoint presence and absence.” it leads us to this conclusion: the body, etc., are inconstant and cannot therefore be the Self, whereas the Self is constant and must therefore be Brahman.—(S).</p>
+<p>Or, it may be that the words “food, life, sight,” etc., serve to define Brahman,—the Infinite, the Unutterable,--as one with our Inner Self, the Pratyagitman. This explanation is also consonant with the sruti which describes Brahman as “the Life of life.” The accusative case, too, jn which the words ‘food (anna)’, etc., are used, here, can be - better explained when they are regarded as definitions of Brahman.—({S).,</p>
+<p>To Bhrigu who approached him uttering the mantra, ps father taught the gateway to the knowledge of Brahman. Food, life and mind are the material cause of the Annamaya, the Pranamaya, and the Manomaya sheaths. Sight, hearing and speech, too, are, like the mind, gateways to the knowledge. The sruti means to include among these the organs not mentioned here, such as touch and other organs of sensation, as also the hand and other organs of action, When we say “‘the moon is at the tip of the branch” the tip of the branch pointing to the moon forms an index to the moon, and so serves as @ means to the perception ofthe moon. Similarly, food, life, etc., are means to the perception of Brahman hid in the cave, by way of hinting at Him. That they are means to the knowledge of Brahman is clearly taught in the Brihadéranyaka as follows</p>
+<p>* They who know the life of life, the sight of the sight, the hearing of hearing, the mind of the mind, they have comprehended the ancient, primeval Brahman.” * It is easy to know Brahman through food, vital air, etc.,—to know Him as the Food, the Life, etc.,—because Brahman is the basic Reality underlying all illusory manifestations such as food, life, etc. That is to say, Brahman should be sought through food, the vital air, etc., which<sup id="fnref:p744-1"><a class="footnote-ref" href="#fn:p744-1">2</a></sup><sup id="fnref:p744-2"><a class="footnote-ref" href="#fn:p744-2">3</a></sup></p>
+<p>Brahman defined indirectly.</p>
+<p>a tare sat at gabe genie aera Ba TTA Meee erey, area eee fa rarreres TRE Ut UI</p>
+<p>3. To him, verily, he said: Whence indeed these beings are born ; whereby, when born, they live; wherein, when departing, they enter; That seek thou to know ; That is Brahman.</p>
+<p>Having taught that these—food, etc.,—are the gateways, Varuna taught Bhrigu the definition of Brahman.—What is that definition ?—The definition of Brahman is this: Brahman is that wherefrom these -beings, from Brahma down to plants, are born ; whereby, when born, they live—i.¢., they maintain vital functions,—and grow ; and wherein, when departing, they enter 7. ¢., wherewith they attain unity at dissolution. That is to say, Brahman is that wherewith no object‘in the creation can ever cease to remain in unity, (i. ¢., wherewith they remain one always), at birth, during their stay and also at dissolution. Be it known that Brahman is that, wherefrom none of the beings, from Brahmé down to unmoving objects, can ever exist apart, at birth, during stay or at dissolution.—(S).</p>
+<p>Now the sruti proceeds to give the definition of Brahman and to shew that investigation is the means to the knowledge of Brahman, Seeing that Bhrigu, on hearing of the gateways to the knowledge of Brahmar, was very anxious to know Brahman, Varuna, the most friendly and credible teacher as he was, taught Bhrigu further, without any question on his part. Brahman is that wherefrom are bort all these creatures, comprising the five primary elements of matter such as dkdsa, as also all sentient beings possessed of material bodies from the Hirazyagarbha down to plants,— the word ‘indeed’ pointing to the well-known teaching of the sruti which elsewhere says “He these worlds did create;"— that One whereby the creatures, when born, are sustained; that One wherein all these beings enter when undergoing destruction; just as foam, waves, bubbles, etc., have their birth, betng, and dissolution in the one ocean.</p>
+<p>investigation of Brahman is necessary.</p>
+<p>Do thou seek to know particularly that One, viz., Brahman. That is to say, do thon reach Brahman thus defined, through the gateways of food, etc. The sruti elsewhere says that these form the gateways to the knowledge of Brahman</p>
+<p>“They who know the life of life, the sight of sight, the hearing of hearing, the mind of the mind, they have comprehended the ancient, primeval Brahman.” *</p>
+<p>Do thou seek to know Brahman thus defined, that One who is not born or destroyed when the universe is born or destroyed.—(S).</p>
+<p>Do thou investigate that Thing which is the cause of ths world’s birth, being and destruction ; and this Thing is Brahman, of which thou hast asked.</p>
+<p>* Bri. 44-18,</p>
+<p>The necessity for an investigation of Brahman has been discussed as follows in the Ved&amp;nta-sutras :</p>
+<p>(Vedtnta-sitras I. i, 1).</p>
+<p>(Question) :—"'The Atman, verily, my dear, should be seen; He should be heard, reflected and meditated open”: * in these words the sruti, referring to the perception of Atman as an end, prescribes ‘hearing’ as the means to that end. ‘Hearing (sravana)’ means that process of investigation which leads to the conviction that Vedantic texts treat solely of Brahman. Now a doubt arises as to whether there exists a necessity for a science which teats of the principles of investigation into the nature of Brahman. (Prima facie view) :—There exists no necessity for such a ‘science; for, there is nothing to be discussed, and no purpose to be gained. Discussion is necessary where there is reom for doubt ; but no doubt arises as to the nature of Brahman. Ifa doubt arises at all, is it, we ask, about His aspect as Brahman or about His aspect as the Self? It cannot be about His aspect as Brahman, for the sruti has determined it as ‘‘Real, Consciousness, Infinite.” + Neither can it be about the aspect as the Self, for, this too is determined in the consciousness of “I. Do you say that this consciousness of ‘I’ is an illusion, inasmuch as it refers to the illusory self? It cannot be so, for, the illusoriness of this self cannot be made out. It is not possible to explain how illusion can cause, as in the case of the mother-of-pearl and silver, the notion of</p>
+<p>© Bri. Up. 245. + Tait. Up, 2-1. mutual identity of the Self and the body, seeing that they are so entirely opposed to each other like light and darkness, the one being sentient and the other insentient. Thus, since no doubt can arise as to what hag been determined by the sruti and our self-consciousness, there is no occasion for any discussion. Neither do we see that any purpose is served by the discussion ; for, no liberation is seen to follow even when the nature of Brahman, the Self, is determined as revealed in the sruti and in our Consciousness. Wherefore, Brahman being not worth investigation, there exists no necessity for the science. (Concipston):-—-There does exist a necessity for the science, because there isa subject worth discussion and a purpose served by it. Brahman, the Self, is a thing which admits of doubt, owing to the mutual contradiction between the sruti and the consciousness of ‘1.’ In the words “This one, the Self, is Brahman,” * the sruti teaches that Brahman who is without any attachment whatever is identical with the Self, whereas the consciousness of ego in such forms as “] am a man,” comprehends the Self as one with the body. And the inexplicability of the illusion only proves the existence of the illusion. Therefore there is a subject of doubt here, and it forms the subject of discussion. That liberation results from a determinate knowledge of the subject can be clearly made out both from the sruti and from the experience of the wise. Therefore, inasmuch as we have to investigate Brahman by way of investigating the meaning of Vedantic texts, there exists a necessity for the science. 7i4 INVESTIGATION OF BRAHMAN. [Bhrign-Valt. Here a doubt arises as to whether Brahman is the author of the Veda or not. ( Prima facie view) :—Brahman is not the author of the Veda, for, the Veda is eternal, In one of the Vedic verses, a sage prays to his God for inspiration to praise Him with the Eternal Speech ; and the Eternal Speech is none other than the Veda. The smriti says</p>
+<p>“In the beginning ‘was projected by the Self-born (Brabma) the Veda, the Eternal Divine</p>
+<p>Word, whence all this evolution proceeds." Therefore Brahman is not the author of the Veda. (Concluston) :—As against the foregoing we hold as follows: It is meet that Brahman isthe author of the - Veda; for, we are given to understand that the Veda ‘ came forth without any effort, like breath. “From that Adorable One (Yajiia), who is worshipped by all, the Rik and S&amp;man were bora: " * thus the sruti clearly teaches that the Veda was born of Brahman,—here called Yajiia or the Adorable One, who is worshipped in all sacrifices, Having come forth from Krahman without any effort on His part, it is distinguished from the productions of such authors as Kalidasa who first conceived of the things to be treated of in their works and then composed those works; and so far, it is unlike any work produced by a person. Being reproduced at each creation exactly as it was in the preceding creation, it iseternal, as running in one continuous stream. When it is made out that Brahman is the author of the Veda which treats of the whole scheme of the universe, it is also made out that He is Omniscient.<sup id="fnref:p749-1"><a class="footnote-ref" href="#fn:p749-1">4</a></sup> ‘The Veda is the sole authority regarding Brahman. Having thus justified the definition, the discussion in the same section of the VedAnta-sitras proceeds to determine that Revelation (Agama) is the sole authority regarding Brahman. (Question) :—“OF that Aupanishadic Being, verily, I ask: ’ * these words addressed by YAjiiavalkya to Sékalya give us to understand that the Supreme Brahman is a being knowable through the Upanishads. Now a doubt arises as to whether Brahman can be known through sensuous perception, &amp;c., (Prima facie view):—As an objective reality, Brahman must, like all objects such as a pot, come within the ken of sensuous perception, etc. {Concluston) :—-Being devoid of colour, taste, etc., Brahman does not come within the scope of sensuous perception; and being devoid of invariably associated attributes, He cannot be known through inference (anumdna) ; being not similar to any thing known, He cannot be known through comparison (upamina), He can be known only through the Vedas; for ‘Aupanishada’ means ‘knowable only through the Upanishads'; and the sruti expressly denies other sources of knowledge in the words ‘He who knows not the Veda, knows not Him, the Great One.” (Objection) :—According to the Bhashyakaéra (Sankarhchérya), who, in his commentary on the Vedanta-sttras,<sup id="fnref:p750-1"><a class="footnote-ref" href="#fn:p750-1">5</a></sup> 716 INVESTIGATION OF BRAHMAR, { Bhrigu- V allt. (Answer):—It is trae: Brabman‘is primarily ascertained solely, through the Vedas, andthen experience and inference are ist in as corroborative evidence, in explaining the teaching of the sruti. Wherefore Brahman is known solely through the Veda. The Upenishad isthe authority regarding Brahman.</p>
+<p>(Vedanta-sitras. I. i, 4.) (Question) :—Do the Veddatic texts (upanishads) treat mainly of Brahman, or do they treat only of the agent, the Devataé, &amp;c., connected with the ritual ?; ( Prima facte ovew) :—The texts that treat of jiva mainly refer to the nature of the agent concerned with the rituals; those that treat of Brahman mainly refer to the Devat&amp; to be worshipped through the rituals; and those that treat of creation mainly refer to the things employed in the rituals. Thus, the Vedantic texts will subserve the performance of the ritual, If they treat of Brahman in the main, then they would not subserve the ritual and would therefore be of no use. Wherefore the main aim of the Veddntic texts isto throw light on the nature of the agent, the Devaté, and other accessories connected with the ritual.</p>
+<p>(Conclusion) :—The Vedantic texts treat mainly of Brahman ; for, as occurring in an entirely different section, it cannot be held that they are subsidiary to the ritual by way of describing the agent and other factors connected with the ritual, while the six marks which go to determine what the main theme of a section is show that the Vedantic texts treat maioly of Brahman. The six marke (lingas) by which the main theme of a section can be determined, are enumerated by teachers of old as follows</p>
+<p>7 { Upakrama, conimencement.</p>
+<p>pasamhdva, conclusion.</p>
+<p>2. Abkyasa, reiteration,</p>
+<p>3. Apdrvatd, unprecedentedness.</p>
+<p>4: Phala, fruit.</p>
+<p>5. Arthavdda, explanatory statement.</p>
+<p>6. Upapatti, illustration. 1. The sruti begins, “In the beginning there was Existence alone, one only without a second”, * and concludes as follows: “All this bas its being in It ; It is the True; It is the Self; and That Thou art.” + Theagreement between the commencement and conclusion of a section, both of which alike refer to Brahman, constitutes one mark. 2. Rettevation is the frequent repetition of ‘* That, Thou art.” 3. Unprecedentedness consists in Brahman being inaccessible to any other pramdéna or instrument of knowledge. 4. The specific fruit is the knowledge of all, resulting from the knowledge of the One. 5. The explanatory statements are those which speak of Brahman as creating, sustaining, destroying, entering into, and governing the universe. 6. Itlustration consists in adducing such analogical instances as clay.<sup id="fnref:p752-1"><a class="footnote-ref" href="#fn:p752-1">6</a></sup> .. By.these marks we have to conclude that Brahman is the main theme of the Upanishads. It cannot be contended that this knowledge is of no use, as not subserving the ritual; for, it is possible that cessation of evil may follow knowledge, as in the case of the knowledge “this is not a serpent, it is only a rope.” Injunction is not the main theme of the Upanishads.</p>
+<p>(Veddnta-sitras I. i. 4). (Question) :—Do the Upanishads mainly enjoin knowledge? or do they treat mainly of Brahman ? (Prima facte view) :—Some Vedantins maintain as follows Though the Vedantic texts treat of Brahman, they do not end there alone. On the other hand, they first treat of the true nature of Brahman without producing immediate consciousness of Brahman, and then enjoin the achievement of immediate cognition of Brahman. Thus alone, as ordaining action, the Vedantic texts may well be spoken of as Sdstra, commandment. Moreover, after enjoining sravaaa or knowledge acquired by a study of the texts, the Upanishads clearly enjoin the realisation of Brahman in one’s own experience by means of reflection and meditation. Wherefore the main purpose of the Vedanta is to enjoin knowledge. (Conclusion) :—As against the foregoing we hold as follows: Knowledge cannot form the subject of an injunction ; for, knowledge cannot be done or undone or otherwise done, and does not therefore depend on man’s will, And the Sastra is so called not necessarily because it commands (sés — to command) duties ; but it may be so cadled also because it expounds (sams = to relate) the nature of what exists in nature. It cannot, moreover, be maintained that, an indirect knowledge of Brahman having been first acquired through the Vedantic texts, the Vedanta then enjoins the realisation of Brahman in experience by means of reflection and meditation. Like the words “Thou art the tenth man," the texts can, by themselves, give rise to an immediate knowledge ; and it is only prior to the acquiring of the immediate knowledge of Brahman through the Vedantic texts that reflection and meditation, which are forms of activity dependent on man’s will, are enjoined, with a view to check the rise of false notions and to remove the idea that absolute unity is an impossibility, Wherefore the Vedantic texts, such as ‘‘That, Thou art," end by treating of Brahman.</p>
+<p>The threefold process of investigation. This investigation into the meaning of the Vedantic texts with a view to determine the real nature of Brahman is enjoined here in this Upanishad in the words ‘“ That, seek thou to know.” The same injunction occurs in another Upanishad which reads, ‘ The Self should be heard, reflected and meditated upon.”* The meaning of this<sup id="fnref:p754-1"><a class="footnote-ref" href="#fn:p754-1">7</a></sup><sup id="fnref:p754-2"><a class="footnote-ref" href="#fn:p754-2">8</a></sup><sup id="fnref:p754-3"><a class="footnote-ref" href="#fn:p754-3">9</a></sup> ' The Puriwsa also says</p>
+<p>“Now, O eminent sages, Sravana is the mere determination of the main drift of all the Vedintic texts as shewn by such marks as upakrama, * &amp;c., under the guidance of a beloved teacher, Manana means the act of.</p>
+<p>reflecting upon that teaching by applying to it such course of reasoning as will go to support the teaching. Nididkydsana means one-pointedness of mind in Sravann and Manana.</p>
+<p>Sravana, O sages, is the direct cause of the rise of knowledge, whereas reflection and meditation, which are calculated to eliminate foreign elements, are indirect causes, while the contro} of the mind and the senses, and the like, constitute the necessary conditions of investigation. These three processes of study, reflection and meditation are enjoined under the designations of Jearning (pfnditya), childhood (balya) and saimtliness {mauna), in the Kahola- Brahmana which reads<sup id="fnref:p755-1"><a class="footnote-ref" href="#fn:p755-1">10</a></sup><sup id="fnref:p755-2"><a class="footnote-ref" href="#fn:p755-2">11</a></sup> That is to say, on completing the three processes, his true nature as one with Brahman manifests itself in him, and he becomes a Brdhkmana in the literal and primary sense of the word. Here the word ‘childhood,’ as implying purity of mind which is one of the essential conditions of the process of reflection, stands for manana.</p>
+<p>Necessity of mental purity.</p>
+<p>(Vedanta-sutras, ITI. iv. 50).</p>
+<p>(Question) :—The Upanishad says ‘Let a Brahmaana..... seek to abide in childhood.’ Does ‘childtood’ here mean the period of life so-called, or an unregulated course of life, or purity of mind ?</p>
+<p>(Prima facte view) :—The word ordinarily means a particular period of life ; but then it cannot form the subject of an injunction. Then jet us understand it in the sense of unregulated course of action and speech. But, ‘childhood’ can never mean purity of mind.</p>
+<p>(Conclusion) :—As against the foregoing we hold as follows: ‘Learning’ and ‘saintliness’ stand for sravana or study of the scriptures and nuididhydsana or deep meditation on the Vedintic teaching. As occurring between these two, ‘ childhood’ must stand for manana or reflection, And purity of mind is an essential condition of this process, since, when influenced by feelings of attachment and hatred or by sense of honor and disgrace, or by such other passions, a person is unable to reflect and check the outward course of the mind. {f ‘childhood’ is understood in the sense of ‘ behaviour of a child,’ it may as well mean purity of mind as unrestricted course of action and speech, 742 INVESTIGATION OF BRAHMAN. = [Bhrigu-Vallt, -—both’ alike being associated with a child. But the child-age and unrestricted life are of no use in the process of ’ teflection ; on the other hand, they are quite inimical to it, inasmuch as the mind’ which is quite uncultured or en-. grossed in external activities makes reflection altogether impossible. Wherefore ‘childhood’ is here used in the sense of purity of mind, not in the other two senses.</p>
+<p>Necessity of Meditation.</p>
+<p>(Veddnta-Sitras, III. iv. 47—49)._ In the Kanola-Brahmaaa it is said</p>
+<p>“Let a Brahmana, alter having fully attained learning, seek to abide in childhood; and having fully attained learning and childhood, he then becomes a saint; and after having fully understood saintliness and unsaintliness, he becomes a Brdhman.” * The meaning of this passage may be explained as follows: Since the highest end of man is to be Brahman, a person seeks to attain to that state. Tothis end, he should first attain full learning by way of determining the main drift of the teaching of the upanishads ; and then, remaining like a child, without such feelings as attachment and hatred, he should strive to remain constantly brooding over the argue ments with a view to dispel all idea of impossibility as to the teaching of the Upanishads. Then having completed learning and reflection he becomes @ saint (muni).—-Now, the</p>
+<p>@Rri Tn 851 question arises as to whether saintliness (mawsa) is enjoined here as an essential step. (Prima facte view):—It is not an essential step, inasmuch as the words of the sruti do not convey an injunction. Neither can we make out that the sruti means an injunction here; for, being comprehended in panditya, manna is not a thing to be freshly enjoined. The word ' pdnditye’ means knowledge as also ‘mauna' (from man==to know). So mauna is not enjoined in this connection. (Concluston) :—As against the foregoing we hold as follows: As arepetition through the word ‘ mauna,’ of learning ot knowledge (panditya) already mentioned serves no purpose, the word means here constant devotion to knowledge, which has not been already taught ; and by understanding in this connection the words ‘‘ seek to abide” occurring in the previous clause, we can make out an injunction ; and constant devotion to knowledge serves a definite purpose, as it conduces to the removal of strong dualistic tendencies (vasands) which are ingrained in the mind. Wherefore saintliness (mauna) which means the same as deep meditation (nididhyasana) is enjoined in this connection.</p>
+<p>Investigation tobe continued till intuition is attained.</p>
+<p>(Vedanta-sitras, LV. i. 1-2) (Question) :—Are the several steps—such as sravana—in the process of investigation to be carried on once only, or are they to be repeated as often as necessary ? (Prima facie view):—‘‘Once observed the command of the scriptures has been obeyed,” This js the principle laid down in regard-to the sacrificial rites, such as Prayéja, enjoined in the Vedas. On the same principle, it will be enough if the several steps in the process of investigation have been once gone through. ' (Conclusion): —As against the foregoing contention we argue as follows. The principle enunciated above applies to those acts whose ultimate fruits lie beyond our ken; whereas here wecan make out the result of the investigation to be the attainment of the sikshdtkara or an intuitive knowledge of Brahman, which is a visible result. On the principle that it is unreasonable to imagine an invisible result, when a visible result can be made out, we bold that Sravana, etc., should be repeated till the result is attained, just as it is held that rice should be threshed till the husk is removed.</p>
+<p>Brahman as the cause of the universe. Frequent repetition of the process of investigation comprising the study of texts, etc., leads to an intuitive knowledge of Brahman defined above in the words ‘‘Whence all these beings are born,”etc. The word “whence” here refers te the cause of the birth, etc., of all beings, namely Brahman, and shews that Brahman is both the material (upddana) and the efficient (nimitta) cause. Brahman is here defined as the cause, not only of the birth of the universe, but also of the sustenance and dissolution of the universe. He is described as the cause of the sustenance of beings © with aview to shew that He is not a mere efficient cause like the weaver of a cloth. To shew that He is nota mere accidental cause (asamavayi-kérana) like the union of threads, He is described as the cause of dissolution, To describe that He is the cause of the birth, sustenance and dissolution of the universe, is tantamount to saying that He is the efficient, the accidental, as well as the material cause ofthe universe,—all in one. (Objection) :~It is nowhere taught that the bhatas or root-elements of matter have a birth; and as all material beings are born of the elements of matter, Brahman cannot be the material cause of the universe, (Answer) :— Not so; for, the sruti teaches that the root-elements of matter have had birth. Weare conscious that earth exists, that water exists, and so on, and thus we see that the idea of exsstence runs through all elements of matter as we perceive them; so that, existence is the material cause of the elements of matter. And this existence is Brahman. The elements of matter are only the forms through which Brahman constitutes the cause of material objects, just as, in the form of a clod, clay becomes the cause of a pot. But it is existence which is the material cause of the universe as clay is of the pot, inasmuch as we find existence running through all material things as experienced by us.—The unenlightened, for instance, regard that the materia] cause of a cloth consists of several threads, even though it isone long thread of which the cloth is woven. As against the theory that akdsa, time, etc., are eternal, we hold that, like pots and trays, they must have had a birth since they are conceived as distinct from other objects of our experience (and belong as such to the world of duality and phenomena).</p>
+<p>Brahman as omniscient and omnipotent.</p>
+<p>The universe that has been created is of utmost variety, and, we cannot explain this except by supposing that Brahman, its Creator, is omniscient and omnipotent, Certainly no person other than one who possesses requisite knowledge and power can build mansions of wonderful designs. Though Brahman, who is without sense-organs, does not possess such instruments of knowledge as sensuous perception through waich all things are cognised, still, having regard to the sruti and reasoning, we should admit that Brahman is all-knowing. The sruti speaks of Brabman as oae “who is all-knowing and all-wise.” * The same thing may be made out by reasoning as follows: The consciousness (chaitanya)which is reflected ia all transfor. mations of May4 as objects of cognition constitutes what we call the experience of those objects. As Brahman's consciousness is the basic reality underlying all those phenomenal manifestations which are called objects of cognition, it may be readily seen that Brahman possesses knowledge of all the things of the present moment. Though the objects of the past as well as the modifications of Maya corresponding to them disappeared, i:npressions of these latter are retained, as in our own case, ag memories of the objects of past experirience, which are also transformations of May&amp;; and through His consciousness being reflected in them, He possesses knowledge of all the things in the past. Similarly, as a potter bas a clear conception of the pot even prior to making it, so Brahman possesses a knowledge of all that is to happen in future, as the transformations of His maya. Wherefore from the stand-point of reasoning, we can make out that Brahman is omniscient. That He possesses ali powers is taugkt both in the sruti and in the smviti, The sruti says: “ His Supreme Power</p>
+<p>* Mund, 1—1—9, is many-sided ; ” * and the smyiti also says:</p>
+<p>““ There are in all things potentialities which are unthinkable, but of whose existence there is ample proof. So, there are potentialities, such as those of creation, inherent in Brabman, as heat is in fire.” +</p>
+<p>To define Brahman as the cause is to define Him indirectly, This omnipotent Brahman is defined as the cause of the birth, etc., of the universe. Though birth, etc., pertain to the universe, the causality connected therewith pertains to Brahman, and therefore the definition given above holds good. It should not be urged that if causality, which means association with an act, should, as the defining mark, constitute an inherent attribute of Brahman like the luminosity of the moon, it would detract from the immutability of Brahman. Causality—we saypertains to Brahman through His upadhi, and, as such, constitutes an indirect definition of Brahman. When, for instance, Devadatta's house, is defined as the one on which a crow is perched, this feature of being perched upon by a crow does not constitute an inherent attribute of the house, inasmuch as, on the departure of the crow, there is no idea that the house is wanting in any of its parts; so that the feature of being perched upon by the crow is a purely accidental attribute of the house and constitutes but an indirect definition of Devadatta’s house. So also here; causality isa feature of Brahman due to His accidental connection with the birth, etc., of the universe, and constitutes but an indirect definition of Brahman.</p>
+<p>* Sve. Up. 6-8. f Vishnupurin, 1—3—-2, 728 INVESTIGATION OF BRAHMAN. [Bhrion. Valli,</p>
+<p>This definition is not incompatible with</p>
+<p>Brahman’s non-duality.</p>
+<p>This feature of Brahman is illusory and does not detract from Brahman’s non-duality. In such cases as ‘the serpent is a rope,’ ‘the silver is the mother-of-pearl’, the illusory features, such as serpent and silver, are used as the defining marks of the rope and the mother-of-pearl, because of an illusory association between the two; so can causality be a defining mark of Brahman.</p>
+<p>Maya as Brahman’s coefficient.</p>
+<p>Brahman is regarded as the cause, only in so far as He is the basis of illusion, while it is M&amp;y&amp; which is directly concerned with the change (vikdra); and this sort of Brahman’s causality does not detract from His unconcernedness. As Existence and Consciousness, Brahman is present throughout the whole universe ; and as the basic changing principle, Maya is also present throughout the universe; so that both together constitute the material cause of the universe. Jt we are to determine which of the two is the prominent factor in the causality, it would depend upon the stand-point of view from which the matter is considered. We may view them as two cords entwined together into one string, or as a being and his potentiality, or as illusion and the basic reality underlying it. Ina rope made up of two strings, the two strings are the material cause of the rope, and are equally prominent; on this analogy some regard Brahman and Mayé as of equal prominence as the material cause of the universe. There are others who, on the analogy of fire and its burning power, regard Brahman as the more prominent factor. When we say that fire burns, it is the burning power of the fire that achieves the act of burning ; still, inasmuch as the power depends for its being on its possessor, prominence is given to fire ; so also, Maya’, as a mere potentiality, is regarded as secondary in reference to Brahman who, as the possessor of May&amp;, is regarded as the primary cause. Some others, again, assign prominence to May&amp; on the analogy of a rope mistaken for a serpent. Though the serpent bas no form apart from that of the rope, still, at the time of illusion, the rope is altogether ignored and the serpent is prominently present in consciousness. On all hands, the declaration of the sruti that Brahman is the cause of the universe applies to Brahman conditioned by May&amp;. Devotion is the essential condition of Brahmavidya.</p>
+<p>a asta |e</p>
+<p>4. He resorted to devotion. Having learned from his father the gateways to the perception of Brahman as well as the definition of Brahman, Bhrigu betook himself to devotion, tapas, as the means to the perception of Brahman.</p>
+<p>(Question) :—Whence, then, this belief of Bhrigu, that devotion is the means to the perception of Brahman ? (Asswer) :—Because of the incomplete teaching. Varuna taught the gateways to the perception of Brahman, such as food, as also the definition of Brahman, ** whence these beings...”. This teaching indeed is incontplete ; for, Brahman has not been described ‘as 730 INVESTIGATION OF BRAHMAN, (BArigu- Vaiii. He is in Himself, Differently indeed should Varuna have taught Brabman to hisson who was so anxious toknow: he should have taught what Brahman was in Himself, ‘Brahman is this, He isso and so.’ But he did not describe Brahman in that way ; on the contrary the teaching was incomplete. So, Bhrigu understood that his father had certainly in view yet another means to the knowledge of Brahman. And he hit upon devotion as the particular one in view because it is the most effective means of all. It is indeed a well-known truth that of all specific means to the respective specific ends, devotion (tapas) is the most effective means. . Even after teaching what Brahman was in Himself—that food, life &amp;c., is Brahman,—the father gave an indirect definition of Brahman in the words “whence all these beings are born,” etc. If the father had regarded that his teaching of Brahman was complete when he had taught that Brahman was one with one’s own Inner Self, he would not have given subsequently the indirect definition of Brahman. Accordingly, seeing that Brahman was not completely taughi, and believing therefore that his father had certainly in view some appropriate means to the end, Bhrigu betook himself to devotion, though not taught by the father to do so, And, of ali means, he resorted to sapas, inasmuch as it is the most effective means, as the smriti says,<sup id="fnref:p765-1"><a class="footnote-ref" href="#fn:p765-1">12</a></sup></p>
+<p>all this may be achieved by devotion (tapas);</p>
+<p>for devotion possesses a power which it is difficult to surpass."**—(S).</p>
+<p>Therefore Bhrigu hit upon tapas as the means to the knowledge of Brahman, though not taught by his father. And the particular'mode of tafas here meant is the composure or concentration (samddhadna) of the external and internal organs of knowledge, inasmuch as that forms the doorway to the realisation of Brahman.</p>
+<p>* And one-pointedness of the mind and the sense-organs is indeed the highest devotion. [t is superior to all dharmas and it is the Supreme Dharma, they say.” This is the subjective or internal (a@dhy&amp;tmika) tapas, one which is appropriate to the end here in view. But even such kinds of tapas as are generally known to people, comprising acts of self-mortification in body and mind, are helpful though as a remote means to the end in view.—(S). Or, the tapas here meant is the meditating upon the subject by the method of anvaya-vyatireka, of agreement and difference, since this can lead to the knowledge “I am Brahman.” Vydsa'has said</p>
+<p>“WhoamI? Whose or whence? What will one become and how? Thus should the aspirant of liberation ever enquire, seeking to achieve the purpose of life.” Accordingly, for a seeker of moksha, this is the appropriate \: * Manu. XT. 239, tapas, as it is conducive to salvation. Even the definition of Brahman given here in the words “ whence verily, these beings are born” etc., shews that this kind of tapas is the one meant here : for, in these words, the sruti directs attention to the application of the method of anvaya-vyatireka thus: the creatures have birth, &amp;c., and are therefore not the Atman, whereas Brahman is devoid of birth, &amp;c., and is therefore the Atman.—(S). Devotion (tafas} means the duty of the fourfold Asrama or religious life, which is the means to Brahma-jifna, It has no doubt been shewn in the Veddnta-sitras IIL. iv, 36—38 that even those acts—such as japa or mere recitation of sacred formulas, fasting (upavdsa), divine worship, and such other acts of piety to which any man may resort ‘--which lie outside the duties of the four recognised asramas, lead to Brahmajiidna; but in III. iv. 39, it has been settled that devotion in one of the four recognised orders of religious life is superior to devotion outside the four recognised orders. The word tapas (devotion) is applied, in the sruti and the senriti, to the observance of the duties prescribed for the four recognised orders. Of the duty of a brahmachdrin it is said, “study of ope’s scriptures is tapas indeed"; of the duty of a gvihastha or householder, “It ts, verily, ¢afas, they say, that one gives away one’s property "; of the duty of a Vanaprastha or forest-dweller, “there is no higher afas than fasting” ; and the duty of a samnyasin is thus spoken of<sup id="fnref:p767-1"><a class="footnote-ref" href="#fn:p767-1">13</a></sup> ' The study of scriptures supplies the authoritative aource of the knowledge of Brahman ; by acts of charity and gift, one attains vividishé or a desire for knowledge, as the sruti says, “ they attain a desire for knowledge, by sacrifice and gift; ” fasting, as is well known, acts asa check upon the imperiousness of the senses, and the sruti declares that concentration is the direct means to knowledge: “ But Ha is seen through sharp intelligence.” * Accordingly Bhrigu betook himself to devotion in the fourth order of life, as a samny4sin, having renounced ali concern with ritual, and engaged in the concentration of the mind and the senses,</p>
+<p>The sruti recognises the order of celibates. In the Vedanta-sutras III. iv. 1-17, it is settled that Self-knowledge is the independent means to moksha, And this Self-knowledge is easy of acquisition in the case of him who belongs to the order of celibates. The next section of the Vedinta-sitras establishes that celebates form a recognised asrama or order of religious life.</p>
+<p>(Vedania-sitras, IIT. iv. r8—20).</p>
+<p>(Question) :—Is there a recognised order of celibates or</p>
+<p>(Prima facie view) :—There is no recognised order of reli. gious life ; for, no such order is enjoined in the sruti. The Chh&amp;ndogya-upanishad says, ‘‘ There are three branches of Law: sacrifice, study and charity are the first, austerity the second, and to dwell as a religious student in the house of a tutor is the third.”{ Here the Upanishad merely</p>
+<p>* Katha. 3-12. + Op. cit, 2.23-1, mentions three orders of life, namely, the order of house- ° holders. (by referring to their duties such as sacrifice), the order of forest-hermits (by referring to their duty of austerity), and the order of life-long religious students ; no énjunction is expressly conveyed by the words of the sruti. Neither can we argue that, as being otherwise unknown, these three orders of life ara here enjoined ; for, the sruti cepsures the abandonment of the householder’s duty of fire-worship, in the words “The murderer of a son indeed ig he who allows the sacred fire to become extinct,”"* When the smriti speaks of four stages of religious life, it has in view the blind and the Jame who are not qualified for the householder’s duty. Certainly, a blind man is not qualified for a rite which involves the act of seeing the clarified butter and other such acts ; nor is a Jame man qualified for<sup id="fnref:p769-1"><a class="footnote-ref" href="#fn:p769-1">14</a></sup> . joined on them: “ Then, again, whether a man is engaged in vows or is not engaged in vows, whether a man has abandoned sacred fire or has kept no fires at all, on whatevet day he becomes disgusted with the world, that self-same day should he wander out ."* Neither is it by mere implication that we learn that the life of celibacy also is meant for those whose organs of sight, etc., are sound ; for the Jabéla srati expressly says: ‘ Having completed the student-life, he should become a householder ; from the household, he should become a forest-dweller, and then wander out.” Wherefore the order of celibates is a recognised one.</p>
+<p>No descent from a higher to a lower stage is permitted.</p>
+<p>(Vedanta-sitras, III. iv. 40).</p>
+<p>(Question ) :—Is descent from a higher to a lower stage of religious life allowed ?</p>
+<p>(Prima facie view) :—Just as one may ascend from a lower to a higher stage at will, so also a man may descend froma higher to a lower stage,—from the fourth to the third, and so on,—either on account of attachment or on account of his greater faith in a former stage of life.</p>
+<p>(Conclusion ):—As against the foregoing we hold as follows: In the first place, attachment should not be allowed any sway, since it has its root in illusion, Neither should one be led by faith in the duties of a former stage of life ; for such duties are not enjoined with reference to a man belonging to a higher order, and do not therefore constitute ‘duties’ at all with reference to him. Certainly a<sup id="fnref:p770-1"><a class="footnote-ref" href="#fn:p770-1">15</a></sup> man’s duty is hot determined merely by his capacity and faith; .on the other hand, his duty consists in what is enjoined on him. Moreover, in the words “thence he should not return” the sruti insists on ascent to a higher stage by way of forbidding descent to a lower one. And the custom of the wise does not sanction descent, as it sanctions ascent. Wherefore no descent is allowable.</p>
+<p>Penance for deviation from the path of celibacy.</p>
+<p>(Vedanta-sttras, III. iv. 41-42). (Question) :—Is there a penance for the purification of one who deviates from the path of celibacy ?</p>
+<p>(Prima facte view) :—No penance can purify a man, who, having taken a vow of life-long studentship and celibacy deviates from the path of celibacy by intercourse with a woman ; for the scriptures say<sup id="fnref:p771-1"><a class="footnote-ref" href="#fn:p771-1">16</a></sup> (Conclusion) :—As against the foregoing, we hold as follows :—Just as, in the case of one who takes a temporary vow of chastity, the tasting of flesh and intoxicating liquor constitutes a minor sin (upa-pdtaka), so also in the case of one who treads the path of life-long celibacy, intercourse with a woman other than his tutor’s wife constitutes only a minor sin, not a major sin (mahd-p&amp;taka) ; so that, through penance and reformatory sacraments, purification is attainable. If penance be allowed for deviation from celibacy, on the ground that itisa minor sin, as not enumerated among the major ones, it may be asked, how are we to explain the text quoted above, which says ‘Ido not see by what penance he can be purified” ? We answer that it merely incuicates the necessity of great care in the observance of the vow; hence the words *I do not see,” but not that there exists no penance. And the penance for the sin is none other than the sacrifice of an ass, it being the violation of chastity which has to be atoned for, in this case as in the other. Similarly, a penance is prescribed when a forest-dweller (vdnaprastha) or a wanderer (parivréjaka) deviates from his path</p>
+<p>‘‘ The forest-dweller, when he has violated his yow, shall undergo the Krichchhra penance of twelve days, and grow a large grove of plants;</p>
+<p>the mendicant shall proceed like the forest-dweller, except that he shall not grow the soma plant.”,</p>
+<p>Penance ensures purity only in future life.</p>
+<p>(Vedanta-sitras, ITI. iv. 43). (Question) :—-Is the one so purified by penance to be admitted into the society of the orthodox? Or is he to be excommunicated ? (Prima facts view) :—Since his sin has been washed away by penance, he may be admitted into the society of the orthodox ; otherwise, the purification is of no avail.</p>
+<p>(Conclusios) :—-It may be that he is purified for the future life ; but, as the scriptures say ‘1 do not see by what penance he can be purified,” he is not purified for the present life : and consequently the orthodox shall avoid all intercourse with him. Devotion to Brahman is incompatible with works.</p>
+<p>Since devotion to works in the several stages of religious life leads the devotee to superior worlds and does not constitute the means to knowledge, it follows that devotion through concentration and the like, accompanied by cessation of all works, is alone the means to knowledge, as established in the VedAnta-sitras.</p>
+<p>(Vedanta-sitras, ILI. iv. 18-20).</p>
+<p>(Question) :—The sruti, having spoken of ‘ three branches of the Law,” says that all those who duly observe the duties of the several stayes of life attain to purer and happier worlds, and then teaches that devotion to Brahman is the means to moksha, in the words ‘ whoso dwells firmly in Brahman attain immortality."* Now the question arises as to whether this Brahma-nishthd or devotion to Brahman is possible for him who treads the path of works leading to happier worlds.</p>
+<p>* Chhé 9.93.9, (Prima facie view) :--Devotion to Brahman is possible even for him who treads the path of works with a view to attain to happier worlds; for, it is possible for one to devote himself to Brahman at spare moments after performing the acts pertaining to the order to which he belongs. Certainly, there is no injunction to the effect that he who desires to attain worlds shaJl not know Brahman. Wherefore devotion to Brahman is possible for all asramas, orders of religious life. (Conclusion) :—As against the foregoing we hold as follows :—Brahma-nishthé or devotion to Brahman consists in steadily devoting oneself to Brahman, abandoning all external activities and directing the whole thought to Brahman, to the exclusion of ali else. This is not possible for him who is ardently devoted to works. Abandonment of works and performance of works are opposed to each other. Thus devotion to Brahman is possible for him alone who has abandoned works.</p>
+<p>CHAPTERITII.</p>
+<p>REALISATION OF BRAHMAN.</p>
+<p>Food realised as Brahman.</p>
+<p>Bhrigu was given to understand that investigation was the means of attaining knowledge of Brahman defined above indirectly as the cause of the universe ; and the sruti now proceeds to shew what conclusion he came to at the first stage of investigation. ART Ht I</p>
+<p>I) gfe SeTaseTaTR: It are feeraisqarn:</p>
+<p>Bra REY SISTA, STATA let ele STAT aT TM Sart ea NaaPNAaa Uk Ul</p>
+<p>5, He, having practised devotion, —</p>
+<p>[Anuvaka II.]</p>
+<p>I. That food was Brahman he concluded. From food indeed are these beings verily born; by food, when born, do they live ; into food, do they, when departing, enter. Amu. IT] REALISATION OF BRAHMAN. 74% He concluded that food * was Brahman. Food, indeed, possesses the attributes of Brahman mentioned above.—How ?—-From food indeed are these beings verily born ; by food, when born, do they live ; into food do they, when departing, enter. Therefore, that is to say, it is proper to hold that food is Brahman. Food (anna), here referred to is the material cause of the Annamaya sheath spoken of in the Anandavalli. So also with regard to prina, manas, vijiiana, and ananda. For, the definition of Brahman can in no way apply to the forms, such as the Annamaya, evolved out of the up&amp;dana or material qause, such as food. Certainly, the Annamaya, etc., are evolved out of anna, food, etc.; and since every effect is said to dissolve into and be one with the cause, the investigator is gradually led on to the final cause, Ananda, by first seeing the Annamaya, etc., as one with anna etc., and then by seeing anna, food, as one with life, life as one with mind, mind as one with intelligence, and finally intelligence as one with Bliss.—({S).</p>
+<p>Having zealously practised devotion of the kind described in the last chapter, Bhrigu concluded that food was Brabman,—seeing that food possessed the marks of Brahman, é.¢,, seeing that all beings had their birth, etc., in food.</p>
+<p>Bhrigu investigated the subject with devotion in full concentration of mind, and concluded that food was Brahman,—seeing that food possessed the marks of Brahman<sup id="fnref:p776-1"><a class="footnote-ref" href="#fn:p776-1">17</a></sup> 743 INVESTIGATION OF BRAuMAN. [ Bhrigu-Valh. 4. 4, seeing that food was the cause of the birth, stay, and dissolution of the universe. The word ‘beings’ means the gross bodies. These, as everybody knows, have their birth in food ; for, it is the sperm of man and the blood or ovum of woman that constitute the source of the gross body, which is made up of the essence of food lying in the womb, The sruti, too, has declared, ‘“‘ From food man (is born).” It is true that dkasa, etc., as such, are not born of food ; still, their birth in the form of the gross bodies must be traced to food ; and it is in this sense that food is spoken of as the cause of the universe.</p>
+<p>The first finding is not satisfactory., aa gta set Reguaan we Tat wee WR</p>
+<p>2. That having known, again, verily, did he approach Varuma the father, saying ‘‘ Sir, teach me Brahman.” Having thus thought over the subject in full concentration and concluded that food was Brahman, as according both with the definition of Brahman and with reason, Bhrigu felt a doubt and again approached his father, Varuna, saying ‘‘ Sir, teach me Brahman.” Not pleased with the result, he felt a doubt and wished to know more. .He did again approach the Guru; he did not give way to sloth. What, then, was the cause ofhis doubt ? We answer: Because he saw that food (the Viraj) had birth. Ans. IT,| REALISATION OF BRAHMAN, 743 Seeing that food was an effect, he again went to the Guru and asked, with a view to cut asunder his doubt. Similarly, finding that prea, manas, and vijfiana, when regarded as Brahman, were open to the same objection, he again and again asked about the Supreme Brahman till there was no occasion for any more enquiry.—(S). The aspirant to knowledge does not give up enquiry till the Supreme Brahman is known by direct experience like a bilve fruit held in the hand.—(S). The reason why Bhrigu was not satisfied with bis finding may beexplained thus:—The Vajasaneyins read as follows:</p>
+<p>«Some say that food is Brahman ; but this is not so, for, in the absence of life, food decays."* The malodour of food is clearly perceived in the physical body, which is made up of food. The Vishsupurana, too, teaches the same thing as follows</p>
+<p>“Tothe person who does not get disgusted with the foul smell of his own body, what else can be taught to him to cause disgust in him ?” Therefore, though the physical body has its birth, being, and death in food, still food cannot be Brahman.</p>
+<p>Devotion is necessary at all stages.</p>
+<p>a dara acer ae fattest aor aa 1% Ul<sup id="fnref:p778-1"><a class="footnote-ref" href="#fn:p778-1">18</a></sup> 744 INVESTIGATION OF BRAHMAN. [Bhrigu- Vaii2.</p>
+<p>3. To him said (Varuna) : By devotion, Brahmah seek thou to know. Devotion is Brahman.</p>
+<p>This reiteration of devotion is intended to impress that it is the best means. Varusa means to say : 580 long as thou dost not find the thing to which the definition of Brahman is fully applicable, and so long as thy desire for further tight does not cease, so long.do thou betake thyself to devotion through concentration which is thy sole means to the end. That is to say, seek thou to know Brahman by devotion alone.</p>
+<p>By repeatedly saying “by devotion seek thou to know Brahman,” we are given to understand that through devo- "tion alone 1s perception of the Self possible.—(S).</p>
+<p>To Bhrigu who thus approached his father, the latter taught that only devotion by concentration (described above) was the means to the knowledge of Brahman. With a view to impress the truth that devotion was the proximate means to attain an intimate knowledge of Brahman, Varusa spoke of it, by courtesy, as identical with Brahman, in the words “Devotion is Brahman.” If Brahman were taught in the words “ Real, Cousciousness, Infinite is Brahman,” which define Brahman as He is, then one would think that Brahman, as knowable through scriptures, cannot be immediately perceived, any more than Dharma and Adharma. Accordingly, Varuna, seeing that Brahman was perceptible through one-pointed understanding, did not teach Bhrigu what Brahman was in Himself, but taught him only Devotion, Amu. III.] REALISATION oF BRAHMAN. 944</p>
+<p>T TUSTAT te Il 4. He resorted to devotion.</p>
+<p>Life-principle as Brahman..</p>
+<p>T TET |} &amp; ff ge Raatsyar: I i ena gafatsgara: II moh we SATA TTR alee aft ra MT sant strat sei aca aateerrate lk tl</p>
+<p>5. He, having practised devotion,—</p>
+<p>{Anuvaka I[I.]</p>
+<p>1. That life * was Brahman, he concluded. From life indeed are these beings verily born; by life, when born, do they live ; into life do they, when departing, enter. The sruti now proceeds to shew to what conclusion Bhrigu came by pondering over the matter a second time. Bhbrigu again thought over the definition given above, with mind in full concentration, and concluded that life<sup id="fnref:p780-1"><a class="footnote-ref" href="#fn:p780-1">19</a></sup> was Brahman. The Aitareyins declare negatively that life is the cause of the birth of the physical body</p>
+<p>‘“ Without life, indeed, semen is not emitted ; if it be emitted at all, without life it would decay, it would not be born.” * When a jiva embodied in the subtle body (linga-deha), returning from heaven (svarga) or bell (naraka) through rain, enters into mao thtough food, and through his sperm into the woman's womb, then that sperm, heated by the vital air, which penetrates into it, passes through the stages of embryo, etc., and gives birth to the body. But in the absence of vitality, the sperm cannot give rise to the physical body. As life is the cause of the birth of the physical body, so, it isthe cause of its sustenance, as the Kaushitaking declare: “So long as in this body the vitality remains, so long does the body live.” It is a well-known.fact that on the departure of vitality takes place the death of the body : therefore, since vitality, though not the updddna or material cause of the physical body, is the usmitta or efficient cause of its birth, sustenance and death, Bhrigu concluded that life was Brahman.</p>
+<p>aaa gar sent ftacareent aete aaa mete 2 II</p>
+<p>2, That having known, again, verily, did he approach Varuwa, the father, saying “ Sir, teach me Brahman.”<sup id="fnref:p781-1"><a class="footnote-ref" href="#fn:p781-1">20</a></sup> Am IV} REALISATION OF BRAHMAX. 47 af Sart waar wer rere aa AANA 1 RA</p>
+<p>3. To him said (Varuaa): By devotion, Brahman seek thou to know. Devotion is Brahman.</p>
+<p>@ TST |) 8 I</p>
+<p>4. He resorted to devotion.</p>
+<p>Manas as Brahman.</p>
+<p>T TTT it 4 II i) Ret qefteisqara: 41</p>
+<p>{| a agaisyaH: II mat wee maar aaa Wt Gleaner yale aed waa sta stat an saeafielamate Ut 8 Il</p>
+<p>5. Having practised devotion,—</p>
+<p>{[Anuvaka IV}.</p>
+<p>1. That manas * was Brahman, he concluded. From manas, indeed, are these beings verily born ; by manas, when born, do they live ; into manas do they, when departing, enter. * The Hiranyagarbhe in his aspect of will, sankolpa,— ichchhaegkti.—¢A). 748 invEertesTION OF BRAHMAN. [Bhrigu- Vailt. The sruti proceeds to shew at what conclusion Bhrigu arrived after pondering over the matter a third time. The vital principle is unintelligent and cannot therefore be Brahman. In the words “ Consciousness is Brahman,’* “ Intelligence and Bliss is Brahman,” + the sruti gives us to understand that Brahman is intelligent. And manas is intelligent, because it is the principle of knowledge (jfidnasakti). The definition, too, as the cause of the birth, &amp;c., of the universe applies to the manas. It has been declared above that the entering of the vital air into the womb leads to the birth of the physical body ; and similarly the entrance of vitality is itself dependent on manas, as declared by the Atharvanikas in the form of a question and an answer</p>
+<p>Gérgya asked: ‘‘How comes he into this body ?” Pippalada answered: “ By an act of manas does he come into this body.” ¢ The act of manas here referred to is the sankalpa or formative thought which at the time of death arises in the manas impelled by the karma of the closing life, the thought of the ego that he will be born in such and such a body. By this thought produced at the close of the former incarnations the vital principle which had formed fart of the former body comes into the body of the present incarnation. This truth is clearly taught in the same Upanishad<sup id="fnref:p783-1"><a class="footnote-ref" href="#fn:p783-1">21</a></sup><sup id="fnref:p783-2"><a class="footnote-ref" href="#fn:p783-2">22</a></sup> Anu. IV.) RBALISATION oF BRARMAN, 749 the Atman, leads him into his world as he has built it up.” * The ego (jfva) carrying along with bim speech and other senses—whose functions at the time of death become absorbed as it were in those of manas—thinks of the body which he will have to put on next ; and with these thoughts concerning the next body the ego enters into prAna or vital principle, which becomes at this stage the leading principle of his constitution, And this préna, impregnated with the fire of this intense thought concerning the future body, leads the whole subtle body (linga-deha) along with the ego (jivatman) to the region Which he has built up in thought. The Brihadarasyaka gives the following illustration :—</p>
+<p>“And as a leech, after having reached the end of a blade of grass, and having approached another blade, draws itself together towards it, thus does this Self, afler having thrown off his body and leaving it unconscious, and after having approached another body, draws himself together towards it.” + To explain:—A leech moving among blades of grass, after having reached the end of one blade, first catches hold of another with the fore part of its body, and then draws its hind part to it ; so also the jivatman, abandoning at the time of death the present body by way of ceasing to identify himself with it, leaves it insentient, and then, after first fashioning the future body by thought, then carries his</p>
+<p>* Prasna Up. 3-9, t Bri, Up, 4-4-3, whole body—4#. ¢., carries himself embodied in the linga- “deha—to that other body. Therefore all embodied beings are born of manas. As one has to exercise thought in securing means of livelihood such as agriculture and trade, manas is the cause of the sustenance. Since, as shewn above, death occurs when one abandons by thought all attachment to the body, manas is also the cause of the dissolution. Thus, as manas possesses the characteristic marks of Brahman, Bhrigu concluded that manas was Brahman, after gra sect equeae anhe anat weit th 2 Il *</p>
+<p>2. That having known, again, verily, did he ‘approach Varuna, the father, saying “ Sir, teach me Brahman ”</p>
+<p>@ gare agar wer Pfrerees ae wet Hh RII</p>
+<p>3. To him said (Varuna): By devotion, Brahman seek thou to know. Devotion is Brahman.</p>
+<p>FT ANSTAT B</p>
+<p>4. He resorted to devotion.</p>
+<p>Intelligence as Brahman.</p>
+<p>@ TyeaeaT tt ¢ Hl aft sauisqare: As. V.) REALISATION OF BRAHMAN. 75#</p>
+<p>I eT TaASAATE: I</p>
+<p>Rar wee saa Rarcrata alerntia enh arart 1 faire set ote At erat errete 8 il</p>
+<p>5. He having practised devotion, — f Anuvaka V. }</p>
+<p>1. That intelligence * was Brahman he concluded. From intelligence, indeed, are these beings verily born ; by intelligence, when born, do they live ; into intelligence do they, when departing, enter. The sruti proceeds to shew at what conclusion Bhrigu atrived after pondering over the matter for a fourth time. Manas being but an organ or instrument like sight, etc. it is dependent on the agent and cannot therefore be Brahman. That intelligence is the agent has been clearly taught by the sruti in the words “ Intelligence accomplishes sacrifice."{ The definition of Brahman can be easily applied to the agent; for the agent is the cause of the birth of the body through his acts (karma}. The sruti says “ Whatever act he does, such does he become. Pure, indeed, becomes he by a pureact, and he becomes impure by an impure act.” { As the agent of such worldly acts as agriculture, intelligence is the cause of the sustenance of<sup id="fnref:p786-1"><a class="footnote-ref" href="#fn:p786-1">23</a></sup> 754 INVESTIGATION OF BRAMAN, [Bhrigu-Valfi. the body ; and by engaging in battle and other such acts which bring about death, intelligence causes dissolution. Therefore, intelligence, which answers ta the definition of Brahman, must be Brahman.</p>
+<p>area Sree ent gra one MBIT HR</p>
+<p>2. That having known, again, verily, did he approach Varuma, the father, saying “ Sir, teach me Brahman.” at Bara ree mer Pabararees aa AeA U1 RAI _ 3. To him said (Varuna): By devotion, Brahman seek thou to know. Devotion is Brahman.</p>
+<p>@ TST 8 UI</p>
+<p>4. He resorted to devotion.</p>
+<p>Bliss as Brahman.</p>
+<p>@ ATECAT || 4 tI at Gertsyarn: II</p>
+<p>) ae TBIszaT: I</p>
+<p>HT HT STATA, || STATA Gea ert STS TAT Sra MaPa rs Par ratte Ut</p>
+<p>5. He, having practised devotion,—</p>
+<p>[Anuvaka VI.]</p>
+<p>1. That Bliss* was Brahman, he concluded. From Bliss, indeed, are these beings verily born; by Bliss, when born, do they live; into Bliss do they, when departing, enter. Now the sruti proceeds to show at what conclusion Bhrigu arrived after pondering over the matter for a fifth time. As agency is associated with pain, intelligence cannot be Brabman. Moreover, these four principles,—food, life, mind and intelligence,—cannot be the cause of the birth of all being; it being impossible that &amp;kAsa and other primary elements of matter should be born of food, etc., which are formed of those elements of matter. On the contrary, Bliss is devoid of pain; being in itself agreeable to all, it constitutes the highest end of man; and it is also the cause of all being including the primary elements of matter such as akAsa; and for these reasons Bliss may be regarded as genuine Brahman. The nature of Bliss is described by the Chhandogas as follows: ‘‘ What indeed is the Great, that<sup id="fnref:p788-1"><a class="footnote-ref" href="#fn:p788-1">24</a></sup><sup id="fnref:p788-2"><a class="footnote-ref" href="#fn:p788-2">25</a></sup><sup id="fnref:p788-3"><a class="footnote-ref" href="#fn:p788-3">26</a></sup> 754 INVESTIGATION OF RAHMAN. (Bhrigu-Valh. bliss. The Great One must be bliss. What constitutes the difference between the Great one and the small is taught in the same Upanishad as follows : “Where one sees not anything else, that is the Great; and where one sees anothet, that is the small.” * The non-dual, admitting of no triads,—each of these involving three different elements such as perceiver, perception and the object perceived,—is the Great One; and the universe of duality involving triads is the small. Thesame Upanishad speaks of the Great One and the small as the permanent and the impermanent</p>
+<p>* What indeed is the Great Qne, That is immortal; and what is small, that is mortal.” * Inthe waking and dream states involving duality, we ex- - perience only pain, for the most part. If there be pleasure at all now and then, even that is a mere pain, as involving mahy imperfections, namely, the trouble of procuring it, its inferiority as compared with higher pleasures, and its perishability. Accordingly, the author of the Sreyomarga says:<sup id="fnref:p789-1"><a class="footnote-ref" href="#fn:p789-1">27</a></sup><sup id="fnref:p789-2"><a class="footnote-ref" href="#fn:p789-2">28</a></sup> Am. VI a REALISATION OF BRAHMAN. 755 Certainly in that state non-duality is not perceived through a pramana; if it were so perceived, then there would be duality and sushupti would come to an end, We must, however, conclude that it manifests itself then, because there is no disagreement on the point. If people understand the jagrat and svapna states without any disagreement, they do understand also the states of sushupti and samadhi without any disagreement. Thus, as manifesting itself without an external medium of knowledge, the non-dual is self-luminous and is therefore not mere absence of pain. The non-dual is bliss because sushupti and samadhi are objects of pleasure, like the attainment of sense-objects of pleasure. All men, when they have to do nothing else, lie down to rest, seeking the bliss of sushupti. And those who possess right knowledge resort to the nirvikalpasamadhi, only to enjoy the bliss of it. Both these classes of people subsequently call back the bliss of these states to their mind thus: ‘I slept happily’; ‘I felt quite happy in the state of perfect self-camposure,’ From these instances of susbupti and samddhi we may understand that even the non-dual, which existed prior to the emanation of the dual, was Bliss. Itis from this non-dual Bliss, that all dual existence including 4k4sa and other elements of matter, as also all beings from the Hiravyagarbha downwards, is born. (Question) :—Duality and non-duality, creation and dissolution, alternate with each other, again and again, like day and night. Now, since one thing cannot have two such mutuatly opposite forms, we must: hold that one of these forms must be inherent, while the other is extraneous, Which, then, of these is the inherent form and which the extraneous form of the One? 756 INVESTIGATION OF BRAHMAN. { Bhrigu-Valit. (Answer) :—We answer thus: It is agreed that the, non-dual Bliss of sushupti is independent of all extraneous means; whereas the dual waking state is based on many external means such as sense-objects, etc, Therefore the non-dual self-existent Bliss is the upadina or material cause of the temporary universe of duality ; the many things such as foam, waves, bubbles have their birth, being and dissolution in the one ocean.</p>
+<p>Devotion is the sole means to Brahmavidya. Thus when Bhrigu, with his mind purified by devotion, found that life, mind and intelligence did not fully answer to the definition of Brahman, he slowly, step by step, dived within till he came to know, by “means of devotion alone, that Bliss, the innermost One, was Brahman. Thus the main drift of the teaching of this section is this: the aspirant to the knowledge of Brahman should resort to that supreme kind of devotion, namely, to the perfect composure of the external and internal senses, as the means to that knowledge. By devotion alone, by applying the process of elimination through anvaya-vyatireka, Bhrigu was, step by step, led to find Brahman in the Pratyag4tman, the Inner Self. Accordingly those who strive to escape from samsira should always resort to the faultless devotion with a view to finding Brahman in the Inner Self.—(S. By devotion of concentration, Bhrigu realised that the non-dual Bliss was Brahman defined as the caus2 of the universe, Therefore devotion alone is the primary means. Anu. VI. REALISATION OF BRAHMAN. 757 And ig the sciences of Yoga Patanjali and others have treated at length of several means of attaining this one-pointedness of the mind which is the highest form of devotion. in the legend narrated above concerning the investigation of Brahman as the cause of the universe, it has been shewn that devotion in one-pointedness of mind is the proximate means to the intuitive realisation of Brahman as bliss. And, now, with a view to remove a doubt as to whether thera exists another principle superior even to Bliss, as Bliss is superior to the four principles, food, life, mind and intelligence, the sruti concludes the subject thus</p>
+<p>Bliss is the Seif.</p>
+<p>Sar ante arecft Prat oS sate, aA AI</p>
+<p>2. This wisdom of Bhrigu and Varuna is established in the Supreme Heaven. Now, the sruti, departing from the legend, formulates in its own words the propositions established through the legend.—This wisdom learned by Bhrigu and taught by Varuza, and which first started with the Annamaya Self, culminates in the Highest heaven, i.¢., in the Supreme non-dual Bliss hid in the cave of &amp;k4sa of the heart. This Brahmavidyi is well-known, because it is spoken of in other Upanishads,* and is realised by one’s own - experience acquired through one-pointedness of mind. This<sup id="fnref:p792-1"><a class="footnote-ref" href="#fn:p792-1">29</a></sup> 758 INV&amp;STIGATION OF BRAHMAN. f Bhngu- Fadi}. culminates in the Highest Akasa, #.¢., in the principle of Brahman. There are three Akdsas:</p>
+<p>(t}) That spoken of * as born of the Self, the lowest Akasa;</p>
+<p>(2} That spken oft as the Avyakrita, the Undifferentiated Root wherein all universe is woven as warp and woof; the middle akdsa.</p>
+<p>(3) The Highest Akasa, the Principle of Brahman, the Indestructible, the basic Reality underlying all phenomenal universe including the Vedas, the One which in the main is treated of in the Rigveda and other scriptures. Than this there is nothing higher to be known. Hence it is that wisdom reaches its culminating point in this principle. The Supreme Heaven is the Self wherein all distinction of ‘I ' and ‘ thou’, of the ego and the non-ego, disappears; and wisdom reaches its culminating point there, where one sees Brahman as the Self and the Selfas Brahman. Thus, from a sentence one acquires the knowledge “I am Brahman,” which cannot be the émport of a sentence.—(S).</p>
+<p>The fruits of wisdom.</p>
+<p>aa aa meataste li 3 I</p>
+<p>3. Whoso thus knows is firmly established. And whoever else in this fashion dives within, step by step, by the same means of devotion and realises Bliss as Brahman, He also, in virtue of this culmination of wisdom, becomes established in Bliss, in the Supreme Brahman, that is to say, he becomes the very Brahman.</p>
+<p>* Tait. Up. 2-1. t Bri Up. 3-8-11. Anu. Vi REALISATION OF BRAHMAN. 750 He casts away the five sheaths and attains the supreme support. The wise man attains a firm abode in that support, spoken of in the Anandavalli as “ Brahman, the tail, the support " which is beyond cause and effect.—(S). The sruti states the immediate visible result of wisdom</p>
+<p>SAAT HART ATL aA Seat eT AAT AER] BaF AL 8 UI i) sf Selsgara: 1)</p>
+<p>4. Possessor of food and eater of food he becomes. Great he becomes by progeny, by, cattle, by spiritual lustre, great by fame.</p>
+<p>He becomes possessed of plenty of food; we say plenty because, if the mere existence of food were meant, all people possess food, and then nothing peculiar would have been mentioned as the result of wisdom. Similarly, he becomes the eater of food ; that is to say, digestive fire is set aflame. He becomes great as possessed of sons, etc., of cows, horses, etc., and of spiritual lustre accruing from the tranquillity of the mind and senses, from wisdom and the like. He becomes great by fame, as a man of righteous conduct. It is not quite unreasonable to say that this visible result accrues to him who bas known Brahman; for, though a jivanmukta, he perceives duality owing toa slight tinge of avidyd still lurking in him. By the grace of the Isvara, even the unenlightened ones come to possess plenty of food; 70 INVESTIGATION OF BRAHMAN. [Bhyigu-Vallt. much more so then should they enjoy plenty of food who have fealised their identity with Isvara.—(A).</p>
+<p>Never condemn food.</p>
+<p>[| err eeetsTarR: |)</p>
+<p>ort t Prem ae ATL I 8</p>
+<p>{[Anuvaka VII.)</p>
+<p>1. He shall not condemn food; that shall be his vow. Moreover, because Brahman has been known through food, let the aspirant regard it as Guru, and so let him never condemn it.* This vow is enjoined on him who has thus known Brahman. This injunction of the vow is meant to praise food ; and food deserves praise because it is the means of perceiving Brahman. Or, t it may be that here, in these last three passages, the Upanishad speaks of the fruit accruing to those who contemplate conditioned Brahman, #.¢., who contemplate food as Brahman, It does not certainly stand to reason to say that such results accrue to those who have attained all<sup id="fnref:p795-1"><a class="footnote-ref" href="#fn:p795-1">30</a></sup><sup id="fnref:p795-2"><a class="footnote-ref" href="#fn:p795-2">31</a></sup><sup id="fnref:p795-3"><a class="footnote-ref" href="#fn:p795-3">32</a></sup></p>
+<p>CHAPTER III.</p>
+<p>SOME MINOR CONTEMPLATIONS.</p>
+<p>Contemplation of food as Brahman. Brahma-vidya is easy of acquisition for the aspirant of the highest grade, 4. ¢., for him who is endued with one-pointed mind. But, with reference to him whose mind wavers, cherishing a desire for worldly ends, the sruti, by way of prescribing the means of obtaining those ends, enjoins certain contemplations which conduce to the acquisition of one-pointedness of mind. Food being the first gateway to the knowledge of Brahman, the sruti enjoins the contemplation of Brahman through the symbol of food. He who contemplates food as Brahman becomes steady without the wavering of the mind. He will, moreover, possess plenty of food and will be able to eat it, free from all sickness. He will be blest with off-spring, sons, grandsons, etc.; he will acquire cattle, horses etc.; he will acquire spiritual lustre through constant study of the Vedas and other scriptures ; he will be famous in all these respects. Because one attains to Brahma-vidyé through the gateway of food by making it an object of constant contemplation, therefore the devotee should never condemn food as though it were his Gura. This refraining from condemning food should be made a vow by this devotee ; it should be accomplished as a matter of necessity. If this vow be transgressed, the contemplation will be so far defective. 9763 INVESTIGATION OF BRAHMAN. [ Bhrigu-Vailli,</p>
+<p>Contemplation of life and bedy.</p>
+<p>With a view to anjoin another contemplation, the sruti proceeds to shew the object which should be contemplated:</p>
+<p>SOON aT aay CCRT MTA a PAB BR TT: ABA: aaAeaTeT fa TT FA ':2, Life, verily, is food, the body the eater of food. In life the body is set ; life is set in the body. Thus food is set in food. Having taught that the direct means to the knowledge of the One is the constant meditation of the Reality underlying the entities denoted by ‘‘ That" and “ thou,” and having also treated of the result of the knowledge in the concluding words of the section, the sruti now proceeds to prescribe the contemplation of Prawa etc., as an indirect means to Brahmajiidna, for the benefit of those who, not being fully developed, are unable to carry on the process of investigation described above.—(A), Life (prara) is food because it exists within the body ; and whatev:r is set within another forms the food of that other. And life, too, is also set within the body. Therefore life is food, and the body the food-enter. And, vice versa, the body is food, and life the food-eater.—Why ? Because the body is set in life; the existence of the body being dependent on life. Wherefore, both these, the body and life, are food as well as the food-eater. Because each is set in the other, therefore each of them is food ; and because each of ‘Anu. VIT.] some minor coNTEMPLATIONS. 963 them. is the support of the other, therefore each of them is the food-eater. te Just as the food that has been eaten lies within the body, so préwa dwells within the body and is therefore regarded as food. By reason of containing the life-food: which- lies within it, the body is regarded as the eater. Just as a pillar within the house supports the house, so life, dwelling within the body, supports the body, and therefore the. body is said to be set in prina.’ That life is the support of the body is declared in the dialogue of the vital principles:</p>
+<p>*Ttis I who by this very quintuple division of.</p>
+<p>myself together keep and hold this bundle up."'* And it is quite evident that the body is the supporter of life. The devotee should constantly contemplate that life and the body are each other's support. Moreover, it has been said before that, as dwelling within the body, priwa is food, And the body is food because it is evolved from food ; so that, beth of them being food, and both of them being the support of each other, it should also be contemplated that food itself is set in food. Having thus treated of the thing to be contemplated, the sruti proceeds to enjoin the contemplation thereof. -</p>
+<p>FT Taq Hci Fe MASH SAAT ATE ser ARR sore afer ET ara 8 IIe</p>
+<p>I Ta BATA STATH: I</p>
+<p>3. Whoso knows that thus food is set in food, he is settled ; possessor of food and food-cater<sup id="fnref:p798-1"><a class="footnote-ref" href="#fn:p798-1">33</a></sup> 764 -—«INVESTIGATION OF BRAHMAN. [Bhrigu-Valls. he becomes. Great he becomes by progeny, by cattle, by spiritual lustre ; great by fame.</p>
+<p>) STTeMisqare: |} aa T Tere Fz ATTY</p>
+<p>{Anuvaka Vili.)</p>
+<p>1. He shall not abandon food ; that his vow. This vow is enjoined on him who contemplates life and the body as taught above.--(S &amp; A). That his vow; This, as before, is intended to extol food: when thus one does not abandon food, without making any such distinction as good food and bad food, food becomes exalted. The same interpretation should be put on the succeeding passages also, beginning with “ Water verily is food.”</p>
+<p>Contemplation of water and fire. Now the sruti proceeds to treat of yet another thing to be contemplated :,</p>
+<p>AUN A Sea SfeTETIRA erry Sate: fe bery sae: MAM: AeA HTAETY HF II</p>
+<p>2. Water verily is food, fire the food-eater. In water is fire set ; water isset in fire. Thus food is set in food. Anu. IX.] SOME MINOR CONTEMPLATIONS. 765 As the water that is drunk is digested by the degestive fire in the stomach, water is regarded as food, and fire as the food-eater. As the lightning is present in the rainwater and as perspiration occurs when the body is heated, water and fire are regarded as each other’s support. For the same reason they are each other's food: The sruti proceeds to enjoin contemplation.</p>
+<p>a a cram Melle Ae Terese STATA ate HEMT Aa TTT TYAS HE aT HII l| RaIBASTATA: 1</p>
+<p>3. Whoso knows that thus food is set in food, he is settled ; possessor of food and food-eater he becomes. Great he becomes by progeny, by cattle, by spiritual lustre ; great by fame.</p>
+<p>(| ser aaRSTATR: It</p>
+<p>Wa WE Hala ISAT Ml fll,</p>
+<p>[Anuvaka IX.]</p>
+<p>1. He shall make food plentiful ; that his vow.</p>
+<p>He who contemplates water and fire as food and food-eater shall make it his vow to earn plenty of food.</p>
+<p>It has been formerly enjoined that the food which comes to hand at the dinner-time should not be abandoned on the ground that it is not good, while here the sruti enjoins that one should earn plenty of food to give it to travellers,</p>
+<p>Contemplation of Earth and Ether. The sruti proceeds to treat of yet another thing to be contemplated great aT Sra srrearetisanre: gfeeeTeTeTeT: fe Be: arena ger of a caer seh 3 MI</p>
+<p>2. Earth verily is food, ether the food-eater. In earth is ether set ; earth is setin ether. Thus food is set in food. As the earth abides in the ether which lies both above and below it, the earth is food and the ether is the food-eater. Since, in the view of the uneducated, the ether lies upon the earth, they are related as container and contained. Yat from the stand-point of the educated, the ether is the basis or container. The devotee should thus contemplate them as each other's food. The sruti proceeds to enjoin contemplation a a Treany eB Fz oieteBre aRaTrATET waft mer wart aaa TyRMeTEeT Fer areal Wi 3</p>
+<p>Il git aasyara:</p>
+<p>3. Whoso knows that thus food is set in food, he is settled ; possessor of food and food-eater he becomes. Great he becomes by progeny, by cattle, by spiritual lustre ; great by fame. Anu. X SOMB MINOR CONTEMPLATIONS. 767</p>
+<p>UL eer zerasgare: AI ee ee</p>
+<p>{Anuvaka X.] 1. None, as to lodging, he shall turn away: that his vow. He who contemplates earth and ether shall not turn away any one who comes to hin for lodging.</p>
+<p>TMT eT GAT aE! MEAT Hl Rt 2. Therefore, by whatever means, he should earn much food. When lodging is given, food should necessarily be given ; therefore he shall earn plenty of food, by every means. When lodging is given to a traveller, food also must be given to him ; otherwise sin will accrue, as is taught in the sruti. The srutisays that an inhospitable person is debarred from all good both here and hereafter</p>
+<p>“Hopes, expectations, communion with saints, pleasant words, sacrifice and public charity, sons, cattle, all are taken from the fool in whose abode a brahman fasting rests.” * Therefore, with a view to give food, be should earn plenty by any of the following means: officiating asa<sup id="fnref:p802-1"><a class="footnote-ref" href="#fn:p802-1">34</a></sup> 768 INVESTIGATION OF BRAMAN. [Barigu- Vali. priest at another's sacrifice, teaching scriptures to others, receiving gifts.. The sruti quotes the custom of the wise:</p>
+<p>STAT AAT TTT</p>
+<p>3. Food is prepared for him,--they say. &gt; When a’ man comes seeking for food, the wise, possessing plenty of food, say that food is prepared for him : they do not turn him away telling him that there is no food. For this reasor also he shall earn plenty of food. The sruti, moreover, speaks of the meritoriousness of the act of giving food.</p>
+<p>Ga R@aIsH Tay Fade oe Wa cae ATS TAA ATGISH Ha TEI CRT AAS Ta AAS SH TAT tt 8 It</p>
+<p>4. This food, verily, being prepared at the highest, at the highest is food ready for him. This food, verily, being prepared at the middle, at the middle is food ready for him. This food, verily, being prepared at the lowest, at the lowest is food ready for him,—{for him) who thus knows. Anu. X.] SOME MINOR CONTEMPLATIONS. 769</p>
+<p>In whatever manner and at whatever period of time a person gives food, in the self-same manner and at the self-same period of time does it accrue back to him. The sruti shows how this is the case. If food is prepared and given to the needy guest at the prime of life, or in the best fashion, i. ¢., with greatest respect, the giver will reap this fruit : at the prime of life, and in the best fashion, does the food accrue to him, just as he has given food, Similarly, if he gives’ food at the middle age and with moderate respect, or if he gives food late in life and in the lowest fashion, i. ¢., with least respect, nay with disrespect, at the self-same age and in the self-same way does food accrue to him. Whoever knows the merit of food as described above, and knows also the fruit accruing. from the gift of food, to him accrues fruit from gift of food as described above. To shew that the earning of much food leads to great results, the sruti teaches that superior gifts produce superior results, The food that has been earned is best given when given at the best of places (#.¢., at a sacred piece of land or body of water}, at the best of times (é.¢., at the time of solar solstices, on new-moon days, etc.), to the best person (f.¢.,4 chance guest who is engaged in the study of the Vedas and other scriptures and in the observance of their precepts), in the best fashion (.¢., with due devotion, homage and respect), and by the best giver (#.¢., by him in whom sattva or the principle of goodness predominates). This sattvic gift has been thus descrjbed by the Lord; vise + -OThat Gi Wes givan—knowing it to.be -</p>
+<p>A duty to give—to one who. does no sptvice,</p>
+<p>“that gift i is held Sattvic. ne er i If x person knows what sAttvic. gift is and acts accord: ingly, to him in a future birth food accrues in the best way. The two succeeding sentences should he interpreted as referring to the rijasic and t4masic gifts. These have also been desffbed by the Lord as follows:</p>
+<p>“ And that gift which is given with a view to a return of the good, or looking for the fruit,</p>
+<p>, or reluctantly, that gift i is held to be Rajasic."</p>
+<p>“ The gift that is given at a wrong place or</p>
+<p>_, time, to unworthy persons, without respect or with insult, that is declared to be Tamasic,” + The passages speaking of the fruits of the three kinds of gift should also be interpreted accordingly. As incidentally connected with the vow which forms part of the contemplation taught above, the truth that the fruit of a gift will be in accordance with the nature of the gift has been here taught.</p>
+<p>Contemplation of Brahman in man,</p>
+<p>Now the sruti preceeds to teach how Brahman should be contemplated arr fer ante Serer FA ogee: Hae ETAT: aR ree: FRAT re er eg eeeRTTAT: US i</p>
+<p>5. As safety in speech, as gain and safety in prava and apdna, as action in the hands, as</p>
+<p>* Bhag. Gita XVIII. 20. t Tbid. XVIII. 21-22. motion in’ the feet, as discharge in’ the anus ?: stich are contemplations i in man. ° Safety means preservation of what has been scat ed. The devotee should contemplate that Brahman dwells in speech as safety? As speech is conducive to safety, sefety lies in speech. —(S).</p>
+<p>Gain means acquisition of what has been not already acquired. Though gain and safety occur when prana and apana are strong, still they are not altogether dué. to them, On the other hand, they are due to Brahman. Therefore it should be contemplated that Brahman dwells in prdna and apana as gain and safety. So, too, in the other cases that follow, Brahman Himself should be contemplated in such and such a form. Action being brought about by Brahman, it should be contemplated that Brahman dwells in the hands in the form of action. Similarly, Brahman showld be contemplated as motion in the feet, as discharge in the anus. Such are the contemplations of Brahman in reference to human personality.</p>
+<p>Because these are the contemplations of Vishau in man, ‘therefore the wise always call them samAjiids or perfect knowledge, highest contemplations relating to man.—(S).</p>
+<p>Speech, prana, &amp;c., are symbols through which Brabman should be contemplated. Action: activities such as sacrificial rituals, fighting, &amp;c. Brahman should be contemplated as sacrificial ritual in the brahmasa’s hands, as fighting in the warrior’s hands. These are the contemplations that can be practised through parts of human body. These upAsanas 792 INVESTIGATION OF BRAHMAN. [Bhrigu-Vallt. are termed samajiAs, because these activities are constantly carried on and ail avound.—The plural “ contemplations” shows that these contemplations are independent of sach</p>
+<p>Contempiation of Brahmas jn the Cosmic Being.</p>
+<p>arg Sah: gfehther zat meta Reger aerate veg STANT Pay MHMATTAAART HAIN scihie ay A Heit,</p>
+<p>6. Next as to those referring to Devas: as satisfaction in the rain, as strength in the lightning, as fame in cattle, as light in the stars, as procreation, the immortal, and joy in the generative organ, as all in the Akasa.</p>
+<p>Next follow contemplations {of Brahman) in Devas. As rain conduces to satisfaction through food, etc., it should be contemplated that Brahman Himself dwells in the rain in the form of satisfaction. Similarly in other cases, too, Brahman should be contemplated in such and such a form. He should be contemplated - as strength in the lightning, as fame in cattle, as procreation, the immortal, and joy in the generative organ.” As the generative organ conduces to all theseto the atteinment of immortality by way of leading to a<sup id="fnref:p807-1"><a class="footnote-ref" href="#fn:p807-1">35</a></sup> Ann. X.} SOME MINOR CONTBMPLATIONS. 773 discharge from debts through a son,—Brahman should be regarded as dwelling in it in those forms. All things are set in the Akasa: and therefore, all things that exist in dkasa should be contemplated as Brahman. He who contemplates Brahman as the all in Akisa, becomes one with all.—(S). Having treated of contemplations of Brahman in parts of human body, the srati proceeds to treat of those relating to parts of the body of the Deva or Cosmic Being. Rain, lightning, etc., here refer to the Devatds or Intelligences who identify themselves with them. Procreation, sexual enjoyment, and sexual intercourse are effected through the organ of generation as the Kaushitakins have taught......In the whole universe comprising matter and material objects, Brahman abides as the Devata or Intelligence who identifies himself with akasa.</p>
+<p>Contemplation of Brahman in some special aspects. We should understand that the fruits of the contemplations here taught, commencing with the contemplation of speech, are in accordance with the upisana. The sruti teaches that in whatever form a man worships Him, he becomes that very thing. With this view the sruti proceeds to treat of some contemplations along with their fruits aemaayarenr aesrary wate ane aerate mary wate) aH TANT ara, ale THT TT Stet aeese ret: bee meegarete meres, aR SENT: TR Ret Geet ees eee: esi wary: Hien” + », Let him contemplate That as support, he becomes well-supported. Let him contemplate That as great, he becomes great. Let him contemplate That as thought, he becomes thoughtful, Let him contemplate That as homage, to him desires pay homage. Let him contemplate That as the Supreme’, possessed of supremacy + he becomes. Let him contemplate That as Brahman’s destructive agent, around him die his hateful rivals, and those rivals whom he does not like. The fkdsa too is Brahman.—Let a man contemplate Brahman as the sapport of all; and by contemplating Brahman as the support of all, the devotee will have full support. Similarly, in the preceding contemplations, whatever fruit { is dependent on a thing,§ that fruit is Brahman ; and by the contemplation of Brahman as such, the devotee-attains that fruit. The sruti<sup id="fnref:p809-1"><a class="footnote-ref" href="#fn:p809-1">36</a></sup><sup id="fnref:p809-2"><a class="footnote-ref" href="#fn:p809-2">37</a></sup> too says elsewhere: “In whatever form one worships Him, he becomes that very thing.” If a man contemplates Brahman with the attribute of greatness, he becomes great. If a man contemplates Brahman as manas or thought, he becomes capable of thinking. If one should contemplate Brahman with the attribute of homage, all objects of desire bend low before the devotee. Brahman’s destructive power is that in which the five Devatéis—Rain, Lightning, Moon, Sun and #ire—meet their end. Brahman’s destructive agent is Vayu, as the sruti has elsewhere taught.* VAyu is one with &amp;4kasa, and d4k&amp;ea is therefore Brahman’s destructive agent. Ifa man should contemplate AkAsa in its ‘embodiment of Vayu, as Brahman’s destructive agent, such of his rivals as hate him—the rivals are thus qualified because among rivals some hate, while others do not—die all around him, as also those rivals whom he hates though they do not hate him.</p>
+<p>He becomes well supported: He will possess all means of living, such as food and clothing. Great: by wealth, Homage: on subduing others.</p>
+<p># © Vayo is the end of all.” (Chhé, Up. 43-1.) atic t eaeset rem: me MEU mere, wR STRAT: TH ge ect l Taser SIG: ys ' 4, Let him contemplate That as support, he becomes well-supported. Let him contemplate That as great, he becomes great. Let him contemplate That as thought, he becomes thoughtful. Let him contemplate That as homage, to him desires pay homage. Let him contemplate That as the Supreme’, possessed of supremacy + he becomes. Let him contemplate That as Brahman’s destructive agent, around ‘im die his hateful rivals, and those rivals whom ‘ he does not like.</p>
+<p>The Ak&amp;sa too is Brahman.—Let a man contemplate Brahman as the support of all; and by contemplating Brahman as the support of all, the devotee will have full support. Similarly, in the preceding contemplations, whatever fruit { is dependent ona thing,§ that fruit is Brahman ; and by the contemplation of Brahman ag such, the devotee attains that fruit. The sruti<sup id="fnref:p811-1"><a class="footnote-ref" href="#fn:p811-1">38</a></sup><sup id="fnref:p811-2"><a class="footnote-ref" href="#fn:p811-2">39</a></sup><sup id="fnref:p811-3"><a class="footnote-ref" href="#fn:p811-3">40</a></sup> Amu, X.] SOME MINOR CONTEMPLATIONS. 775 too says elsewhere: ‘In whatever form one worships Him, he becomes that very thing.” If a man contemplates Brahman with the attribute of greatness, he becomes great, If a man contemplates Brahman as manas or thought, he becomes capable of thinking. If one should contemplate Brahman with the attribute of homage, all objects of desire bend low before. the devotee. Brahman’s destructive power is that in which the five Devat&amp;és—Rain, Lightning, Moon, Sun and #¥ire—meet their end. Brahman’s destructive agent is Vaya, as the sruti has elsewhere taught.* Vayu is one with &amp;kasa, and Ak&amp;sa is therefore Brahman’s destructive agent. Ifaman should contemplate Akdsa in its embodiment of Vayu, as Brahman’s destructive agent, such of his rivals as hate him-the rivals are thus quatified because among rivals some hate, while others do not—die all around him, as also those rivals whom he hates though they do not hate him. He bscomes well supported: He will possess all means of living, such as food and clothing. Great: by wealth. Homage: on subduing others.<sup id="fnref:p812-1"><a class="footnote-ref" href="#fn:p812-1">41</a></sup></p>
+<p>CHAPTER IV.</p>
+<p>FINAL ATTAINMENT.</p>
+<p>The Atman is ever beyond Samsara.</p>
+<p>Having thus, from the stand-point of illusory knowledge, taught the several contemplations, such as those which fall within the scope of the average aspirants, the commentator (Sankarfcharya) now proceeds to expound the underlying truth, apart from all illusion.—(A).</p>
+<p>In the section beginning with the words “' Life, verily, is food, the body the food-eater,” the sruti has taught us that it is the evolved universe, including the 4késa, which appears as food and food-eater.</p>
+<p>(Question) :—True, it has been taught. What of that ?</p>
+<p>(Answer) :—From this it follows that the samsara which is due (to the things in the universe) being mutually related as enjoyers and objects of enjoyment, pertains to the evolved universe, but not to the Atman. It is only ascribed to Atman through illusion. This relation of food and food-eater belongs to the world of effects and therefore pertains to the aggregate of the principles comprising human upadhi. The sruti has taught this at length, with a view to show that that relation pertains only to the world of effects and that it should not be extended to Brahman who is beyond thought and words.—(S), (The opponent) :—The Atman, too, is a thing evolved from the Paramatman, and it is therefore but right ta say that samsara pertains to the Self. (Answer) :--No ; for, the sruti speaks of the entrance of that one who is not a samsarin. “This having emanated, into that very thing He entered”: in these words the sruti declares the entrance in the universe, of the Paramétman Himself who has created &amp;kAsa and other things and who is not a samsfrin. Therefore the living self, the jtvatman, who has entered the universe, is none other than the Supreme, who is not a samsarin. And the identity of the agent in the acts of creating and entering leads to the same view. When the creation and the entrance are looked upon as the acts of one and the same agent, then alone does the participle, “ having created,” become explicable. (The opponent) :—On entering, the Supreme undergoes change of nature. { Answer) :—No ; for, we have refuted * this interpretation by shewing that entrance has quite a different meaning. (The opponent) :—As the sruti says specifically that the One has entered the universe “in this form of the jiva,” the Supreme must have entered the universe with a different nature {as samsdrin).</p>
+<p>* Vide ante pp. 525-582. + Chhi. Up. 6-3-2,</p>
+<p>(Answer) :--No, because the sruti again speaks of the jfva as identical with the One, in the words “That, Thou art.”</p>
+<p>(The opponent) :—There the sruti merely presents an exalted picture for contemplation, whereby the jiva who has come to be a distinct being {as samsarin) may rid himself of that distinct feature (samsara).</p>
+<p>(Answer) :—No, because of the identity taught by the sruti in the words ‘‘ That is real, That the Self, and That Thou art.” ' That is to say, the opponent's view is incompatible with the identity which the sruti, when literally interpreted, conveys, and which we find no reason to set aside.—{A).</p>
+<p>(The opponent) :—Why, our experience does shew that the jiva is a samsarin.</p>
+<p>{Answer) :—It cannot be ; for the perceiver cannot be an object of perception.</p>
+<p>(The opponent) :-Why, the Self with his attribute of samsdra is perceived.</p>
+<p>(Answer):—No ; for, since an attribute is not distinct from its substratum, the Self would then be an object of perception as well as the perceiver ; i. ¢., the Self would be both the agent and the object of the act of perceiving ; which is impossible, just as it is impossible for heat to become heated and for light to become illumined.</p>
+<p>(The opponent) :—-As the Self is found to be subject to fear, &amp;c., we infer that the Self is subject to pain, &amp;c</p>
+<p>(Answer) :—For the very reason that fear and pain are perceived, they are not the attributes of the perceiver,</p>
+<p>(The opponent) :—This is opposed to the reasoning adopted by the followers of Kapila and Kanfda. —</p>
+<p>(Answer) :—That does not vitiate our theory ; for, as their systems lack proper foundation and contradict the Veda, we must look upon them as based on illu. sion.</p>
+<p>Thus Atman’s freedom from samsara has been established both through sruti and reasoning.</p>
+<p>Therefore the common view that the Self is the enjoyer of external objects should be relegated to the region ‘of avidya ; such a relation cannot apply to the Atman who is one with the Real Infinite Brahman. That the duality comprising the enjoyer and the objects of enjoyment arises from avidyé is taught by the sruti in the words “ when there is, as it were, duatity, then one sees the other, one hears the other, ......... ",* And again in the words “ But when the Self only is all this, how could he smell another, how could he see another........." the sruti teaches that the Self who is free from avidy4 and all such things is always free from duality ascribed to him by avidya—(S),<sup id="fnref:p816-1"><a class="footnote-ref" href="#fn:p816-1">42</a></sup></p>
+<p>_« « Unity of the Self and Brahman.</p>
+<p>And (the jiva isnota samsartn) because he is one (with Tsvara).</p>
+<p>How is the jiva one (with tsvara) ?</p>
+<p>The sruti says</p>
+<p>Ta Fee MaKe |e TH IS I</p>
+<p>8. And this one who is in the man, and that one who is in the Sun, He is one.</p>
+<p>This passage has been explained already (vide ante pp. 622—628).</p>
+<p>The enlightened one attains unity with the All.</p>
+<p>TT aR SRT CRAATATATTYIR- APT Ce MOPARTS Ret AeA eT Oe ARMA AAAI TATA SL STA ATT PERE TT a RAPT TTT IRI</p>
+<p>He who thus knows, departing from this world and attaining this Annamaya self, then attaining this Pravamaya self, then attaining this Manomaya self, then attaining this Vijianamaya self, then attaining this Anandamaya self, traversing these worlds, having the food he likes, taking the form the likés, this song singing he sits, Anu.XJ FINAL ATTAINMENT. 781 The meaning of the verse beginning with the words Real, Consciousness, Imfnite is Brahman,” has been explained at length by the whole Anandavallt which forms a sort of commentary on the verse. But that part of it which speaks of the fruit of the knowledge of Brahman in the words “ attains all desires together, as Brahman, as the wise,” has not been explained at length. In the sequel, the sruti proceeds to show what all those desires are, what objects they refer to, and how he attains them all together as Brahman. Now, in the legend of the father and his son, which forms a supplement to the Vidyd taught in the previous section, it has been taught that Devotion (tapas) is the means to Brahma-vidyd. The sruti then treated of the mutual relation, as food and food-eater, of all created things from prava up to Akasa, and treated of the modes of contemplating Brahman. The sruti has then treated of desires relating to the different objects in the creation {such as akdsa) and of the appropriate means by which they can be realised. But, if Atman be one alone, there cannot be objects of desire as well as one who desires them, inasmuch as the whole variety is resolved into the One Self. Such being the case, how, it may be asked, can we understand that the knower of Brahman attains all desires together as Brahman ?</p>
+<p>We answer: because the knower of Brahman becomes the all. The knower of Brahman enjoys all objects of pleasure rt once because be has become one with Brahman; and none bat Beahman can enjoy all objects of desire at once, Nothing in the universe exists by itself and all things exist in the Supreme Brahman who is the Real, Consclousness, the Infinite, and Bliss.—(S).</p>
+<p>Or the Upanishad comprised in this chapter is intended to teach that Brahma-Vidya devours all things in the universe which are mutually related as food and food-agter, and that therefore truth points to non-duality—(S).</p>
+<p>How has he (the knower of Brahman) become the all ?</p>
+<p>The sruti answers thus: By knowledge of the unity of the Atman in man and in the sun, he eliminates all inferiority and superiority from the Atman, and gradually passing beyond the selves generated by avidyé, such as those ranging from the Annamaya to the Anandamaya, he becomes one with the Real, Conscious, Infinite Brahman, the Invisible, the inherent Bliss, the Unborn, the Immortal, the Fearless, the Non-dual,—the Goal. Having the food he likes and assuming the forms he likes, he traverses these worlds,—~the earth and other worlds: #. ¢., as one with the all, he sees all these worlds as the Self, and sits singing Siman, Saman is Brahman who is ‘ sama’ or one with all. To sing Saéman is to proclaim, for the benefit of the people, the unity of the Self as well as the perfection in life resulting from the knowledge. The knower of Brahman realises, by his knowledge, the unreality of the whole not-self set up by avidyd, and sees himself to be the Self, the Brahman who is the Real, the Invisible, etc. Having thus become one with Brahman, and devoid of inferior and superior forms, he traverses through these worlds, s.s., he continges to perceive the upadhis created by acts, though he knows them to be unreal.—No traversing through them in its /séeral sense is possible in the ease of Brahman who is immutable ; the sruti says “ He thinks as it were, he moves as it were.""* The wise one, being himself the all, sees all these worlds as the Self ; and feeling that he has achieved all, he sings the song that follows :—{S).</p>
+<p>The enlightened one becomes a Jivan-mukta. Here (in the passages 8 and g) the sruti teaches what the aspirant—on attaining one-pointedness of mind either in this birth or in the next as the result of the contemplations described in the last chapter—will know and what he will attain as the result of that knowledge. Though this has been taught in the Anandavallt, still it is repeated here with a view to shew that devotion (¢apas)—concentration or one-pointedness of mind which can be attained through various kinds of upasana {contemplation)—finally leads to the Supreme end of man. Since the aspirant has realised that the one partless Bliss, described in connection with the Anandamayakosa as ‘* Brahman the tail, the support,” is his own Self, and since he has rid himself of the illusion that identifies with the Self detight and other members of Anandamyakosa as well as the sheaths lying outside the Anandamaya sheath through which the Self becomes bound, he is liberated in fact. But, people speak of him as living inasmuch as they still see his body and sense-organs as before. Thus in the view of the world he still lives, while in his<sup id="fnref:p820-1"><a class="footnote-ref" href="#fn:p820-1">43</a></sup> By. INVESTIGATION OF BRAHMAN. [Bhrigu- Vali. mukta, liberated while still alive. Having realised identity with Atman as shewn above, he lives like other people here till death.—_ How does he live ?—Eating what food he likes, putting on what form he likes, he traverses these worlds. As he has risen above the laws which enjoin certain kinds of food and forbid certain kinds of food, he eats in any man's house he likes. So the sruti says: “ Begging food, from all castes, the stomach his dish ” ;* and the sages also say, “As to those who tread the path beyond the three gusas, what can be enjoined or what can be forbidden?” He also puts on any dress he likes; the sruti speaks of them as those whose dress is undetermined, whose conduct is undetermined.” * Eating as he likes and dressing himself as he likes, he wanders through Kasi, Dv&amp;ravati, and other places, one after another, never settling in a house in one place ; the sruti speaks of such a man as “not dwelling in a house, and making no effort."{ Or we may explain thus: Convinced that he is one with all, that ‘all sentient beings, from Brahman down to unmoving objects, are my body,"’{ he finds satisfaction in the thought that, whatever persons move about and in whatever worlds, ali such movements are his own. What more does he do? He sits singing the siman that follows here, a mantra in the form of a song. Itis a mantra which teaches oneness (samatva). The sruti says: ‘One with all, hence S&amp;man”™ ; § and also Same always; hence saman.” Singing the mantra in ‘the manner prescribed in the Samaveda, he thereby proclaims to his disciples that he has become one with all.</p>
+<p>* Jabale-Up. 6. + Ibid. t Upadesasataert,</p>
+<p>§ Obha Up. 2-9-1. Ibid. Anu. X.} FINAL ATTAINMENT. 98s</p>
+<p>The Jivanmukta's song of unity with ali.</p>
+<p>BAZ RZ Ay eae: BR FATES % THATS 2 CHAR: HE HEE PTE € wena] EAR Nee RT a TY TS BN ay TET AT RAMA AY aT TATA &amp; gaa ATA SST: AHA. WATT RR we Re AAT a Z| Gee Rit: &gt; Ul</p>
+<p>10. Oh! Oh! Oh! I am food, I food, I food ! I food-eater, J food-eater, I food-eater! I am the combining agent, I the combining agent, I the combining agent. Iam the First-born of the existence ! Prior to gods, the centre of the immortal. Whoso giveth me, he surely doth thus save. I, the food, eat him who eats food. I the whole being destroy. Light, like the sun!</p>
+<p>Oh!: This expresses extreme wonder.—W here is the occasion for this wonder?—Though I am the non-dual taintless Atman, I am myself food and food-eater. The threefold repetition is intended to denote the wonderfulness of the thing.</p>
+<p>All this is divided twofold, food and food-eater. The enlightened one says ‘(I who am the Atman, the Real and the Infinite, am myself this twofold world._(S).</p>
+<p>The wonder is this, that by the mere knowledge obtained through the grace of the Guru and the scriptures, I who 784 =—sANVESTIGATION oF BRAHMAN. [Bhrigu-Vallt.. was one with the body have become Brahman who is the all, In the words “I am food” etc,, the enlightened one proclaims his experience of oneness. Whatever food is ptepared,—rice, wheat, barley,—ail that is myself ; for while the name and form of the food are false appearances, the basic Reality underlying them which is Existence, Consciousness and Bliss, is none other than myself. So too in the case of “ food-eater” and “ combiner.” Fooderty: bri nanas, kshatriyas, cattle, horses, etc.</p>
+<p>I am myself also the combining agent, the Intelligence that brings about the combination of food and the food-eater.—Or, {to interpret it better), fam the Intelligence who brings about the combination of various objects, which, having no purpose of their own, are intended solely for the purpose of another being, so that it might serve as the food of that other being, the food-eater. I myself, the Atman, of the nature described above, am the connection between food and food-eater, the connection as perceiver and objects of perception. There exists nothing else except myself,—(S). The enlightened one sees in himself the Self who is devoid of action and of the several factors concerned In action.— {S)}.</p>
+<p>The threefold repetition of “I am food” etc., implies extreme regard for the knowledge, which is thus expressed with a view to create confidence in the minds of those people who betray want of faith.—{S). Tam myself the one who brings various slements together, as for instance, aking who collects an atmy, and the like.—Or (to interpret it in another way), 1 am the maker of verses, 4. ¢., the poet. The threefold repetition in these cases shews that all food, all enjoyers, and all poets are here referred to. To be all these, one must necessarily be one with all. The threefold repetition is also meant to inspire confidence, as in the case of swearing. Such threefold repetition is often resorted to both in the Veda and in common parlance. People say “I swear thrice before you.” The Veda says: ‘“ Thrice real are Devas,” * Iam the First-born of the existence, 7. ¢., of this universe comprising the corporeal and the incorporeal objects. Prior to all gods, I am the centre of immortality ; that is to say, the immortality of all sentient beings is rooted in me. T existed even prior to the whole uaiverse made up of forms and formless objects, of food and the food-eater; that is to say, I am devoid of this universe; 1 am of quite a distinct nature. The sruti says,“ That eats nothing whatever.” t+ Even prior to Devas! was; i.¢.,1 existed ever before the manifestation of jivas or separated intelligences ; 1 was pute, without separation of any sort. I am the centre of the immortality of the Devas, because I, the Self, the Pratyagitman, am the cause, the basis, of their immortality ; or because the liberation of the individual intelligences consists in their realisation of identity with me, with Brahman.—(S).</p>
+<p>* Pai, Sam. 6-3-10, + Bri, Tp. 3-8-8, i am Brabmaa's First-born, the Hirasyagarbba, the first evolved entity, because, Atman is the Reality underlying the phenomenon called the Hirasyagarbha, existed even prior to Indra and other gods, these latter having been created by Atman, as the sruti says</p>
+<p>“It created still further the most excellent kshatra (power), namely those kshatras among Devas—Indra, Varusa, Soma, Rudra,</p>
+<p>Patjanya, Yama, Mrityu, tsApa.” * I am the prop of moksha, like the knave of a wheel, which is the support of the wheel and its spokes, inasmuch as in the words “ the knower of the Seif crosses beyond sorrow" the sruti teaches that knowledge of the Self leads to moksha.</p>
+<p>Whoso giveth &amp;c.: Whoever gives food to the seekers of food, #. ¢., whoever teaches that I myself am in the form of food, he preserves it as it is, without losing; but if one does not give food in proper time to those who seek it and eats it himself, such a person who so eats,—him I myself, who am food, will eat up at once as one eats food. The teacher who teaches me, the ParamAtman, to his disciples, he alone saves his disciples by imparting to them the knowledge of the Paramatman.—Or, if a person generously gives me to Brahmanas, etc., for eating, such a person alone saves the Brahmanas. The Yajniki-Upapishad, after speaking of the evolution of things, such as food, in order, says : “Theretore he who gives food gives al] @ Bri, Up. 141, t Chha. Up. 7-1-3, Ann. X . FINAL ATTAINMENT. 789 these." * That is to say, the Paramatman who is to be taught, and the food which one gives to another, are both myself. I, in the form of the Devati presiding over food, eat ap the greedy miser who eats all food by. bimseif ,without giving it to others; that is to say, I ruin him by hurling him into hells such as the Mahdraurava. The sruti says: “A perfect sinner is he who eatsalone,” + The smvviti also says ‘Sin do those sinners eat who cook food for their own sakes.” }</p>
+<p>(The opponent} :—If so, then I am afraid of moksha, of this oneness with all. Let me have samsdra only, since, even when I am liberated from samsfra, I, becoming food, shall be eaten up by food. (Answer):—Do not be so afraid ; for, the enjoyment of all desires has been spoken of from the standpoint of ordinary experience. The enlightened one, having become one with Brahman by knowledge, rises beyond the world of our ordinary experience comprising things related as food and food-eater set up by avidyé. To him there exists besides himself nothing else, of which he may be afraid. Therefore one need not be afraid of moksha.</p>
+<p>{The opponent) :—If so, why does the sruti say, “I am food,” “I am food-eater,”’ etc. ? {Answer):—The food and the food-eater we commonly speak of are mere phenomena and exist only in name ;’ they do not exist in reality. Though they are such,<sup id="fnref:p826-1"><a class="footnote-ref" href="#fn:p826-1">44</a></sup> . (go INVESTIGATION OF BRAHMAN, [Bhrigu- Vaiit. still, with a view to.teach that the phenomenal world emanates from Brahman and has no existence outside _ ‘Brahman, and with a view to extol the unity of the Self “with Brahman attained as the result of Brahmavidya, itis said “1am food, Iam food-eater,” etc. To him who has become Brahman by the destruction of avidya, there is no trace of fear and other evils which are all caused by avidyd.</p>
+<p>I the whole being destroy : As the Paramesvara, I destroy the whole being, this whole universe which is the resort ‘of all creatures from Brahmé downwards, gnd in which ‘all creatures take their birth.</p>
+<p>On becoming Brahman, the Real Infinite Conscious- -ness, I dispel the whole being set up by avidya, as the Sun dispels the night’s darkness, and remain all alone.—(S).</p>
+<p>It was I who, as Isvara, destroyed the whole universe at the.time of Pralaya or Dissolution,</p>
+<p>Light like the sum: like the sun my light is ever luminous. - ‘Just as the sun is self-luminous and shines without the -aid of other lights, so I am the self-luminaus consciousness, shining without the aid of the eye or any other medium,</p>
+<p>Knowledge ensures Bliss.</p>
+<p>ad Fe 1 QUANT It 88 aft artisyare: il</p>
+<p>11. Whoso thus knows, Sych is the Upanishad,</p>
+<p>To him who, controlling the senses and the mind, abstaining from all outward concerns, endued with perfect endurance and with perfect balance of mindwho, by mighty devotion, like Bhrigu, attains the knowledge of the Param&amp;tman as imparted in these two vallis,—to him accrues all the fruit described above. Amen !</p>
+<p>The fruit mentioned above accrues to that person who realises, through Annamaya and other selfs, the Atman, the One Partless Bliss, spoken of as “Brahman, the tail.” Though it has been already said that the enlightened one attains this fruit, still it is repeated here with a view to shew that the enlightened one alone attains the fruit and that the enlightened one does necessarily attain the fruit.</p>
+<p>THUS ENDS THIS UPANISHAD,</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0736.jpg" alt="Page 736 of the scan: a picture, a plate or a page with little text." loading="lazy" width="492" height="771">
+<figcaption><strong>Scan page 736.</strong> Page 736 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0737.jpg" alt="Page 737 of the scan: a picture, a plate or a page with little text." loading="lazy" width="490" height="770">
+<figcaption><strong>Scan page 737.</strong> Page 737 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0829.jpg" alt="Page 829 of the scan: a picture, a plate or a page with little text." loading="lazy" width="490" height="770">
+<figcaption><strong>Scan page 829.</strong> Page 829 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0830.jpg" alt="Page 830 of the scan: a picture, a plate or a page with little text." loading="lazy" width="490" height="770">
+<figcaption><strong>Scan page 830.</strong> Page 830 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 736–830 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Taittiriya_Upanishad:_With_the_Commentaries.../nid=2545121">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p738-1">
+<p>For comments on the Peace-Chant, Vide ante pp. 196-199.&#160;<a class="footnote-backref" href="#fnref:p738-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p744-1">
+<p>are identified with the Ego.&#160;<a class="footnote-backref" href="#fnref:p744-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p744-2">
+<p>Bri!’ Up. 4-4-18,&#160;<a class="footnote-backref" href="#fnref:p744-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p749-1">
+<p>Porusha-Bikta. 1. i. 2, says “Sruti, etc., and also experience, etc., are authorities here, each in its way,” Brahman is also known through other sources of knowledge.&#160;<a class="footnote-backref" href="#fnref:p749-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p750-1">
+<p>Bri. Up. 39-26,&#160;<a class="footnote-backref" href="#fnref:p750-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p752-1">
+<p>Chhé. Up. 6-21. + Chha. Up. 6-8-7,&#160;<a class="footnote-backref" href="#fnref:p752-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p754-1">
+<p>passage is given in a passage of the smiti:&#160;<a class="footnote-backref" href="#fnref:p754-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p754-2">
+<p>He should be heard through the words of the sruti, and reflected upon by reasoning ; and when reflected upon, He should be meditated constantly, These are the means to the per ception of the Self.”&#160;<a class="footnote-backref" href="#fnref:p754-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p754-3">
+<p>Bri. Up. 24:5,&#160;<a class="footnote-backref" href="#fnref:p754-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p755-1">
+<p>Let a Brébmana, after having fully attained learning, seek to abide in childhood ; and having fully attained learning and childhood, he then becomes a saint ; and after having fully understood saintliness and unsaintliness, he becomes a Bréhmasa,” +&#160;<a class="footnote-backref" href="#fnref:p755-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p755-2">
+<p>Vide ante p. 717, t Bri, Up. 3-5-1,&#160;<a class="footnote-backref" href="#fnref:p755-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p765-1">
+<p>Whatever is hard to be traversed, whatever is hard to be attained, whatever is hard to be reached, whatever is hard to be performed,&#160;<a class="footnote-backref" href="#fnref:p765-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p767-1">
+<p>And one-pointedness of mind and the senses is indeed the highest tapas.”&#160;<a class="footnote-backref" href="#fnref:p767-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p769-1">
+<p>rite involving jumping and other such motions, Therefre it will not do for one whose sight and other organs are sound, to resort toa life of celibacy, as a means to Self-knowledge.</p>
+<p>(Conclusion) :—-The life of celibacy is a recognised order of religious life. Though it is not expressly enjoined, it is possible to make out that it is enjoined, inasmuch as it is mentioned there as a thing not already known. It cannot be urged that it involves the sin of a child-murder ; for, it is only a householder who incurs the sin when he abandons the sacred fire, Further, it is wrong to say that the life of celibacy is intended for the lame and the blind ; for, those who are not meant io lead the householder's life are mentioned separately elsewhere, and the life of celibacy is en-</p>
+<p>“# Tpit, Bam, 2-2-0.&#160;<a class="footnote-backref" href="#fnref:p769-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p770-1">
+<p>Jabéla Up. 4,&#160;<a class="footnote-backref" href="#fnref:p770-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p771-1">
+<p>As to the man who, having ascended to the</p>
+<p>path of life-long chastity, again strays from it,</p>
+<p>{ do not see by what penance he can be puri-</p>
+<p>fied.” It cannot be urged that the sruti prescribes a penance in the words, ‘ when a student of Veda has had intercourse with 4 woman let him sacrifice an ass ;” for, this penance is prescribed in the case of an xupskurvdna-brahmachdrin, one who takes a temporary vow of chastity as a condition of the Vedic study. Wherefore in the case of the Naishthikabrahmachéarin, i.2., in the case of him who strays from the vow of perpetual celibacy, there can be no penance,&#160;<a class="footnote-backref" href="#fnref:p771-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p776-1">
+<p>The Viraj, the material cause of the physical body consist. ing of the five groas elements of physical matter perceived by all, Tho Viraj is the source of all physical objects. —(A)}.&#160;<a class="footnote-backref" href="#fnref:p776-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p778-1">
+<p>Bri, Up. 512-1.&#160;<a class="footnote-backref" href="#fnref:p778-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p780-1">
+<p>the cause of the Viraj, namely what is called Prana, the Hiranyagarbla, in his aspect of activity or kriya-sakti—({A).&#160;<a class="footnote-backref" href="#fnref:p780-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p781-1">
+<p>Ait, Ar. 1-2-2,&#160;<a class="footnote-backref" href="#fnref:p781-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p783-1">
+<p>His senses still innering in his mind, whatever his thought, with that he goes into the pravd ; prdva joined with the fire, united with&#160;<a class="footnote-backref" href="#fnref:p783-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p783-2">
+<p>Ait. Up. 53. [Skt.] Bri. 3.9.28. Prasna. Up. 9-3.&#160;<a class="footnote-backref" href="#fnref:p783-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p786-1">
+<p>The Hiranyagarbha in hia aspect of intelligence, jfiéma- - saktii—{A). + Tait. Up. 2-5. t Bri. Up. 445,&#160;<a class="footnote-backref" href="#fnref:p786-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p788-1">
+<p>is bliss ; in the small, bliss exists not ; the Great One alone is bliss." + Objects are of two kinds, great and small. The Great One, the all-inclusive one, is alone bliss ; but in what lies beyond the Great One, 4. [Skt.] in the small one, there is no&#160;<a class="footnote-backref" href="#fnref:p788-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p788-2">
+<p>Brahman associated with Maya Since the Conditioned cannot be the basic Reality of the Conditioned, Bhrigu concluded it was the Unconditioned One thet Varuna hinted at by speaking of Brahman os the cause of the universe.—(A).&#160;<a class="footnote-backref" href="#fnref:p788-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p788-3">
+<p>Ohba, Up. 7-23-1,&#160;<a class="footnote-backref" href="#fnref:p788-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p789-1">
+<p>Alas ! because the small pleasures of the embodied beings are hard to procure and subject to decay, and conduce only to misery, therefore, there are only miseries upon miseries here in this world.” With this view, it has been said that there is no bliss in the small. But, in sushupti and samadhi, the two states of non-duality, bliss reigns supreme and self-luminous. It should not be supposed that it is mere absence of pain; for, mere abh4va or absence cannot be self-lumiaous. Bliss is self-luminous because it manifests itself without a pramana or medium of knowledge.&#160;<a class="footnote-backref" href="#fnref:p789-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p789-2">
+<p>Thid 7-24 I.&#160;<a class="footnote-backref" href="#fnref:p789-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p792-1">
+<p>Mund. Up. 1-1-1; Kaivalye-Up.&#160;<a class="footnote-backref" href="#fnref:p792-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p795-1">
+<p>desires and have nothing else to attain.—{S).&#160;<a class="footnote-backref" href="#fnref:p795-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p795-2">
+<p>A samny4sin knowing Brahman should partake of thut food only which comes by chance, When the food so obtained happens to be poor or unclean, let him not condemn it.&#160;<a class="footnote-backref" href="#fnref:p795-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p795-3">
+<p>Here Suresvardchirya differs from Sankarachdrya ; and Sayana follows the former. Siyana’s interpretation, as according with the subject-matter of the next chapter, wilt be given at the beginning of the next chapter.—(Tr.}&#160;<a class="footnote-backref" href="#fnref:p795-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p798-1">
+<p>Pras. Op. 2-3,&#160;<a class="footnote-backref" href="#fnref:p798-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p802-1">
+<p>Katha Up. 1-8.&#160;<a class="footnote-backref" href="#fnref:p802-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p807-1">
+<p>This member should rather go along with the contemplations of Brahman in man in the preceding article.—{A).&#160;<a class="footnote-backref" href="#fnref:p807-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p809-1">
+<p>Saydna interpreta Brahinaz as Veda.&#160;<a class="footnote-backref" href="#fnref:p809-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p809-2">
+<p>He beco:nes the Viréj, who commands ail gross objects of Pleasara—(A). According to Sayans, he will have « perfect command over Veda. &#36; Stcltsé sfety.—(A).-‘ ° - [Skt.] Buch di speecti—(A). '&#160;<a class="footnote-backref" href="#fnref:p809-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p811-1">
+<p>Saydua interprets Brahman as Veds.&#160;<a class="footnote-backref" href="#fnref:p811-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p811-2">
+<p>He becomes the Virij, who commands ail gross objects of pleasare.—(A). According to Séyana, he will have s perfect command over Veda,&#160;<a class="footnote-backref" href="#fnref:p811-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p811-3">
+<p>Sweli'ad safety (A) [Skt.] Buch ax spoceh.—(A),&#160;<a class="footnote-backref" href="#fnref:p811-3" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p812-1">
+<p>[Skt.] Vayu is the end of all.” (Chhé. Up. 43-1.)&#160;<a class="footnote-backref" href="#fnref:p812-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p816-1">
+<p>Bri. Up. 2-4.&#160;<a class="footnote-backref" href="#fnref:p816-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p820-1">
+<p>own view he is liberated, and he is therefore called a Jivan-</p>
+<p>#* Bri. Up. 43 7.&#160;<a class="footnote-backref" href="#fnref:p820-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p826-1">
+<p>Op. cit. 50, + Tai. Bré. 2-8-8. t Bhag, Gith. 3-13..&#160;<a class="footnote-backref" href="#fnref:p826-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="book-ii-anandavalli-or-brahma-valli.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. BOOK II (ANANDAVALLI OR BRAHMA-VALLI)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. BOOK II (ANANDAVALLI OR BRAHMA-VALLI)
+</div>
+</div>
+</a>
+<a href="../lib-ic-2546730-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

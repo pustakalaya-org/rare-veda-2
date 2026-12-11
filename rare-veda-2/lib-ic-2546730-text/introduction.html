@@ -1,0 +1,624 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-2546730-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="eleventh-kanda.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Introduction - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Introduction
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Books of the East (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Sacred Books of the East
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Introduction
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="eleventh-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Eleventh Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twelfth-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Twelfth Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirteenth-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Thirteenth Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourteenth-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Fourteenth Kanda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-to-parts-iii-iv-and-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index to Parts III, IV, and V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additions-and-corrections.html" class="md-nav__link">
+<span class="md-ellipsis">
+Additions and Corrections
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+Transliteration of Oriental Alphabets
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">Introduction<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>THE present volume completes the theoretic exposition of the sacrificial ceremonial, and thus brings us to the end of our task. The remaining six chapters of the last book of the Brahmava form the so-called Brzhad-dranyaka, or great forest-treatise. which, as one of the ten primitive Upanishads, is included in Professor F. Max Miiller’s translation of those old theosophic treatises. published in the present series. The portion of the work contained in this volume forms practicallya continuation of the first five kandas, the intervening five books being devoted to the consideration of the Agnifayana, or construction of the sacred brick-altar, which had come to be recognised as an important preliminary to the Soma-sacrifice. The circumstances which seem to have led to this somewhat peculiar distribution of the different sections of the work have been explained in the introduction to the first volume of the translation. As was there shown, the inclusion of the Agni#ayana in the sacrificial system of the Vagasaneyins, or theologians of the White Yagus, appears to have resulted in a definite settlement of the sacrificial texts of the ordinary ritual, as contained in the first eighteen adhydyas of the Vagasaneyi-samhita, as well as of the dogmatic explanation of that ritual as given in the first nine kawdas of the Satapathabraéhmavza, Considerable portions of the remaining sections of both works may have been, and very likely were, already in existence at the time of that settlement, but, being excluded from the regular ceremonial, they were naturally more liable to subsequent modifications and additions than those earlier sections which remained in constant use. Whilst the tenth kdwda, included in the preceding volume of the translation, consisted of speculations on the sacred fire-altar, as representing Purusha-Pragapati and the divine body of the Sacrificer—whence that book is called the Agnirahasya, or mystery of the fire-altar—the present volume contains the supplementary sections connected with the sacrificial ceremonial proper.</p>
+<p>The eleventh and twelfth kandas are mainly taken up with additional remarks and directions on most of the sacrifices treated of in the first four kawdas, especially with expiatory ceremonies and oblations in cases of mishaps or mistakes occurring during the performance, or with esoteric speculations regarding the significance and mystic effect of certain rites. In this way the eleventh book deals with the New and Full-moon sacrifices; the Seasonal offerings (XI, 5, 2), the Agnihotra (XI, 5, 3; 6, 2), the Soma-sacrifice (XI, 5, 5; 9), and the Animal-sacrifice (XI, 7, 2-8, 4}; whilst the twelfth kavda treats of the ‘Gavam ayanam ’— or most common sacrificial session lasting for a year, thus offering a convenient subject for dilating upon the nature of Pragapati, as the Year, or I'ather Time ;—of additional expiatory rites for Soma-sacrifices (XII, 6), and of the Sautramazi, consisting of oblations of milk and spirituous liquor, supposed to obviate or remove the unpleasant effects of any excess in the consumption of Soma-juice (XII, 7-9). Though supplementary notes and speculations on such ceremonial topics cannot but be of a somewhat desultory and heterogencous character, they nevertheless offer welcome opportunities for the introduction of much valuable and interesting matter. It is here that we find the famous myth of Puriravas and Urvasi (XI, 5, 1); and that of Bhrigu, the son of Varuna, vividly illustrating the notions prevalent at the time regarding retribution after death (XI, 6,1); as also the important cosmogonic legend of the golden egg from which PragApati is born at the beginning of the evolution of the universe (XI, 1,6). Of considerable interest also are the chapters treating of the way in which the dead body of the pious performer of the Agnihotra, or daily milk-offering, is to be dealt with (XII, 5, 1-2); of the initiation and the duties of the Brahmavical student (XI, 3,33 5,4); and, last not least, of the study of the Vedas (XI, 5, 6-7) and their subsidiary texts amongst which we meet, for the first time, with the Atharvaigiras as a special collection of texts recommended for systematic study. With the commencement of the thirteenth kada, we enter once more upon a regular exposition of a series of great., sacrifices like those discussed in the early books; the first and most important of them being the Asvamedha, or Horse-sacrifice. Like the Ragasfya, or inauguration of a king, the Asvamedha is not a mere sacrifice or series of offerings, but it is rather a great state function in which the religious and sacrificial element is closely and deftly interwoven with a varied programme of secular ceremonies. But whilst the Ragasiya was a state ceremonial to which any petty ruler might fairly think himself entitled, the Asvamedha, on the contrary, involved an assertion of power and a display of political authority such as only a monarch of undisputed supremacy could have ventured upon without courting humiliation!; and its celebration must therefore have been an event of comparatively rare occurrence. Perhaps, indeed, it is owing to this exceptional character of the Asvamedha rather than to the later origin of its ritual and dogmatic treatment that this ceremony was separated from the Ragasiiya which one would naturally have expected it to succeed. It is worthy of remark, in this respect, that, in Katydyana’s Anukramazi to the Vagasaneyi-samhita, the term ‘ khila,’ or supplement, is not applied to the Asvamedha section? (Adhy. XXII-XXV), while the subsequent sections are distinctly characterised as such. As a matter of fact, however, the Asvamedha has<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">1</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">2</a></sup> received a very unequal treatment in the different rituals. Of the two recensions of the Brahmava of the Xig-veda priests, the Aitareya-brahmava takes no account whatever of the Horse-sacrifice, whilst its last two books (VII, VIII}— generally regarded as a later supplement, though probably already attached to the work in Pazini’s time—are mainly taken up with the discussion of the RAgasiya. The Kaushitaki-brahmama, on the other hand, passes over both ceremonies, their explanation being only supplied by the Sankhayana-sitra, along with that of some other sacrifices, in two of its chapters (15 and 16), composed in Brahmawa style, and said to be extracted from the Mah4-Kaushitaki-brahmaza', In the principal Brahmaza of the Saman priests. the Pagkavisnsa-brahmaza, the Asvamedha, as a trirdtra, or triduum, is dealt with in its proper place (XXI, 4), among the Ahinas, or several days’ performances. As regards the Black Yagus, both the KAssaka and the Maitrayazi Sammhit4 give merely the mantras of the Asvamedha 2, to which they assign pretty much the same place in the ritual as is done in the White Yagus. In the Taittirtya-samhita, on the other hand, the mantras are scattered piecemeal over the last four kavdas; whilst, with the exception of a short introductory vidhi-passage, likewise given in the Samhita {(V, 3, 12), the whole of the exegetic matter connected with this ceremony is contained, in a continuous form, in the Taittiriya-brihmava (VIII and IX). Lastly, in the Vaitana-sitra of the Atharva-veda—doubtless a comparatively late work, though probably older than the Gopatha-<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">3</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">4</a></sup> brahmava '—the Asvamedha is treated immediately after the Ragasdya, and followed by the Purushamedha and Sarvamedha; these four ceremonies being characterised at the end as the Kshatriya’s sacrifices * (medha).</p>
+<p>With regard to the earliest phase of Vedic religion, there is no direct evidence to show that the horse-sacrifice was already at that time a recognised institution. Two hymns of the Rig-veda (I, 162; 163), it is true, relate to that sacrifice *, but they evidently belong to the latest productions* of that collection, though still sufficiently far removed from the time of the oldest of the ritual works just referred to. Seeing, however, that animal sacrifices. generally are not alluded to in the AXsksawhita °, whilst there is every reason to believe that they were commonly practised from remote antiquity, this absence of earlier positive evidence regarding the horse-sacrifice cannot be taken as proving the later origin of that institution. As will be seen further on, there are sufficient indications to show that even human sacrifices were at one time practised amongst the Aryans of India. as they were amongst their<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">5</a></sup><sup id="fnref:p22-2"><a class="footnote-ref" href="#fn:p22-2">6</a></sup><sup id="fnref:p22-3"><a class="footnote-ref" href="#fn:p22-3">7</a></sup><sup id="fnref:p22-4"><a class="footnote-ref" href="#fn:p22-4">8</a></sup><sup id="fnref:p22-5"><a class="footnote-ref" href="#fn:p22-5">9</a></sup> European kinsmen. The fundamenta! idea which underlay this practice doubtless was the notion that man, as the highest attainable living being, could not but be the most acceptable gift that could be offered to the gods, and, at the same time, the most appropriate substitute for the human Sacrificer himself. For the same reason no doubt only domesticated animals were considered suitable for sacrifice; and amongst these the horse was naturally looked upon as ranking next to man (Sat. Br. VI, 2, 1, 2), although considerations of practical expedicncy and even of social distinction might prevent its use for ordinary sacrificial purposes. In the speculations of the Brahmazas, a deep mystic significance is attached to the Horse-sacrifice. In the last two chapters of the ‘ Mystery of the Fire-altar’ (Sat. Br. X, 6,4, 1; 4), the Asvamedha—i.e. the sacrificial horse itself—is coupled with the Arka, the mysterious name of the sacred fire, as the representative of Agni-Pragdpati, the Sun. The horse-sacrifice is called the bull (XIII, 1, 2, 2), and the king (XIII, 2, 2, 1), of sacrifices, just as the horse itself is the highest and most perfect of animals? (XIII, 3, 3,43 Taitt. Br. II, 8,7; 8,9, 1); the horse selected for sacrifice, in particular, being said to be worth a thousand cows (XIII, 4,2, 1). The connection of the sacrificial horse with ‘the lord of creatures’ is, of course, fully accounted for by the theory of the identity of the sacrifice generally with Purusha-Pragapati, discussed in the introduction to part iv ofthistranslation. The sacrificial horse accordingly belongs to Pragapati, or rather is of Pragapati’s nature (pragdpatya); nay, as the Taitt. Br. (III, 9, 17, 4) puts it, it is a form of Pragdpati himself (pragApate rdpam asvaé), and is, of all animals, the one most conformable (anuripatama/) to Pragdpati. Hence also, in the cosmogonic account at the commencement of the Agnig#ayana section (VI, 1, 3, 11),<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">10</a></sup> egg produced by Prag4pati from the cosmic waters; whilst, according to other accounts (VII, 5, 2, 6; XIII, 3, 1, 3), the horse originated from Pragapati's eye. But, since the offering also represents the offerer himself, or rather his divine self awaiting him in the other world (XI, 1, 8,6; 2, 2,6), the sacrificial horse is also identified with the Sacrificer (yagamano v4 asva#, Taitt. Br. HII, 9, 17, 4) who thereby obtains the fellowship of the Lord of creatures and a place in his world (ib. III, 9, 20, 2). Besides Pragépati, there is, however, another deity who lays claim to the possession of the sacred steed; for the horse is Varusa’s sacrificial animal (Sat. Br. V, 3,1,5; VI, 2,4, 5; Taitt. Br. IIT, 9, 16, 1}; nay, Varuva is even the lord of all one-hoofed cattle (Vag. S. XIV, 30; Sat. Br. VIII, 4, 3,13). This connection of the horse with Varuza seems natural enough, seeing that this god, as the king of heaven and the upholder of the law, is the divine representative of the earthly king ; whence the Ragasiya, or coronation-ceremony, is called Varuya’s consecration (Sat. Br. V, 4, 3,21; cf. II, 2, 3,1). For this reason the barley also is sacred to Varuva ' (XIII, 3, 8, 5}; and accordingly, during the same ceremony, the king offers a barley-mash to Varuza, in the house of his Sata, or charioteer and herald; a horse being the sacrificial fee for this offering (V. 3, 1, 5). In the Vedic hymns, this association of the god Varuza with the noble quadruped finds a ready, if rather commonplace, explanation in a common natural phenomenon: Varuva’s horse is none other than the fiery racer who pursues his diurnal course across the all-encompassing arch of heaven, the sphere of Varuva?,the all-ruler, It is ih the<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">11</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">12</a></sup><sup id="fnref:p24-3"><a class="footnote-ref" href="#fn:p24-3">13</a></sup> form of the horse that the Sun is thus lauded in the hymn Rig-v. I, 163, recited by the Hotr# on the second Soma-day of the Asvamedha, after the horse has been led up to the sacrificial stake, and to the slaughtering-place’ :—1. ‘When, first born (just born), thou didst neigh, uprising from the sea, or from the vapoury region, the falcon’s wings and the deer's feet—praiseworthy greatness was innatc in thee, O steed!’... 4. ‘ Three fetterings?, they say, are thine in the sky, three in the waters, three within the sea; and like unto Varuva, O steed, dost thou appear to me, where, they say, thy highest birth-place is.’ And since, as in these verses, the upper regions commonly present themselves to the eye of the Vedic singer under the semblance of a heavenly sea, Varuvza also comes to be looked upon as the divine representative of the waters; whilst the horse, for the same reason, is supposed to have sprung from the waters. Of any connection of the sacrificial horse with Pragdpati, on the other hand, as of the Pragapati theory of the sacrifice generally, clearly shadowed forth in the Purusha-stkta, and so decidedly dominant during the Brahmaza period, no trace is to be found in the earlier hymns. Indeed, if we have any right to assume that the horse-sacrifice was known and practised in the earlier times, it can scarcely be doubted that King Varuva must have been the deity to whom this victim was chiefly consecrated. The close and natural relations between the sun and the heavens find their hallowed expression in the divine duad Mitra and Varuza. Though, judged by the number of me to find a sufficiently intelligible explanation without resorting to outside influence to account for them. Indeed, Dr. [Fillebrandt’s ‘ Varuza und Mitra‘ gives a fairly complete and satisfactory account of this figure of the Indian pantheon in all its relations.</p>
+<p>See Sat. Br, XIII, 5, 1, 77, 18.<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">14</a></sup> hymns addressed to them, singly or jointly, this pair of deities occupies a somewhat subordinate position in the Vedic pantheon, there is reason to believe that it formed a more prominent feature of a phase of belief lying beyond the period reflected in the hymns of the Xig-veda. Judging from the peculiar character of these deities, one might indeed be inclined to claim for the people that formed religious conceptions such as these a long period of peaceful dwelling and normal intellectual growth. If such was the case, the occupation of the land of the seven rivers and the gradual eastward drift certainly proved a turning-point in. the development of this Aryan people. But, in any case, the decided change of climate’, and the close contact with aboriginal tribes of inferior culture, could hardly fail, along with the changed conditions of life, to influence considerably the character of the people, and to modify their religious notions and intellectual tendencies. As, in their struggles against hostile tribes, the people would naturally look to leaders of deed and daring rather than to mild and just rulers, so the violent war of elements, periodically convulsing the heavens in these regions, after long and anxious seasons of heat and drought, and striking awe and tcrror into the minds of men, might seem to them to call for a heavenly champion of a different stamp than the evenheaded and even-tempered Varuna,—it would need a divine leader of dauntless, and even ferocious, spirit to fight the worshipper’s battle against his earthly and uncarthly foes. Such a champion the Vedic Aryans indeed created for themselves in the person of Indra, the divine representative, as it were, of their warlike kings, and the favourite subject of their song. And side by side with him, and sharing with him the highest honours—nay, even taking precedence of him—we find the divine priest, Agni, the deified fire of sacrifice, as representing the al!-pervading, all-supporting<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">15</a></sup> light of heaven ; just as we found Mitra, the sun, by the side of Varuna, the god of the all-encompassing heaven. Not as if Agni and Indra had ever entirely superseded Mitra and Varu#a, On the contrary, all these gods continue to share, in a greater or less degree, the affections of the Vedic singers; and as regards Varuva and Indra in particular, their relations are well expressed by Vasish#/a when he says (Kig-v. VII, 82, 2; 5), that the one (Varuma) is‘ samrag {universal ruler, overlord) ; and the other (Indra) ‘svarag’ (self-ruler, independent lord) ;—and that, ever since the time when these two, by their power, created all the beings in the world, Mitra serves Varuvza in peace, whilst the mighty (Indra) goes forth with the Maruts in quest of glory. Even in the sacrificial ritual, Mitra and Varuva continue to play an important part, seeing that one of the priests—the Maitravaruza—is named after them, that they receive various oblations, and that at the end of every Soma-sacrifice at least one sterile cow is offered to them,apparently as an expiatory victim, for shortcomings in the sacrifice}, thus accentuating once mote the ethical character of these deities, It is thus not to be wondered at that, whilst Agni and Indra are most commonly referred to in the Brahmazas as the divine representatives of the Brahman and Kshatra, or the spiritual and the political powers—the high priest and king—respectively, the very same is the case as regards Mitra and Varuva*; and the Maruts, representing the commen people, are accordingly associated with Varuza,<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">16</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">17</a></sup> as their king or ruler (Sat. Br. II, 5, 2, 34), just as they are with Indra (II, 5, 2, 27) One might thus expect that Indra would claim the same special connection’ with the sacrificial horse as that which is conceded to Varuma. The reason why this is not the case probably is that, in the Br&amp;hmasa period, the notion of the horse having, like the sun, originated from the cosmic waters had become as firmly established as was the traditional connectionnay, even identity *—of Varuza with the element of water generally. As regards Varuza’s and Pragapati’s joint connection with the sacrificial horse, the Taitt. S. (II, 3, 12, 1) records the following legend which may perhaps have some bearing on this point :—Pragapatir Varunayasvam anayat, sa svAm devatam ArkAat, sa pary adiryata, sa etam varusam katushkap4lam apasyat, ta nir avapat, tato vai sa varuvapasdd amufyata, Varuvo va etam grzhuati yoxsvam pratigrihnati, yavatozsvan pratigrihaiyat tavato varuvza# eatushkapalan nir vaped, Varuzam eva svena bhdgadheyenopa dhavati, sa evainam varuszapfsan muééfati :—‘ Pragdpati led up the horse to Varuna: he (thereby) impaired his own godhead, and became racked all over with dropsy. He beheld that four-kap4la (cake) sacred to Varuva, and offered it, and thereupon was freed from Varuza’s noose; for Varuva seizes him who takes (receives) a horse,—as many horses as one takes so many four-kapAla (cakes) one ought to offer to Varuga: one (thereby) hastens up to Varuwa with his (V.’s) own share, and he (V.) frees him from Varusa’s noose.’ The interpretation of this legend presents, however, some difficulties. Dr. Hillebrandt, ‘ Varuza und Mitra’ (p. 64), translates the first sentence by—‘ Pragdpati fiihrte dem<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">18</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">19</a></sup> Varuza das Ross fort!’—‘Pragapati led the horse away from Varura’: this would undoubtedly make better sense, but, unfortunately, the construction of ‘ni’ with the dative in this sense would involve a decided solecism. Sayama, on the other hand, takes it in the same sense as we have done, and he explains that it is just by giving away the horse whose deity he himself is that Pragapati forfeits his godhead*?, He feels, however, afterwards constrained to assign to ‘ pratigrzhwati’ the causal force of ‘he causes it to be taken, he gives it away,’ which is clearly impossible, But whatever the correct interpretation of the opening clause may be, it seems at all events clear that the sacrificial horse is represented in the Jegend as undergoing a change of ownership from the one deity to the other. When one compares the ceremonial of the Asvamedha, as expounded in the Brahmamza, with the ritual indications contained in the two hymns already referred to, one is struck by the very marked contrast between the two. For whilst, on the central day of the Asvamedha alone, the ritual requires the immolation of not less than 349 victims bound to twenty-one stakes (p. 311, n. 1)—not counting two sets of eleven Savaniya victims (p. 383, n. 3) subsequently added thereto—the hymns (I, 162, 2-4; 163, 12) seem only to mention two victims, viz. the horse itself. and a he-goat. This latter animal which is to precede the horse when led to the sacrificial ground {and stake), and to<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">20</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">21</a></sup> be slaughtered first in order to carry the welcome news of the sacrifice to the gods, is in one place referred to as Pashan’s share, and in another as going forward to the dear seat of Indra and Pashan?. S4fakhdyana (Srautas. XVI, 3, 27-30), however, takes these statements of the Rishi to refer to two different he-goats, both of which he includes amongst the victims tied to the horse’s limbs, viz. one, sacred to Pishan, tied to the forehead, and another, sacred to Indra and Pishan, fastened to the navel, of the horse *, The corresponding ‘paryangya’ victims recognised by the Maitriéyavi Samhita (III, 13) and the White Yagus (Vag. S. XXIV, 1), on the other hand, are a black-necked he-goat for Agni, tied to the forehead, and a black or grey (syama) one, bound to the navel, and consecrated by the one authority to Pishan, and by the other to Soma and Pishan. But, curiously enough, the Taittiriya school (Taitt. Br. III, 8, 23; Ap. Sr. XX, 13, 12) recognises not only SAfikhayana’s two victims, but also the one for Agni; whilst in regard to the other victims also it differs considerably from the other schools of the Yagur-veda. Seeing, then, that there is so little agreement on these points even amongst different branches of the same Veda, one can hardly escape the inference that, in this respect at least, there was no continuity of ritual practice since the time of those two hymns. As regards the other points therein alluded to, the he-goat and horse are referred to<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">22</a></sup> as being led round thrice in accordance with the sacred ordinance. Now, this ceremony is quite foreign to the later practice in animal sacrifices. Sdyava accordingly takes it to refer to the rite of ‘ paryagnikaraza,’ or carrying fire round the victims!; but the text of the passage evidently does not admit of such an interpretation ; and, besides, in Rig-v. X,155, 5, the sacrificial cow is apparently referred to as first being led round, and then fire being carried round it. It is therefore more probable that the victims were in the first place made to circumambulate the fire, or the fire and stake combined. Further, the allusion to the pasu-purodasas, or cakes offered in connection with the victims, as well as to the two cloths and the piece of gold placed on the ground, as they are in the later practice, for the dead horse to lie upon, might seem to suggest that even then this sacrifice was not performed in quite so simple a manner, but somewhat more in accordance with the later ceremonial than the scanty allusions in the hymns might lead one to suppose. At all events, however, we shall probably not be far wrong in assuming that, from the very beginning, the performance of the horse-sacrifice must have had connected with it a certain amount of ceremonial of a purely secular and popular character. Even at the time of the fully developed ritual this was almost certainly the case to a larger extent than would appear from the exposition of it given in the Brahma#zas and Sitras which, indeed, are mainly concerned with the religious side of the ceremonial, For this reason considerable interest attaches to the description of the horse-sacrifice given in the Asvamedhika-parvan of the Mahabharata in which much greater stress is laid on the popular and chivalrous aspect of this religious observance. Though this epic account manifestly emanates from a much later period*, it seems, upon the whole, to present the<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">23</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">24</a></sup> traditional features of this royal ceremony, embellished no doubt by all the exercise of that poetic fancy to which the occasion so readily lends itself.</p>
+<p>On the completion of the great war between the Paudava and Kaurava princes, Yudhish¢hira, having re-ascended the throne of his fathers, resolves on _performing the horse-sacrifice, as calculated to cleanse him of all guilt! incurred by the slaughter of his Kaurava kinsmen. Having been initiated on the day of the KXaitra full-moon (beginaing of spring), ‘the king, clad in a linen (? silk) garment and the skin of a black antelope, bearing a staff in his hand, and wearing a gold wreath, and a round gold plate? round his neck, shone like a second Pragdpati at the holy cult.’ The chosen steed 3, of black and white colour like the black buck, is then led up, and is set free by the sage Vyasa himself; and that model of knightly perfection, Arguna, the king’s second brother, is appointed to guard the priceless victim during its year's roaming. He accordingly starts after it on his chariot yoked with white steeds, attended by a picked body-guard *, amidst the rejoicings and fervent blessings of all Hastinapura—men, women, and children. Thus followed by its martial escort, the noble steed roams at will over the lands<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">25</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">26</a></sup><sup id="fnref:p32-3"><a class="footnote-ref" href="#fn:p32-3">27</a></sup> over which sovereign sway is claimed by the Pandava king—to wit, the whole of India from sea to sea—first pressing eastwards towards the sea, then turning southwards along the eastern shore as far as the extreme point of the peninsula, and finally northwards again, on its homeward way, along the western coast. Time after time the determined attempts to impede its progress, or even to capture and retain it as a precious trophy and token of national independence, are successfully repelled by the dauntless son of Pritha; but, mindful of his brother's injunctions, he spares the lives of the kings and princes who oppose him, and, having obtained their submission, he invites them to attend the sacrifice of the horse at Hastindpura. On the other hand, not to take up the challenge implied in the progress of the horse was considered a sign of weakness or cowardice. Thus the king of Mavipura is censured severely by Arguna for receiving him meekly, accompanied only by Brahmans and with presents to offer to the intruder, being told that he had lamentably fallen away from the status of a Kshatriya, and acted the part of awoman. At length tidings of the approach of the horse reach the king, and forthwith preparations are made for getting ready the sacrificial ground, and to provide accommodation, on a right royal scale. for the numerous guests expected to witness the ceremonial. Specimens of all available species of animals are brought together to serve as victims? along with the sacred horse; and dialecticians,<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">28</a></sup> eager to vanquish one another, foregather to discuss the nature and origin of things. At last Arguna arrives, and, having met with an enthusiastic welcome, he ‘takes repose like a seafaring man who has reached the shore after crossing the ocean.” Then commences the performance of the sacrifice, the general outline of which, as sketched in the epic ', fairly corresponds to the ordinary ceremonial ; the chief points of difference being the form and material of the altar, which is described as three-cornered, like the heavenly bird Garuda, and as being composed of a‘ trunk,’ measuring eighteen cubits, and made, like the wings, of gold bricks,— the structure thus shining like the altar of Daksha Pragapati. The sacrifice over, a great public festival ensues for which ‘mountains of food and sweetmeats, rivers of spirituous and other beverages, and Jakes of ghee’ are provided, and the feasting goes on through day and night till every one has had his fill~—a festival, indeed, of which the poet remarks people continued to talk to his day. From the fanciful narrative of Arguna’s martial exploits whilst following his precious charge, one could not of course venture to draw any conclusion as to the kind of adventures the sacred horse might have met with, at the time of the Brahmaza, during the period of its roaming at large. As a rule, however, the closely-watched animal would probably not range very far from the place where the sacrifice was to be performed ; and though its body of guardians were not permitted at any time to force it te retrace its steps, they could have had little difficulty in keeping it within a certain range of grazing. Indeed, on the occasion of King Dasaratha’s Asvamedha®, described in the first canto of the Ramdyava, no mention whatever is made of takes the ‘ purusham’ here to refer to the ‘vairigi puroshi’ mentioned in the Samhita, Perhaps, however, this passage has rather a wider sense, referring to human victims generally at any sacrifice,<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">29</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">30</a></sup> anything having happened to the horse during its time of grace. The expedient mentioned in the Brahmaza (XII], 4, 2, 5) that a hundred worn-out horses should be sent along with the horse to keep it company would doubtless, as a rule, prove a sufficient check ; but seeing that neither the Taitt. Brahmava nor SAnkh4yana alludes to this expedient, it is probably meant as a practical suggestion rather than as a positive injunction. That the horse intended for sacrifice was by no means always safe from violent assaults ' is clear from the directions given in the Brahmamas as to what should be done in the event of foes getting possession of it®% Even more pointed, in this respect, are the stanzas quoted in our Brahmawa (XIII, 5, 4, 21. 22),—‘ Satinika Satragita seized a sacrificial horse in the neighbourhood, the sacrifice of the Kasis, even as Bharata (seized that) of the Satvats, The mighty Satanika having seized, in the neighbourhood, Dhritardsh/ra's white sacrificial horse, whilst roaming at will in its tenth month*®, the son of Satragita performed the Govinata (form of) sacrifice.’ As a rule, however, the fortunes of the roaming horse would doubtless depend largely on personal circumstances. Whilst a strong ruler who had already made his power felt amongst his neighbours would probably run little risk of having his consecrated victim kidnapped even though it were to stray beyond its master’s boundaries, a prince of greater pretensions than resources might find it very difficult to secure the safety of his horse even if it kept well within the territory over which he ruled. In any case, however, the capture of the noble beast would doubtless<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">31</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">32</a></sup> cause not a little bad blood, and might lead to complications and struggies not less serious than those occasioned by Vasishtka's cow, or, in Irish legend, by the brown bull of Queen Medb (Mab) of Connaught. Whilst the epic account of the Asvamedha thus presents an instructive, though extravagant, illustration of possible occurrences during the preliminary period of the sacrifice, some items of the ceremonial on which further information might have been acceptable are altogether ignored in it. Two of these at least one might have expected to find mentioned there, seeing that they are of special] interest to Kshatriyas, viz. the practice of a Brahmana and a Kshatriya lute-player singing}, morning and night, stanzas composed by themselves in honour of the king; and the so-called ‘revolving legend’ (XIII, 4, 3, 1 seqq.) related by the Hotrz, in a ten days’ cycle all the year round. It is especially in regard to this latter point that the statements of the ritualistic works might with advantage have been supplemented. During the ten days’ cycle a different god, or some mythic personage, is assumed, on each successive day, to be king, having some special class of beings assigned to him as his subjects, and a certain body of texts as his Veda from which a section is then recited. But from the particulars given it even remains uncertain whether any legend connected with the respective deity was actually related; whilst regarding the form and nature of some of the specified texts—such as the sarpavidy4 (snakescience), devaganavidya (demonology), maya (or asuravidya. magic art)—we really know next to nothing. Nay, even regarding the Itihasas and Purdwas, likewise figuring as distinct texts, additional knowledge would by no means be unwelcome, And though regarding some of the divinities referred to the Hotr# might easily have made up<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">33</a></sup> exercise of ingenuity, unless he had at his disposal materials other than those accessible to us. As a rule, however, legends of this kind would seem to have been of the simplest possible description, as may be gathered from the particulars regarding the ‘ NarasassAni,’ or recitals in praise of (pious) men, which, according to Sankhayana (XVI, 11), take the place of the ‘revolving legend’ in the ten days’ cycle of the Purushamedha. The Hotr?’s recitals on that occasion consist simply of certain verses, or hymns, of the Rig-veda, generally celebrating the liberality shown by some patron to his priest, preceded by a brief statement merely consisting, it would seem, of a prose paraphrase of the respective verses recited thereafter. This latter set of recitations and legends thus consists entirely of matter taken from, or based on, the Xig-veda, which is indeed the proper source for the Hotrz priest to resort to for his utterings. The recitations required for the Asvamedha, on the other hand, consist of matter drawn not even from the three older Vedas alone, but also from the Atharvans and Angiras whose names combined usually make up the old designation of the hymns and spells of the Atharva-veda, whilst they are here taken separately as if still representing two different collections of texts ;—-nay, the materials, as we have seen, are even drawn from other, probably still later, sources '. This circumstance, added to the fact that the texts of the Black Yagus make no mention of this item of the ceremonial *, might well make one suspect its comparatively late introduction into the Asvamedha ritual; though even this would not, of course, make it any the less strange that no allusion should be made, in the epic account, to this by no means the least interesting feature of the performance. One must, however, bear in mind that the poet’s mind was evidently more intent on telling about the wonderful deeds<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">34</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">35</a></sup><sup id="fnref:p37-3"><a class="footnote-ref" href="#fn:p37-3">36</a></sup> of the semi-divine bowman in foreign lands than on recording the regularly recurring rites performed, in the meantime, at home in the presence of the royal sacrificer himself. Even in cases where the horse was kept within a convenient distance from the sacrificial compound all the year round, its warders, themselves partly of royal blood, could hardly have had an opportunity of attending the performance of these rites; though the popular character of some of these rites, as well as certain expressions used in connection with the ‘revolving legend,’ would lead one to suppose that they were meant to be witnessed by at least representatives of the various classes of the population. The ritual arrangements of the Purushamedha, or human sacrifice, of which the Brahmavya treats next, seem to have been developed out of those of the Asvamedha. Its first three Soma-days are essentially the same as the three days of the horse-sacrifice, except as regards the difference of victims on the second day. To these the authorities of the White Yagur-veda—and apparently also those of the Black Yagus '—add two more days, whilst the Sankhayana-sitra?, on the other hand, recognises but one additional day. Like the Vaitana-sitra, Sankhayana also differs from the other authorities in giving an entirely different character to the central feature of this performance, inasmuch as he makes it a real human sacrifice instead of a merely symbolic one. A peculiar interest thus attaches to this difference of theory, seeing that it involves the question as to how far down the practice of human sacrifices can be traced in India‘, That such sacrifices were prac-<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">37</a></sup><sup id="fnref:p38-2"><a class="footnote-ref" href="#fn:p38-2">38</a></sup> tised in early times is clearly shown by unmistakable traces of them in the ritualistic works; but in this respect India only shares a once almost universal custom. The question, then, which chiefly interests us here is whether or not this practice was still kept up at the time with which we are here concerned. Now, as regards the texts of the Vagur-veda—that is, the text-books of the sacrificial priest car’ éfoyy#y—it seems pretty clear that they no longer recognise the sacrifice of human beings; and the same may be said of the remaining ritualistic literature with the exception of the two works above referred to with regard to this particular sacrifice. The points bearing on this question, being very few in number, may be _bricfly reviewed here. First as regards the story of Suna/sepa which is recited at the Ragastya sacrifice’, and has been several times treated before*, King Hariskandra, being childless, prays to Varuza to grant him a son, vowing to sacrifice him to the god. Ason is born to him, and is called Rohita ; but, in spite of the god’s repeated demands, the fulfilment of the vow is constantly deferred ; till at last the youth, having been invested in armour, is told of the fate awaiting him. He, however, refuses to be sacrificed, and escapes to the forest. The king thereupon is seized with dropsy; and the son, hearing of this, hastens homeward to save his father. On the way he is met by Indra who urges him to wander, and he accordingly does so for a year. The same is repeated five different times. In the sixth year, the prince, while wandering in the forest, comes across a starving Brahman, Agigarta, who lives there with his wife and three sons, and who consents to sell him one of his sons tor a hundred cows to serve him as a ransom to Varuza, The Brahman wishing to keep his eldest son, whilst the mother refuses to part with the youngest, the choice falls upon<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">39</a></sup><sup id="fnref:p39-2"><a class="footnote-ref" href="#fn:p39-2">40</a></sup> the second boy, called Sunadsepa. Rohita now returns to his father who, having been told of the transaction, then proposes to Varuva to offer the Brahman youth in lieu of his son; and the god, deeming a Brahman better than a Kshatriya, consents to the exchange, and orders the king to perform the Ragasfya sacrifice, and to make the youth the chief victim on the Abhishefaniya, or day of consecration. Four renowned XAishis officiate as offering-priests; but when the human sacrifice is to be consummated, no one will undertake to bind the victim. The boy’s own father, Agigarta, then volunteers to do so for another hundred cows; and subsequently he even undertakes to slay his son for a similar reward. But when the poor lad sees his own father coming towards him, whetting his knife, and becomes aware that he is really to be slain, ‘as if he were not a man, he bethinks himself of calling upon the gods for help; and by them he is successively referred from one to another, till by uttering three verses in praise of Ushas, the Dawn, he is released from his fetters, whilst the king is freed from his malady. Subsequently one of the four priests, the royal sage Visvamitra, receives Suna/sepa as his son, conferring upon him the name of Devarata (Theodotos), and refuses to give him up to Agigarta ; and when the latter calls on his son to return to him, and not to desert his ancestral race, he replies, ‘ What has never been found even amongst Sidras, thou hast been seen with a knife in thy hand, and hast taken three hundred cows for me, O Angiras!’ And on his father avowing his guilt, and promising to make over the cattle to him, he again replies, ‘He who has once done wrong will commit another sin; thou hast not abandoned the ways of a Sidra: what thou hast done is irremediable’; and ‘is irremediable, echocs Visvamitra, who then formally adopts him as his of human sacrifices as a generally recognised practice, at the time when it originated, would rather seem to mark this particular case as an exceptional one. For, if it were not so, how comes it that the king’s four high-priests—who, if any, must have been looked upon as thorough masters of the sacrificial science—should have refused to assist in the immolation of the human victim ordered by the deity, leaving it to be accomplished by the sullied hands of the wretched father? But there is another feature of the story which cannot but strike one as very peculiar. Why should the childicss king pray for the birth of a son only to make a sacrifice of him? He has been told to do so by the holy sage Narada: is one then to understand that the sage’s advice, as well as Varuza’s consent, is given merely to try the king's faith and truthfulness? If so, the case is similar to that of Abraham's sacrifice in the land of Moriah, only that the king’s faith proves less intense and exalted—perhaps more humanly faint-hearted—than that of the Jewish patriarch. But the most striking feature of the legend doubtless is the part played in it by the unnatural father; and this feature seems indeed to impart to the tale something of the character of an allegorical representation of the contrast between a barbarous (and perhaps carlier) and a more civilised phase of life and moral fecling'. In this respect two points deserve to be noticed, viz. the coarsencss of the synonymous names (‘dog’s tail’) of the three sons of the Bréhman?; and the fact that the latter belongs to the Angiras stock, a name intimately associated with super-rescued from the stake, or from (three) stakes to which he was bound either for sacrifice, or, as Roth prefers, for torture,<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">41</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">42</a></sup> stitious rites! on the one hand, and with the ritual of the fire-altar * on the other. Now, it is exactly in connection with the building of the fire-altar that the clearest, and most unmistakable trace of an old practice of human sacrifices—or rather of the slaying of men for sacrificial purposes—occurs. In laying down the bottom layer of the altar, the pan which had been used by the Sacrificer for carrying about the sacred fire for a year is built into this layer, with heads of the five recognised sacrificial animals 3—man, horse, ox, sheep, and goat—put therein, in order to impart stability to the altar (Sat. Br. VII, 5, 2, 1 seqq.). In a previous passage of the Brahmaza* (I, 2, 3, 6 seq.) where the relative value of non-animal offering-materials and the five sacrificial animals is discussed, it was stated that, whilst the gods were making use of one after another of these animals, the sacrificial essence gradually passed from one to the other, thus rendering the previous one useless for sacrifice, until it finally passed into the earth whence it entered the rice and barley afterwards used for sacrificial dishes. The general purport of this passage would seen: to be to indicate a gradual tendency towards substituting the lower for the higher animals, and ultimately vegetable for animal offerings; though, as a matter of fact, animals continued of<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">43</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">44</a></sup><sup id="fnref:p42-3"><a class="footnote-ref" href="#fn:p42-3">45</a></sup><sup id="fnref:p42-4"><a class="footnote-ref" href="#fn:p42-4">46</a></sup> course to be commonly sacrificed in later times. Now as regards the heads of the five victims, the author subsequently (VI, 2, 1, 37 seqq.) makes some further remarks which go far to show that his previous statements referred only to the traditional practice which, however, was no longer in use in his own day, and had probably not been so for generations past. He mentions various expedients adopted by some priests with a view to keeping up at least some semblance of the old custom,—viz. either by procuring real heads from some source or other, or by using heads made of gold or clay ; but they are summarily dismissed as profane and fraudulent counterfeits; and the author then remarks somewhat vagucly and diplomatically that ‘one may slay those five victims as far as one may be able (or inclined) to do so, for Pragdpati was the first to slaughter them, and Syaparnva Sayakdyana the last, and in the interval also people used to slaughter them; but at the present day people slaughter only (one of!) those two, the (he-goat) for Pragdpati, and the one for Vayu;’ after which he proceeds to explain in detail the practice then in ordinary use. Later on (VH, 5, 2, 1 seqq.), the Brahmana expounds in the usual way the formulas used in the traditional, and theoretically still available procedure, though in the actual performance perhaps only the formulas relating to the particular heads? used would be muttered. While Vag#avalkya thus, at least in theory, deals rather cautiously with this feature of the traditional custom, the theologians of the Black Yagus? take up a somewhat bolder position. Indeed it is evidently against this older school of ritualists that some of the censure of our Brahmana is directed. For though they too allow, as an alternative practice, the use of a complete set of five heads, they make<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">47</a></sup><sup id="fnref:p43-2"><a class="footnote-ref" href="#fn:p43-2">48</a></sup><sup id="fnref:p43-3"><a class="footnote-ref" href="#fn:p43-3">49</a></sup> no mention of a man being killed for this purpose, but enjoin that a dead man’s head is to be bought for twenty-one beans!, which is then to be laid against an ant-hill with seven holes in order to again supply it with the seven ‘ vital airs of the head’; whereupon three stanzas relating to Yama are to be sung round about it to redeem it from the god of death. Besides the four animals, there is also to be a he-goat sacred to Pragapati, the offering of which is to complete the animal sacrifice*. In this school also3, the ordinary practice, however, is to kill only a he-goat for Vayu Niyutvat, and to use its head for putting it in the pan placed in the bottom layer of the altar. As regards the Rig-veda ritual, the Kaushitaki-brahmaza, as Prof. Weber has pointed out, leaves a choice between a he-goat for Pragapati and one for Vayu; whilst the Sankhdyana-sitra, curiously enough, again adds the alternative course of using the set of five heads. The same scholar has drawn attention to another rite in the sacrificial ceremonial which seems to him to show clear traces of human sacrifice, At the purificatory bath at the end of the Asvamedha, the Sacrificer is to be purged of any guilt he may have committed against Varuva by an oblation made to Gumbaka (Varuza) on the bald head of a man possessed of certain repulsive features, whilst standing in the water. To these particulars,—as given in the present work (XIII, 3, 6, 5), the Taitt. Brahmawa (III, 9, 15), and Katydyana’s Sitra (XX, 8, 16),—Sankhayana (XVI, 18)<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">50</a></sup><sup id="fnref:p44-2"><a class="footnote-ref" href="#fn:p44-2">51</a></sup><sup id="fnref:p44-3"><a class="footnote-ref" href="#fn:p44-3">52</a></sup> again adds further particulars, viz. that the man is to be a Brahmana of the Atreya family, bought (or hired) for a thousand cows, and that he is to enter the river till the water flows into his mouth. Now Prof.Weber is of opinion that this ceremony would be meaningless if the man were not actually drowned. I fail, however, to see the necessity of this assumption, seeing that even a purely symbolical interpretation of the ceremony will give it all the significance of the real act. That the Yagus texts contain nothing that could make one suspect that the man was actually drowned is beyond doubt; but even Saakhayana’s statement that the water is to flow into his mouth is probably only meant to suggest the nearness and semblance of death by drowning. Otherwise the oblation could hardly have been performed in anything like a decent form. Besides, Sankhayana further states that, after the completion of the oblation. ‘they drive him (the man) out, thinking that the guilt of the village-outcasts is (thereby) driven out *’ Here the verb ‘ni/#-sidh’ could hardly have been used if the man was to be driven farther into the water. What is meant is probably that the man was to be driven out from the water, and possibly also from the village, to live an anchorite’s life in the forest. If now we turn our attention to the Purushamedha, or ‘human sacrifice’ proper, we find that the Yagus texts, as far as they deal with this ceremony at all*, treat it as<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">53</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">54</a></sup> a purely symbolical performance. A large number of men and women, apparently intended to represent all classes of the community, are bound to eleven sacrificial posts, and after the necessary rites, concluding with the ‘ paryagnikararva ’—or the carrying of fire round the oblations—have been performed on them, they are one and all set free; the sacrifice then proceeding with the offering of the set of eleven animal victims. That the ceremony in this form, with its pedantically elaborate array of symbolic human victims, cannot possibly lay claim to any very great antiquity is self-evident; the only question is whether it has not come to take the place of some other form of human sacrifice. Now, after the foregoing statement of facts, it would be idle to deny that the existence, at one time, of a simple form of human sacrifice is not only quite possible, but is indeed highly probable; and it would be no more than might be expected, if such a practice should eventually have revolted the moral sense of the more refined classes of the community ', just as it happened, little more than a hundred years ago, in the case of the scarcely less odious practice of the burning of witches in Christian lands, The practice of human sacrifices seems. however, to receive evidence of a yet more direct and unmistakable kind than the facts hitherto mentioned. from the ceremonial of the Purushamedha. as set forth in the Sankhayana and Vaitana Sutras. If this evidence has been reserved here to the last, it is because there seems reason to believe that, in the form in which it is presented in those works, the sacrifice was never actually performed, and probably never meant to be performed, but that we have here to do with a mere theoretical scheme intended to complete the sacrificial system. The importance of the subject makes it, however, desirable that we should take a somewhat closer view of the procedure of the ‘human sacrifice,’ as laid down in those two Satras.<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">55</a></sup> xiti SATAPATHA-BRAHMAMA.</p>
+<p>Sankh. XVI, 10, 1. Pragapati, having offered the Asvamedha, beheld the Purushamedha : what he had not gained by the Asvamedha, all that he gained by the Purushamedha!; and so does the sacrificer now, in performing the Purushamedha, gain thereby all that he had not gained by the Asvamedha. 2, 3. The whole of the Asvamedha ceremonial (is here performed); and an addition thereto. 4-8. First oblations to Agni Kama (desire), A. Datr# (the giver), and A. Pathikr#t (the path-maker)... 9. Having bought a Brahmama or a Kshatriya for a thousand (cows) and a hundred horses, he sets him free for a year to do as he pleases in everything except breaches of chastity. 10. And they guard him accordingly. 11. For a year there are (daily) oblations to Anumati (approval), Pathya Svasti (success on the way), and Aditi. 12. Those (three daily oblations) to Savitri? in the reverse order. 13. By way of revolving legends (the Hotrz recites) Narasamsani ...— XVI, 11, I-33 enumerate the Naérasams4ni *, together with the respective Vedic passages.—XVI, 12, 1-7. There are twenty-five stakes, each twenty-five cubits long ...; and twenty-five Agnishomiya victims. 8. Of the (three) Asvamedha days the first and last (are here performed). g-11. The second (day) is a pagkavimsa-stoma one... 12. The Man, a Gomrga, and a hornless (polled) he-goatthese are the Pragdpatya * (victims). 13. A Bos Gaurus, a Gayal, an elk (sarabha), a camel, and a Mayu Kimpurusha (? shrieking monkey) are the anustarawvihk. 14-16. And the (other) victims in groups of twenty-five for the twenty-five seasonal deities... 17. Having made the adorned Man smell (kiss) the chanting-ground, (he addresses him) with the eleven verses (Kig-v. X, 15, 1-11) without ‘om,—' Up shall rise (the Fathers worthy of Soma), the lower, the<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">56</a></sup><sup id="fnref:p47-2"><a class="footnote-ref" href="#fn:p47-2">57</a></sup><sup id="fnref:p47-3"><a class="footnote-ref" href="#fn:p47-3">58</a></sup> higher, and the middle ones.’ 18. The Apri verses are ‘Agnir mrityu#’... 20. They then spread a red cloth, woven of kusa grass, for the Man to lie upon. 21. The Udgatré approaches the suffocated Man with (the chant of} a Saman to Yama (the god of death).—XVI, 13, 1. The Hot+? with (the recitation of) the Purusha Narayava (litany). 2. Then the officiating priests—Hotr?, Brahman, Udgatri, Adhvaryu—approach him each with two verses of the hymn (on Yama and the Fathers) Xzg-v. X, 14, ‘ Revere thou with offering King Yama Vaivasvata, the gatherer of men, who hath walked over the wide distances tracing out the path for many.’ 3-6. They then heal the Sacrificer (by reciting hymns X, 137; 161; 163; 186; 59; VII, 35). 7-18. Ceremonies analogous to those of the Asvamedha (ef. XIII, 5, 2, 1 seqq.), concluding with the Brahmavadya (brahmodya).—X VI, 14, 1-20. Details about chants, &amp;c.; the fourth (and last) day of the Purushamedha to be performed like the fifth of the Prish¢/ya-shadaha. Vait. S. XXXVII,10. The Purushamedha (is performed) like the Asvamedha... 12. There are offerings to Agni Kama, Datré, and Pathikrét. 13. He causes to be publicly proclaimed, ‘Let all that is subject to the Sacrificer assemble together!’ 14. The Sacrificer says, ‘To whom shall 1 give a thousand (cows) and a hundred horses to be the property of his relatives? Through whom shall I gain my object?’ 15. If a Brahmavza or a Kshatriya comes forward, they say, ‘The transaction is completed.’ 16. If no one comes forward, let him conquer his nearest enemy, and perform the sacrifice with him. 17. To that (chosen man) he shall give that (price) for his relatives. 18. Let him make it be publicly known that, if any one’s wife were to speak !, he will seize that man’s whole property, and kill herself, if she be not a Brahmava woman. 19. When, after being bathed and adorned, he {the man) is set free, he (the priest) recites the hymns A.V. XIX,6; X, 2.—20. For a year (&lt;aily) offerings to Pathya Svast Aditi, and<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">59</a></sup> Anumati. 21. At the end of the year an animal offering to Indra-Piishan. 22. The third day is a Mahavrata. 23. When (the man’) is bound to the post, he repeats the three verses, ‘Up shal} rise’ . ..; and when he is unloosened, the utthdpani-verses. 24-26. When he is taken to the slaughtering-place (the priest repeats) the hariziverses: when he is made to lie down, the two verses, ‘ Be thou soft for him, O Earth’; and when he has been suffocated, {he repeats) the Sahasrabahu (or Purusha N4ardyava) litany, and hymns to Yama and Sarasvati — XXXVIII, 1-9 treat of the subsequent ceremonies, including the recitation, by the Brahman, of hymns with the view of healing the Sacrificer. Now, even a slight consideration of the ritual of the Purushamedha, as sketched out in these two works, must, I think, convince us that this form of human. sacrifice cannot possibly be recognised—any more than the one propounded in the Satapatha and Taittiriya Brahmanasas having formed part of the traditional sacrificial ceremonial; and that, in fact, it is nothing more than what Sankhayana appears to claim for it, viz. an adaptation, and that a comparatively modern adaptation, of the existing Asvamedha ritual. Indeed, it seems to me by no means unlikely that the two different schemes of the Punshamedha originated at about the same time, and that they were intended to fill up a gap in the sacrificial system which seemed to require for Man, as the chief sacrificial animal, a more definite and, so to speak, a more dignified place in the ceremonial than was up to that time accorded to him. The circumstance that the account of this sacrifice, as given in the Sankhdyana-sitra, presents some of the ordinary features of Brahmawa diction, and that it is indeed actually assigned by the commentary to the Mahé-Kaushitaka, should not be allowed to weigh with us, since this is most likely done for the very purpose of securing for this scheme some sort of authoritative sanction of respectable antiquity’. For seeing that the older ritualistic works know nothing of it, it seems sufficiently evident that this human sacrifice could not possibly have been rife performed in S4nkhdyana’s time, since no proper priest—no genuine Adhvaryu and Udgatri, at all events—could have been found to perform it. And, indeed, it can scarcely be without significance that the Atharva-sitra is the only other work which recognises the ceremony; and that nearly all the hymns and verses used in connection with the immolation of the human victim are taken from the Atharvan and the tenth mandala of the Aik. Nay, the very fact that, in both Sitra works, this sacrifice is represented as being undertaken, not for the great object of winning immortal life, but for the healing of the Sacrificer’s bodily infirmities, might seem sufficient to stamp the ceremony as one partaking more of the nature of the superstitious rites of the Atharvan priests than of that of the great sacrifices of the traditional Srauta ritual.</p>
+<p>If thus we find it impossible to recognise the Purushamedha as a genuine member of the sacrificial system, this is still more the case as regards the Sarvamedha, or all-sacrifice, a ten days’ performance which includes amongst its component parts, not only the Purushamedha, but also the Asvamedha, the Vagapeya, and the Visvagit with all the Stomas and Prisht/as,—it thus being the very ceremonial performance that might seem calculated to fitly crown the edifice of the sacrificial theory. As regards the ritualistic treatment of this sacrifice, the number of authorities dealing with it shows a further diminution from that of the Purushamedha. For whilst the Satapatha-brahmana agrees with the Sankhayana and Vaitana Sitras on the general features of its ritual—with the exception, of course, of the radical difference as to the character of the human sacrifice—the Taittiriya-brahmawa, which gave at least the list of the symbolic victims of the Purushamecha, is altogether silent on the Sarvamcdha; this ceremony being,<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">60</a></sup> however, dealt with in some of the Sitra works connected with the Black Yagus.</p>
+<p>The concluding chapter of the thirteenth kinda contains a valuable and interesting account of the preparation of the burial-place or sepulchral mound, and the interment of the charred bones previously preserved, in an urn or jar, for some indefinite period since the burning of the dead body. Of especial interest, in this account, is the statement that the bones, when committed to the grave, are to be arranged in accordance with their natural position, the spaces between them being then filled up with bricks in such a way as to present, as in the case of the fire-altar, a fancied resemblance to the shape of a bird. It is difficult to see what explanation could be offered for this feature of the obsequies, except a vague belief in some form of future resurrection.</p>
+<p>The fourteenth kavda, up to the beginning of the Br#hadarawyaka, is entirely taken up with the exposition of the Pravargya, an important, though optional and subsidiary, ceremony performed on the Upasad-days of Soma-sacrifices. Whilst the central feature of this sacrificial performance consists of a ceremony of an apparently simple and unpretending character, viz. the preparation of a hot draught of milk and ghee, the Gharma, which the Sacrificer has to take, after oblations have been made thereof to various deities, the whole rite is treated with a considerable amount of mystic solemnity calculated to impart to it an air of unusual significance. A special importance is, however, attached to the rough clay pot, used for boiling the draught, and manufactured and baked in the course of the performance itself; it is called Mahd4vira, i.c. the great man or hero, and Samrag, or sovereign lord, and is made the object of fervid adoration as though it were a veritable deity of well-nigh paramount power. Although the history of this ceremony is somewhat obscure, the place assigned to it in the Soma-ritual would lead one to suppose that its introduction must have taken place at a time when the main procedure of the Soma-sacrifice had already been definitely settled. This conclusion is also borne out by the position taken up towards this ceremony by the authorities of the Black Yagur-veda. For whilst the Maitrayawiya Sashité gives at least the formulas used for it, the KAzaka, on the other hand, takes no notice whatever of it, and the Taittiriya school only deals with it in its Arazyaka. Nevertheless, this ceremony can boast of a respectable antiquity, seeing that it is treated of at some length in the Brahmavzas of the Rik—viz. Ait. Br. I, 18-22; Kaush. Br. VIII, 3-7; and this circumstance alone might almost seem to justify the inference that it was in that very school of ritualists that this item of the sacrificial ceremonial was first elaborated. It is very doubtful, however, whether such an inference would find any support in the dogmatic explanation of the ceremony offered by some of the theologians of the Xrg-veda. At the end of the Pravargya section, in a passage which has a somewhat disconnected appearance, and seems hardly in consonance with previous dogmatic explanations, the Aitareya- brahmava makes the secret import of the ceremony to be that of a mystic union of the gods resulting in the generation of a new, divine body for the Sacrificer. This explanation, having been previously adopted by Haug and Garbe, was recorded without question in a note to part ii (p. 104) of this translation. Further consideration of this matter has, however, convinced me that the theory referred to fails altogether to account for the origin of the ceremony, as well as for important points in its performance which find a ready explanation in the theory applied to it by the present work, as well as by the Taittiriya-Arazyaka and the Kaushitaki-brahmava. For seeing that the main object of sacrificial performances generally is the reconstruction of Pragdpati, the personified universe, and (the divine body of) the Sacrificer, it is difficult to see why, for this latter purpose, a new and special ceremony should have been thought necessary; and, besides, the rejected theory, if it is at all to account for the high honour rendered to the Mahavira pot, would almost involve the recognition of a form of Linga-worship which surely would require very much stronger evidence than the isolated and (to my mind) somewhat suspicious passage on which this _ theory is based.</p>
+<p>Now, as regards the rival theory underlying the exposition of the Pravargya, as given in the Satapatha-brahmaaa, it makes the Mahavira pot a symbol of the sun, whilst the hot milk draught represents the divine flood of life and light with which the performer of the ceremony becomes imbued. These symbolic interpretations, whatever we may think of them otherwise, certainly adapt themselves admirably to the general sacrificial imagery. As the sun is the head of the universe—or, in figurative language, the head of Pragdpati, the world-man—so its earthly, and earthen, counterpart, the Mahavira pot, is the head of Vishvu, the sacrificial man, and the Sacrificer; and this ceremony is thus performed in order to complete the universe and sacrifice, as well as the divine body of the Sacrificer, by supplying them with their head, their crowning-piece, so to speak ; and to imbue them with the divine essence of life and light. For this purpose the theory rather ingeniously avails itself of certain myths vaguely alluded to in the Rig-veda, according to which (X, 171, 2) Indra cut off the head of Makha (here identified with Vishzu, the sacrifice and the sun-god); and (I, 116, 12; 117, 22; #19, g) Dadhya#ié, the son of Atharvan, was fitted by the Asvins with a horse’s head, and this hippocephalous creature then communicated to them the Madhu, or sweet thing,—that is, as would appear, the sweet doctrine of the Soma, the drink of immortality. This symbolism readily explains some points connected with the Pravargya ceremony, for which no obvious reason seems otherwise to suggest itself. For one thing, it accounts for the deep reverence shown to the Gharma vessel, which, in fact, is no other than the giver of light and life himself; whilst the optional character of the ceremony explains itself from the fact that the Soma-cup, of which the Sacrificer will subsequently partake, might of itself be expected to supply him with the blessings which he hopes to derive from the Pravarpya. And, finally, it also becomes clear why the Pravargya must not form part of a man’s first performance of a Soma-sacrifice. For the Pravargya,as we have seen, is performed on the preliminary daya of the Soma-sacrifice, before the pressing of the Soma has taken place ; and it obviously is only after he has actually partaken of the Soma-drink, and has thereby potentially ‘put on immortality,’ that he can partake of the Gharma, and thus become imbued with the celestial light'. The dogmatical explanation of this ceremony thus puts, as it were, the finishing touch to that strange allegory by which the Indian theologians sought to make the sacrificial ceremonial a practical illustration of that unity of the All which speculation had been striving to compass since the days when the emptiness of the Vedic pantheon had dawned upon the thinking mind, and when critically inclined bards ventured to sing of the national god?:* Not for a single day hast thou fought, nor hast thou any enemy, O Maghavan: illusion is what they say concerning thy battles; no foc hast thou fought either to-day or aforctime.’ As regards the optional and somewhat recondite character of the Pravargya ceremony, it is probably not without significance that the section dealing therewith is combined with the speculative Brthadarazyaka so as to make up with it the last book of the Br&amp;ahmawva,—the Aranyaka-kanda. or forest section. Such, at least, is the case in the Madhyandina text, where the Pravargya section occupies the first three adhydyas of the last (fourteenth) book; whilst the Kaava text presents a slight difficulty in this respect. What passes generally as the seventeenth (and jast) kawvda of that version, consists of the Brzhaddranyaka; whilst the sixteenth kinda begins with the section on funeral rites, corresponding to the last<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">61</a></sup><sup id="fnref:p54-2"><a class="footnote-ref" href="#fn:p54-2">62</a></sup> (eighth) adhydya of kawda XII of the Madhyandina recension, and is stated ! to include also the Pravargya section (Madhy. XIV, 1-3). Now it is a strange fact that the six adhydyas of the Brihadaranyaka (XIV, 4-9 in the Madhyandina text) are counted 3-8 in the Kavva text,—a circumstance which manifestly can only be explained by the Pravargya section being taken to form the first two adhyayas of the last book of that version. This, indeed, is probably implied in the remark added to the description of a MS. of the Kavva text in the catalogue of the MSS. of the Sanskrit College, Benares (p. 44), according to which ‘ Pravargyakandasya patraui’ are ‘ bhinnapramawiksharavi,’ —that is, ‘the leaves of the Pravargya section have a special pagination’ (? i.e. they are numbered independently of the section on funeral rites preceding them).</p>
+<p>And now my task is done, and I must take leave of this elaborate exposition of the sacrificial ordinances of Indian theology. For well-nigh a score of years the work has ‘dragged its slow length along,’ and during that time it has caused me—and, I doubt not, has caused some of my readers, too—not a few weary hours. In the early stages of the work, my old teacher, Professor Albrecht Weber, than whom no one is more deeply versed in the intricacies of the sacrificial ritual, wrote to me: ‘ You have undertaken a difficult, a most difficult task; and I can only hope that your courage and patience will not fai] you before you are through with it.’ And, indeed, I must confess that many a time I felt as if 1 should never be able to gct through my task ; and but for Professor Max Miiller’s timely exhortations and kindly encouragement, the work might perhaps never have been completed. ‘I know,’ he once wrote to me, ‘you will thank me one day for having pressed you to go on with your work ;’ and now I do indeed thank him most sincerely and with all my heart for the kindness and patience he has shown me these many years. But, strange to say, now that the work is completed, I feel as if I could not do without working at it; and certainly, if<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">63</a></sup> a second edition could ever have been required of a work of this kind, it would have found me ready once more to work my way through the bewildering maze of rites; and I know only too well that I should have to correct many a mistake, and could improve many an awkwardly ex-</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0057.jpg" alt="Page 57 of the scan: a picture, a plate or a page with little text." loading="lazy" width="544" height="904">
+<figcaption><strong>Scan page 57.</strong> Page 57 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 18–57 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Sacred_Books_of_the_East_Vol._XLIV_:_The_Sa.../nid=2546730">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p20-1">
+<p>Cf. Taitt. Br. III, 8, 9, 4,—pard va esha si#yate yosbalossramedhena yagate :—' Verily, poured away (dislodged) is he who, being weak, performs the Asvamedha;’ Ap, Sr. XX, 1,1, king ruling the whole land (s&amp;rvabhauma) May perform the Asvamedhe ;—also one not roling the whole land.’&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>Cf, Weber, History of Indian Literature, p. 107; Max Miiller, History of Ancient Sanskrit Literature, p. 358.&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Besides the two chapters referred to, nothing mere than quotations are known of this work. Possibly, however, the difference between it and the Kaushitaki-brihmaza consisted merely of such supplements which would thus be very much of the same character as the last two pastéikis of the Aitareya-brahmava, except that they never became so generally recognised.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>Though this circumstance seems to favour the supposition of the more recent ritualistic treatment of the Asvamedha, it may not be ont of place to notice that, in the Maitrayar? Samhita, the Asvamedha section is followed by several Brahmawa sections; amongst them that of the Ragasiya which is not found in the Kazkaka at all. Sat. Br. [Skt.] 2, 3, 6, calls the Asvamedha an ‘ utsannayagta’; but it is not quite clear what is meant thereby, seeing thet the same term is applied to the Aaturmasyfni, or Seasonal offerings (II, 5, 2, 48).&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>See Professor M. Bloomficld’s paper on ‘ The Position of the Gopathaliahmasa in Vedic Literature,’ Journ. Am, Or, Soc., vol. xix.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-2">
+<p>Cf Mababh, XIV, 48, where these four sacrifices ore specially recommented by Vyasa to Yudhishé/ira as worthy of being performed by him as Kiag.&#160;<a class="footnote-backref" href="#fnref:p22-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-3">
+<p>Possibly also, the hymn A'rg-veda I, 164 (Ath.-y, IX, 9, 10)-—on which sec P. Deussen, Allg. Geschichte der Philosophie, I, 1, p. 105 seq.— may have been placed after the two Asvamecdha hymns to supply topics for the priests’ colloquy (brahmodya) at the Asvamedha. Cf, XIII, 2, 6, g seqq.; 5, 2, 18 seqq. The fact that the Asvamecha is not treated of in the Aitareya-braébmava cannot, of course, be taken to prove the later origin of the hymns referred to, though it might, no dovbt, fairly be used as an argument in favour of assuming that those parts of the Asvamedha ceremonia! in which the Hots? takes a prominent part were probably not introduced till a later time.&#160;<a class="footnote-backref" href="#fnref:p22-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-4">
+<p>Haug, Ait. Be. I, introd., p. 12 seqq,, argues against the assumption of a comparatively late origin of the hymn J, 163; but his argument meets with serious lexical and other difficulties,&#160;<a class="footnote-backref" href="#fnref:p22-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-5">
+<p>We may Icave out of account here one or two vague allusions, such as X, 155, 5 ‘these have led around the cow (or bull) and have carried around the fire; with the gods they have gained for themselves glory: who dares to attack them?’ The question also as to whether the so-called Apri-hymns, used at the fore-offerings of the animal sacrifice, were from the very beginning composed for this purpase, cannot be discussed here.</p>
+<p>(44) b the horse is represented as having originated, immediately after the Brahman (sacred lore) and Agni, directly from the&#160;<a class="footnote-backref" href="#fnref:p22-5" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>‘They (the Massagetae) worship the sun only of all the gods, and sacrifice horses to him; and the reason for this custom is that they think it right to offer the swiftest of all animals to the swiftest of all the gods.’ Herod, I, 216,&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>Dr. Hillebrandt, ‘ Varuaa und Mitra,’ p. 65, is inclined to refer this connection to Varuva’s character as the god of waters and the rains, a3 favouring the crops and fertility generally.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>Whilst it may be a matter of opinion whether, with Professor Brugmann (Grundr, Il, p. 154), we have to take the original form of this name to be&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-3">
+<p>vorvanos,’ or whether the ‘u’ of the Sanskrit word is merely due to the dulling influence of the preceding r (cf. tarusa, dharuma, karwea), the etymological identity of ‘varuzas’ and odpayds is now probably questioned by few scholars. The ethical attributes of this mythological conception seem to&#160;<a class="footnote-backref" href="#fnref:p24-3" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>That is, probably, three halting-places (? the points of rising, culminating, and setting). Yerhaps also the three statements are merely meant ay an emphatic repetition of one and the same locality—the sky, the sea of waters; thougn, possibly, three different strata of the upper region may be intended. Professor Ludwig, on the other hand, takes ‘trtvi bandhandni’ in the sense of ‘three fetters,’ and Professor Hillebrandt, 1c, in that of ‘three relations (or connections, Bezielungen),’&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>Whilst the climate of Baluchistan is regulated, as in Europe, by the succession of four seasons, the climate of the districts east of the Indus, as of India generally, shows the characteristic threefuld division of rainy, cool, and hot seasons (S. Pottinger, Beloochistan, p. 319 seqq.-).&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Taitt. S, VI, 6, 7,4, explains this offering as symbolically smoothing down the sacrifice tom up by recited verses and chanted hymns, even as a field, torn up by the plough, is levelled by a roller (‘ matya,’ taken however by Say. in the sense of ‘cow-dung’). The Sat. Br, does not allude to the expiatory character of the offering, but there can be no doubt that it is of an essentially piacular significance, It need scarcely be mentioned that the ‘ avabhrztha,’ or lustral bath, at the end of Soma- and other sacrifices, is distinctly explained (II, 5, 4, 46; IV, 4, 5, 10) as intended to clear the Sacrificer of all guilt for which he is liable to Varaza, Cf. Taitt. Br. [Skt.] 9, 15, ‘At the Instral bath he offers the last oblation with ‘To Gumbaka hail!” for Gumbaka is Varusna he thus finally frees himself from Varusa by offering.’&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>See, for instance, Sat. Br. IV, 1, 4,3; V, 3, 2,43 IX, 4, 2,163 Maitr, S. IV, 5,8; Taitt. Br. III, i, a, 7 (kshatrasya raga *&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>Since all the gods are concerned in the Asvamedha—whence the horse is called ‘vaisvadeva’—Indra would of course have a general interest in it, Indra is also associated with the horse in so far as he is said to have first mounted it, Xig-veda I, 163, 2,9. Indra's two bays (hart) of course belong to a different conception.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>Apo vai Varanad, Maitr. S. IV, 8, 5.&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>This, na doubt, might possibly be taken to mean ‘ Pragapati led away the horse for Varuza,’ bat Dr. Hillebrandt could hardly have meant it in this sense, since his argument apparently is that the horse (like Varnza himself) Tepresents the aqueous element, and that thus, by taking to himself the hurse, Pragipati incurs dropsy. The exact point which interests us here, viz. the relation between PragApati and Varusa as regards the sacrificial horse, lies outside Dr. Hillebrandt’s inquiry.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>In Dr, Hillebrandt’s interpretation, it is also not quite easy to see in what way Pragapati, by carrying off Varuva's horse, impaired-—‘ griff an,’ attacked, assailed—his own godhead. One might possibly refer ‘svam’ to the horse, but this would make the construction rather harsh. The verb ‘nt’ here would seem tu refer to the lending up of the sacrificial horse to the offering-ground, either for being set free for a year’s ronniing, or for sacrifice, for both of which acts the verb ‘ud-A-nf’—i.e. to lead up the horse from the water where it was washed—is used (Sat. Br. XIII, 4, 2,1; [Skt.] 2, 16). ? Aig-veda S. 1, 162, 2, ‘When, held by the month (by the bridle), they lead round the offering of the (horse) covered with rich trappings, the all-coloured he-goat gues bleating in front right eastwards to the dear seat of Indra and Pishan. 43. This he-goat, fit for all the gods, is led ia front of the swift horse as Piishan’s share; like (?) the welcome cake, [Skt.] promotes it, along with the steed, to preat glory. 4. When thrice the men duly lead around the horse meet for offering along the way to the gods, then the he-poat walks first, announcing the sacrifice to the gods... . 16, The cloth which they spread (for the horse to lie upon) and the upper cloth and the gold, the halter, the steed, the shackle—these they bring up 25 acceptable to the gods,’"—I, 163, 12, ‘ Forth came the swift steed to the slaughter, musing with reverent mind; his mate, the he-gost, is led in front ; and behind go the wise singers.’&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>According to the Taittirlyas, this second he-goat is tied to the cord surrounding the horse's limbs somewhere above the neck of the horse.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>Exe p. 307, note s.&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>It has even been supposed to be merely a condensed version of a comparatively modetn work ascribed to Gaimini, the (Asvamedha-parvan of the) Gaimini-Bhatata, ? Vyasa remarks to Yadhish/Aira (XIV, 2071), ‘ For the Asvamedha, O king of kings, cleanses away all ill-deeds: by performing it thon wilt without doubt become free from sin” Cf. Sat. Br, XIII, 3, 1, 1, ‘Thereby the gods redeem all sin, yea, even the slaying of a Hrahman they thereby redeem ; and he who performs the Arvamedha redeems all sin, he redeems even the slaying of a Brahman.’ As a rule, however, greater stress is laid in the Brahmasa on the efficacy of the ceremonial in ensuring supreme sway to the king, and security of life and property to his subjects.&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>The ‘rukma’ is bore by the Agniéit, or builder of a fire-altar, which is required for the Asvamedha; ef. VI, 7, 1, 1,&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>It is carefully selected by charioteers and priests, Mahibh, XIV, 2087,&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-3">
+<p>Whilst, according to the Brahmans (XIII, 4, 2, 5), the body of * keepers’ ia to consist of 100 royal princes clad in armour, 100 noblemen armed with swords, 100 sons of heralds and headmen bearing quivers and arrows, and 100 sons of attendants and charioteers benring staves; the epic gives no details, except that it states that ‘a disciple of Yag#avalkya, skilled in sacrificial rites, and well-versed in the Veda, went along with the son of Prtthé to perform the propitiatory rites,’ and that ‘many Brahmasas conversant with the Veda, and many Kehatriyas followed him at the king's behest.’&#160;<a class="footnote-backref" href="#fnref:p32-3" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>That is, real or symbolic, only the domesticated animals beiny offered, whilst the wild ones are set free after the ceremony of ‘ paryagnikarama,’ Amongst these animals the poet curiously enough also mentions (XIV, 2542) ‘ vriddhaslriyak,’ which Pratapa Chandra Kay translates by ‘old women,’ This is of course impossible; if it is not a wrong reading, it has doubtless to be taken in the sense of ‘ old female (kine),’ probably the (21) barren cows offered at the end of the Asvamedha to Mitra-Varuva, the Visve Devas, and Brébaspati (XI, 5, 4, 25) being intended. In its enumeration of the victims, the Taitt. Samhita (V,6, 21) indeed mentions ‘ vairigi purusht,’ taken by the commentator to mean ‘ two human females consecrated to Virdg.’ If it be for this or @ bunilar purpose that the ‘ vy#ddha-strzya#’ were intended, we mey refer to Taitt, Br. [Skt.] 9, 8, where it is distinctly stated that ‘the man' and the wild animels are to be released as soon as the ‘ paryagnikaravtam’ has been performed on them. But no ‘man’ being mentioned amongst the victims, Siyana&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>Draupadi’s Asva-upasamvesanam is referred to, but no further particulars are mentioned.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>The king’s object, in perfurming the sacrifice, was to obtain the birth ofason, Cf. Sat. Br. XIII, 1, 9, 9, ‘for from of old a hero was bora to bim who had performed the (Asvamedha) sacrifice.’&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Whilst cattle-lifting generally, such as formed the object of the invasion of the land of the Matsyas by the Trigartas (as related in the Vira/a-parvan), was probably a practice pretty prevalent from ancient times, the stealing of the sacrificial horse would offer an additional temptation, from the political point of view, on account of the exceptional character of the animal as the symbol of its master’s claim to paramountcy, ? Sat. Br. [Skt.] 1, 6, 3; Taitt. Br. [Skt.] 8, 9, 4.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>O-e might feel inclined to take this specification of that month as implying the existence, at the poet's time, of the practice of confining the horse in a pen or shed (made of Asvattha palings) during the last two months, mentioned Taitt, Br, IL, 8, 12, 2. some kind of short tale, others would have required some&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>See XIII, x, 5, 1 seqq.; 4, 2, 8 seqq.; Tritt. Br. III, 9,14. In connection with the ‘revolving legend,’ the conductors of bands of lute-players seem to have sung additional stanzas in which the royal Sacrificer was associated with pious kings of old; see XIII, 4, 3, 3-&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>It is hardly likely that some of the texts mentioned (devaganavidy’, sarpavidva, &amp;c.) refer merely to portions of the Vedic texts.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>The singing of stanzas in honour of the king, by a Brihmasza and&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-3">
+<p>Kshatriya, with the accompaniment of lutea, on the other hand, does form part of the Taittiriya ritual, Tritt. Br. 11}, 9, 14 } Whilst the three Sazhités contain no section relating to the Purushamedha, the Taittiriya-brihmava (111, 4) enumerates the (symbolic) human victims in much the same way os does the Vagasaneyi-sambita (see the present vol, p. 413 seqq.); and the Apastamba-stitra makes the performance similar to what it is in the White Yagus texts. The Vaitana-sitra of the Atharva-veda also makes it a five days’ performance.&#160;<a class="footnote-backref" href="#fnref:p37-3" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>Like the chapter on the Asvamedha, that on the Purushamedhs is stated to be taken from the Mabf-Kaushftaki-brahmasa,&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-2">
+<p>On this question see especially A. Weber, Zeitsch. d, D. M.G, 18, p. 26a ff, repr. in ladische Streifen, II, p. 54 ff.</p>
+<p>[44] c&#160;<a class="footnote-backref" href="#fnref:p38-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>See part iii, p. 95.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-2">
+<p>Cf. Max Miller, History of Ancient Sanskrit Literature, p. 108 ff. M. Hang, Aitareya-brahmawa, II, p. 460 f.; R. Roth, Weber's Ind, Stud. I, 475 ff.; Ll, 112 ff. son. This legend’, so far from bearing witness to the existence ? The earliest reference to the myth or story of SunaAsepa is in Hig-veda I,° 34, 11-13; V, 2, 7, where he is apparently alluded to as having been actually _&#160;<a class="footnote-backref" href="#fnref:p39-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>In the Sabh4parvan of the Mahabharata (IT, 6275 seqq.), as was first pointed out by Lassen, Krishna accu-es Garisandha, king of Magadha and Aedi, residing at Mathura, of having carried off numerous vanqnished kings and princes to his city, and keeping them confined in his mountain stronghold with « view to afterwards sacrificing them (at his Ragasfya) to the lord of Uma (Rudra); adding subsequently (v. 864) that ‘the immolation of men was never seey at any time.’&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>His own name ‘ Agigarta,’ on the other hand, is taken by the St. Petersburg Dictionary to mean ‘one who has nothing to swallow,’ and would thus be merely descriptive of his condition of life.&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>Viz. in their connection with the Atharva-veda, In Mahabh. V, 548-a1 Ajngiras praises Indra by means of ‘ Atharvavedamantrai4.' Cf. Weber, Ind. Stud, I, p. 397.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>Both in making the fire-pan (nkhd) and in laying down the bricks of the fire-altar, the expression ‘ afgirasval’ (as in the case of Angiras) frequently occars in the formulas; cf. VI, i, 2, 38; 3, 1, 38 ff.; 4, 7,1 ff.&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-3">
+<p>All that is said in the Brahmaga regarding the headless bodies of the five victims is (VJ, 2, 1, 7 seqq.) that Pragapati, having cut off the heads, and put them on (the altar, [Skt.] on himself), plunged four of the trunks into the water, and brought the sacrifice to 1 completion by (offering) the he-goat (nat @ he-goat, a5 translated), and that he subsequently gathered up the water and mud (clay) in which those corpses had lain, and used them for making bricks for the altar, The view that the other four bodies should likewise be offered is rejected by the author, who rather seems to suggest that they should be allowed to float away on the water,&#160;<a class="footnote-backref" href="#fnref:p42-3" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-4">
+<p>A very similar passage occurs in Ait. Br. VI, 8, on which cp, Max Miiller, History of Ancient Sanskrit Literature, p. 420.&#160;<a class="footnote-backref" href="#fnref:p42-4" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>This doubtless is what is meant (cf. Katy. XVI, 1, 38); and ‘atha’ at the beginning of VI, 2, 2,6 ought accordingly to have been taken in the rather unusual [Skt.] of ‘ or’ (?‘ or rather’), instead of ‘then,’ Cf. VI, a, 2, 15.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-2">
+<p>According to Ap. Sr. XVI, 17, 19-20, however, even if there is only one head (that of Vayu’s he-goat) all the formulas are to he pronounced over it.&#160;<a class="footnote-backref" href="#fnref:p43-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-3">
+<p>The Maitr. Samhita, however, does not sccm to refer to this particular point in its Brahmavsa sections.&#160;<a class="footnote-backref" href="#fnref:p43-3" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>Or, according to Apastamba, for seven beans; the head to be that of a Kshatriya or a Vaisya killed either by an arrow-shot or by lightning, and apparently to be severed from the body at the time of purchase (which, as Yrofessor Weber rightly remarks, is a merely symbolic one). As, however, the particulars given by Apastamba are not mentioned in the older works, they may not untikely have been introduced by him to meet some of the objections raised by the Viigasaneyins to whose views he generally pays some attention. Otherwise the transaction might seem rather suspicious,&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-2">
+<p>Taitt. S. V, 1, 83, indeed, seems to speak of the other four animala being set free after fire has been carried round, so that their sacrificial use would be merely symbolical. Whether in that case only the head of the one animal would be used, or the man’s head along with it, seems doubtful.&#160;<a class="footnote-backref" href="#fnref:p44-2" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-3">
+<p>Cf. Taitt. [Skt.] 5.&#160;<a class="footnote-backref" href="#fnref:p44-3" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>The compound ‘ ni#shiddhapapmina’ (apagriima’s)’ may possibly be meant in the sense that the evil deeds of the outcasts are driven ont (prevented from troubling the peace of the village) ; Katy. XX, 8, 17-18, however, states that when the Sacrificer has stepped out (of the water), evil-dvers enter (to bathe in the water) without having performed any (vther) rites, and that they are then said to be ‘ purified by the Asvamedha.’&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>Besides the description of the ceremony in the present work (XIII, 6, 1-3, 30), only the T'aittiriya-braébmava ‘III, 4) seems to refer to it, enumeiating merely the would-be victims who, uccording to Apastamba, as quoted by Sayasa, ar. eventually set free. Professor Weber's suggestion that they may possibly at one time have been intended to be all of them slaughtered can hardly have been meant seriously. One might as well suppose that, at the Asvaroedha, all the ‘evil-doers’ who, according 10 K4tyAyana, are to bathe in the river, wee meant to be drowned,&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>When the practice became generally recognised that the Sacrificer (and priests) should cat a portion of the oflcred victim, this alone would, as Professor Weber suggests, have tended to make human sacrifices impracticable.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>The Asvamedha section of the same work begins:—Prag4pati desired, ‘May I gain all my desires, may I attain all attainments.” He Ucheld this three days’ sacrificial performance, the Asvamedha, and took it, and offered with it; and by offering with it he gained all his desires, and attained all attainments.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-2">
+<p>See [Skt.] 4, 2, 6-17. [Skt.] See p. xxxii,&#160;<a class="footnote-backref" href="#fnref:p47-2" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-3">
+<p>See XIII, 2, 2, 2 seqa.&#160;<a class="footnote-backref" href="#fnref:p47-3" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>That is, as it would seem, with a view to dissuading her hasband from offering himself as a victim. ? Dr, Garbe, in his translatiun, makes this and the subsequent rules refer (erroceously 1 think) 10 the animal victims of rule 21,&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>On this and otber passages referred to the Maha-Kaushttaka, cp. Professor Aatrecht’s judicious remarks, Ait, Br., p. v.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>The Kaushitaki-brahmasa (VIII, 3), on the other hand, seems to justily the prohibition on the ground that, prior 10 the first complete Soma-acrifice, the body of the Sacrifice (and Sacrificer) is incomplete, and therefore not ready to receive its head, in the shape of the Pravargya. Hence also the same work allows the Pravargya 10 be performed at the first Soma-sacrifice of one who is thoroughly versed in the scriptures, since such a one is himself the body, or self, of the sacrifice.&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-2">
+<p>See XI, 1, 6, 10.</p>
+<p>[44] d&#160;<a class="footnote-backref" href="#fnref:p54-2" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>Cf, A.Weber, Satapatha-brahmawa, p. xi. pressed passage. In conclusion, a word of cordial thanks is due to the staff of the University Press, whose patience must often have been severely tried in the course of the printing of this work, and who, by the excellence of their presswork, and by their careful supervision, have materially lightened my task, and saved me much tedious and irksome Jabour. ]. [Skt.] Derenider 30, 1894.&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Contents">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Contents
+</div>
+</div>
+</a>
+<a href="eleventh-kanda.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. Eleventh Kanda">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. Eleventh Kanda
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
