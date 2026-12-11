@@ -1,0 +1,885 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-3077553-text/the-mundaka-upanisad-of-the-atharvaveda.html">
+<link rel="prev" href="the-upanisads-of-the-atharvaveda-1-introduction.html">
+<link rel="next" href="the-prasna-upanisad-of-the-atharvaveda.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. THE MUNDAKA UPANISAD / OF THE ATHARVAVEDA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-the-mundaka-upanisad-of-the-atharvaveda" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. THE MUNDAKA UPANISAD / OF THE ATHARVAVEDA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Isa Upanisad of the Sukla Yajurveda (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-isa-upanisad-of-the-sukla-yajurveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ISA UPANISAD / OF THE SUKLA YAJURVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-like.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS-LIKE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="isa-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ISA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-upanisads-of-the-atharvaveda-1-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE UPANISADS OF THE ATHARVAVEDA / 1. INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. THE MUNDAKA UPANISAD / OF THE ATHARVAVEDA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-mundaka-upanisad-of-the-atharvaveda.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. THE MUNDAKA UPANISAD / OF THE ATHARVAVEDA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-the-mundaka-upanisad-of-the-atharvaveda" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 THE MUNDAKA UPANISAD / OF THE ATHARVAVEDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-prasna-upanisad-of-the-atharvaveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE PRASNA UPANISAD / OF THE ATHARVAVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mandukya-upanisad-of-the-atharvaveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE MANDUKYA UPANISAD / OF THE ATHARVAVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="garbha-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. GARBHA UPANISAD!
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pranagnihotra-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PRANAGNIHOTRA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pinda-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PINDA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atma-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ATMA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sarva-upanisatsara.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SARVA-UPANISATSARA!
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="garuda-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. GARUDA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahmavidya-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. BRAHMAVIDYA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ksurika-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. KSURIKA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="culika-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CULIKA UPANISAD?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nadabindu-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. NADABINDU UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahmabindu-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. BRAHMABINDU UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="amrtabindu-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. AMRTABINDU UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dhyanabindu-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. DHYANABINDU UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tejobindu-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. TEJOBINDU UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yogasikha-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. YOGASIKHA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yogatattva-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. YOGATATTVA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hamsa-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. HAMSA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahma-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. BRAHMA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="samnyasa-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. SAMNYASA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aruneya-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. ARUNEYA! UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kanthasruti-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. KANTHASRUTI UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="paramahamsa-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. PARAMAHAMSA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jabala-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. JABALA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="asrama-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. ASRAMA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atharvasira-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. ATHARVASIRA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atharvasikha-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. ATHARVASIKHA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nilarudra-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. NILARUDRA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kalagnirudra-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. KALAGNIRUDRA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kaivalya-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. KAIVALYA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maha-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. MAHA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="narayana-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. NARAYANA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atmabodha-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. ATMABODHA UPANISAD?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nrsimha-purva-tapaniya-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. NRSIMHA-PURVA-TAPANIYA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nrsimha-uttara-tapaniya-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. NRSIMHA-UTTARA-TAPANIYA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rama-purva-tapaniya-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. RAMA-PURVA-TAPANIYA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rama-uttara-tapaniya-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. RAMA-UTTARA-TAPANIYA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFATORY NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-barkhe-soukt-purusa-suktam.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. I. BARK’HE SOUKT (PURUSA-SUKTAM)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-tadiw.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. II. TADIW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-schiw-sanklap.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. III. SCHIW SANKLAP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-baschkl.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. IV. BASCHKL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-tschhakli.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. V. TSCHHAKLI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-pankl.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. VI. PANKL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-mrat-lankoul.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. VI. MRAT LANKOUL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-arkhi.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. VIII. ARK’HI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix-pranou.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. IX. PRANOU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x-schavank.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. X. SCHAVANK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additions-and-corrections.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-the-mundaka-upanisad-of-the-atharvaveda" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 THE MUNDAKA UPANISAD / OF THE ATHARVAVEDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-the-mundaka-upanisad-of-the-atharvaveda">Chapter 2: THE MUNDAKA UPANISAD / OF THE ATHARVAVEDA<a class="headerlink" href="#chapter-2-the-mundaka-upanisad-of-the-atharvaveda" title="Permanent link">&para;</a></h1>
+<h2 id="21-the-mundaka-upanisad-of-the-atharvaveda">2.1 THE MUNDAKA UPANISAD / OF THE ATHARVAVEDA<a class="headerlink" href="#21-the-mundaka-upanisad-of-the-atharvaveda" title="Permanent link">&para;</a></h2>
+<p>hair of their heads as an observance of vow. Correspondingly, it is emphasised at the conclusion of the Upanisad that it should be communicated to nobody who has not according to the scriptures, fulfilled the ‘vow of (regarding) the head’ (Sirovratam). That by this ‘vow regarding the head’ one should understand the carrying of fire (something like a basin containing coals or embers) on the head as Sankara elucidates with the remark that ‘this vow occurs in the Atharvaveda’, appears to us very doubtful; because there what has not yet been known to us will have to be demonstrated (I hope that one would not bring in its support Atharvav. 10.2.26; cf. about this passage Gesch. d. Phil, 1, 269), and then still the question remains whether Sankara gives his explanation on the ground of tradition or (as it so often appears) out of mere conjecture and whether we should not prefer, to his strange interpretation of the passage, the simple interpretation of sirovrata which lies in the word mundaka.+ The Mundaka is one of the most popular favourite Upanisads; in no collection of the Upanisads it fails to appear; among the ten Upanisads which the Muktika and similar collections place ahead as the most important, it takes the fifth place after Iga, Kena, Katha, Prasna; Narayana enumerates the Atharva-Upanisads, with it as the first one. Already Badarayana devotes to it three of the 28 adhikaranas in which he deals with the Brahman-doctrine (System des Vedanta p. 130) and Sankara cites it alone 129 times in his commentary on the Brahmasitra (loc. cit. p. 32). Our Upanisad deserves this favoured position not so much by its originality of its contents — because most of the ideas are demonstrably borrowed from older texts—but, on the contrary, on account of the purity l. Bhaskarananda Svamin (an old Sarhnyasin —a recluse, who has become my friend, with whom I often carried on philosophical discussions, when he, fully naked, sat on a stone-slab of the garden in Benares where he resides) appears to be of my opinion when he remarks, in his commentary which has already appeared on the eight Upanisads, at the beginning of his commentary on the Mundaka : asya ca Sirovratibhir adhyetavyatvat Mundaka-iti-dkhya; from this indeed it is not correct to say that he reproduces the opinion of Sankara on this passage. 570 Sixty Upanisads with which it delivers the old Vedanta-doctrine and on account of the beauty of the verses in which it gives expression to it. It pre-supposes first and above all the Chandogya, and very probably also the Brhadaranyaka and the Taittiriya, as well as the Kathaka with which it has many passages in common; these passages occur in these Upanisads in the proper context, whereas they stand very abrupt in the Mundaka. According to the language and other trends it may be placed next to the Brhannarayana and the Svetdévatara. With the later Upanisads, it has, in common, the poetic fervour, the deficiency of an ordered sequence of thoughts and the irregularity in metre; it is, however, less rich in original ideas and for that reason, is again free from theistic and heretical tendencies than they (the later Upanisads). Mundaka has many important passages in common with the Svetagvatara on the one hand and with the Brhaddranyaka on the other; a comparison of the same (see footnotes in the sequel) makes it probable that the Svetagvatara has been used by the Mundaka and the Mundaka again by the Brhannarayana. Considered as a whole, however, all the three certainly belong to the same period. A well-ordered arrangement of the Mundaka-Upanisad, without straining at interpretation, cannot indeed be given and one can, only in general, say that of the three sections of which the Mundaka consists, (of which every section again is divided again into two subsections), the first deals with the preparatory stages for the knowledge of Brahman, the second the doctrine of Brahman, and the third the way to the Brahman. But repeatedly comes the theme of the third section in the second, that of the second again in the third and both these again crop up in the first.]</p>
+<p>FIRST MUNDAKAM</p>
+<p>First HALF [First, the genealogy of this science of knowledge is given. It has reached through the following teachers</p>
+<p>Brahman</p>
+<p>Atharvan?</p>
+<p>Angir!</p>
+<p>Satyavaha Bharadvaja</p>
+<p>Angiras up to Saunaka who is called mahasala (of great wealth) like the interrogator in Chand. 5.11.1, and who puts to Angiras a question which undoubtedly rests on Chand. 6.1.2, and besides perhaps, on Brh. 2.4.5 (concluding part) and 7-9: “What is that with the knowledge of which this whole world becomes known?”—Angiras begins his reply with saying that he distinguishes 1. Angir, which occurs only here, is indeed etymologically derived from Angiras and Atharvaya must be nothing else than old mistake for Atharvane. the lower and the higher knowledge (vidya)—this distinction first occurs here— ; by this, however, is not meant the saguna and nirguna vidya, as in the later Vedanta; on the contrary, the lower knowledge includes the ritualistic knowledge as it is laid down in the four Vedas and in the six Vedangas (auxiliary branches of Vedic knowledge) which are found enumerated here for the first time; the higher knowledge is the knowledge of the Brahman, or as it is called of the Aksaram (the Imperishable). This name, as also the characterization of the same through negative attribute, indeed, rests on Brh. 3.8.8, while the following similes describing, here and in the continuation of the text 2.1.1, the arising forth of the world out of Brahman through (its) expansion, may have been taken from the Brh. 2.1.20. Towards the end, follows in the verse 8, a step-by-step or gradual series of the principles, regarding which verse 9 asserts that all of them (as they are again summarised without any order) have risen forth out of the all-knowing Atman. Their sequence, with Sankara’s, is indeed not elucidating as to remain consistent (in verse 8, it is prdna while in verse 9 it is brahman=Hiranyagarbha).</p>
+<p>Yah sarvajiiah sarvavid (=Brahmam)</p>
+<p>annam (=avydakrtam)</p>
+<p>pranah (== Hirapnyagarbha)</p>
+<p>manas</p>
+<p>Satyam (the elements), lokah, Karmani If we compare this series with that placed together in Kathaka (see above at the end of the introductory notes to the Kathaka) it appears that in essentials it is the same only with the difference that, through the blending of mahdn dtma@ and buddhi with prdna, it has comea step nearer to the Sarhkhya doctrine. Still, as the elucidations in Sankara’s commentary are uncertain, we would not like to use this observation to draw any further conclusion. Cf. also the footnotes on 2.1.2-3.] 1. Brahma arose as the first of gods, as the creator of this universe and its protector.</p>
+<p>He taught his eldest son Atharva(n)</p>
+<p>the knowledge of Brahman, the basic foundations of all knowledge. ° 2. What Brahma formerly imparted to Atharvan that Brahman-knowledge, Atharvan imported to Adgir,</p>
+<p>This latter (Angir) to Satyavaha Bharadvaja, and he (Bharadvaja) imparted to Angiras the highest and the deepest knowledge.t 1. The Sanskrit original is ‘pardvard’ (pard +avara (vidya). Deussen translates ‘avara’=deepest. According to Sankara pardvard means the ‘highest and the most inferior’ knowledge « avara (vidya) is, according 572 Sixty Upanisads 3. It once happened that Saunaka, a man of great wealth’, approached Angiras in the proper way and inquired of him: “O venerable one, what is that by the knowledge of which this whole world becomes known ?” 4. And he said to him: ‘One should know two sciences (or kinds of knowledge), that is what those who know</p>
+<p>Brahman say, namely: the higher and the lower. 5. The lower is the Reveda, Yajurveda, Samaveda, Atharvaveda, the science of (properly) pronouncing the letters (of the Vedic Text) (Siksa), the lore of cult, grammar, vocabulary?, prosody, astronomy.</p>
+<p>But the higher knowledge is that through which that imperishable one (aksaram) is known; 6. that which is invisible, ungraspable, devoid of pedigree</p>
+<p>(agotra), which is colourless, devoid of eyes and ears, devoid of hands and feet, which is eternal, all-penetrating, omnipresent, which is hardly knowable,3 that is unchangeable, which is viewed by the wise as the womb (source) of beings. 7. Just as a spider spins out and holds (the threads of the web)</p>
+<p>just as the plants sprout forth out of the earth, just as hair grow on the head and body of a man who lives, similarly everything that is here arises out of the imperishable one. to him, avidya@ (ignorance), i.e. the knowledge of the phenomenal world which, as compared with para (the highest knowledge of Brahman), is most inferior. —Translator 1. The Sanskrit originalis maha@sala which according to Sankara means mahagrhastha i.e. a possessor of a large house, a great householder.</p>
+<p>—Translator 2. The Sanskrit original is nirukti which means ‘etymological interpretation’. —Translator 3. The Sanskrit word in the original is ‘Sustiksma’ which literally means ‘very subtle” (such as cannot be perceived by the senses)—Translator 8. Through zapas (penance) the Brahman expands itself, out of it is produced food out of food (arise) the breath, the mind, truth, the world and, in works!, eternity (Amrtam). 9. The universal knower (sarvajfia), the omniscient one (knowing all particular things =Sarvavid)</p>
+<p>whose Tapas (penance) is (consists of) knowledge,</p>
+<p>Out of it arise all these:</p>
+<p>Brahman, name, form and food also.</p>
+<p>SECOND HALF [This sub-section breaks the context (2.1.1 is connected with 1.1.7) and introduces the doctrine of the Upanisads differently than the previous subsection. There in the previous section, there was a purely intellectual motive, actuated by which, Saunaka puts to Angiras the question regarding that, with the knowledge of which, everything becomes known;—here it is the feeling of disgust towards the metempsychosis (transmigration of the soul) which does not cease (even) through the holiness (—produced by—) works; it is this disgust that drives the pupil with fuel in hand to approach - the (proper) master. The isolated parts of this subsection are not quite consistent; first, the sacrificial cult is enthusiastically praised and recommended (1-6), and is then suddenly condemned in the severest words (7-10); Verse 8, on account of the mention of Sreyas in the preceding verse, appears to have been taken over from the context of Katha 2.5; in verse 9, the same idea is still further spun out, Verses 10-11 describing Pitrydya and Devayana, rest on Chand. 5.10.1-3 (tapah-§raddhe), whereas the passage (Mundaka) 3.1.6 (Satyena) is reminiscent of the parallel passage in Brh. 6.2.15. — The whole subsection produces the impression that it must have been afterwards interpolated in the original composition.] 1. This is the truth:</p>
+<p>The works, which the wise saw in the sacred songs, are, in a manifold way, disseminated in the triad (of the</p>
+<p>Vedas)</p>
+<p>You, who desire realization,? practise them continually;</p>
+<p>path leads you to the world of the requital of works. 1. The Sanskrit original is karmasu ca amrtam which according to Sankara means “The actions performed during life according to one’s class and station, produce their fruits which are unceasing (amrta), like the actions which produce them. —Translator 2. i.e. requital; satyam is the same as rtam (Kath, 3.1) 574 Sixty Upanisads</p>
+<p>When the flame of fire leaps up licking (its blazing tongues)</p>
+<p>when the sacrificial fire flames forth in splendour, then, between the offerings of ghee one should offer the gushing oblations</p>
+<p>—it should be offered with faith. 3. He who does not follow up his fire-sacrifice with new- and full moon sacrifices, with four months sacrifice and offering! of the first products harvested in autumn, and the hospitable treatment of guests he, who does not sacrifice, nor makes offerings to the all-gods he who sacrifices wrongly (not according to rules),</p>
+<p>—he destroys his sacrifice up to all the seven worlds.? 4. The dark one, the fiercely grinding one, the one as quick as thought, the one highly red, the one flying into sparks, the one which is smoke-coloured, the one all glittering sublime one,</p>
+<p>—these are the seven swinging or lolling flaming tongues of the sacrificial fire. 5. It (the fire) activates itself, sparkling with sparks, and receives the gushing sacrificial oblations at the right time; they (the oblations), like the sun’s rays, lead him (the sacrificer) upwards there where reigns the one lord of the gods. 6. “Come! Come!” say the offerings rich with splendour and they lead the sacrificer on the sun’s rays upwards; 1, The Sanskrit original is anagrayanam, dgrayanam is explained by<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">1</a></sup></p>
+<p>speaking to him with sweet words and flattering him:</p>
+<p>“There beckons to you the holy Brahman-world of the pious.” 7. Tottering and unsteady are these sacrificial rites!</p>
+<p>the eighteen ones in which, the inferior ritual finds expression?</p>
+<p>the fools, who greet it (the ritual) as the better one (sreyah)</p>
+<p>(Kath. 2. 1),</p>
+<p>—they again sink into old age and death. 8. Meandering? in the depth of ignorance, imagining themselves as the wise and the learned, the fools knock about aimlessly hither and thither like the blind men, whom, one who himself is blind, leads. 9. Meandering in manifold ways in ignorance, the fools imagine themselves as having attained the goal of their desires, before setting about to do useful work, they (on account of passion)* do not deliberate, consequently falling into misery, when the reward is consumed.5 10. Regarding the sacrifice and other works as the highest, the infatuated ones know not anything better. 1. The Sanskrit original for ‘sacrificial rites’ is ‘plavadh yajfaripak «which means’ the boats or the rafts in the form of sacrifice. Sankara explains ‘plava’ as ‘perishable’. —Translator 2, According to Sankara, the sixteen priests, the performer of the sacrifice and his wife are the eighteen ones. The expression yesu karma uktam appears, however, to point to Vedic scriptural works. Can they be thought of as the twelve divisions of the Veda i.e. the Sarhhita, Brahmanam, Sitram of each of the four Vedas besides the previously mentioned above (Mund. 1.1.5) six Vedangas ? 3. Excepting the words janghanyamanah, the verse is=Kath 2.5. 4. Inthe Sanskrit original there is here the word rdgat (i.e. through passionate attachment) —-Translator 5. The Sanskrit original here is ksinalokah which means ‘(whose stay in) the heavenly worlds attained through works whose fruits have been consumed has come to an end.” —Translator 576 Sixty Upanisads</p>
+<p>Having enjoyed themselves in the heaven obtained by works, they sink back again into this world still deeper down. 11. Those, however, who practise in the forest the life of austerities and faith, calm, full of knowledge, living only on alms,</p>
+<p>—they pass unpolluted (virajah) through the portal of the sun, to that place where there is the eternal spirit, the changeless Atman. 12. The wise, critically pondering over the worlds brought about by their words,</p>
+<p>—they turn away (from disgust)*; the uneffected (Brahmam)</p>
+<p>is not effected through works.®</p>
+<p>In order to attain knowledge, he should seek and visit, with fuelsticks in hands,</p>
+<p>The master who is proficient in scriptures and who is steady in Brahman. 13. He, who has approached in the proper way, who is calm in heart and restful,</p>
+<p>—to him the wise one then imparts the science (knowledge)</p>
+<p>of Brahman, just as it is, the knowledge of the imperishable, of the intelligent spirit, of the truth. 1. Just as the Pitryana is previously described, here the Devayana is also described, certainly not after the manner of Brh. 6.2.15; but according to Chand. 5.10.1, which passage (ye ca ime aranye Sraddha tapa iti updasate) has not been quite rightly understood already here (as also in the parallel passage in Brh, 6.2.15). Whether our author sees also in the Devayana only the fruit of lower knowledge and not of the highest knowledge cannot be ascertained according to his presentation. cf. Mund. 3.1 (our introductory remarks). 2. The Sanskrit original is ‘nirvedam ayan’ which means ‘coming to the state of disgust’. —Translator 3. The umeffected world of Brahman. cf. akrto brahmalokah (Chand. 8.13). The Sanskrit original is ndsti akrtah krtena: It according to Sankara means : “There is nothing that is not fruit of action; the fruit of action is perishable. The wise man realizes this and has no use for the actions done (Kim Krtena).—Translator</p>
+<p>SECOND MUNDAKAM</p>
+<p>First HALF {This subsection depicts the Brahman and its unfoldment into the phenomena of the world in a simile of great poetic beauty. The metre is very freely handled and dissolves itself in the several passages so much into rhythmical prose that we are compelled to give up the reproduction or counting of the number of syllables. The contents, at every step, remind us of the earlier Upanisad passages, without however, making it possible to pinpoint the borrowing with certainty. At the most, there is employed the description ofthe Aksaram which Yajfiavalkya depicts (Brh. 3.8) in his dialogue with Gargi. Echoes of the Purusa-hymn in the Rgveda (10.90) are found and, as the footnotes thereon will show, echoes of many other passages are found. Only the concluding verse comes round to the thought that he, who knows this Brahman in his heart, would therethrough, untie or dissolve ‘the knots of nescience’. (See the Footnote on Kathaka-Up. 1. This is the truth:</p>
+<p>Just as out of the blazing fire the sparks, alike in essence, arise a thousandfold so also, O dear one, out of the imperishable the manifold beings arise forth and they again enter or merge in the same. (Taitt. 3.1) 2. Heavenly is the spirit (Purusa), the formless one (Brh.</p>
+<p>It is outside and inside, (Iga 5), the unborn one, devoid of breath (a-prana), devoid of desire (Brh. 3.8.8), the pure one,</p>
+<p>Still higher beyond than the highest Imperishable.* 3. Out of it originates the breath, the mind and all the senses, out of it arise ether, wind and fire and the waters and the earth which bears everything.? 1. Purusa and Aksara (the Ur-subject and the Ur-object) which were previously treated as a unity are here, however, distinguished from one another just as above (1.1.8-9) the sarvajfia and Brahman. 2. The genealogy is similar to the above one in 1.1.8-9.</p>
+<p>Purusa-Ak saram</p>
+<p>Prana manas sense organs and elements. [Contd. 378 Sixty Upanisads</p>
+<p>4. Its head is fire, its eyes the moon and the sun the directions are its ears</p>
+<p>Its voice is the revealed Vedas</p>
+<p>The wind is its breath, its heart is the world out of its feet (arises) the earth (Rgveda 10.90.14), it is the inner self in all beings (Kath. 5.9-12)</p>
+<p>5. Out! of it originates the fire, the fuel of which is the sun</p>
+<p>(Chand. 5.4.1)</p>
+<p>out of Soma arises rain (Chand. 5.5.2), plants out of earth,</p>
+<p>The male sprinkles the fiuid in the female mate (Chand.</p>
+<p>5.8.2)</p>
+<p>many descendants are born from the spirit (purusa).</p>
+<p>6. Out of it arise the hymns (Rc), songs (chants, Sama), the sacrificial maxims (Yajus) (Rgveda 10.90.9)</p>
+<p>out of it the consecration, the sacrifice, customs (kratavah)</p>
+<p>and the sacrificial gifts out of it arise the duration of the year and the sacrificer</p>
+<p>(Brh. 3.8.9) and the worlds where light of Soma and the light of the sun are radiant.2 7. Out of it many gods have originated as also the blessed ones? (sadhyah)</p>
+<p>out of it originate men, cattle and birds (Rgeveda 10.90.8)</p>
+<p>“Inbreath and outbreath, rice and barley” (Atharvaveda),</p>
+<p>(1.4.13) faith, self-mortification (austerities), truth, the practice of</p>
+<p>Brahman (Brahmacarya) and prescribed rules, (these have also originated out of it). Cf. above the similar genealogy in our introductory remarks on Mundaka I first half, and in the concluding part of our introductory remarks on the Kathaka. Cf. also the sequence of the Sarhkhya principles. 1. This is a short résumé of the doctrine of the five fires according to the Chand. 5.3-10. 2. According to Sankara : “Somo yatra pavate punati lokan yesu siryas tapati’ i.e. where the Soma purifies the worlds and the sun shines’ — Translator). That indicates the worlds of the Pitryana and the Devayana (Chand. 5.10). 3. ‘Gods and the blessed ones (sidhyah)’ rest on an inexact (vague reminiscence of the Rgveda 10.90.7. 8. Seven organs (pranah) have originated out of it, with seven fuelsticks, seven flames, and sacrificial offerings and also these seven worlds in which they move about out of their cavities, where seven respectively lay hidden. 9. Out? of it arise the seas and all the mountains, out of it, the rivers flow in all forms out of it have arisen the plants and nutrition-juice, through which it continues to stay in the beings as their inner self. 10. Indeed, Purusa (the Spirit) is this universe (Rgveda</p>
+<p>10.90.2), he is the work? tapas (austerities), Brahman, the immortal one ;— he, who knows this (purusa) concealed in the cavity of the heart)</p>
+<p>bursts asunder, O dear one, the knot of ignorance. 1-2. The activity of the seven senses (eyes, ears, nostrils, mouth) appear as sacrifice; the impressions or impacts (of the external world) on the senses are the fuel, the reaction of the senses against that impact is the flame; the sacrificial gifts are the perceptions of the senses, seeing, hearing, smelling, the sum of individual perceptions forms the world of concerned organs. All sense-organs are regulated by the Manas (mind) which has its seat in the heart.— We have already met with verses 8-9, with some veriants, in the Mahanar. 10.2-3. As the ideas in both the verses are entirely different, their occurrence in both the passages cannot be accidental; here a borrowing must have taken place. What is original between the two can be doubted. The whole subsection of the Mahanar. 10, as has been demonstrated by us, while dealing with that part, consists of borrowings. On the other hand, like so many passages in Mundaka 2.1, the ninth verse in the same traces itself back to the speech of Yajfiavalkya in Brh. 3.8. 8-9 and is a poetical reproduction of the same; it is not, however, a quotation borrowed from elsewhere. The verses 8-9 do not therefore, stem out of a common source—common for the Mundaka and Mahanar., but they originally belong to the Mundaka. The probable important result of this fact is that the Mundaka-Upanisad must have been already used during the composition of the Taitt. Ar. 10. 3. The metrically surplus word Karma is missing in the quotation of the passage by Sankara in his commentary on the Brahmasitra (excepting two mss.). (See Die Sitras des Vedanta p. 705, 11). 580 Sixty Upanisads</p>
+<p>SECOND HALF [This subsection continues further to glorify the highest supreme Being, when it refers, for a while, to the same dwelling in the heart and describes the way to reach it by means of meditation on the syllable Om and thus forms a preliminary to the views of the following part. The poet here displays an ecstasy of enthusiasm or inspiration in which the hearer or the reader is hardly able to follow him. The language is concise, abrupt, only suggestive, and hardly intelligible in some passages. Still here the apparent literary decadence is undeniable : most of the ideas can be demonstrated, with more or less certainty, to have been borrowed from the earlier Upanisadic literature. Particularly characteristic is the simile of the bow, the arrow and the target (verses 3-4) and the splendid verse 8, although it turns out to be only a happy summary of earlier thoughts.] 1. That which is evident (visible) and yet concealed dwells in the cavity (of the heart)—a great place, in which is fixed (as spokes) that which lives and breathes and shuts the eyes (Rgveda. 10.121.3), know ye what is higher than it, as what is and is not</p>
+<p>(Svet. 4.18), transcending knowledge, the highest of creation, 2. that which is blazing forth like a flame that which is the subtlest of the subtle;</p>
+<p>on it rest the worlds and those who reside in those worlds, the imperishable one, the Brahman it is the breath, speech and mind;</p>
+<p>it is the truth, the immortal one that, indeed, O dear one, you should hit as the target. 3. Seize as the bow the great weapon of the Upanisads, fix the arrow, sharpened through meditation stretch it (the bow) through the mind directed on the existence of Brahman, and hit, O dear one, the imperishable as the target. 4. Om as the bow, the soul as the arrow,</p>
+<p>Brahman as the target —thus it is characterized;</p>
+<p>fixing the aim on it, without slackness (Kath. 6.11), one penetrates into it, as the arrow penetrates the target. 5. In it are interwoven the heavens, the earth, and the aerial space (Brh. 3.8.7) as also the mind with all the senses know it as the Atman, leave off other speech (Brh. 4.4.20) it is the bridge leading to immortality (Svet. 6.19) In it are fixed the arteries of the heart (Brh. 2.1.19) like the spokes in the navel (of a chariot wheel), it stays in the inmost part and is born many times, Om! thus speak about it and meditate the Atman, Hail to you! go to the bank beyond darkness</p>
+<p>(Chand. 7.26.2) The all-knower, aware of all (Mundaka 1.1.9), the world displays its greatness to you (Chand. 3.12.6) in the heavenly city of Brahman (Chand. 8.1.9) in the space of the heart it stays as the Atman! mind is its stuff, it directs the body of the living</p>
+<p>(Chand. 3.14.2), rootedin food, it remains concealed in the heart</p>
+<p>(Kath. 6.17), there the wise find him and discover it in the form of bliss (Taitt. 2.5), the immortal and resplendent one! He who sees the highest and the deepest, for him, the knots of the heart are burst asunder</p>
+<p>(Chand. 7.26.2) all the doubts are dissolved (Chand. 3.14.4) and his works come to an end (Brh. 4.4.22) Behind a golden, excellent veil (Brh 5.15) sits enthroned the stainless and partless Brahman; it is full of splendour, it is the light of lights (Brh. 4.4.16) and he who knows the Atman knows it. There! the son does not shine, nor the moon, nor the stars’ splendour ' nor do those lightnings flash there jet alone (not to speak of) the earthly fire, it alone shines, everything else shines after it, the whole world shines by its splendour. Here also, as in Svet. 6.14, we must conclude that the verse is borrowed from the Kath. 5.15, as there alone it appears in its natural context. 582 Sixty Upanisads 11, Brahman? is the immortal one in the east,</p>
+<p>Brahman in the west, Brahman in the south and the north;</p>
+<p>Brahman extends itself below and above,</p>
+<p>Brahman is this magnificent great universe.</p>
+<p>THIRD MUNDAKAM [The first and the second halves : This last mundakam describes in its both parts, with manifold borrowings from the Chandogya, Brhadaranyaka and other Upanisads, the doctrine of deliverance; in this description there are stated different viewpoints which this theme offers for consideration (e.g. contrast between the released and non-released, the way to deliverance, description of the supremacy of Brahman and of the blessed state of the delivered souls); these different viewpoints are not stated in an orderly manner but are thrown together pellmell. Worse than this defect in arrangement and orderliness which is not compensated or outweighed through the beauty of the verses in any way, is the unprincipledness which predominates in the eschatological ideas of our Upanisad. The basic view is that man attains Brahman through knowledge, why he becomes Brahman, as it is expressed more beautifully than elsewhere, in the celebrated passage 3.2.9 : sa yo ha vai tat paramam brahma eva bhavati, which has been rightly placed in the forefront as a motto by Anquetil Duperron in his translation of the Oupanekhat; he translated it concisely and appropriate to the purpose: ‘quisquis Deum intelligit, Deus fit? (‘Whoever knows God, becomes god); but repeatedly this presentation of the intellectual theory of deliverance is interrupted or broken by the ideas occurring in the Taittiriya 2 with the effect that the deliverance has become a trans-intellectual (mystic) communion (3.1.8 jfaanaprasadena; 3.2.7-karmaui vijfianamayas ca atma).— So also the doctrine of the five fires which gives the highest place to the Devayana and the theory of Yajiavalkya according to which deliverance consists in a direct entry into or communion with Brahman (see regarding the contradiction in these views, our introductory remarks above at the beginning of Brh. 6.1) have been recited by our Upanisad side by side and confused with one another barring the consideration that the contradiction was removed through the later kramamukti-theory (Svet 1.11; Syst. des Vedanta p. 430, 472) or that it distinctly came into awareness. Also here again is exhibited the basic character of our Upanisad : considerable beauty in isolated passages but deficiency in systematic clarity, on account of the dependence on older, contradictory ideas.] 1. The whole verse is modelled on Chand. 7.25.1</p>
+<p>First HALF 1. “Twot pretty-winged, closely bound friendsthey hug one and the same tree;</p>
+<p>one of them eats the sweet berry, the other, not eating, only looks on.” 2. On? such tree, the spirit (Purusa), sunken down, caught up in delusion, grieves in his powerlessness;</p>
+<p>when he, however, honours? and sees the omnipotence of the other and his majesty, then his sorrow escapes away from him. 3. When the seer sees him, shining like a golden ornament</p>
+<p>—the creator, the lord, the spirit (purusa), the cradle</p>
+<p>(source) of Brahman, then the wise man of knowledge shakes off the good and the evil (Chand. 8.13)</p>
+<p>—the stainless one enters into the highest unity. 4. He shines in all beings as their life the wise one, the knower,—no one talks him down</p>
+<p>(ativadi)® he plays with the Atman, occupied® with it, rejoices in himself thus, he is the excellent among the knowers of Brahman. 1-2. For verses 1 and 2, cf. the parallel passages in Svet. 4.6-7. It is difficult to determine on which side the priority lies. The context is not decisive. The predilection for old Vedic citations emerging from the verses as well as the theistic inclinations are traits from which, otherwise, our Upanisad is free, (ifa however, occurs only in the following interpretative verse), whereas on the other hand, both these are directly characteristic of the Svetasvatara-Upanisad throughout. 3. The Sanskrit original is justam (iam), which according to Sankara means : ‘the lord adored by the Yogins’—Translator 4. Quoted with changes in the concluding part, (indeed out of our Upanisad) in Maitr. 6.18. 5. ‘ativadi’? according to Sankara means ‘one who surpasses all in talking or debate. As the wise man of knowledge sees Atman everywhere, there is none else left with whom he can talk or whom he can think of<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">2</a></sup> 584 Sixty Upanisads 5. Through! truth, tapas (austerities), is the Atman comprehended, as also through perfect knowledge, constant practice of scriptural studies as a young student (brahmacaryena)</p>
+<p>(Chand. 2.23.1)</p>
+<p>in the body, it (the 4tman), consisting of light shines with lustre, the ascetics whose sins or guilt is extinguished see (comprehend it). 6. He? gains truth, not untruth;</p>
+<p>through the truth, the Devayana® opens itself;</p>
+<p>the wise, whose desires are fully accomplished, traversing on it (the Devayana)</p>
+<p>they attain to that place where there is the highest stronghold of truth. 7. It is great, heavenly, of inconceivable form, finer (more subtle) than the fine (subtle), it shines with splendour;</p>
+<p>far away in distance, it is, however, here near enough;</p>
+<p>concealed here in the hearts of those, who contemplate. 8. The eye, does not reach up to it, nor the speech, no other sense-divinities, nor work nor (self-mortification)</p>
+<p>austerities;</p>
+<p>When the knowledge is unruffled (serene), when the heart is pure (Chand.7.26.2), then one sees it, meditating on it—the undivided one. 9. Secret it is, it can be known only through the heart, in it the fivefold prdna has entered,</p>
+<p>The mind (cittam) of all beings is interwoven with the pranas.</p>
+<p>When it (the mind) is pure, then the Atman unfolds itself 1. Cf. Brh. 4.4.22"Madhy : brahmacaryena tapasd. 2. Hei.e, the ativadin (Chand. 7.16) who has been mentioned above {verse 4), 3. This is in accordance with Byh. 6.2.15, not with Chand. 5.10.1, 10. Whatever! world, which one pure in heart, imagines, and all wishes which one may entertain, one attains that world and also these desires;</p>
+<p>that is why, he who desires happiness, should adore the knower of the Atman!</p>
+<p>SECOND HALF 1. Because he knows that highest abode of Brahman (Chand.</p>
+<p>8.1.1)</p>
+<p>enclosed in which the lights of the world shine (Chand.</p>
+<p>Indeed, he having been free from desires, adores the</p>
+<p>Purusa (spirit)</p>
+<p>and transcends this world of birth (and death). 2. He who, still, entertains desires and indulges in them, he is, on account of his desires, born in various places</p>
+<p>(Brh. 4.4.6)</p>
+<p>but he, whose desires are stilled (Brh. 4.4.6)</p>
+<p>whose self: is already disciplined and prepared for getting knowledge (Chand. 8.13)</p>
+<p>—for him all desires disappear here below. 3. Not? through teaching is this Atman attained nor through reason and much erudition in scriptures.</p>
+<p>Only by him whom it chooses, is it comprehended;</p>
+<p>the Atman reveals to him its nature. 4. This Atman cannot be attained by one, who is powerless, nor by one who is indolent (Kath. 6.11);</p>
+<p>nor by one who practises penance which is not genuine® 1. The whole verse, together with the reflections which it contains, depends on Chand. 8.2. The verse 3.2.2 breathes a different spirit. 2. Verses 3-4 interrupt the context. Verse 3=Kath. 2.2; verse 4 seeks to develop the thought further; still its importance lacks justification. Herein lies, indeed, a certain characteristic of the borrowing. 3. According to Sankara, tapas here=jfianam, and liigam=sarnnydsah. In this way, everything can be interpreted out of anything. Probably, aliigam tapas is the penance which swerves from the right character,<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">3</a></sup> 586 Sixty Upanisads</p>
+<p>However, he who as a man of knowledge, strives through these means,</p>
+<p>—into the abode of Brahman his Atman enters. 5. The wise, however, satisfied with their knowledge of the self, having found it with their self disciplined and prepared (krtatmanah)</p>
+<p>(Chand. 8.13) dispassionate and serene,</p>
+<p>—they, with their self well disciplined, enter from here into the omnipresent allness (sarvam). 6. Those who have definitely grasped the doctrine of the</p>
+<p>Vedanta,</p>
+<p>—the recluses, completely devoted to renunciation and of pure character!</p>
+<p>—all these get into the world of Brahman on the end of their life becoming perfectly immortal! and released. 7. The fifteen parts dissolve into wherefrom they had arisen, and all gods (senses) each into its respective deity,?</p>
+<p>but work and the Atman of the nature of knowledge</p>
+<p>(vijfidna)</p>
+<p>—all get into communion in the highest eternal. 8. Just as the rivers flow and disappear in the sea, giving up their name and form, so also, the wise man, released from name and form, enters into the divine highest spirit (purusa). 9. Truly, he who knows that highest Brahman becomes the</p>
+<p>Brahman. Nobody is born in his family, who has not known the Brahman. He goes beyond sorrow (Chand.</p>
+<p>7. 1.3), goes beyond the evil, and freed from the knots of the heart (Chand. 7.26.2), he becomes immortal: 1. The expression Suddhasattva (cf. 3.1.8.9.10; Chand. 7.26.2) harks back, as so many expressions in the Mundakato Chand. 7 and therefore, indicates that verse originally here, has been however, borrowed by the Mahanar. 10.22 from here. 2. The eye goes back to the sun etc. About the fifteen parts see our introductory remarks at the beginning of Praéna 6. 10. Regarding this, there is the following verse:</p>
+<p>Those, during excellent work, proficient in scriptures and truly devoted to Brahman, sacrificing themselves, in all faith, into one sole Rsi} to such these, the knowledge of Brahman should be imparted if they have already properly fulfilled the vow? concerning the head (Sirovratam). 11. This is the truth, The wise</p>
+<p>Angiras has proclaimed it formerly.</p>
+<p>Nobody, who has not fulfilled the vow, should read or recite it.</p>
+<p>Salutations to the highest wise men</p>
+<p>Salutations to the highest wise men! 1. As ‘the one Rsi’ according to Pragna 2.11 is the Prana, so what is intended here is the Pranagnihotram (see above our Introductory remarks at the beginning of Chand, 5.11). 2. About the Sirovrata, see our introduction at the beginning of the Mundaka above.</p>
+<p>THE PRASNA UPANISAD</p>
+<p>OF THE ATHARVAVEDA The Pragnopanisad connected with the Atharvaveda, and as it appears, connected with the Pippalada-recension of the same, deals in six questions (pragna), which are put by six explorers of Brahman to the wise Pippalada, with six main points of the Vedanta-doctrine AUPwNr</p>
+<p>Origin of matter and of the life of Prajapati.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0048.jpg" alt="Page 48 of the scan: a picture, a plate or a page with little text." loading="lazy" width="652" height="920">
+<figcaption><strong>Scan page 48.</strong> Page 48 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 29–48 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Isa_Upanisad_of_the_Sukla_Yajurveda/nid=3077553">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p34-1">
+<p>Sankara as ‘Saradadi-kartavyam’ i.e. to be done in the beginning of autumn when the harvest season begins. The agrayana ritual prescribed the offering of grain or corn, the first product of the harvest. —Translator 2. The seven worlds are : bhar, bhuvah, svar, mahas, janas, tapas, satyam, These are, according to our knowledge, enumerated for the first time in Taitt. Arany. 10,.27-28,&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>surpassing in debate. —Translator 6. The words atmakrida, atmarati-kriyavan (this is the better reading than dtmaratih kriydvan) have their source undoubtedly in Chand. 7.35.2, in which kriydvan sums up somewhat strikingly datmamithuna, atmanandah. Ativadin occurring afterwards must be understood in the sense of Chand. 7.15.4.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>particularly the characteristic of knowledge. Paulus (1.Kor. 13.3) demands another characteristic of genuine penances.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-upanisads-of-the-atharvaveda-1-introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: THE UPANISADS OF THE ATHARVAVEDA / 1. INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+THE UPANISADS OF THE ATHARVAVEDA / 1. INTRODUCTION
+</div>
+</div>
+</a>
+<a href="the-prasna-upanisad-of-the-atharvaveda.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. THE PRASNA UPANISAD / OF THE ATHARVAVEDA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. THE PRASNA UPANISAD / OF THE ATHARVAVEDA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

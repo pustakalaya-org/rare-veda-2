@@ -1,0 +1,476 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-142519-text/social-organization.html">
+<link rel="prev" href="the-four-fold-way-of-india.html">
+<link rel="next" href="god.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. SOCIAL ORGANIZATION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-social-organization" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. SOCIAL ORGANIZATION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Aryan Path (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aryan-path.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ARYAN PATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Table of Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="man.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-birth-of-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE BIRTH OF MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="marriage.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Marriage
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="education.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Education
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-four-fold-way-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE FOUR-FOLD WAY OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. SOCIAL ORGANIZATION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="social-organization.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. SOCIAL ORGANIZATION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-social-organization" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 SOCIAL ORGANIZATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="god.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ideals-of-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE IDEALS OF LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONCLUSION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-social-organization" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 SOCIAL ORGANIZATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-social-organization">Chapter 6: SOCIAL ORGANIZATION<a class="headerlink" href="#chapter-6-social-organization" title="Permanent link">&para;</a></h1>
+<h2 id="61-social-organization">6.1 SOCIAL ORGANIZATION<a class="headerlink" href="#61-social-organization" title="Permanent link">&para;</a></h2>
+<p>recognise that society supplies the training which makes men purer and fit for higher existence.</p>
+<p>It being so, philosophers of all ages have thought upon the problem and have tried to give us an ideal form of social organization The writings of Plato are a classical example of this attempt Even at the present day, this is one of the acutest problem with which statesmen are busy all over the world The conflict that is visible between the classes and the masses has given rise to various forms of socialism and communism. The Trade-Unions try to solve this problem while the Soviet Republic of Russia is a drastic effort at evolving a better social organization. But time alone can tell its future. The extreme form in which the ease for Bolshevism was put before the world has been modified to,a great extent and no one yet knows what further modifications will be necessary in the interest of stability and progress.</p>
+<p>These last are the two chief requisites of a good social order</p>
+<p>“The warld is governed by Religions " That can very well account for Bolshevic actions against Church or the Church’s indictment of Tolstoy when he tried to interpret the spirit of Christ to the accredited authorities of Church and State in Russia of those days The extreme anxiety of Indian Muslims about Khilafat and the indifference of young Turkey about its fate speaks to the same end.</p>
+<p>“When the Indians really believed that some of them were born from the head, other from the arms and others from the feet of ‘ Brahma, their Divinity, they organized their society by distributing mankind into castes, assigning to one caste an inheritance of intellectual labour, to another of military and to others of service, and thus condemned themselves to an immobility that still endures, and that will endure so long as belief in that religious principle shall Iast ”?</p>
+<p>“When the Christians declared to the world that all men were the sons of God, and brethren in His name, all the doctrines of the legislators and philosophers of antiquity, tending to establish. the existence of two races of men, availed not to prevent the abolition of slavery and a consequent radical reorganization of society ’'*</p>
+<p>The problem still stands The white races ery for distinction from the black and the yellow races inspite of the spread of Christianity. The secular life is governed by separate principles and the Church cannot influence the policies of modern statemen,.</p>
+<p>Castes.</p>
+<p>The problem of caste and untouchability is still the hardest nut to crack. Are Vedas the word of God ? Does God sanction such an ignominy ? Dayanand, the modern interpreter, affirms in the negative Besides idolworship the caste system was the pivot round which his discussions with his poraries centred What do the Vedas say ? Let us see their testimoney</p>
+<p>Even the oft quoted Mantra to which Mazzini refers has a different import All human beings are born in one way The law of creation is the same Society is an organism. The march of “SB 72 Daties of Man by Mazzini so civilisation implies increasing dependence of one upon the other. The aim, the goal, the ideal is not only to realise that we are brothers of one another but we are still more closely knit and bound. We are organs of one another. Different individuals may have, rather can have, separate existence, but not so the different:parts of a body In what more simple or beautiful way could this truth be brought home to the mind of man. Society is therefore,’ very appropriately compared to the body of man.</p>
+<p>The Brahman may turn a_ philosopher, a scientist of a priest. He may assist the stateman in steering the ship of the state free from danger. The Kshatriyas will fit themselves for various‘ duties that pertain to the administration of a country. There is no idea of lower or higher, mean or noble. It is that of function and interdependence. Every society always requires different strata of society. The learned and the wise stand for its head The Kshaériyas or tts wartiors are its arms. The feeding and the wealth that brings nourishment to all rts parts are its businessmen. The feet and legs are its support. They are the foundation, the basis, on which the whole superstructure * stands. The division is exhaustive, but it is not exelusive. In fact, every ,man is all of them to some extent or is nothing. The scripture refers to principles of social “organization rather to different groups or castes. They will act, and serve, executing the hardest offices. These may refer to the consumption distribution or production of wealth, or they may relate to state matters, civil, police or military. Again, they help the Brahmans in their various offices of getting and spreading truth. The Sudras are those who lead life of exertion, who have great physical powers of endurance and _ struggle. They are the right hands of society. The scientist will need them for putting his inventions into reality, the businessman requires them for planning and controlling his preductive machinery while in times of peace and war, the warrior will depend upon them for constructing armaments and overcoming obstacles of nature in the fulfilment of his mission. We will have Brahmans of four classes. Those who look after the spiritual and moral development of man. Those who are the brains of the military, or of the businessmen and those who plan big engineering enterprises. The warrior ,may turn a statesman or a foreign ambassador, . he may ‘join the army and work in</p>
+<p>‘os - 88 various positions or he may perform the humbler though no less important and essential duties of a poli The busi will no doubt look to the prosperity of the state. The Sudra may deal in things that help the education of the nation or further its power, or keep every one in the society well fed and well clothed, healthy and strong, and last but aot the least, he may join trade, in pushing forward those who are busy in surmounting difficulties of nature. The teacher will be a Brahman but all classes in society will have their own specialists who are peculiarly trained and meant for certain studies and not for others.</p>
+<p>Necessity. ‘</p>
+<p>The four castes are necessary, because every one can develop according to the law of his life. We live, therefore we have a law of life. What we are, depends on our heredity as well as on our education. The basis of division in society is therefore determined on what we grow up to be. It is not our heredity alone. Temperament and education~ both contribute to our make-up. To base it on mere Janam is a travesty of truth and of experience. To ignore it and to overlook its influence is equally false. Guna, Karma, and Swabhava, are the threefold basis of our personality. Heredity gives us our temperament. But men and women are not stable, changeless creatures, Who has not seen children of opposite temperaments and tastes born in the same family. The existing caste system ignores the changes to, which man is subject. The rise of saints and great religious reformers from all castes gives the lie direct to those who insist on birth as the basis of social organization. These examples are no exceptions to the rule, rather they are the prerogative instances, the glaring examples of the truth which illustrate the True Law. God's voice speaks through them again and again and yet we heed it not. Pride of place and power, vanity and prejudices have blinded us to the reality. Why cry against racial prejudice &gt; Why weep over the tyranny of the bureaucracy ? Why cry and agitate against foreign states when they do not let your brothers and sisters live on an equal footing &gt;</p>
+<p>They follow our principles. They do what we have been doing for centuries. Ag long as we have untouchables among us, as long as untouchability and touch-me- not ~ ism, and isolation and superiority of caste and creed, of blood and food, of whatever form and of whatever manner persists among Indians they shall remain to be regarded as pariahs of the Empire. Our Jeaders cannot but hang their heads in shame when their efforts meet with the crushing reply, ‘¢ Look, within,” ‘ Hypocrite cast first the beam from your eye, before you try to attempt to cast the mote from another's eye”</p>
+<p>The greatest among us shall be those who serve most. Service is the privilege of the few. Let us hearken to the voice of saints and Bhaktas. Lord Krishna would accept to wash the feet of the guests of Yudhistra. Hindus, look at Rama, (whom some worship as god-incarnate, ) his feast at the Bhilnis’. Example is better than precept We have both. Still we sleep But the Law of God is infalliable. It works and the mill of nature grinds slowly though surely and steadily. Our sins are upon our head ‘Do as you would be done by,’ Remember, the words of Christ, to his disciples “ They should be the first among all who had contributed most by their labour to the good of all.’”</p>
+<p>Coordination.</p>
+<p>Assocjation and cooperation are the foundations of society. Unity is an essential of growth. It is the flower which never flourishes in the soil of pride‘and vanity No nation can grow nor can it prosper, unless it believes in what has*been’ put so clearly thus by Mazzini the great soul of new Italy in his Duties of Man :—</p>
+<p>** Believe in the people, one and indivisible, recognising neither castes nor privileges, save those of genius and virtue, neither proletariate nor aristocracy whether landed or financial, ’ and we may add neither by birth.</p>
+<p>The whole problem resolves itself into the struggle for Rights Not Rights, but Duties “The sole origin of every Right is in a Duty fulfilled’. Says Mazzini. It is upon this principle that society is organised Upset this principle and we bring conflict instead of cooperation Dharma means the Lawof Duty Fulfilthe Law The Law of Karma has no other meaning. Deserve and Desire Duty first and Right Afterwards Once forget this and we give up the very rule of Progress To hve in society means to occupy one’s rightful position in it. To occupy the position one is fit for will necessarily bring in its train its natural emoluments and privileges. Not to look to others around you but to oneself first is the root of all disorganization, of all deterioration and consequent degradation. To forget oneself is the best way to know oneself. To give up, to yield, is the secd of life. The mother gives herself up for her children. It must yield to the infant as separate existence before it can pride herself on her progeny. That is the law of creation, that is the rule of Society. Sacrifice, give up, pay what is your due, fulfil your duty, act upon your Dharma, and you shall grow and prosper. Those who shall lose themselves shall find themselves. The love of God and His blessings are not for the cowards, nor for shrinkers, it is for the brave. Cowards die many times before their death The brave die but once and then they drink the cup of immortality. Selfishness and fear for what is ours, for our Rights, lies at the basis of cowardliness. ‘The brave shall win the fair’, A Society based on Rights first. is a society doomed to social annihilation for st is one in which fear and greed rule, and where there js no courage, no bravery, there can exist no unity, no brotherly feeling and noexistence. Existence means organization, unity, harmony and Life. Death is disintegration, and separation.</p>
+<p>Association and cooperation are based on Love or fellow’ feeling, of a love for duties and not on greed and selfishness, nor on moz. on me and mine.</p>
+<p>That is the real basis of the caste system, which was proclaimed by Dayanand from various pulpits in the face of all opposition and all persecution. The voice was the voice of the Scriptures, it was the-word of God. The cry was taken, by those who followed suit. Till it rings in every - heart, there can be no comfort in this land torn by dissensions of castes and creeds, of sects and parties.</p>
+<p>“A Brahman is not only a teacher. He is only predominantly so; that Brahman who refuses to labour will be voted down asan idiot. Similarly a Rajput without learning was good for nothing, no matter how well he wielded the sword. And a Vaishya without divine knowledge sufficient for his growth will be a veritable monster eating into the vitals of society as many modern Vaishyas whether of the East or of the West have become,</p>
+<p>There is thus no degradation attached to labour,</p>
+<p>The greater includes the less The Brahman is supreme for his life is simple and hard as that of an overworked Inbourer while his soul is full of supreme Bliss and of the Love of God,’*</p>
+<p>Ahinsa.</p>
+<p>Another extreme that has existed and still exists is that between violence and non violence. The Kshatriya, the warrior stands for it, if need «be. The ascetic, the saint and the Brahman is ready te die. What then? What is the message of Christ &gt; What was the mission of Buddha ? Non-violence is the essence of Jainism and Buddh ism ? Very many pious Christians ike Tolstoy and: Romain Rolland stand for it Is there any case for violence &gt; Is the brute in man to die or to serve the manin him ? What do the Seriptures say on that? What isthe truth ? What is the lesson of experience ? Are we to reconcile, to harmonise, or are we to reject and suppress certain tendencies in man 2? Is mercy, Arepa, the supreme or the sole Law of Life &gt; What is the value of punishment in the economy and struggle of life &gt; This 1s an important question which no student of society can suppress, much Jess ignore.<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">1</a></sup></p>
+<p>The very fact that Vedas and ancient sages gave sanction to four divisions of society, the very fact that Nature implanted the instincts of pugnacity in the heart of all that live, show that they have some value.</p>
+<p>The ordinary law of every land recognises the right of every citizen to protect himself, nay to kill in self-defence. To resist evil, courage is a necessity, aduty,a Dharma. The world is KuruAshetra, a battle-field. Struggle is as much a necessity as association, Creation and Destruction are two aspects. Have we a duty to further the one and never to cause the other, whether directly or indirectly ? Is it possible 2 is it a duty ?</p>
+<p>» ‘Hunger that is Death, they said, is the creator and master of this world, and they figured vital existence in the ‘image of the Horse of Sacrifice. Matter they described by a name which means ordinary food and they said, we call it food because it is devoured and devours creatures. The eater eating is eaten, this isthe furmula of the material world, as the Darwinians re-dis-cavered when they laid down that the struggle for life is</p>
+<p>Geeta is considered the synthesis, the juice, the milk of the Upanishads. The Vedas and the Brahmanas uphold the necessity of violence under certain conditions. The Upanishads and the Geeta are the texts chiefly for the ascetic and the Tyagi. And yet the author of Geeta, and its chief purpose make it absolutely clear that natures of the type of Arjuna find the law of their evolution in fighting as warriors.</p>
+<p>The origin of every duty is twofold. It serves a double purpose. The society gets a benefit out of such fulfilment of duties and the indwwidual fulfils the law of his being. Instincts supply the basis for discovering the right sort of duty which will discipline them and open a path for progress. Esch of the four main divisions of society presupposes certain natural appetites and tendencies. The multifarious services which a man is called upon to do in society provide for each one of them the necessary discipline to rise higher, to develop and realize his manhood till the final “‘Consummation that is devoutly to be wished” is attained. The Kshatriya stands forsuch a path. The path of the battle is the path for his discipline. Who does not know Rajput chivalry ? The knights of Europe were anoth ple of such develog Some of the finest ideals of bravery and self-sacrifice are found in the Rajput fighters of Mohammadan India. Even the saintliest of persons will pulsate with life and emotion when he reads the accounts of their bravery. What character ! How noble</p>
+<p>Since the Buddhist reaction against the degradation of the Yajnya, non-violence has come to be an essential part of the Hindu creed. Yet his fore-_ fathers were no sentimentalist, They knew the value of truth however unpalatable it may be. They prized truth above feeling. They saw the necessity of violence. Construction and Destruction go pari pass. ‘The passive submission may and does cause more ruin and bloodshed for the Asurte forces go on playing their parts unchecked and free, while the passive resister is watching the opportunity for effective exhibition of his methods. ‘“ But even soul-force, when it is effective, destroys Only those who have used it with eyes open, know how much more terrible and destructive it is than the sword and the cannon, and only those who do not limt their view to the act and its immediate results can see how tremendous are its after effects. Evil cannot perish without the destruction of much that lives by the evil, and it is no less destruction even if we, personally are saved the pain of a sensational act of violence. Moreover every time we use soul-force, we raise a great force of Karma, against our adversary, the after movements of which we have no power to control. A Vashishtha uses soul-force against the militant violence of Vishwamitra and armies of Huns and Shakas and Pallavas hurl themselves on the aggressor The Christian martyrs perish in their thousands, setting soul-force against empire-force that Christ may conquer, Christianity prevail, soul-force does triumph, Christianity prevails, but not Christ, the victorious religion b a mili and domi church and a more fanatically persecuting power than the creed and the empire which it replaced.’</p>
+<p>The transformation of Sikhism was brought about by the persecution of some of its Gurus and of Hindus generally in the latter period of the Moghul Rule Guru Govind Singh though representing the most peaceful devotees of God rightfully decided on the new course which gives us the,.modern Sikh who‘seem to be the most sturdy race of which modern Hindu can well be proud The new passive resistance of the Sikhs has not gone unheeded, that is the Law of the</p>
+<p>‘© Essays on the Geeta, Arviado Ghosh, sme Universe. The Law of Karma does have “ price of blood and suffering ” that is being given. The existence of Kshatriya ‘acknowledges Kuruishetra, we must submit to the Jaw of Life by Death before we can find our way to the life immortal.”</p>
+<p>Control of force.</p>
+<p>Is the brute force to sway the world 2? Will Humanity never take a step beyond its present state of strife and struggle ? Violence can as much be abused and used for selfish purpose as any other human tendency. The world at present is suffering {rom the economic struggle. The greed of man js causing much more misery and it goes unheeded, and no League of Nations comes to remedy this evil because it is not carried on, in accompaniment to the cannon and the submarine, but amidst the equally deafening and destructive humdrum of hinery and suffocation of chi</p>
+<p>The present reaction seems to be against the gross misuse of violence The Rajsic forces of modern humanity are gaining the upper hand. The Sattvic is left behind. But existence implies the trinity of Saélve,~ Rajas~and Tamas. As long as the Sativa controls the working of the other two forces the whole goes on progressing A set back seems to occur when any of the lower forces, get the power over the higher, The separation of the secular and the religious has brought about this evil to some extent The policies of the states are controlled by the pride and vanity of the statesmen and the millionaire while the peaceful shepherd of Christ satislied with his {emoluments and comforts mutely submits and prays for their victory Yet when did he give his consent to the policy of his country’s ministers 2? When did he get the opportunity of deciding whether his country 1s inthe right &gt; It 1s not his business he is told</p>
+<p>Some Indian politictans follow smut, while Mahatma Gandhie voice seems to be a ery in the wilderness Surely narrow sectarianism and bigotry are better kept apart but true Religion the umwversal Rehgion of Humanity to which the greatest Reformers and Sages of the world gave expression can never remain mute and leave the destinies of people into the hands of some greedy, vain and selfish people There can be no stop to the alls of the state unless Philosophers become Kings or Kings be ome Philosophers said the wise Plato, or unless the Saints and the Brahmans guide the Warrior and the Ruler. The self-less and pure life of Vashistha made it possible for him to guide the princes of Ancient Ayodhya. The kings bowed before him for he had a power which was the purest and the holiest It was not the power of a pope, it was the visible emblem of godliness and of God. Lord Krishna, the teacher is the charioteer of Arjuna, as long as it is so, the whole comes to a good end</p>
+<p>The final verse of the Geeta sums up beantifully the ideal state :—</p>
+<p>*Where’er is Krishna, Yoga's Lord,</p>
+<p>Wher'er is Arjuna, Archer Great,</p>
+<p>There shall abide for ever more,</p>
+<p>Fortune, success and righteousness ’</p>
+<p>* Where ever there is Lord Krishna, the teacher and the guide, and the brave Arjuna, the fighter, there you will find Prosperity, Victory, and Peace”</p>
+<p>Swami Dayanand, though an ascetic, a man of peace, a man who knew the power of mercy, wha forgave those who attempted to poison him, nay who could actually help his murderer with maney to escape the law of the land, get kad amderstoad the haw of exitence nghnly,</p>
+<p>Absence of anger is one of the ten characteristics of Dharma according to Manu, while Vedas sing of God as Mifra and the ideal of a man who would befriend all. All this was before his eye. and yet he felt the truth and declared it boldly and tried to wean his misguided countrymen to the true notions of a fighter. In interpreting the scriptures, he had to devote a whole chapter to Rajya Dharma. The ideal man like the ideal state is nothing without courage and the Kshatriya is the visible symbol of this virtue. ready to die and if need be ready to kill at the direction and the command of the wise charioteer Buddhi, Intelligence, as did Arjuna in following Krishna or as did Shivajee in obeying Shree Samarth Ramdas Swami.</p>
+<p>But modern warfare has its own horrors, and deep and far reaching repurcussions. It is this which needs same check, Whether non-violent war in the form of progressive noncooperation and civil disobedience will ever become a popular method of warfare and will prove effective in meeting tyranny, only the future‘can tell It presupposes solidarity and extreme spirit of sacrifice among its votaries and would no doubt have a fair chance of success if states organized and developed it as they do their armament and army. Let us wait and see ! Seventh Ghapter.</p>
+<p><em>Scan pages 93–112 of the <a href="https://archive.org/details/in.ernet.dli.2015.142519">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p104-1">
+<p>Young India, 27 July 1924 Tho provant grim steaggle</p>
+<p>agotnst uotonchabihty 1s chatnetetistic of the man ) the law of evolutionary existence."* "Atvinds Ghosh, Ersoys on Gita p. 60.&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-four-fold-way-of-india.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. THE FOUR-FOLD WAY OF INDIA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. THE FOUR-FOLD WAY OF INDIA
+</div>
+</div>
+</a>
+<a href="god.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. GOD">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. GOD
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,794 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-3077553-text/the-upanisads-of-the-atharvaveda-1-introduction.html">
+<link rel="prev" href="isa-upanisad.html">
+<link rel="next" href="the-mundaka-upanisad-of-the-atharvaveda.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>THE UPANISADS OF THE ATHARVAVEDA / 1. INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#the-upanisads-of-the-atharvaveda-1-introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+THE UPANISADS OF THE ATHARVAVEDA / 1. INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Isa Upanisad of the Sukla Yajurveda (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-isa-upanisad-of-the-sukla-yajurveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ISA UPANISAD / OF THE SUKLA YAJURVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-like.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS-LIKE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="isa-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ISA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+THE UPANISADS OF THE ATHARVAVEDA / 1. INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-upanisads-of-the-atharvaveda-1-introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+THE UPANISADS OF THE ATHARVAVEDA / 1. INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-upanisads-of-the-atharvaveda-1-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+THE UPANISADS OF THE ATHARVAVEDA / 1. INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-mundaka-upanisad-of-the-atharvaveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE MUNDAKA UPANISAD / OF THE ATHARVAVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-prasna-upanisad-of-the-atharvaveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE PRASNA UPANISAD / OF THE ATHARVAVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mandukya-upanisad-of-the-atharvaveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE MANDUKYA UPANISAD / OF THE ATHARVAVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="garbha-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. GARBHA UPANISAD!
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pranagnihotra-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PRANAGNIHOTRA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pinda-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PINDA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atma-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ATMA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sarva-upanisatsara.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SARVA-UPANISATSARA!
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="garuda-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. GARUDA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahmavidya-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. BRAHMAVIDYA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ksurika-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. KSURIKA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="culika-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CULIKA UPANISAD?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nadabindu-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. NADABINDU UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahmabindu-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. BRAHMABINDU UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="amrtabindu-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. AMRTABINDU UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dhyanabindu-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. DHYANABINDU UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tejobindu-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. TEJOBINDU UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yogasikha-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. YOGASIKHA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yogatattva-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. YOGATATTVA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hamsa-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. HAMSA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahma-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. BRAHMA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="samnyasa-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. SAMNYASA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aruneya-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. ARUNEYA! UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kanthasruti-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. KANTHASRUTI UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="paramahamsa-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. PARAMAHAMSA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jabala-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. JABALA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="asrama-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. ASRAMA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atharvasira-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. ATHARVASIRA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atharvasikha-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. ATHARVASIKHA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nilarudra-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. NILARUDRA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kalagnirudra-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. KALAGNIRUDRA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kaivalya-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. KAIVALYA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maha-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. MAHA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="narayana-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. NARAYANA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atmabodha-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. ATMABODHA UPANISAD?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nrsimha-purva-tapaniya-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. NRSIMHA-PURVA-TAPANIYA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nrsimha-uttara-tapaniya-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. NRSIMHA-UTTARA-TAPANIYA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rama-purva-tapaniya-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. RAMA-PURVA-TAPANIYA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rama-uttara-tapaniya-upanisad.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. RAMA-UTTARA-TAPANIYA UPANISAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFATORY NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-barkhe-soukt-purusa-suktam.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. I. BARK’HE SOUKT (PURUSA-SUKTAM)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-tadiw.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. II. TADIW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-schiw-sanklap.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. III. SCHIW SANKLAP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-baschkl.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. IV. BASCHKL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-tschhakli.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. V. TSCHHAKLI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-pankl.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. VI. PANKL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-mrat-lankoul.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. VI. MRAT LANKOUL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-arkhi.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. VIII. ARK’HI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix-pranou.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. IX. PRANOU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x-schavank.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. X. SCHAVANK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additions-and-corrections.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-upanisads-of-the-atharvaveda-1-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+THE UPANISADS OF THE ATHARVAVEDA / 1. INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="the-upanisads-of-the-atharvaveda-1-introduction">THE UPANISADS OF THE ATHARVAVEDA / 1. INTRODUCTION<a class="headerlink" href="#the-upanisads-of-the-atharvaveda-1-introduction" title="Permanent link">&para;</a></h1>
+<h2 id="the-upanisads-of-the-atharvaveda-1-introduction_1">THE UPANISADS OF THE ATHARVAVEDA / 1. INTRODUCTION<a class="headerlink" href="#the-upanisads-of-the-atharvaveda-1-introduction_1" title="Permanent link">&para;</a></h2>
+<p>(Miscellaneous I. 93) the first fifteen of the fiftytwo Upanisads enumerated by him are supposed to be ascribed as being the best mss., of the Sakha of the Saunakiyas, the remaining ones to the Paippaladis and others. Narayana also occasionally mentions in his commentary on the Atharva-veda-upanisads that, one Upanisad ‘ekddasi Saunakiye’ (the edition of the Bibliotheca Indica, p. 260, 5), ‘astadasi Saunakagranthavistare’ (p. 78,10), ‘astavimsi grantha-samghe sakha Saunaka-vartit@ (p. 299,5), ‘astami Paippalada-abhidha’ (p. 60, 6), ‘the thirty-seventh Taittiriyake’ (p. 394, 13), ‘the fortysixth Atharva-Paippale’ (ed. Pun. p. 183, 5); but the contradiction of this statement with that of Colebrooke indicates that we shall have to recognize in them hardly anything more than the later summaries of the Upanisadic-groups under the famous names of the ancient past; especially the Atharva-veda-upanisads (with a few and suspect exceptions like the Mandikya and Jabala) areno more named, like the earlier ones after the Vedic Sakhas but with the names which are taken from the contents or from other circumstance. According to all appearances, the Atharva-veda-upanisads, so far as they are not wholly individual products, represent the expression of views of many neo-Vedantic, mystic, sectarian ascetic communities and proclaim their contrast against the old Vedic Sakhas through the fact that they employ the Upanisadic form transmitted by them in order to present on their behalf an Upanisad, as it were, as its symbolic book; and when all these Upanisads were joined to the Atharvaveda the reason for it lay mostly not in an inner connection with the same but only in the fact that this fourth Veda, originally half apocryphal, was not preserved or protected like the three other Vedas through a competent surveillance by their Sakhas in the face of alien intruders. Thus most of these newly originated Upanisads have become, in general, the Upanisads of the Atharvaveda, so that later, after their original carriers had, in many cases, been forgotten, a beginning was made to assemble them and this collection was attached to the existing nucleus of the real or genuine and relatively older Upanisads of the Atharvaveda, beginning with Mundaka and Prasna. While the great number of the Upanisads went on increasing up to the time when they were assembled into a collection (—Weber enumerated in 1876, allin all 235 names—) and 556 Sixty Upanisads while the apocryphal products under this name were smuggled into it (—even an Islamic Upanisad called the Allopanisad is available—) the attempt of those who assembled them could never have reached completion but was always directed to a selection of these Upanisads which were deemed as worthy, on account of their contents or their wide dissemination, of being included in the Veda—especially the Atharvaveda which was the only one still remaining open for this purpose. These collections are, therefore, an important criterion, for determining, not their worth, still, a more or less general estimate of the different Upanisads; and an Upanisad will deserve all the more attention (above all historical), if it appears generally in the collection and less in the miscellaneous multitude when it has been accepted only in one or the other of the same. We will give, in short, a survey of the four collections closely known to us—it may be the survey of all the Upanisads or it may be the survey of Upanisads of the Atharvaveda only.</p>
+<p>2. THE COLLECTION IN THE MUKTIKA UPANISAD</p>
+<p>In this Upanisad, as the name signifies, dealing with the inquiry into the deliverance (mukti), Rama appearing as the incarnation of Visnu, recommends, to Hanuman, who puts questions to him, the Upanisads as the means of deliverance (verses 26-28: edition Jivananda Vidyasagar, Calcutta 1872) :]</p>
+<p>26. The Mandikya alone is sufficient for the deliverance of the aspirant —</p>
+<p>If even then, the knowledge lacks, then read the ten Upanisads.</p>
+<p>27. Ther, as soon as he has knowledge, he will enter into my abode.—</p>
+<p>He who, even afterwards, needs to be steadfast in knowledge,</p>
+<p>O son of Afijana !</p>
+<p>28. he attains the goal if he reads the thirtytwo Upanisads.—</p>
+<p>If you just wish deliverance, while death is near, read, then, the hundred and eight Upanisads. These hundred and eight Upanisads are then enumerated by Rama to Hanuman, in the following order 1 Iga, 2 Kena, 3 Kathaka, 4 Prasna, 5 Mundaka, 6 Mandakya, 7 Taittiriya, 8 Aitareya, 9 Chandogya, 10 Brhadéranyaka, 11 Brahma, 12 Kaivalya, 13 Jabala, 14 Svetdsvatara, 15 Harmsa 16 Arunika, 17 Garbha, 18 Narayana, 19 Paramahamsa, 20 Amrtabindu, 21 Amrtanada, 22 Atharvasiras, 23 Atharyasikhd, 24 Maitrdyani,) 25 Kausitaki, 26 Brhajjabdla, 27 Nrsithhatapaniya, 28 Kalagnirudra, 29 Maitreya,2 30 Subald, 31 Ksurikd, 32 Mantrika3, 33 Sarvasdra*, 34 Nirdlamba, 35 Sukarahasya, 36 Vajrasiici, 37 Tejobindu, 38 Nadabindu, 39 Dhydnabindu, 40 Brahmavidya, 41 Yogatattva, 42 Atmabodha, 43 Naradaparivrajaka, 44 Trisikhibrahmana, 45 Sitd, 46 Yogaciidamani, 47 Nirvana, 48 Mandala-bréhmana, 49 Daksinamitrii, 50 arabha, 51 Skanda, 52 Tripddvibhiitimahanarayana, 53 Advayataraka, 54 Ramarahasya’, 55 Ramatapaniya, 56 Vasudeva, 57 Mudgala, 58 Sandilya, 59 Paingala, 60 Bhiksuka®, 61 Maha, 62 Sariraka, 63 Yogasikhd, 64 Turiyatitavadhiita’, 65 Samnyasa’, 66 Paramaharmsa-parivrdjaka, 67 Aksamélika, 68 Avyakta, 69 Ekaksara, 70 Annapirna, 71 Surya, 72 Aksi, 73. Adhyatma, 74 Kundikd®, 75 Savitri, 76 Atma, 77 Pdsupatabrahma, 78 Parabrahma‘ 79 Avadhiita, 80 Tripuratdpini, 81 Devi, 82 Tripura, 83 Katha- (rudray'°, 84 Bhavana, 85 Rudrahrdaya, 86 Yogakundali, 87 Bhasmajabala, 88 Rudraksa-jabala, 89 Ganapati, 90 Dargana, 91 Tarasdra, 92 Mahavakya, 93 Paficabrahma, 94 Pranagnihotra, 95 Gopdlatapini, 96 Krsna, 97 Yajravalkya", 98 Varaha, 99 Satyayana, 100 Hayagriva, 101 Dattatreya, 102 Garyda, 103 Kalisamtarana, 104 Jabali, 105 Saubhdagyalak smi, 106 Sarasvati-rahasya, 107 Bahvrcea, 108 Muktika. That the Muktika recommends the Mandiikya as the first among the 108 Upanisads is understandable from its dogmatic (doctrinal) point of view, if we take into consideration along with it the fact that the Kanka of Gaudapada is included in the collection; both offer an excellent survey or summary of the Vedanta-doctrine. The further recommendation of the first ten Upanisads, which follows, is fully understandable. They are the Upanisads of the three old Vedas besides the most important Upanisads of the Atharvaveda (Mundaka, Prasna, Mandikya); however, the only exclusion of Svetasvatara, Maitrayani, and particularly of Kausitaki is striking. These ten first Upanisads enumerated by the Muktika have been printed in India in all editions, in the serial order.given by it. On the other hand, it is unintelligible when the passage in the Muktika in its enumeration deliberately 1. It is the same as Maitr. 1-6,8. Instead of 4.4-6, there is the verse 6.34 (See supra Maitrayana-Upanisad 6.34). The Adhyadya 5 is counted at the end as the Adhyaya 4. 2. The beginning is just like that of Maitrayana-Up.—the further peculiarity. ; ‘</p>
+<p>It is another recension of the Cilika. PANAMAPY</p>
+<p>It is essentially Sarvopanisatsara.</p>
+<p>The first Adhyaya is Hanumadukta-Ramopanisad.</p>
+<p>It is, in its chief points, identical with Asrama, Chap. 4.</p>
+<p>It is an imitation of 19. Paramahamsa.</p>
+<p>It is Kanthasruti 1-2 with supplement.</p>
+<p>It is Sarmnydsa 2-5 in another recension. roy</p>
+<p>It is Kanthasruti 3-5, further expanded.</p>
+<p>It is once again Jabaéla-Up. 5-6 in metrical form. 558 Sixty Upanisads gives a privileged position to the thirty-two Upanisads (after the first ten Upanisads). Among these, there are found works of doubtful origin, whereas many Upanisads recognized as the Atharva-Upanisads follow only later in the enumeration. Apart from the precedence given to the ten chief Upanisads, no principle is anywhere discernible in the serial order.</p>
+<p>These 108 Upanisads are available in printed form since 1883, in Telugu characters in a volume of 124+902 pages which is without any commentary and which is printed without separating units of words and which is unfortunately incorrect in many places so that one cannot succeed in getting through its passages and before undertaking a thorough working over it, the new prospective printed edition of the 108 Upanisads undertaken in Bombay is awaited.1 Many, otherwise known, Upanisads, appear in this collection entirely or partially, under other names (vide supra, the footnotes on the list of the Upanisads enumerated in the Muktikd), many of them in a completely changed order; several small Upanisads occurring in the remaining collection are expanded in the Telugu recension through supplements or additions which are tenfold or twentyfold in their extent, as we will note them on the appropriate occasion. Thus there appears before us in this case a peculiar Upanisad-tradition according to the South Indian tradition, which, anyway, merits a very careful and closer investigation. Indeed, as regards its credibility, it creates no favourable opinion, as of the 108 Upanisads, 10 are ascribed to the Rgveda, 19to the Sukla (white) Yajurveda, 32 to the Krsna (black) Yajurveda, 16 to the Samaveda and 31 to the Atharvaveda. This ascription appears to have been done arbitrarily without any semblance of justifiability. That this collection is only a selection out of still larger available material, can be concluded from the verse 44 of the Muktika : Sarvopanisadam madhye saram astottaram Satam, But even among these 108 Upanisads, there are many which have not been included in any of the collections appearing soon thereafter and which therefore, have not found general recognition.</p>
+<p>3, THE COLLECTION OF THE OUPANEKHAT</p>
+<p>In the year 1656 the Sultan Muhammed Dara Schakoh got together in Delhi learned Indian pundits from Banaras and got translated into Persian by them a collection of fifty Upanisads under the title Oupanekhat (in Persian); and this was translated by Anquetil Duperron into Latin 1. This edition was finally available to me (March 1896), while the printing of the present work was under way. Svetaévatara is placed before Brahma, Kaivalyaand Jabdla and the passage in the book has confused Brahmabindu with Brahma, both being contrary to the serial order in the Muktika. The Mandikya unfortunately appears there without Gaudapada’s Karika and Mahanarayana is smuggled under Narayana. Certain orthographical peculiarities appear to signify (wholly or partly) dependence on the Telugu printed edition, (2 volumes, Argentorati 1801-1802), so literally that the Persian sentenceconstruction was retained in it; following this Persian-Latin translation and also drawing upon the Indian original, A. Weber offered for the first time, in the Indische Studien Vol. I, Il and IX, this Upanisadic material in a remodelled worked-out form. In the preface of the Persian translation, it is said (by Anquetil I. 4) “...and the prophets of that time when they had made that book (the Upanisads) separate (had separated from the four Vedas), wrote commentaries, expositions and complete explanations on it and they are reading it always, knowing it to be the best book on religion.’ These words presuppose that the collection of the Upanisads must be older than the commentaries on the same; this assumption holds true in the case of Narayana, who, as we shall see, had already before him a collection of the Atharva-Upanisads; but it does not hold true in the case of Sarhkara who, in his introductory remarks (at the beginning of his commentaries) is accustomed to referto the foregoing ritualistic parts, so that most of the Upanisads had been preserved in their contextual connection with the corresponding Brahmanas. In any case, however, the cited words of the Persian translator prove that they (the translators) have not themselves introduced the arrangement of the collection of fifty Upanisads but that it was already ready (an accomplished thing) before them, it being even considered as originating in a period going far back. This collection contains the fifty Upanisads in the following order 1 Tschehandouk (Chandogya); 2 Brehdarang (Brhadaranyaka); 3 Mitri (Maitrayaniya); 4 Mandata (Mundaka); 5 Hischavasich (Iga); 6 Sarb (Sarvopanisad); 7 Narain (Narayana); 8 Tadiw (Tadeva=Vaj. Samh. 32, 1-2 translated in Gesch.d. Phil.I 291); 9 Athrbsar (Atharvasiras); 10 Hensnad (Harnsanada); 11 Sarbsar (Sarvasara= Ait. Ar. 2. including the Aitareya-Up.) 12 Kok’henk (Kausitaki); 13 Sataster (Svetasvatara); 14 Porsch (Prasna); 15 Dehian band. (Dhyanabindu); 16 Maha oupanekhat (Maha.); 17 Atma pra boudeh (Atmaprabodha); 18 Kioul (Kaivalya); 19 Schat roundri (Satarudriyam=V4j. Samh. abridged as Nila-rudra-Up.); 20 Djog Sank’ha_(Yogasikha); 21 Djogtat (Yogatattva); 22 Shiw Sanklap (Siva sarhkalpa=Vaj. Samh. 34. 1-6 translated in Gesch. d. Phil. I, 335); 23 Abrat Sak’ha (Atharvasikha); 24 Atma (Atma); 25 Brahm badia (Brahmavidya); 26 Anbrat bandeh (Amrtabindu, more correctly Brahmabindu); 27 Tidj bandeh (Tejobindu); 28 Karbheh (Garbha); 29 Djabal (Jabala); 30 Maha narain (Mahanarayana); 31 Mandouk (Mandikya) 32 Pank2; 33 Tschchourka (Ksuriké); 34 Pram hens (Paramaharhsa); 35 Arank (Arunika); 36 Kin (Kena); 37 Kiouni (Kathaka); 38 Anandbli 1. This is a translation of the Latin Original quoted by Deussen.<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">1</a></sup> (Anandavalli=Taitt.2); 39 Bharkbli (Bhrguvalli=Taitt.3); 40 Bark’h Soukt (Purusasiiktam=Rgveda 10.90 besides Uttaranarayanam, Vaj. Samt 31. 17-22; translated in Gesch. d. Phil. 1. 156 ff; 290 ff.); 41 Djounk (Calika); 42 Mrat lankoul (mrtyu-langala); 43 Andratnad (Amrtanada better known as Amrtabindu); 44 Baschkl (Vaskala?)1; 45 Tschhaki (Chagaleya ?)1; 46 Tark (Taraka=Tarasara 2, Telugu printed edition p. 74. and Ramottaratapaniya 2); 47 Ark*hi (Arseya 21; 48 Pranou (Pranava ?) 49 Schavank (Saunaka 21; 50 Nersing’heb atma (Nrsimha).)</p>
+<p>In this collection, four constituent parts can be distinguished a follows</p>
+<p>1. Twelve numbers are made up by the eleven Upanisads of the thre old Vedas, which have been totally included with the exception of Taitt. 1 while Taitt. 2 and 3 are reckoned as two Upanisads.</p>
+<p>2. Mixed with these, there are twentysix Upanisads which have beer also recognized by other chief collections. No principle is discernible in their order and arrangement. Among the most important works which are found missing in them, can be mentioned the Karikad of Gaudapada, the first part of the Nrsithhatapaniya and (except a small work like 46. Tark) the Ramatapaniya Upanisad.</p>
+<p>3. This collection includes four pieces or passages from the Vajasaneyi samhhité 16, 31, 32, 34 (Nos. 19, 40, 8, 22) of which the Satarudriyam (Vaj. Sathh. 16) appears among other collections of the Atharva-Upanisads, in an abridged form as Nilarudra-Upanisad, while the three remaining have not been included, as far as our knowledge goes, in any collection, presumably because they were presupposed as being well-known passages in the Vaj. Sarhh. They belong to the previous period in the history of the Upanisads and have been accordingly included in the form of their translations and elucidations in the Gesch. d. Phil. I (150 ff, 288 ff, 291 ff, 385).</p>
+<p>4. Finally, the Oupanekhat contains eight works which are not included in the older Vedas and which accordingly have not been included in the chief collections. It may be that they were not known or if they were known, they may have been looked down upon as apocryphal. Among them is Atmaprabodha, a short supplement to the Narayana Upanisad; Mrtyulangala, Paingala, Ark’hi, Pranau and Schavank appear to be very late and secondary products. Baschkl and Tschhakli, which appear to belong to the Rgeveda and Yajurveda, produce an impression that they are 1, The Baskala (=mantra) Upanisad, Chagaleya Upanisad, the Arseya Upanisad, and the Saunaka Upanisad have since been reconstructed and edited from the single manuscripts of these Upanisads found in the Adyar Library, Madras. Vide these in the printed edition (pp. 358-376) of ‘the Eighteen Principal Upanisads vol. I’ edited by V.P. Limaye and R.D. Vadekar (Vaidika Samsodhana Mandala, Poona) 1958,</p>
+<p>—Translator ancient. One cannot make a definite judgment about them as long as they are not available; from the circumstance that they have not been mentioned anywhere, in any way, they appear to be suspect.1 About the age of the Oupanekhat-collection, it is difficult to forma judgment, as long as the history of the Upanisad-tradition is wanting. From the circumstance that this collection, in contrast to the collections to be described in the sequel, not only included all old Upanisads but also other important texts in the Sarhhita,—as there may have been the danger that they could have otherwise fallen into oblivion—, we may conclude that the collection may have been compiled in a relatively late period.</p>
+<p>4. THe COLLECTION OF COLEBROOKE With this name we will describe the collection of 52 Upanisads which Colebrooke (Misc. ess. 1-93-98) first made known and which, according to the way in which Colebrooke and Weber speak about it, must have found a very general dissemination and recognition, so that they can be regarded as canonical in the case of the Atharva-Upanisads more than any other works. This collection contains “the fiftytwo Upanisads” (Colebrooke), in the following ‘solemn order’ (Weber) with which the Cod. Bodl. by Aufrecht 394b also exactly agrees (the deviations are, indeed due only to oversight) :, 1 Mundaka, 2 Prasna, 3 Brahmavidya, 4 Ksurika, 5 Calika, 6 Atharva- Siras, 7 Atharvasikhd, 8 Garbha, 9 Maha, 10 Brahma, 11 Prandgnihotra, 12-15 Mandikya, (with Gaudapada’s Karika@), 16 Nilarudra, 17 Néadabindu, 18 Brahmabindu, 19 Amrtabindu, 20 Dhyanabindu, 21 Tejobindu, 22 Yogasikha, 23 Yogatattva, 24 Samnydsa, 25 Aruniya, 26 Kanthasruti, 27 Pinda, 28 Atma, 29-34 Nrsimhatapaniya,; 35-36 Kathaka, 37 Kena, 38 Nériyana, 39-40 Brhannaérayana, 41 Sarvopanisatsara, 42 Harnsa, 43 Paramahamsa, 44 Anandavalli, 45 Bhrguvalli, 46 Garuda, 47 Kalagnirudra, 48-49 Ramatapaniya, 50 Kaivalya, 51 Jabala, 52 Agrama (cf. also Berl. HS. 2.88). Most striking and therefore requiring elucidation is the circumstance that in this collection beginning with the Mundaka and the Prasna and therefore, to all appearances, in a collection compiled originally of the Atharva- Upanisads, in a later order of the series and also in the middle of the series, among less significant, small works, four great and important Upanisads of the older Vedas have been included, namely : 35-36 Kathaka, 37 Kena 39-40 Brhannarayana and 44-45 Taittiriya-Up. 2-3.—If this collection is supposed to be a general one (like the Oupanekhat), why are the remaining. 1. Colebrooke (Misc. ess. 1. 93 note) says ‘...in two copies, which I also obtained at Banares, the arrangement differs and several Upanisads are inserted, the genuineness of which is questionable; while others are admitted, which belong exclusively to the Yajurveda”. These words of Colebrooke perhaps refer to the Sanskrit original. 562 Sixty Upanisads Upanisads of the older Veda not found in it—above all the Chandogya and the Brhadaranyaka? If the collection was supposed to include only the Atharva-Upanisads, as the beginning with the Mundaka unmistakably signifies, why then are the Kena, Kathaka, and the Taittiriya texts inserted, by the way and as it appears, as it were in a supplement ?</p>
+<p>This problem admits of different solutions. According to us, the most probable hypothesis is that this collection originated in a period and in a region in which the study of the three old Vedas—and that also of the Sakhas of the Aitareyins, Tandins,and Vdéjasaneyins,—besides their Upanisads (Ait. Chand, Brh [sa) thrived in its prime, whereas the parallel Sakhas were no longer studied and cultivated. Now, in order to at least snatch these Upanisads out of oblivion, an effort was made to incorporate them in an already existing collection which extended from Mundaka to Nisiiihatapaniya, together with asupplement of ten later Atharva-Upanisads. The Kausitaki, the Svetasvatara, the Maitrayaniya were passed over; it may have been due to their having been forgotten or otherwise to the misgivings that they raised, so that the striking later arrangement or collection therefore liked to include these three connectedly in the Muktika-collection.</p>
+<p>5. THE COLLECTION OF NARAYANA</p>
+<p>If the Upanisad-collection of Colebrooke, through the special kind of its compilation, allows us to have a glimpse—though indeed only uncertaininto its history of origin, there is another collection which, if one will succeed in the task, will be certainly found serviceable for perhaps throwing some light on the further following history of the Upanisad-tradition. It is the collection to which the well-known Upanisad-commentator Narayana continuously refers in the beginning of his commentaries (Dipikas) on the several individual Upanisads and which was originally, evidently the same as Colebrooke’s, though towards the end there is discernible a noticeable deviation from it. Regarding the personal details of Narayana, we only know that he calls himself the son of Ratnakara (ed. Bibl. Ind. p. 393, 14) and that helived later not only than Sathkaracdrya (about 800 A.C.) but also later than Sarhkarananda, as he makes a mention of these (ed. Pun. p. 100, 3,—the Bibl. Ind. has indeed a different reading in the corresponding passage, p. 196, 10). In his (unpublished) commentaries on the Mundaka, the Mandikya, the Katha, the Pragna, the Kena and the Taittiriya, Narayana (according to Jacob, Eleven Atharva Upanisads p. 2) is very dependent on Sarthkaracarya, which he acknowledges at the conclusion of every commentary, by calling himself Sarkara-ukti-upajivin. In contrast to this, at the conclusion of his Dipikds on the remaining Atharva-upanisads, he almost continually calls himself Sruti-matra-upajivin by which, it appears, he wished to emphasise the independent character of his work. We will attempt to reconstruct the list of Narayana out of his occasional utterances, so far as it is possible to do it with the material available to us. The numbers signify when not otherwise stated, the pages and the lines of the edition in the Bibliotheca Indica. Mundaka — Narayana is accustomed to count the Upanisads from it. . Pragna — on account of the back-reference to the same p. 197-7. . Brahmavidya — on this ground and on account of the probable back-reference to the same p. 203.9. . Ksurika —on the same ground as well as on account of the possible back-reference to the same p. 203.9. . Culika — because on page 219.5 it is designated as pajicami. WO COVA . Atharavasiras — See page 229.4 : ‘Sira ardhvam sikhd ucita’. . Atharvasikhé — p. 229.5 saptami mundat. . Garbha — p. 60.6. astami mundat. . Maha — ed. Jacob p. 91.6 navami. Brahma, p. 239, 5, dasami. Praénagnihotra : p. 260.5 : ekddasi Saunakiye. 12-15. Mandikya with Gaudapdda’s Karika. Although the commentary of Narayana on this is not available, nevertheless he (like Colebrooke) must have regarded this as Nos. 12-15, as it appears certain from the words on p. 272.6 : ‘asparsayogam uktva’ which words can only refer to GaudapGda 4.2. Nilarudra, p. 272.4. Sodasi. Nadabindu ? — We could follow only this position from the analogy with Colebrooke. Brahmabindu, p. 78.10 : astadasi Saunaka-granthavistare. Amrtabindu ? from the analogy. Dhyanabindu, p. 102.2. vimsi. Tejobindu, p. 114.9 ekavimsam. Yogasikha, p. 118.6. dvavimsatitama (according to the reading in the Poona edition). Yogatattva, p. 122.6 trayovimsi. Sarhnydsa, on account of the probable back-reference in Yogatattva verse 11 on page 128.4 and still more probable back-reference in Sarhnydsa 4, on page 185.1. Aruneya, p. 184.9 : paficavirnsi. Kanthasruti, on account of the probable back-reference to the same. on page 295.6. Pinda, p. 295.4 : saptavirngati-pirani. Atma, p. 299.5 : astavimsi. 29-30. Nrsirhha; the commentary of Narayana is available to us, but from the words narasimhe nirnitam on p. 305.3, it follows that this work must have been previously there and in another passage, there is no place for the six Upanisads of which it consists. Probably, Narayana enumerated them according to the main parts only as two, as we may conclude from his analogous method in the Varadatapini (see below, 51-52). Kathaka ? We could conjecture this position from the analogy Kena ? with that: in Colebrooke’s collection. 564 Sixty Upanisads</p>
+<p>33. Narayana ed. Jacob p. 49.15 : trayastrimSattami.</p>
+<p>34, Mah&amp;narayana (=Brhannaradyana see among the Wpanisads of the</p>
+<p>Black Yajurveda) ed. Jacob. p. 13. Catustritise.</p>
+<p>In the numbers from 1-34, the agreement with Colebrooke 1-40 is so pre-ponderating that in the few cases in which it is not demonstrable, we can assume itas very probable. Among the following number 35-45 (Colebrooke 41-42) the specified Upanisads are the same in botla (the collections) (in the case of two, it is not demonstrable), but their serial order is different. 35-36. Ramatadpaniya, p. 304.6 : paficatrimsattame ; p. 359.9 Sattrimsam.</p>
+<p>(In Colebrooke 48-49). 37. Sarvopanisatsara, p. 394.13 : saptatritnse caturdale (Colebrooke 41). 38. Hamsa, p. 405.9 : astatrirhSattamim (Colebrooke 42). 39-42. Here, there appears a great confusion in numbers. No. 39 cannot be ascertained and Col. Jacob also, whom I asked about it, knows no answer.—Paramaharhsa is designated on p. 417.6 a8 cealvdrimsattami but im the following lines, according to all appeararnes, it is connected with the Harhsa—Jabila, according to p. 437.9, should be ekacat varimSattami and refers itself backin the net line, to the</p>
+<p>Paramahamsa.—Kaivalya is similarly designated on p. 465.5 as ekacatvérinSattami and is connected, in the immediately following words, with Jabala—Also Taittirlya has been commented upon by</p>
+<p>Narayana and as (see Jacob, Eleven Ath. Up. p. 2) Sidks@—Brahmavalli-Bhiguvalli, has been consequently reckoned asone. Its position or place in Narayana is not known. But as it follows after Kaivalya as No. 42 in the government collection at Poona (according to Jacob’s friendly communication), this is also Conjecturallly its place in</p>
+<p>Narayana. After this, in the given data, many mistakes are found, and Narayana’s serial order is probably : 38. Hlartasa (Colebrooke</p>
+<p>42); 39. Paramaharhsa (Colebrooke 43); 40. Jabala (Colebrooke 31);</p>
+<p>41. Kaivalya (Colebrooke 50); 42. Taittiziya (Colebrooke 44-45) — 43. Indefinite; possibly Asrama, because this place alone recuains for it;</p>
+<p>in Jacob’s edition, no commentary is included at the end,asin Colebrooke in which the position 52 is given to it, 44, Garuda, p. 480.8: Catuscatvarirhéattami, (Colebro oke 46), 45. Kalagnirudra; ed.Jacob p. 17.9 : Daficacat varinisattarni (Colebrooke While Nos. 1-34 evidently agree with Colebrooke’s 1-40 im the names and in the serial order, and Nos. 35-45 agree with Colebrooke’s 41-52 in the names but in serial order, there follow in Nariyana’s further enumeration a series of texts which concern Krsna and Ganega, which, however, find no place in Colebrooke’s collection. 46-47, Gopalatapaniya ed. Poona p. 183.5: Sadbhi§ catvirinsatam ca purani Atharvapaippale; p. 205.15 : Saptacatvarinzsattarni Gopalottaratapini. 48. Krsna ed. Jacob. p, 3.7: astacatvarimésattami,. 49, Vasudeva, ed. Jacob p. 25.11 : Ksudragranthagane ca ekonapafica-</p>
+<p>Sattami mata. 50. Gopicandana, as ed. Jacob. p. 37.14 : Vasudeva-Upanisac chesabhita</p>
+<p>Gopicandana- Upanisad arabhyate. 51-52. Varadapiirvatapini, ed. Jacob p. 111.6: ekapaficasattami and consequently Varadottaratapini, on which no commentary is available. Whether Nardyana’s list concluded with the number 52, we cannot ascertain; we have not met with a higher number, although from his remark on No. 49, it follows that a larger collection of Upanisads was known to him; also among others, there is available a commentary by him on the Svetasvatara (according to Jacob, Eleven Ath. Up. p. 2). He has, perhaps, not included in his enumeration isolated small Upanisads, as e.g. he has treated the Rama-Upanisad as a supplement to Ramatapaniya, Atmabodha as a supplement to Narayana, and Satcakra as a supplement to Nrsirhha. If it is presupposed that the list of Narayana, as that of Colebrooke, included no more than the demonstrable 52 number, if it is also further presupposed that the sequential order ascertained by us will be ratified in the few doubtful places, the result would be that the 52 Upanisads in Colebrooke’s list are summed up by Narayana in 45 numbers (the last eleven with a few inconsiderable deviations in the series), after which there follow seven Upanisads from No. 46 to 52, not found in Colebrooke, concerned with Krsna and GaneSa. These facts, if only fully ascertained, would get most simply clarified through the assumption that Colebrooke’s list of 52 Upanisads had already attained a certain canonical authority, so that only the late eleven Upanisads —these only in a serial order which exhibited some fiuctuations—attained recognition as the best of the recent ones or got incorporated into this canon as the recently originated Upanisads, in response to the desire (of the compilers) which asserted itself. With this aim in view, the Upanisads divided into more numbers in Colebrooke’s list were again amalgamated into their natural unity and it was made possible, without overstepping the number<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">2</a></sup> 566 Sixty Upanisads recognition is chosen as the criterion for inclusion in the collection. From this point of view, we believe that we are right in restricting ourselves to ‘the solemn series’ of 52 Upanisads, as Colebrooke offers them in his list with which the collection of Narayana (with the exception of a number of doubtful products in his collection —) as also that of the Oupanekhat essentially agrees. On the other hand, what concerns the arrangement or order (of the Upanisads in these collections), all the collections described by us exhibit such a lack of any principle that they make an impression of having been mixed up confusedly by mere accident, so that the newest Poona edition has even gone to the extent of arranging the order of the Upanisads according to the alphabet. Such a procedure might, perhaps, be approved, if the contents of the Upanisads themselves had not most obviously called for an ordering of the Upanisads in different categories. These categories have been rightly recognized by Weber in their essentials, whenhe has distinguished three classes among the Atharva-Upanisads (Literaturgeschichte, 2 Auflage, p. 173): “One (Class of Upanisads) continues in their direct investigation of the nature of the Atman—the Universal Intelligence; another class is occupied with the method of going deep into the meditation (Yoga) on the Atman; the third class, substitutes in the place of the Atman any one of the four forms under which both the chief gods, Siva and Visnu, had come to be worshipped in course of time.” In this division, we miss to find, among the three mentioned kinds of different classes, one which seeks to attain, notin the mystical contemplation of Yoga, but in a more practical way, the goal set down by the Vedanta-doctrine as it posits the life of Sarmnydsin — a religious recluse or mendicant—as the state to be most aspired for. By the way, these are the three or four directions which, as Weber has already rightly emphasised, do not follow chronologically one after another but are regarded, in general, as running parallel with one another. There lies among them a development of the Vedanta-standpoint in different directions which, however, differ so little from one another, that in many, indeed, with a few exceptions, in all Upanisads, every one of these directions is found at least ina suggestive manner; above all, all of them stand on the common ground of the Vedanta doctrine Very generally the attempt exhibits itself, further to attain the primal cause or ground, which is not comprehensible in the intellectual way, but through a mystical communion, transcending intellect for which the syllable Om is offered as a vehicle or means by the Kathaka; further there are a few Upanisads which do not join in the ideas already so forcefully emphasised by Yajfiavalkya that the true conduct of the wise vis-a-vis against the world, is renunciation (samnydsa); but concerned with the predilection for the sectarian way, they essentially spring out of the desire to win over for the Vedanta-doctrine a larger circle of the populace, sections from which paid homage in some form partly to Siva and partly to Visnu, because the chief god adored by them has been explained as a symbolical apparent form of the Atman—an attempt the first beginnings of which are already met with in the Upanisads of the three old Vedas. With this premiss, therefore, that they deal with only an unfolding or if one wishes to say—with an expansion of one and general Vedanta-doctrine, we shall indeed proceed with this aim, when we arrange the Upanisads in the following five categories, each according to the point of view predominantly represented by it; in every one of these categories, there is a relatively old and again avery late product, because, as has already been remarked, these directions, in general, run, not chronologically one after another, but parallel along with one another; thus the circumstance is not excluded that according to the changing taste of the times, now the one, now the other attempt appeared forth more than the other in the foreground and found its expression in the corresponding Upanisads. Accordingly, among the Upanisads of the Atharvaveda, we distinguish as follows 1. Such, as essentially remain true to the old Vedanta-doctrine without considerably accentuating their further development into Yoga,</p>
+<p>Sarhnyasa and Vaisnavite or Saivite symbolism, as it isin the old</p>
+<p>Upanisads; 2. others, which, presupposing the Vedanta-standpoint deal, overwhelm - ingly or exclusively, with the comprehension of the Atman through the Yoga by means of the morae (the component parts) of the Om syllable; 3. again such others in which as a rule, though partially, the life of the Sarhnyasin (anchorite) is recommended and described as a practically consistent conclusion of the Upanisad-teaching; 4. moreover, such others which interpret Siva (Isdna, Mahesvara,</p>
+<p>Mahadeva etc.) worshipped by the people, as a personification of the</p>
+<p>Atman; 5, again, such as, equally reformulate Visnu (Narayana, Nrsimha etc.)</p>
+<p>in the sense of the Vedanta-doctrine, as they consider his different avataras as human incarnations of the Atman. Accordingly, the generally recognized Upanisads of the Atharvaveda have been grouped, according to the tendency predominantin them, below approximately, as follows 1. Purely Vedantic Upanisads Mundaka, Praina, Mandikya (with the Karikd), Garbha, Préndgnihotra, Pinda, Atma, Sarvopanisatsdra, Garuda. 2. Yoga-Upanisads Brahmavidyd, Kesurikaé, Cilika, Na@dabindu, Brahmabindu, Amrtabindu, Dhydanabindu, Tejobindu, Yogasikha, Yogatattva; Harsa. 568 Sixty Upanisads 3. Sarmnydasa-Upanisads Brahma, Sarinydsa, Aruneya, Kanthasruti; Paramahamsa, Jébala, Asrama. 4. Siva-Upanisads Atharvasiras, Atharvasikhad, Nilarudra; Kalagnirudra; Kaivalya.<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">3</a></sup></p>
+<p>THE MUNDAKA UPANISAD</p>
+<p>OF THE ATHARVAVEDA [The Mundaka-Upanisad (occasionally also named briefly Munda —see Muktikop. verse 29; Narayana on Atharvasikha 1 p. 229.5, on Garbha p. 60.6) does not belong to a definite Vedic school but is as the name signifies, “the Upanisad of those who have shaved their heads clean” (Munda), i.e. of a community of ascetics who, like the later Buddhist monks, shaved off the</p>
+<p><em>Scan pages 15–28 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Isa_Upanisad_of_the_Sukla_Yajurveda/nid=3077553">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p19-1">
+<p>—Translator 2. not Sadkalya, as Weber had conjectured, but Paingala, under which title it is found as No. 59 in the Muktika collection.&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>which had already received sanction, to incorporate into the acknowledged canon the seven Upanisads which had attained popularity through the growing worshipful regard for Krsna and Ganega, or as one may say, they were smuggled into the canon. In any case, the fact deserves, in the interest of the history of the Upanisad-tradition, a closer investigation, than the one we can attempt at present.</p>
+<p>6. SELECTION AND ARRANGEMENT To combine all the Upanisads in one edition or translation is, for the time being, impossible, as it is not even known how many Upanisads there are. Every attempt to work on them must therefore, confine itself to a selection. Any such attempt should, however, not depend on subjective judgement but on objective grounds according to which the more or less general&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>5. Visnu-Upanisads. Maha, Narayana, Atmabodha; Nrsimhapirvatapaniya, Nesitnhottaratapaniya; Ramapiirvatapaniya, Ramottaratapaniya.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="isa-upanisad.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. ISA UPANISAD">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. ISA UPANISAD
+</div>
+</div>
+</a>
+<a href="the-mundaka-upanisad-of-the-atharvaveda.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. THE MUNDAKA UPANISAD / OF THE ATHARVAVEDA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. THE MUNDAKA UPANISAD / OF THE ATHARVAVEDA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
