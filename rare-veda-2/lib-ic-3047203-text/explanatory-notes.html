@@ -1,0 +1,652 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-3047203-text/explanatory-notes.html">
+<link rel="prev" href="virtue.html">
+<link rel="next" href="appendices.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>EXPLANATORY NOTES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#explanatory-notes_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+EXPLANATORY NOTES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Kural (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-kural.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED KURAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translators-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATOR’S PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="virtue.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. VIRTUE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+EXPLANATORY NOTES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="explanatory-notes.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+EXPLANATORY NOTES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#explanatory-notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+EXPLANATORY NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="appendices.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="system-of-transliteration-and-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+SYSTEM OF TRANSLITERATION AND PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#explanatory-notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+EXPLANATORY NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="explanatory-notes">EXPLANATORY NOTES<a class="headerlink" href="#explanatory-notes" title="Permanent link">&para;</a></h1>
+<h2 id="explanatory-notes_1">EXPLANATORY NOTES<a class="headerlink" href="#explanatory-notes_1" title="Permanent link">&para;</a></h2>
+<p>PART I—VIRTUE 1. This may also be translated as follows:</p>
+<p>As letters all have ‘A’ as First,</p>
+<p>So to the world stands God, ‘ The First.’ The meaning of the translation in the text is that as all letters can only be pronounced with the help of a vowel, usually the vowel A, so the world exists because of God. It is quite likely that the poet has both meanings in mind. Compare Bhagavad Gita 10 : 33—Aksharanam Akaro’smi— ‘Of letters Iam the letter A.’ See also Tayumanavar, Porul Vanakkam 12. sere Osepssbr gg wrCaw@ —‘ As the vowel A is in all letters and different from all.’ It is interesting that the term used for God in this stanza is the Sanskrit term PBhagavan—the Adorable One—the term used by the bhakti sects. It implies personality. 2. The phrase ‘the feet of God’ or ‘His sacred feet’ is commonly used in Hindu devotional poetry to signify ‘the grace of God.’ 3. Some commentators see in the phrase ‘who comes to lotus-hearts’ (varies cu@ejer) a reference to Arugan, the Jain deity, who is represented as standing ona lotus flower. It seems, however, to refer to the indwelling of God within the hearts of those who are devoted to Him. Says Dr. Pope: ‘It is the footfall of God that makes His creation rejoice and put forth its flowers, as it rests on each “spirit’s folded bloom.” ’* 4. This couplet contains the Buddhist idea of the desirelessness of God. He alone is free from all desires,</p>
+<p>5. ‘The two dark deeds’ refer to good and evil actions in the world, the result of self-love; both deeds are born of ignorance. ‘Worthy praise’ in Tamil is ‘the praise<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">1</a></sup> that is allied to reality,’ that truly knows God and the world. 6. Some commentators think that this refers to Arugan, and some refer it to Vishnu; for the name ‘Victor over the Senses Five’ is used of both.</p>
+<p>7. The phrase ‘to whom none is like’ indicates the impossibility of expressing Him by any symbol. 8. The ‘sea of this world’ refers to the sea of births and deaths into which the soul is thrown from time to time. 3 1. word used here for God is anthanar, (vide note on 9. The words translated ‘our God Supreme’ are literally, ‘the one who has the eight qualities. The commentator (Pari.) gives the eight qualities of God as follows: (1) Self-existence, (2) Pure essence, (3) Intuitive knowledge, (4) Omniscience, (5) Freedom from evil, (6) Graciousness, (7) Omnipotence, (8) Infinite bliss. Saivites claim that here the author refers to Siva, who is called ‘the god of eight qualities.’ According to Jainism the eight qualities are: (1) Infinite knowledge, (2) Infinite vision, (3) Infinite energy, (4) Infinite joy, (5) Indescribability, (6) Beginninglessness, (7) Agelessness, (8) Deathlessness. Manakkudavar translates the second line: ‘Is useless as a senseless doll.’ 10. ‘Clinging to the Lord’s feet’ signifies ‘receiving the Divine grace.’ It is interesting to note the different names used by the author for God in this and in other chapters. They are as follows:</p>
+<p>1. The First and the Adorable One. 9 fuswer G: 1)</p>
+<p>2. The One who truly knows all. «re saer (1; 2</p>
+<p>3. The One who moves o’er the lotus flower “(of the heart). wwr dene CuMe@er (1: 3.) , 4) °° One without desire or disgust. Cear@se Cactrreeodere ‘ 5. The King or the Lord. @@peer (1: 5, 10.)</p>
+<p>6. The Destroyer of the gates of the five senses. QurpasWtwss- Sssrex (1: 6.)</p>
+<p>7. The One to whom there is no likeness. ser4qamudé our srer(1: 7.) (1 8) The Gracious One, who is an ocean of virtue. s»perfussorer</p>
+<p>1 p. 72. Dr. Pope paraphrases this as ‘ Virtue’s sea, the fair and loving One.’*</p>
+<p>9. The One who has the eight qualities, verges srer (1; 9.) 10. The One who holds to none. vapsoe (35: 10.) 11. The Supreme Reality. Geaurge (36: 8.) 12. The True Refuge. «ry (36: 9.) 13. The Creator of the world, 2«@upSurer (107: 2.) With the exception of Nos. 11 and 12, all the rest are personal names. Tiruvalluvar’s idea of God is that of a personal Being, transcendent and infinitely great, yet in intimate touch with the world that He has created, and full of grace and truth. He is a present Helper in a time of trouble and One to whom the soul can surely cling in its quest for the higher life. The commentator, Parimélalagar, explains the introduction of this chapter in this place as follows: ‘Rain is an ancillary cause for the existence of men and for the development of virtue, wealth and bliss, which give stability to the world.’ vide Acts 14: 17; also Bhagavad Gita3: 14.</p>
+<p>Annad bhavanti bhiitani; parjanyad anna sambhavaha;</p>
+<p>Yajiiad bhavati parjanyo; yajnaha karma samudbhavaha.</p>
+<p>From food creatures become ; from rain is the production of food;</p>
+<p>From sacrifice rain proceeds ; sacrifice ariseth from action. 1. The word used for ‘heavenly food’ is the Tamilized form of the Sanskrit word amrita—ambrosia, the food of the gods. 2. The alliteration of this couplet is very interesting. It reads</p>
+<p>Thupparkkut — thuppaya — thuppakkit — thupparkkut</p>
+<p>Thuppaya — thi-u malai. 5. This illustrates the incurable optimism of the Indian farmer and the sudden change in his fortunes produced by plenteous rain after a season of drought.</p>
+<p>7, Manakkudavar translates the second line : ‘ With lightning flash give not back again.’</p>
+<p>10. Parimélalagar gives the following rendering for the second line: ‘Without heaven’s rain there is no water-flow.’</p>
+<p>The ' saint’ is the saxnyast who has renounced all worldly ties. ‘Nowhere is the eclecticism of Tiruvalluvar more conspicuous than i in this chapter,’ Says Dr. Pope.* 3. ‘Both states’ refers to life in this world and release in the next. 4. Ellis translates</p>
+<p>As the hook rules the elephant, so he</p>
+<p>In wisdom firm his sensual organs rules,</p>
+<p>Who hopes to flourish in the soil of heaven.?</p>
+<p>5. It is hardly likely that a Jain author would have referred to a story of Indra. The story referred to is that of the curse of Gautama Rishi upon the god for violating the chastity of his wife, Ahalya.</p>
+<p>6. The thought here is implicit, ‘the mean, even though they be ascetics.’ Greatness is not in mere asceticism, but in asceticism plus character.</p>
+<p>7. The thought is that as the mind can only know the world through the senses, so he who has a clear understanding of them, of their powers and effects, has a perfect comprehension of the world of phenomena.</p>
+<p>8. The ‘hidden words’ of the sages are their mantras, which may be either of blessing or of cursing.</p>
+<p>9, A Jain could hardly have written of ‘wrath’ in this way, which is quite foreign to his idea of sainthood. 10. The Tamil word anzthanar is used for Brahmans, and the poet here cuts at the root of caste pride. The literal meaning of anthanar is ‘those who possess gracious kindliness.’ The commentator begins this chapter as follows: ‘ Because virtue (unlike wealth and bliss) results in the acquisition of the threefold bliss of the present life, of the next<sup id="fnref:p112-1"><a class="footnote-ref" href="#fn:p112-1">2</a></sup> life and of final deliverance, the author declares its mighty power. The word translated ‘Virtue’ is not virtue in general but Dharma—that body of ethical principles which is the law of all life according to Indian philosophy. 1, Sivappu (@oc114)—the Tamil word translated ‘ eternal bliss’ is meant to signify ‘ the final release.’ ‘Temporal wealth’ refers to both ‘earthly wealth’ and the ‘passing joys’ of the intermediate heaven (§varga), as distinguished from final deliverance. 6. Naladiyaér—a Jain collection of ethical verses of about the seventh century—has a verse which bears very closely upon this, translated by Dr. Pope as follows:</p>
+<p>Say not ‘In after time we’ll virtue learn ; we’re young.’</p>
+<p>While wealth is yours, conceal it not ; do virtuous deeds.</p>
+<p>When evil tempests rage, not ripened fruits alone,</p>
+<p>But unripe fruits’ fair promise falls.’ The ‘undying help’ refers to the help it will give in future births. Every deed carries forward its energy into another birth,</p>
+<p>7. In the case of the bearer and the rider both, their present condition is determined by the deeds done in a former birth. 9. The commentaries refer the term ‘good’ or ‘ virtue’ in this stanza to the virtue of domestic life or z//aram, which is treated of in chapters 5-24,</p>
+<p>A new section of the book commences here, treating especially of Domestic Virtue, the first chapter being on home life or the domestic state, which is explained as ‘the excellence of living in union with a wife.’</p>
+<p>1. The ‘three orders’ referred to are the three orders outside the order of domestic life, namely, Brahmachari, Vanaprasthan, Sannyasi. These have to be supported by the householder (Grihasthan). The Ndaladiyar, which was written about three centuries later, exalts the ascetic state over against the domestic state. See also Manu 3: 78.<sup id="fnref:p113-1"><a class="footnote-ref" href="#fn:p113-1">3</a></sup> 2. Three other classes are given in this verse. The service to the dead refers to the performance of the last rites. 3. Dr. Pope points out that this is almost a translation of Manu 3:72. Pitris, the word used for ‘ancestors’ means ‘the southern dwellers,’ the ancient Hindu name for one’s deceased ancestors. 4. The duty of hospitality, of sharing with passing guests, is one of the most important Hindu duties. 6. Here the poet distinctly declares the sufficiency and adequacy of home-life. If lived aright it is in no way inferior to the ascetic calling. 7. The ‘strivers’ are those who perform austerities for special blessings. 8. Domestic life, bearing its own sorrows and those of others, is as full of endurance as a life of ascetic austerity. 9. The poet hints at the hypocrisy and evil lives of many pseudo-ascetics. V.VS. translates the second line ‘and a good name is its ornament.’ 10. V.V.S. translates the second line: ‘will be looked upon as a god among men.’® 3. This is rendered by Manakkudavar and V.V.S.:</p>
+<p>What is poverty, if the wife hath worth?</p>
+<p>What is wealth, if she hath no worth ? 5. The commentator explains by saying : ‘Even the gods will obey such a wife.’ 7. There is a play on words here by the poet. The Tamil word for prison is s¢vaz (@ep) and that for chastity nirai (Ge@p), See also Manu 9: 12. 8. This couplet is a little obscure. The literal rendering is: ‘If women win a husband, etc.’ Parimélalagar explains it to mean: ‘If wives really reverence their husbands’, ie. attain to reverence for their husbands.</p>
+<p>1 SK. p. 201. * VVS. p. 14, ® ibid. p. 54. V.V.S. translates : “Behold the woman who hath begotten a worthy son.’* Beschi has : ‘ If the wife really gains her husband by being his true spouse,’ which Dr. Pope also accepts.” 9. jllis renders: ‘ Bold as a lion these dare never walk, etc,’ 10. Vémana, the Telugu poet, quoted by Dr. Pope, has the following couplet on the same theme:</p>
+<p>Is wealth to wife or husband wealth ?</p>
+<p>Wealth of sons on earth is best.</p>
+<p>Tis wealth of wealth to live and side by side grow old.‘ Dr. Pope suggests that the various legends concerning Vasuki, Tiruvalluvar’s wife, may have arisen from this chapter.® This chapter is one of the most charming in the whole book and shows the poet in his most homely mood. 1. Parimélalagar makes this refer to sons alone, as he says: ‘you can never say of daughters that they have won knowledge.’ 2. The ‘seven births’ refer to birth into the world in seven different ways, namely : gods, men, quadrupeds, birds, reptiles, fish, and things without motion. 3. V.VS. translates the second line: ‘For they pass to him by their own acts all the merits that they acquire.’ 7. The assembly is ‘the assembly of the learned.’ ‘He’ in the second line refers to the ‘son.’ 8. Some render: ‘sons wiser than themselves.’ 9. Parimélalagar says that the poet uses the word ‘ hearing’ because the mother is incapable of judging of her son’s learning ; but this seems mere pedantry and somewhat far-fetched. It is the way of all mothers to rejoice when others praise their children. The poet simply shows here, as elsewhere, his knowledge of human nature, which remains very much the same to-day.<sup id="fnref:p115-1"><a class="footnote-ref" href="#fn:p115-1">4</a></sup> 10. Good sons are supposed to be the result of special penances and austerities. This is one of the finest chapters in the Auva/ and reveals the sterling character of the poet. 2. The commentator refers to the story of Sibi Chakravarti who gave up his flesh for the sake of the dove, pursued by the hunter. 3. The commentator says that this refers to the fruit of actions done in a former birth. 5. This refers especially to a life of love in the domestic state. It may be translated:</p>
+<p>They say the bliss of heaven the blessed have</p>
+<p>Is rooted in a loving life on earth. 6. Parimélalagar explains this by saying: ‘love is a help to get rid of evil.’ Manakkudavar says it is a help in the sense of ‘doing evil for one we love.’ 7. The sun’s heat is supposed to scorch boneless insects. 8. There are two versions of this couplet. The generally accepted one is that given in the text, but another reads earuniéser ‘on hard rock,’ instead of ‘on barren sand.’ Both give a vivid picture of futility. 9. ‘Outward means’ refers to means such as time, place, servants, wealth, etc., or as some interpret it ‘the different members of the body.’</p>
+<p>By the word ‘guest’ here is meant ‘the passing stranger.’ Hospitality has always been regarded as one of the most important duties of the Indian householder. Guests include wayfarers, mendicants and ascetics.</p>
+<p>4. Lakshmi is the goddess of prosperity.</p>
+<p>5. Making use of a hyperbole, the poet says that the very fields of a hospitable man will blossom into grain without any endeavour on his part. 6. The coming of one guest upon another does not worry him. 7. The word vélud (Sword), the equivalent of the Sanskrit yajwa, is used for hospitality here, since it is regarded as one of the five great sacrifices. 8. The result of lack of hospitality is the loss of wealth. 10. The anicham flower is a fabled flower which is supposed to fade when one smells it.</p>
+<p>2. Atimely help is of infinite value. Emerson’s verse in Verlin’s Wisdom is an appropriate commentary on this:</p>
+<p>The music that can deepest reach,</p>
+<p>And cure all ill, is cordial speech.</p>
+<p>4. The millet seed and the palmyra nut are respectively the smallest and the biggest of seeds.</p>
+<p>5. See 9: 7.</p>
+<p>8. See Vemana, the Telugu poet (5: 514):</p>
+<p>Forget the faults of others</p>
+<p>But Véma, ne’er on earth forget a benefit conferred.’</p>
+<p>10. This stanza seems to be quoted in Purananiru</p>
+<p>The title of this chapter is not easy to translate. Dr. Pope translates it as ‘Impartiality.’ The word itself means ‘the middle attitude. The commentator defines it as ‘acting impartially to foes, neighbours and friends.’</p>
+<p>5. The commentator says: ‘Loss and gain come from actions in previous births, and realizing this, the wise man is not influenced in his actions by thoughts of loss and gain. His mind is not ‘warped’ by such considerations. He always acts justly, disregarding the consequences to himself.</p>
+<p>9. The word used here for ‘fairness’ is seppam (Qetiut), ‘ rightness.’</p>
+<p>* SK. p. 215. 2 See p. 7.</p>
+<p>The poet realizes that the mind is the final cause of fairness in both speech and act.</p>
+<p>Self-control is defined as ‘the guarding of mind, body and speech from evil ways.’</p>
+<p>1. ‘Darkest night’ refers to hell as the place of darkness.</p>
+<p>5. Learning and wealth often lead to pride. So for men who possess these, humility is of peculiar excellence.</p>
+<p>7. The alliteration of the Tamil here is very pleasing:</p>
+<p>Sokappar sollilukkuppattu.</p>
+<p>9. The word translated ‘wound,’ signifies ‘a wound that always leaves a scar.’</p>
+<p>The Tamil word translated ‘right conduct’ is olukkam (@¢4s), The commentator defines it as ‘decorous life according to the rules of caste and order.’ V.V.S. translates, ‘purity of conduct,’ and Dr. Pope, ‘decorum.’ The dharma of India emphasizes duty and obligation rather than rights, and each several class of men has its respective duties and obligations. ‘ Right conduct’ is the fulfilling of these duties. The title of this chapter is ‘ Not coveting another’s wife,’ and its couplets scathingly rebuke the man who runs after his neighbour’s wife. In this chapter Tiruvalluvar comes very close to the teaching of the Sermon on the Mount. 1. The picture of the earth bearing up its persecutors and actually giving them flowers and grain is a very suggestive one. 2. The phrase ‘always,’ ‘at all times’ is meant, says the commentator, to emphasize the need of forgiveness and forbearance, even when one can punish without fear of reprisal. 6. The word translated ‘ overbearing’ means ‘ resentful,’ those who are always anxious to punish.</p>
+<p>‘Suffering on their behalf’ means ‘suffering in compassion for the sorrow that comes to them as a result of the ill they do.’ 8. See St. Paul’s injunction—Romans 12: 21. 7. Lakshmi is the goddess of prosperity,’ and her elder sister, Mtidévi, is the goddess of adversity. 9. The commentator explains that in both cases these are the results of actions in former lives. Chapter 18 is on ‘ Not coveting.’ 2. The thought is as follows: ‘Fire produces both good and evil; but evil causes only evil, and therefore must be dreaded more than fire.’ There i is a play on words here. The Tamil word for ‘evil deeds’ is 2yavaz (wea), and for ‘fire’ tiyinum (Sgn), The title for this chapter is Oppuravarithal (guyseadse) which means ‘ knowledge of one’s duty to the world.’ The commentator defines it as ‘knowing the way of the world and acting accordingly.’ Dr. Pope translates: the knowledge of what is befitting a man’s position.’ V.V.S. has ‘ complaisance ’and another translator uses the word ‘ benevolence. I think on the whole ‘beneficence’ is as near as we can get. 1. Here the word used in the Tamil is different from the</p>
+<p>4 vide 9: 4. title, namely kadappadu (s-Cur®) or ‘duty.’ The idea is that men must give as the rain-clouds give. Marcus Aurelius expressed the same thought: ‘We ought to do good to others as simply and naturally as a horse runs, or a bee makes honey, or a vine bears grapes.’ 2. The general thought of this stanza is that property should be acquired with a view to beneficence. Another translation of the last line of this verse reads: ‘Is meant for doing good to worthy souls.’ 5. Such a man gives to all according to their need and, though constantly giving, his wealth never fails. 7. The idea is that leaves, flowers, fruits and every part of the tree gives healing balm without fail. This reminds one of the trees ‘whose leaves are for the healing of the nations.’ (Revelation 22: 2.) 10. The commentator says: ‘Ruin that comes from beneficence is not ruin to that man,’ The title of this chapter in the Tamil is simply ‘Giving’; that is alms, or charity in the technical sense. 5. The might of asceticism is less than this might of charity among those in the domestic state. 8. The ‘hard-eyed’ are those who have no kindliness, the hard-hearted. 9. The meaning is that the hoarding up of wealth for selfish ends leads to more suffering to oneself than even begging, because one must eat in solitary state and without sharing with others. ‘</p>
+<p>10. It is better to die than to have to live without being able to give to the needy.</p>
+<p>This chapter has ‘Praise’ as its subject, the Praise or Fame that comes from doing good to others, while living in the domestic state. With Chapter 24, the first section on Domestic Virtue ends. The author now goes on to speak of the qualities of the ascetic state, and he begins with the distinctive virtue of kindliness or ahimsa, which is defined as ‘love for all living things.’ It is interesting that this kindly weaver-poet should put as first of the qualities necessary for the ascetic the spirit of kindliness. The word used for kindliness is arul (4) or grace. This is the word used for the ‘Grace of God.’ One is reminded of the hymn: For the love of God is broader than the measure of man’s mind, And the heart of the Eternal is most wonderfully kind. 1. Any man can acquire worldly wealth, but only the noble can acquire the wealth of gracious kindliness. 2. Parimélalagar observes that consideration has to be given by careful observation, by logical study of the results of actions, and by the study of the sacred books. By ‘aid’ is meant ‘help for obtaining heavenly bliss’ or ‘a good environment in the next birth. The thought is: ‘ All religions alike insist upon kindliness ; therefore obtain the virtue of kindliness by practising it in various ways.’ 8. Those who lack kindliness are utterly destitute, they can never have any true prosperity. Parimélalagar observes that this stanza is intended to supplement the previous stanza, to show that riches cannot bring real joy even in this world.</p>
+<p>9. Both things are impossible. 10. The ascetic must use his might with kindliness.</p>
+<p>Abstinence from flesh-eating is one of the duties of the ascetic. The commentator says that as flesh-eating involves killing, it is opposed to kindliness and so will not be indulged in by the man who has that grace. It is probable that Tiruvalluvar would apply this teaching to all men.</p>
+<p>10. The Buddhists allowed a man to eat flesh provided he did not kill, but Tiruvalluvar pictures a fearful fate for the man who eats flesh, even when others kill.</p>
+<p>Ti apas is hard to translate by one English word. It means ‘the deliberate courting of bodily suffering with a view to the purification of the soul and the winning of the power of merit.’ This is one of the characteristics of the ascetic. His body must be disciplined so as to be inured to pain and privation.</p>
+<p>1. Even here the poet emphasizes the need of kindliness and ahirhsa.</p>
+<p>6. This stanza has been supposed to have special reference to. the doctrine of the Gzfa on the subject of svadharma. ‘Better one’s own dharma though destitute of merit, than the dharma of another. *</p>
+<p>The idea of the Kural, however, seems to be somewhat different from that of the Gzta. This stanza may be translated</p>
+<p>Who perform tapas only their duty do;</p>
+<p>Others all, caught in desire, their own ruin work. V.VS. translates the title of this chapter as ‘Imposture,’ which clearly brings out the meaning. ‘Hypocrisy’ is also a good translation. 1. The five elements of which the body is composedmatter, water, fire, breath and air—are silent witnesses of the man’s hypocrisy. 3. This is an example of one of the poet’ S pen-pictures, and of his pointed irony. Real asceticism gives power, but a hypocritical asceticism has only the appearance of power. 6. Renunciation must begin within or it is of no value. 9. We must not judge by appearances but by deeds. 10, The word here used for ' noble minds’ really means “the learned,’ ‘the excellent.’ Dr. Pope points out that it corresponds to Aristotle’s phvonimos—‘ the prudent man.’? 2, It is interesting to note the similarity here to the</p>
+<p>1 BG. 3:35. 2 S.K. p. 237. teaching ve Jesus in the Sermon on the Mount (Matthew 5: 21-26). 3. The word used for riches means ‘that which increases,’ and so the contrast of ruin is emphasized by the irony. The ascetic must have the quality of truthfulness if he is to be a true ascetic. ‘The two greatest causes of lying are lust and covetousness, both of which the ascetic has renounced,’ says the commentator. 2. Says Parimélalagar : ‘If the result of lying is to savea life from evil or death then the conditions of this stanza are fulfilled” The meaning of ‘faultless good’ is ‘virtue,’ Dr. Pope says that St. Paul bases truth-speaking upon the fact that men are members of one another, while Tiruvalluvar bases it upon the necessity of maintaining virtue.’ It is possible that the poet in this stanza meant simply that falsehood cannot produce faultless good and so must never be indulged in. The commentator lived in a later age when casuistry had found means of evading the hard and simple duties. 3. Says Dr. Pope: ‘Lie not in regard to that of which thy mind is conscious.” 5. Says Beschi: ‘It is easier to afflict the body and to give alms than to guard oneself from every falsehood '° 8. By ‘outward purity’ is meant ‘ bodily purity.’ 9. Beschi translates: Non omnis splendor proprius est sapientis splendor ; proprius ejus splendor est in oris integritate splendere. M. Ariel says: ‘C’est la lumiére (d’une bouche) qui ne ment pas.’® 10. Dr. Pope translates:</p>
+<p>Of all good things we’ve scanned with studious care,</p>
+<p>There’s nought that can with truthfulness compare.®</p>
+<p>1 S.K. p, 239. ibid. p. 239. ® ibid. p. 339.</p>
+<p>2 ibid. p. 239. * ibid. p. 239. ibid. p. 41. The control of anger is one of the distinctive Indian’ virtues, and the sage and ascetic must be especially careful in this matter, because of the power of their anger. See also Kural 2: 9 for this. 1. It is most important to restrain one’s anger on occasions when it can make itself felt. 4. Ascetics have no outward foes, but uncontrolled anger will be their inner foe. 6. Wrath is pictured as a burning brand flung into the ship of friendship, sailing over the sea of life. Not only does it destroy the man himself, but also those friends who could help him. AhirhsAa—or refraining from causing pain to any living creature is another distinctive quality emphasized by Indian ethics. During recent years Mahatma Gandhi has done much to give to this ideal a modern setting. 1. By ‘glory-giving wealth’ is here meant the wealth of the eight szddhis—the magic-working powers to which ascetics attain. By ‘pure’ is meant those who are purified from lust, anger and ignorance. 4. This reminds us of the injunction of St. Paul: ‘If thine enemy hunger, feed him; if he thirst, give him to drink; for in so doing thou shalt heap coals of fire upon his head. Be not overcome of evil, but overcome evil with good.’ (Romans 12: 20, 21.) Dr. Pope quotes the saying of Buddha: ‘Enmity never comes to an end through enmity here below; it comes to an end through non-enmity.’* This chapter deals with non-killing or ‘respect for all life.’ It forbids the sacrifice of any living creatures.<sup id="fnref:p124-1"><a class="footnote-ref" href="#fn:p124-1">5</a></sup> The impermanence of material things is one of the deep-seated convictions of Indian thought. The commentator says that it is only through the knowledge of the impermanence of earthly things that the soul can rid itself of the bond of earth and attain to freedom. 8. Some translate, ‘The bird forsakes its nest or cage, etc. Parimélalagar discusses the rendering ‘nest’ for kudambat (Gers) instead of ‘shell’ as follows: Now there are those who would explain Audambai as ‘nest.’ But as its origin is not contemporaneous with that of the bird, and as the bird goes into it again after leaving it, the reader will see that it cannot symbolize the body.’ It is related that there was a dispute between Parimélalagar and Nachinarkkiniyadr, as to whether the meaning here is ‘cage’ or ‘egg.’ During the course of the quarrel, Nachinarkkiniyar asked what difference it could make to the meaning of the couplet, Parimélalagar replied that if the bird came out of the egg it could never get back, but the cage was always there. The preceding chapters are preparatory to this, and show the conditions under which true renunciation is possible. It includes the renunciation of both external and internal bonds.</p>
+<p>1. V.V.S. translates: ‘Whatsoever thing a man hath renounced, from the grief arising from that thing hath he liberated himself.’ ?</p>
+<p>6. This stanza explains the ultimate renunciation of ahankara and mammata, ie. self-centredness and selfishness.</p>
+<p>10. The alliteration of this verse is very telling:</p>
+<p>Parruka parrarran parrinai; apparrai</p>
+<p>Parruka parru vidarku.</p>
+<p>Beschi quotes St. Augustine: ‘Crescente caritate decrescit cupiditas.’ When love increases, greed decreases.*</p>
+<p>1 VV-S. p. 43. * ibid. p. 73. &gt; S.K. p. 246. Knowledge of the truth follows upon complete renunciation. Evil is due to mental confusion. 2. ‘Darkness’ refers to the darkness that belongs to the round of birth and death. ‘Bliss’ refers to the bliss of complete release, moksha or salvation. The ‘vision pure’ is the vision of God, God-realization. 3. ‘Doubts’ refer to confusion of mind resulting from sensory knowledge. Men who have realized the truth are already near to the attainment of salvation—moksha. 4. To see God in all things and to realize Him in everything is the supreme wisdom. 8. The folly or ignorance that leads to birth is the avidyz which looks upon the material world as real. 9. V.V.S. translates : ‘ Behold the man who understandeth the means of his salvation and laboureth to conquer all attachments ; the ills that he is yet to suffer depart from him.’ The ‘Real Refuge’ is God, who upholds all things. The original makes it clear that the soul should live and walk in utter freedom from all other attachments. This chapter suggests that the poet had a close acquaintance with Buddhist lore. 2. V.V.S. translates: ‘If thou must long for anything, long for freedom from reincarnation ; and that freedom shall come to thee if thou long to conquer longing. ? 3. ‘Here’ refers to this life, and ‘there’ to the life of heaven. So in both worlds desirelessness is the supreme good, 4, In this couplet the word for heaven means ‘purity.’ The commentator explains that because heaven is free from ignorance and other ills, it is described by this word ‘ purity.’ V.V.S. translates it ‘ purity.’® 5. As they are not free from desire they cannot be said to be wholly free.</p>
+<p>1 VVS. p. 76. * ibid. p. 77. * ibid. p. 77. The last chapter ends the section on Ascetic Virtue. The next chapter begins a new section on the Dharma of Property and Rule. In between is placed this chapter on Karma or Fate, which determines a man’s career in this world. Beschi calls this chapter, ‘the irrefragibility of the divine decrees.’ * The Tamil word a/ (ey) means ‘the ancient Thing,’ and denotes the latent force of old deeds, which determines the conditions in this present life. 4. Pandit Vadivélu Chettiar translates: ‘There are through Fate two different natures in the world; hence the difference observable in men in their acquisition of wealth and in their attainment of knowledge; the deeds of a previous birth determine the characteristics of this birth.’ Sir S. Radhakrishnan has recently, in his Hindu View of Life, given a different connotation to Karma. He says: ‘It supplies man with the material in the form of the past, but allows him the freedom to use the material in the light of his knowledge.” 5. This stanza deals with the acquisition of wealth and the tricks of Karma in upsetting things. The words ‘by Karma’s tricks’ are not found in the Tamil, but are supplied from the chapter heading in accordance with Indian convention. 10. Compare Kurval 62: 10, where ‘Old Karma’ is said to give way before strenuous perseverance. This would bear out the idea of Sir S. Radhakrishnan. One is also reminded of Shakespeare:</p>
+<p>There’s a destiny that shapes our ends,</p>
+<p>Rough-hew them how we will. Ellis translates this stanza: ‘What is more powerful than the destined effects of former works? It anticipates even thy thoughts while considering how to avoid it.’</p>
+<p>1 SK. p. 248. * AVL. p. 75. * SK. p. 249.</p>
+<p>PART II—PROPERTY Chapter 39 begins a new section, which deals with the duties connected with property, wealth, authority and rule. In Sanskrit this is known as Artha, and the Artha Sastra of Chanakya is the standard Sanskrit work on the subject. Chanakya, Kautilya or Vishnugupta, as he is variously named, the Brahman minister of Chandragupta in the third century 3.c., is regarded as the author of this work on Polity. This work, and the sections in the Mahabharata on the Dharma Sastra are the original authorities for political theory in India. As we have already mentioned in the Introduction, this section of the Auval shows clearly the author’s knowledge of the Artha Sastra. We shall explain the similarities in the notes on the different stanzas. The section on Property is divided into three parts: namely, Kingship, chapters 39-63; Elements of a State, chapters 64-95 ; Appendix, chapters 96-108. While the first two parts are mainly concerned with the subjects indicated in the titles, there is a great deal in them of quite general application. The seven Elements (azga) of the kingdom are given in the same order as in the Avtha Sastra. The king (chapters 39-63) ; ministers (chapters 64-73) ; territory (chapter 74); forts (chapter 75); the treasury (chapter 76); the army (chapters 77, 78); allies (chapters 79-83). Then follow twelve chapters concerning the principles of rule and behaviour in special cases, many of which are as important for the subjects as for the king or his ministers. The Appendix has reference to general morality in the whole body politic and to the right use of wealth. 2. The characteristics enumerated in this stanza are appropriate not only to a king but to any man who seeks to make the best of life. 4. Dharma is the body of ethical truth which has been revealed in the frufz and the smyztz, the code of conduct fitting to each man in his special position. The Tamil word for this is avyam (#2) which is used throughout the book, thus showing that the Tamils had their own code of ethics before the Aryans came with their distinctive culture. Adharma is the opposite of Dharma. 6. During the War, one of the Sikh soldiers, who was in England with his regiment and who had an opportunity at the time of the King’s inspection of his regiment to talk to the King about his troubles, remarked, ‘He is a good listener.’ This is the highest praise that an Indian subject can give to his sovereign. The Hindu sovereigns always regarded an open audience to all who chose to come to see them as part of their royal duty. The late Maharaja of Travancore set aside an hour every morning when any person of whatever position could present to him a petition and state his grievances. The Moslem sovereigns of India followed the same practice. The whole of this chapter is reminiscent of Manu Smritz, chapter 7. 9. The second line refers to ‘the acceptance of the minister’s advice even when it is unpleasant to him.’ The Tamil word rendered ‘aegis’ means literally ‘umbrella,’ which has always been a royal insignia in India. This chapter is applicable to all men and not only to the king. All the words used in connection with learning are pure Tamil words. Kalvi (se) is study, kelui (Cs) is oral instruction, and arzvu (#​#e)) is knowledge or wisdom which comes from study and oral instruction.</p>
+<p>5. This is a difficult stanza. V.V.S. translates: ‘Though thou hast to humble thyself before the teacher,even as a beggar before a man of wealth, thou yet acquirest learning: it is those that refuse to learn that are the lowest among men.’* Reverence for the guru or teacher is a cardinal trait of Indian life, however high the position of the pupil may be.</p>
+<p>6. In the dry and sandy zallahs or river beds of South India, where water flows perhaps for only a few days in the<sup id="fnref:p129-1"><a class="footnote-ref" href="#fn:p129-1">6</a></sup> year, a little digging will always find water below the sand. Villagers often dig small holes in the sand of such watercourses and draw their supplies of water from this source. The deeper they dig, the more constant is the flow of water and the purer its quality.</p>
+<p>7. This reminds one of the ballad of Kapilar in the Puyananuiyu. Kapilar in tradition is said to be the fosterbrother of Tiruvalluvar.</p>
+<p>To us all towns are one, all men are kin,</p>
+<p>Life’s good comes not from other’s gift, nor ill;</p>
+<p>Man’s pains and pain’s relief are from within !? 3. Dr. Pope paraphrases the second line: ‘If they only could gain the grace of modest self-effacement.’” 6. Brackish lands occur in many parts of India and are usually quite unfit for cultivation. Modern agricultural methods however have been able to drain such land and bring it into cultivation. Dr. Pope says: ‘They have the measurement of living beings. ’® The usual method of instruction in ancient India was oral, from a guru or preceptor. Says the commentator : ‘ Listening to the learned as they discourse on the éastras.’ 10. The word used here for ‘men’ is not the usual word, but one indicative of contempt.</p>
+<p>CuHapTsrR 43 This chapter deals with the wisdom that comes through oral instruction and study. 2. It is a common Indian simile to compare the undisciplined mind to a restless monkey leaping from tree to tree. 3. This stanza gives an indication of the breadth and tolerance of our poet’s mind.<sup id="fnref:p130-1"><a class="footnote-ref" href="#fn:p130-1">7</a></sup></p>
+<p>8. Dr. Pope happily translates</p>
+<p>Folly meets fearful ills with fearless heart;</p>
+<p>To fear when cause of fear exists is wisdom’s part.’ *</p>
+<p>‘Fearful ills’ includes anything which produces evil.</p>
+<p>V.VS. translates this chapter-heading, ‘Eschewing of faults.</p>
+<p>3. The millet seed is one of the smallest of Indian seeds, while the palmyra seed is one of the largest.</p>
+<p>6. Parimélalagar writes: ‘If the king, without first correcting his own faults, corrects those of others, he himself commits a fault thereby.’</p>
+<p>CuHapter 45 The commentator explains: ‘The king who wishes to rule well and wisely will obtain the help of learned and noble men as ministers and spiritual guides.’ 3. The idea of this stanza is abundantly illustrated by the experience of kings in all countries. 9. Dr. Pope translates the last line: ‘Who lacks support of friends, knows no stability.’ * While this chapter has primary reference to the king, its wider application to all is clear. The word translated ‘friends’ in the text really means ‘company ’ and ‘acquaintances,’ and not friends of a more intimate kind. 2. V.V.S. translates: ‘Water altereth and taketh the character of the soil through which it floweth: even so the mind taketh the colour of the company with which it consorteth.’ * This illustration is very vivid to those who have seen the rivers in flood time.</p>
+<p>1 Pee: 63. 8 ee 65.</p>
+<p>? VSS. p. 63. * VAVLS. p. 97. Says the commentator: ‘This refers to the careful survey of the four kinds of power, namely, the power of his own action, of his own strength, of the strength of the enemy and of the strength of the allies, both his own and the enemy’s.’ The first stanza of this chapter enumerates these four. 5. This is a happy way of putting the well-known proverb: ’Tis the last straw that breaks the camel’s back. 6. By over-eagerness, combined with ignorance of his resources, the king comes to grief.</p>
+<p>CuHarTers 49, 50 These chapters are concerned with action against the enemy and emphasize the necessity of the right choice of time and place if victory is to be gained. The similes employed are very apt, and show the poet’s keen observation of men and things. The crow was evidently as common in his day as it is to-day in India. The selection of ministers and the reposing of confidence in those selected is one of the most important aspects of kingship. A king’s ability is more tested in this than in anything else. 1, This stanza is certainly reminiscent of Artha Sastra I, chapter 6, where these four tests of loyalty, or upadas, as they are called in Sanskrit, are’ given in a similar form. The first test consists in an endeavour to shake the loyalty of the man to his sovereign by suggesting that the sovereign is not ruling according to dharma and should therefore be deposed. The second test consists in suggesting that another sovereign will reward his servants more generously and therefore the present king should be deposed. The third test is that of endeavouring to entangle him in the charms of fair ladies. The fourth test takes the form of an insidious suggestion that the king is about to order his death and that he should therefore strike first. All the other stanzas in this chapter are closely connected with chapter 4 of the Artha Sastra, referring to the various objections raised in the choice of ministers. Says Dr. Krishnaswamy Aiyangar *: ‘To any dispassionate reader the similarity of idea is quite clear, detail for detail, so that there is no reasonable doubt left that the author of the Kural had full knowledge of the Artha Sastra and adopted several of its conclusions. It is to the credit of Tamil scholarship of an older age that this similarity had already been pointed out by a commentator who preceded Parimélalagar in this work.’ This chapter deals with the selection and employment of ministers. 3. ‘Love’ refers to loyalty ; ‘clarity’ means clearness of mind and purpose; ‘freedom from greed’ is lack of any desire to profit by his position.</p>
+<p>This has as its subject,‘ Cherishing one’s kindred.’ This is avery important duty in India, particularly when one attains a position of wealth and influence, and helps to explain the nepotism which is sometimes found among officials in India.</p>
+<p>The literal translation of this title is ‘Unforgetfulness.’ Dr. Pope describes it as ‘the absence of that giddiness or thoughtlessness which characterizes the state of mind of worldly people.’ ?</p>
+<p>The commentator explains: ‘ Never to forget the duty of guarding oneself and the necessity of keeping off enemies especially in times of peace and prosperity.’<sup id="fnref:p133-1"><a class="footnote-ref" href="#fn:p133-1">8</a></sup></p>
+<p>10. Dr. Pope translates:</p>
+<p>*Tis easy what thou hast in mind to gain,</p>
+<p>If what thou hast in mind thy mind retain?</p>
+<p>The title may be translated ‘ Rectitude of Rule,’ or as Ellis translates : ‘The Uprightness of the Sceptre.’?</p>
+<p>6. Ellis translates: ‘It is not the lance which giveth victory to a king, but his sceptre (the symbol of justice) if it never deviate from right.’ * This chapter deals with ‘Unjust rule’ or ‘The crooked sceptre,’ as the Tamil literally reads. This is concerned with harshness or terrorism, the ‘cruel sceptre, as it is called in one of the stanzas. This chapter naturally follows on the previous chapter against harshness, and sets forth the positive quality of graciousness, The literal meaning of the Tamil word is ‘the running of the eyes,’ and it refers to the ‘gracious glance’ of the king upon those who come to him with petitions. While this and the following chapter have especial reference to the king’s actions, they have also a much wider application to all men in responsible positions. 1. The quality of graciousness is a natural quality for a true king. The poet pictures it as a beautiful maiden. 5. Dr. Pope translates</p>
+<p>Benignity is eyes’ adorning grace:</p>
+<p>Without it eyes are wounds disfiguring face. * The Tamil word for ‘sore’ alliterates with ‘eye,’ namely pun and kan. 1&#36;.K.p.77. ° ibid. p. 266. ° ibid. p. 266. * ibid. p. 81. This deals with the employment of spies and follows closely the lines of the Artha Sastra. This and the following chapters show the strong and manly soul of this poet-weaver of Mayilaptr, a man born and brought up in low estate, but able to reach to a height of nobility by the manliness of his character and the sanity of his outlook. 1. Dr. Pope translates</p>
+<p>’*Tis energy gives men o’er that they own a true control;</p>
+<p>They nothing own who own not energy of soul.? This reminds one of Jesus’ Parable of the Talents and the man who hid his talent in the earth. ‘For unto everyone that hath shall be given, and he shall have abundance: but from him that hath not, even that which he hath shall be taken away.’ (Matthew 25: 29.) 5. The lotus in the tank always floats on the surface, and its stalk adjusts itself to the depth of the water. This is another of our poet’s delightful pen-pictures. Dr. Pope quotes Robinson’s translation</p>
+<p>The water’s depth’s the lily’s length;</p>
+<p>The height of man’s his mental strength.’ 10. The commentator defines ‘firmness of soul’ as ‘enduring knowledge.’ The commentator explains the title as ‘the absence of sloth in regard to the doing of those things intended.’ 1. The Tamil word (7) here translated ‘gloomy,’ means ‘darkness’ or ‘stain. The commentator says it refers to the amasa quality, which is said to be dark. The word ‘dignity ’ refers to the ‘dignity of noble birth.’ 5. The compound word ‘kamakkalan’ (stwéseer) may</p>
+<p>1 SK. p. 83. 3 ibid. p. 271. mean either ‘delightful ship’ or ‘delightful ornament.’ Some commentators adopt one meaning and some another. Beschi adopts the translation ‘ ornament.’ ? V.V.S. translates the second line: ‘Are the cosy pleasure-boats that are fated to perish.’? Here again there is a difference of interpretation as regards the word kédunivar (¢s@@ort) which may mean either ‘ pertaining to the waters of destruction,’ or ‘whose fate is destruction.’ The translation we have adopted retains the ambiguity of the original. This is a chapter full of most sturdy common sense. The title (goredl%r) is explained by the commentator as signifying ‘continually exerting oneself.’ 1. Vadivélu Chettiar translates: ‘Yield not to the feebleness which says, “This is too difficult to be done”; labour will give the greatness of mind which is necessary to do it. Dr. Pope translates the second line: ‘ For strenuous effort gives prevailing power. ® 7. The ‘black-browed elder Sister’ is Midévi, the goddess of misfortune; the Lotus-maiden is Lakshmi or Padma, said to have been born in a lotus, the goddess of prosperity, and regarded as the younger sister of Mudévi. 9. Dr. Pope translates;</p>
+<p>Though Fate divine should make your labour vain;</p>
+<p>Effort its labour’s sure reward will gain.‘ The idea is that even though the force of Karma is all working against you, persistent effort will overcome this opposition. 10. This verse should be compared with chapter 38: 10, in which the poet emphasizes the irresistible force of Karma. Even Karma has to give way before steady and persistent exertion. The story of Satyavan and Savitri is a good example of this. The persistence of Savitri conquered even Fate.<sup id="fnref:p136-1"><a class="footnote-ref" href="#fn:p136-1">9</a></sup> ‘To see the back of Karma’ is to see it retreating in defeat. One is reminded of W. E. Henley’s couplet</p>
+<p>I am the master of my fate;</p>
+<p>I am the captain of my soul. The commentator explains the title as signifying, ‘Refusal to be discouraged in spite of obstacles due to gods, bodily pain or lack of means.’ Drew translates: ‘Against losing energy in difficulty.’ * 1. This has quite a modern ring and reminds one of the favourite song of the British soldier</p>
+<p>Pack up your troubles in your old kit-bag</p>
+<p>And smile! smile ! smile! 2. Dr. Pope explains: ‘Troubles are imaginary: try to grasp them in thought, and they vanish.’ ” 3. The Tamil is interesting and we have tried to reproduce here the multiplication of similar sounds.</p>
+<p>Idumbaik—kidumbai paduppar, idumbaik—</p>
+<p>Kidumbai pada—athavar. The second line shows an instance of what is called uytivalapedai (au9iyerQuex) or vowel-elongation for the sake of metre, a common device in ancient Tamil poetry. 5. V.V.S. translates: ‘Behold the man whose heart sinketh not even at a whole host of troubles arrayed against him; the obstacles in his path have themselves met with an obstacle.’®</p>
+<p>9. Dr. Pope translates:</p>
+<p>Mid joys he yields not heart to joy’s control,</p>
+<p>Mid sorrows, sorrow cannot touch his soul.‘</p>
+<p>The idea behind this stanza is that of the supreme value of detachment of mind, which accepts joy or grief without emotion as they come,</p>
+<p>1 SK. p. 274, * VV-S. p. 131.</p>
+<p>? ibid. p. 274. ‘ P A new sub-section is commenced here entitled ‘The elements of the State.’ The first of these is ‘The ministry.’ It was the custom in India for the king to rule through ministers appointed by him in different departments. Says the Artha Sastra: ‘Sovereignty is only possible with assistance. A single wheel can never move. Hence he shall employ ministers and hear their opinion. The Chola administration in the Tamil land in the tenth century A.c. had a regular body of ministers to advise the king. 1. The ‘means’ are two-fold: money and men, or wealth and the army. The ‘mode’ refers to the tactics and methods to be employed to overcome difficulties ; with the two-fold means this makes five things to be employed, as referred to in the next stanza. 2. Beschi translates: ‘Together with the former five qualities the minister should excel in firmness of mind, in love towards his subjects, in practical knowledge of right and in indefatigable diligence.’* Beschi translates the title: ‘Speech which has the power of persuasion.” 9. Beschi neatly translates this: ‘ Asiatice loqui affectant, qui pure et laconice loqui nesciunt.’* The phrase ‘every cherished thing’ includes, says the commentator, ‘virtue, wealth and joy in this world and bliss in the world to come.’ 10. Vadivélu Chettiar translates: ‘For a minister to protect his king with wealth obtained by foul means is like preserving a vessel of unbaked clay by filling it with water.’ As everyone knows, the unbaked clay will be at once dissolved by the action of the water.</p>
+<p>1 S.K. p. 275. * ibid. p. 276. * Ibid. p. 276. The commentator explains the title as meaning ‘that strength of mind which effects one’s purpose.’ 1. By ‘nought else’ the poet refers to the various external powers of the king—the army, forts, alliances, etc. 4. Dr. Pope compares this with the Sanskrit couplet in the Hitopadefa 3: 107.</p>
+<p>ParopadeSe pandityam sarvesham sukaram nrnam:</p>
+<p>Dharme sveyamanushthanam kasyachit tu mahatmanah2 ‘It is easy for all to show their learning in instructing others ; but it is only the great who can follow out their own dharma,’ 7. Dr. Pope translates</p>
+<p>Despise not men of modest bearing;</p>
+<p>Look not at form, but what men are:</p>
+<p>For some there live, high functions sharing,</p>
+<p>Like linch-pin of the mighty car.”</p>
+<p>CuHaprers 68-78 These chapters take up various subjects which are of importance from the point of view of the welfare of the State. Chapter 69 gives the qualifications of the ambassador or envoy; chapter 70 deals with the minister’s conduct before the king; chapter 71 has as its subject the knowledge of a king’s thoughts by noting his looks; chapter 72, knowledge of the council; chapter 73, self-confidence in the council; chapter 76, the acquisition of wealth; chapter 77, the excellence of the army; and chapter 78, military courage. We have only been able to include a few stanzas from these chapters though they contain much shrewd observation, in addition to a good deal of material common to all works on polity.</p>
+<p>CHAPTERS 79-83 These chapters deal with friendship or alliances. They have primary application to the alliances of kings and ministers, but many of the stanzas are of universal application to men in general,</p>
+<p>1 S.K. p. 278. ibid. p. 93. 79:6. Ellis translates : ‘True friendship is not that which dimpleth the face with smiles; but that which makes the heart rejoice.’ * 79: 8. This refers to the cloth worn by the ordinary man in the Tamil country which is just gathered around the waist and tucked in and which sometimes has a way of slipping down. Chapter 80 is on ‘testing of fitness for friendship.’ The title of chapter 81 may also be translated, ‘Old and tried friendship.’ 82:4. This gives a good example of the conciseness of the couplets in the Aural. The original consists only of four compound words and three simple words. It may be literally translated as follows</p>
+<p>On-battlefield throws-and-leaves untrained-horse those-like</p>
+<p>Than-in-society-of solitude best. Chapter 83 is on ‘ False friendship.’</p>
+<p>CuHapTers 84-95 These chapters take up various aspects of State polity in relation to different classes, We have only selected a few of the more important stanzas. Here again the general application of many of the ideas will be noticed. Chapter 87 is on the ‘glory of enmity’; chapter 88 on the necessity of estimating the quality of the foe; chapter 89 on internal foes; chapter 92 on prostitutes ; chapter 94 on gambling; and chapter 95 on medical treatment. The commentator suggests that chapters 88-94 point to those whose friendship should be shunned. 84: 3. The four despicable qualities are given in this stanza. ‘Heedlessness’ is ‘speaking or acting without consideration.’ Chapter 91 illustrates the power of the king’s harem in the rule of a state. V.V.S. uses the term ‘ petticoat government.’ The intrigues of the zenana are referred to.</p>
+<p>Babar’s memoirs afford a good example of the evil of drinking among kings and ministers.<sup id="fnref:p140-1"><a class="footnote-ref" href="#fn:p140-1">10</a></sup> 93: 1. Probably the Tamil word for liquor here, while technically confined to the fermented juice of the palm, is meant to cover all kinds of alcoholic liquor. This chapter begins a new section which deals with various questions that are connected with ethics in general and have also a special relation to property and kingship. Tiruvalluvar thinks a great deal of noble birth, but it is not noble birth in the sense of high caste of which he is thinking, but distinguished family. .Ariel translates by zodlesse. 2. The Tamil word (reer) may mean either ‘modesty’ or ‘shame.’ Here it is used for that sense of shame which is hurt by any evil deed or by failing to do a good one. It is the French amour propre. 3. V.V.S. translates : ‘Four are the attributes of a gentleman—a smiling face, a liberal hand, sweetness of speech, and condescension.’ * He uses the word ‘condescension’ in its good sense of ‘never despising anyone, however mean.’ ‘ They say ’ means always ‘the wise say.’ Honour, or ‘ /zzat,’ as it is called in Northern India, is a most precious possession to every Indian. It accounts for many Indian traits. Death is better than dishonour. The commentator explains the thought as ‘Never degrading oneself and giving one’s life, if degradation comes through divine agency.’ 9. The yak, the wild buffalo of the northern hills, whose glory is its magnificent tail, is said to pine away and die if it loses its tail, The commentator says: ‘Even the loss of one hair of its tail is enough to make it seek death rather than to live on in dishonour.’</p>
+<p>It is interesting to note how this conventional simile has found its way through Sanskrit to the Tamil lands, where the yak is never seen.<sup id="fnref:p141-1"><a class="footnote-ref" href="#fn:p141-1">11</a></sup> The title of the chapter means ‘greatness of mind or character.’ 2. This verse shows the poet’s attitude to caste. Birth in a particular group means nothing in itself. 4. V.V.S. translates: ‘Even as chastity in a woman, greatness can be maintained only by being true to one’s own self.’* 8. V.V.S. translates: ‘Greatness is ever unpretending and modest; but littleness vaunts its merits before the world.’? Says Dr. Pope: ‘This noble chapter might be illustrated by quotations from all quarters.’ He translates the title as ‘Fulness of Excellence.’ (Greek, ¢elezotes.) ® 2. The meaning is that inward wealth of character is the important thing and all outward wealth, whether of bodily. figure or of property, is of secondary importance. 7. This reminds one of the saying of Jesus: ‘For if ye love stem that love you, what reward have ye?’ (Matthew 5: 46. 9. Age (yugam) succeeds age, each changing in character, but the perfected ones will never change even if the whole constitution of the world be changed. Such people are in their character the very crown of worth (#71) because it cannot go beyond that.. Says Dr. Pope: ‘ This is the crown of greatness ; a minglling of unaffected kindness with consummate tact. It harmonizes all things, while it is the result of a happy and harmonious combination of good qualities.’</p>
+<p>1 V.V.S. p. 201. 8 S.K. p. 311.</p>
+<p>ibid. p. 202. * ibid. p. 312. 9. Dr. Pope translates: To him who knows not how fo smile in kindly mirth, Darkness in daytime broods o’er all the vast and mighty earth.’ This is on ‘Unprofitable wealth,’ or ‘Wealth without beneficence.’ It satirizes the wealthy who never give. Dr. Pope suggests that the idea of this chapter is what we should call ‘ Conscience.’ ? 1. The blush of bashfulness and the blush of conscience are two very different things. 6. The poet speaks of ‘the hedge or barrier of shame,’ which the great ones refuse to step over in order to win the world’s prizes. V.V.S. translates: ‘The worthy refuse to acquire even kingdoms save by means for which they will not have to blush.’* This is a long way from the doctrine of the Artha Sastra, ‘that the plea of public interest is quite sufficient to justify immoral actions.’ * 10. The Tamil has a play on the words ‘shame’ (xa@zam) and ‘string’ (za) which cannot be brought out in English. This chapter takes us back into the heart of Indian life, to the duty of every man to do all he can for his family. Family responsibility is a fundamental principle of Indian ethics and explains many things in Indian life which Westerners fail to understand. Some observers regret that to-day the Western ideal of individualism is breaking down this<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">12</a></sup><sup id="fnref:p143-2"><a class="footnote-ref" href="#fn:p143-2">13</a></sup><sup id="fnref:p143-3"><a class="footnote-ref" href="#fn:p143-3">14</a></sup> 3. This is our poet’s version of the old saying: Heaven helps those who help themselves. The literal translation of the Tamil is ‘God will gird up his loins,’ i.e. fasten his cloth so as to proceed quickly. 6. The commentator points out that the epithet ‘ virtuous’ distinguishes this kind of manliness from the manliness shown in battle. 9. Says V.V.S.: ‘The poet pities the uncomplaining patience with which the good man bears every burden.’* Dr. Pope translates</p>
+<p>The breadwinner must be content to bear the burthen’:</p>
+<p>The labour we delight in physicks pain. Agriculture has always been the basic industry ot India and must always remain so. At least nine-tenths of the people of India depend on the work of the farmer. This chapter, as chapter 2 on Rain, shows the poet’s realism. 1. As the plough is the symbol of agriculture, the sage uses ploughing as synonymous with farming. This stanza and those that follow suggest that the poet disputes the Brahmanical theory of Manu that the farmer is one of the lower castes.</p>
+<p>2. The linch-pin is one of the most important pieces of the bullock cart. It was the custom of thieves to take out the linch-pins from the axle and so bring the cart to the ground. The linch-pin holds the wheel in its place on the axle. : ‘Not much esteemed, but: indispensable,’ says Dr. Pope.</p>
+<p>3. This is an oft-quoted couplet.</p>
+<p>8. Tiruvalluvar knows from experience the needs of farming. One of the great problems of the Indian farmer, on which the Agricultural Departments have bestowed a great deal of time and attention, is that of manuring. The Indian farmer has old traditions of manuring the land.</p>
+<p>9. The farmer’s life in all countries is one of daily toil, and the work demands continual attention.</p>
+<p>1 V.V.S. p, 212. *S.K. p. 315. 3 ibid. p. 316.</p>
+<p>CuHarTers 105-108 Chapter 105 has as its subject ‘Poverty,’ that close companion of the majority of India’s people. Dr. Pope suggests that this chapter shows a very bitter experience of poverty in the author’s mind.* Chapters 106 and 107 deal with ‘Begging’ and ‘The Fear of Begging.’ India is the land of beggars, more than five millions of her people being beggars by profession. Tiruvalluvar does not look upon begging as an honourable occupation. The former chapter shows a certain sympathy with the beggar, when his condition is a result of difficulties over which he has no control, but chapter 107 condemns begging wholesale. The idea of 107: 2 is expressed by Dr. Pope as follows:</p>
+<p>Brahma, the Creator, never made men to be beggars.</p>
+<p>It cannot be a part of religion. ? Chapter 108 is on ‘Vileness,’ the lowest life of all, the very opposite of all that has been pictured as the ideal character. 108: 3. This of course is ironical, and is a very neat example of the poet’s cutting irony.</p>
+<p>PART IlI—LOVE</p>
+<p>This last book deals with ‘ Passion,’ the passionate love of youth and maid, man and wife, and its joys and pains, both physical and spiritual. Says Dr. Pope : ‘These chapters are worthy of Theocritus.’® It may be called the Tamil Song of Solomon. There are here no vulgarity nor salacious details, though there is both frankness and charm. Chapters 109 to 115 deal with the passion of a youth and maid before their marriage, or as it is called the Gandharva form of marriage, in which the two agree to go off into the jungle and live together without any ceremony. Chapters 116 to 133 treat of the life of husband and wife, including the pain of separation, the value of coyness and the pangs of jealousy.</p>
+<p>1 S.A. p. 317. ® ibid. p. 319. ® ibid. p. 322, As Dr. Pope says: ‘It is an Eastern romance, not fully told, but indicated in a number of beautiful verses, which leave much to the imagination of the reader,’* We have just selected a few of the choicest stanzas for translation. A great many of the chapters are either soliloquies by one or both of the lovers, or dialogues between the two. Chapter 109 describes ‘the mental disturbance caused by the beauty of the fair lady,’ and it also describes her various charms. It is supposed to be the discourse of the lover either to his beloved or to her maid. Chapter 110 pictures in a charming way the various indications by which the lover comes to know that the lady returns his love. These stanzas also are supposed to be said by the lover to her maid or to a friend. 1. ‘Dark-eyed’ means stained with henna or some other composition. Compare Shakespeare, Venus and Adonis: ‘For looks kill love and love by looks reviveth.’ 10. Kambar’s Ramayana in Tamil has a delightful illustration of this in connection with the first meeting of Sri Rama and Sita:</p>
+<p>oorong Bu sSleat Oru horrp serena setreAtor OQsered Cwrerce pQura—p acres HeQug geerre Qorer pi serene CrrsQecr gags CarsQentr?</p>
+<p>So stood that maiden of rare loveliness,</p>
+<p>And eye caught eye and each the other ate;</p>
+<p>As quiet they stood, minds into one were fused;</p>
+<p>The hero looked at her and Sita looked at him, Chapter 111 is entitled ‘ Rejoicing in the loving embrace,’ and Chapter 112 ‘The praise of her beauty.’ This chapter consists of hyperbolic couplets praising the beauty of the beloved. I have just selected two as good examples of the style.</p>
+<p>1 S.K. p. 322, ® Ramayana 1: 11: 36. It must be remembered that these chapters speak of secret passion, when there is no actual ceremony of marriage. So rumour gets busy, as all that happens in any Indian village is soon known far and wide. The lovers find that if they want to see much of each other, they must make known their love and have the proper ceremonies performed. In order to do this the lover is brought into the village in the dead of night astride a palmyra stalk. He bewails the separation from his bride, proclaims the union and defies all rivals. Then follows the regular ceremony. Chapter 114 particularly refers to this custom. Chapter 115 expresses the feelings of the bride and bridegroom when the village is full of the news.</p>
+<p>CHaprers 116-133 These chapters are concerned with various aspects of the love between husband and wife. They refer to the married state and not to any clandestine attachment. Chapters 116 to 128 are connected with the separation of the two lovers and the longings and difficulties of separation.</p>
+<p>Chapter 129 suggests that the lovers are reunited.</p>
+<p>Chapter 130 suggests that there has been some misunderstanding between them.</p>
+<p>Chapters 131 to 133 speak in a very happy way about the kittenish playfulness of love and its resultant joy.</p>
+<p>Chapter 129:9. The extreme delicacy of love in its physical and mental aspects is emphasized today by both physiologists and psychologists. It is necessary therefore that a delicate refinement should prevail between the lovers.</p>
+<p>Chapter 131. Bouderie is ‘ playful pouting.’ The word “bouderie’ is taken from the French translations and seems to express the original better than any English word. Our poet was a very human soul after all and knew life as it was, as well as how it should be. He treats of this whole subject with a charming delicacy.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0107.jpg" alt="Page 107 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 107.</strong> Page 107 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0108.jpg" alt="Page 108 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 108.</strong> Page 108 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0148.jpg" alt="Page 148 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 148.</strong> Page 148 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 107–148 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Sacred_Kural;_Or,_the_Tamil_Veda_of_Tiruval.../nid=3047203">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p109-1">
+<p>S.K. p. 184.&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-1">
+<p>&#36;.K.p.192. * ibid. p. 194.&#160;<a class="footnote-backref" href="#fnref:p112-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-1">
+<p>S.K. p. 198.&#160;<a class="footnote-backref" href="#fnref:p113-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-1">
+<p>ibid. p.16. * S.K.p. 204. * ibid. p. 205. * ibid. p. 205.</p>
+<p>‘ibid. p. 205. * V.V.S.p. 18.&#160;<a class="footnote-backref" href="#fnref:p115-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-1">
+<p>S.K. p. 241.&#160;<a class="footnote-backref" href="#fnref:p124-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p129-1">
+<p>VV.S. p. 85.&#160;<a class="footnote-backref" href="#fnref:p129-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-1">
+<p>7.A. vol. I, 6, p. 45. * S.K. p. 252. ° ibid. p. 253.&#160;<a class="footnote-backref" href="#fnref:p130-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-1">
+<p>Some Contributions of South India to Indian Culture, pp. 127, [Skt.] SK. p. 77.&#160;<a class="footnote-backref" href="#fnref:p133-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-1">
+<p>S.K. p. 272. *? V.V.S.p.127. * S.A. p. 56. * ibid. p. 87.&#160;<a class="footnote-backref" href="#fnref:p136-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-1">
+<p>S.K. p. 291.&#160;<a class="footnote-backref" href="#fnref:p140-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-1">
+<p>V.V.S. p. 197.&#160;<a class="footnote-backref" href="#fnref:p141-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-1">
+<p>sense of family responsibility.&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-2">
+<p>S.K. p. 136. * ibid. p. 314. [Skt.] V.V.S. p. 210.&#160;<a class="footnote-backref" href="#fnref:p143-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-3">
+<p>See Ghosal, Hindu Political Theories, p. 150.&#160;<a class="footnote-backref" href="#fnref:p143-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="virtue.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. VIRTUE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. VIRTUE
+</div>
+</div>
+</a>
+<a href="appendices.html" class="md-footer__link md-footer__link--next" aria-label="Next: APPENDICES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+APPENDICES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

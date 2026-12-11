@@ -1,0 +1,465 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-3071015-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="eighth-kanda.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Satapatha-Brahmana (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="eighth-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. EIGHTH KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. NINTH KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. TENTH KANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="corrections.html" class="md-nav__link">
+<span class="md-ellipsis">
+CORRECTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>THE present volume completes the exposition of the Agnizayana, or construction of the sacred Fire-altar. Whilst to the general reader the section of the Brahmaza treating of this ceremony, and extending over no less than five of its fourteen kavdas—or rather more than one-third of the whole—will probably appear the least inviting part of the work, a special interest attaches to this ceremony, and the dogmatic explanation of its details, for the student of Indian antiquity. The complicated ritual of the Firealtar, as has been pointed out before1, does not seem to have formed part of the original sacrificial system, but was probably developed independently of it, and incorporated with it at a comparatively recent period. There seems, indeed, some reason to believe that it was elaborated with a definite object in view, viz. that of making the external rites and ceremonies of the sacrificial cult the practical devotional expression of certain dominant speculative theories of the time.” As a matter of fact, the dogmatic exposition of no other part of the sacrificial ceremonial reflects so fully and*so faithfully as that of the AgniZayana those cosmogonic and theosophic theories which form a characteristic feature of the Braéhmavza period In the present work, that section commences with a cosmogonic account so elaborate as is hardly to be met with anywhere else in the Brahmaza literature; and throughout the course of performance the symbolic import of its details is<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">1</a></sup> explained here, as in other Brahmawas, on the lines of those cosmogonic speculations. When, téwards the close of the period repfesented by the Vedic hymns, inquiring minds began to look beyond the elemental gods of the traditional belief for some ulterior source of mundane life and existence, the conception of a supreme, primordial being, the creator of the universe, became the favourite topic of speculation. We accordingly find different poets of that age singing of this uncreate being under different names,—they call him Visvakarman, the ‘All-worker’; or Hirazyagarbha, the ‘golden Embryo’, or Purusha, the ‘Person’; or Ka, the ‘Who?’ or the heavenly Gandharva Visvavasu, ‘All-wealth’, or PragApati, the ‘ Lord of Creatures.’ Or they have recourse to a somewhat older figure of the Pantheon, likewise of abstiact conception, and call him Brahmavzaspati}, the Lord of prayer or devotion, a figure which would naturally commend itself to the priestly mind, and which, indeed, in a later phase of Hindu religion, came to supply not only the name of the abstract, impersonal form of the deity, the world-spirit, but also that of the first of its three personal forms, the creator of the Hindu triad. Amongst these and other names by which the supreme deity 1s thus designated in the philosophic hymns of the Rzk and Atharva-veda, the name of Pragapati, the Lord of Creatures or generation, plays a very important part in the immediately succeeding period of literature, viz. that of the Brahmamas. In these-called Purusha-hymn (Rig-veda X, go), in which the supreme spirit is conceived of as .zte Person or Man (Purusha), born in the beginning, and consisting of ‘ whatsoever hath been and whatsoever shall be,’ the creation of the visible and invisible universe is represented as originating from an ‘all-offered’ sacrifice ® (yag#a) in which the Purusha himself forms the offering-material (havis), or, as one might<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">2</a></sup><sup id="fnref:p12-2"><a class="footnote-ref" href="#fn:p12-2">3</a></sup> say, the victim. In this primeval—or rather timeless, because ever-proceeding—sacrifice, Time itself, in the shape of its unit, the’Vear, is made to take its part, inasmuch as the three seasons, spring, summer, and autumn, of which 1t consists, constitute the ghee, the offering-fuel, and the oblation respectively. These speculations may be said to have formed the foundation on which the theory of the sacrifice, as propounded in the Brahmawas, has been reared. Pragapati, who here takes the place of the Purusha, the world-man, or all-embracing Personality, is offered up anew in every sacrifice; and inasmuch as the very dismemberment of ‘the Lord of Creatures, which took place at that archetypal sacrifice, was in itself the creation of the universe, so every sacrifice is also a repetition of that first creative act. Thus the periodical sacrifice 1s nothing else than a microcosmic representation of the ever-proceeding destruction and renewal of all cosmic life and matter. The theologians of the Brahmazas go, however, an important step further by identifying the performer, or patron, of the sacrifice—the Sacrificer—with Pragapati; and it is this identification which may perhaps furnish us with a clue to the reason why the authors of the Brahmazas came to fix upon ‘ Pragdpati’ as the name of the supreme spirit. The name ‘ Lord of Creatures’ is, no doubt, in itself a perfectly appropriate one for the author of all creation and generation; but seeing that the peculiar doctrine of the Purusha-sikta imparted such a decisive direction to subsequent dogmatic speculation, it might seem rather strange that the name there chosen to designate the supreme being should have been diScarded, only to be employed occasionally, and then mostly with a somewhat different application’. On the other hand, the term ‘Pragdpati’ was manifestly a<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">4</a></sup> singularly convenient one for the identification of the Sacrificer with the supreme ‘Lord of Creatures’ , for, doubtless, men who could afford to have gteat and costly sacrifices, such as those of the Srauta ceremonial, performed for them—if they were not themselves Brahmans, in which case the term might not be inappropriate either—would almost invariably be ‘ Lords of Creatures,’ i.e. rulers of men and possessors of cattle, whether they were mighty kings, or petty rulers, or landed proprietors, or chiefs of clans. It may be remarked, in this respect, that there is in the language of the Brahmazas a constant play on the word ‘piaga’ (progenies), which in one place means ‘creature’ in general, whilst in another it has the sense of ‘people, subjects,’ and in yet another the even more restricted one of ‘ offspring or family.’ How far this identification of the human Sacrificer with the divine Pragdpati goes back, and whether, when first adopted, 1t was applied at once to the whole of the sacrificial system, or whether it rather originated with a certain restricted group of ritualists in connection with some limited portion of the ceremonial such as the Agni#ayana, and became subsequently pait and parcel of the sacrificial theory, it would probably not be easy to determine. As regards the symbolic connection of the Sacrificer himself with the sacrifice, there can at any rate be no doubt that it was an essential and an intimate one from the very beginning of the sacrificial practice. When a man offers to the gods their favourite food, it is in order to please them and to gain some special object of his own,—either to make them strong and inclined for fighting his battles, and td secure their help for some undertaking of his or against some danger by which he is threatened ; or to deprecate their wrath at some offence he knows or fancies he has committed against them; or to thank them for past favours, with an eye, it may be, to new and still greater favours to come. Gradually, however, the connection becomes a subtler and more mystic ong; the notion of substitution enters into the sacrifice: it is in lieu of his own self that man makes the offering. This notion is a familiar one to the theologians of the Brahmazas, either in the sense that the oblation is sent up to the gods in order to prepare the why for the Sacrificer, and secure a place for him in heaven; or in the sense that along with the burnt-offering the human body of the Sacrificer is mystically consumed, and a new, divine body prepared to serve him in the celestial abodes Intimately connected with this latter notion we find another, introduced rather vaguely, which makes the sacrifice a mystic union in which the Sacrificer generates from out of the Vedi (f.), or altar-ground, his future, divine self. In this respéct Agni, the offering-fire, also appears as the mate of Vedi!; but it will be seen that Agni himself is but another form of the divine and the human Pragapati. With the introduction of the Pragapati theory into the sacrificial metaphysics, theological speculation takes a higher flight, developing features not unlike, in some respects, to those of Gnostic philosophy. From a mere act of piety, and of practical, if mystic, significance to the person, or persons, immediately concerned, the sacrifice—in the esoteric view of the metaphysician, at least—becomes an event of cosmic significance. By offering up his own self in sacrifice, Pragdpati becomes dismembered ; and all those separated limbs and faculties of his come to form the universe,—all that exists, from the gods and Asuras (the children of Father Pragdpati) down to the worm, the blade of grass, and the smallest, particle of inert matter It requires a new, and ever new, sacrifice to build the dismembered Lord of Creatures up again, and restore him so as to enable him to offer himself up again and again, and renew the universe, and thus keep up the uninterrupted revolution of time and matter. The idea of the dismembered Pragdpati, and of this or that sacrificial act being required to complete and replenish him, occurs throughout the lucubrations of the Bidhmavas, but in the exposition of the ordinary forms of sacrifice, this element can hardly be considered as<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">5</a></sup> one of vital impoitance ; whilst in the AgniZayana, on the contrary, it is of the very essence of the whole performance. Indeed, if seems to me by no means utllikely that the Purusha-Pragdpati dogma was first practically developed in connection with the ceremony of the Fire-altar4, and that, along with the admission of the latter into the regular sacrificial ceremonial, it was worked into the sacrificial theory generally. In the Agnizayana section (KAndas VI-X), as has already been stated 2, SAndilya is referred to as the chief authority in doctrinal matters, whilst in the remaining portions of the Brahmawa, that place of honour is assigned to Vag#iavalkya. Now, it may be worthy of notice, in connection with this question of the Pragapati dogma, that in the list of successive teachers * appended to the Agnifayana section, the transmission of the sacrificial science—or rather of the science of the Fire-altar, for the list can only 1efer to that section—is traced from SAndilya upwards to Tura Kavasheya, who is stated to have received it from Pragdpati; the Lord of Creatures, on his part, having received it from the (impersonal) Brahman Does not this look almost like a distinct avowal of Sadilya and his spiritual predecessors being answerable for having introduced the doctrine of the identity of PragApati and the sacrifice into the sacrificial philosophy? If such be the case, the adaptation of this theory to the dogmatic explanation of the other parts of the ceremonial, as far as the Satapatha-Biahmaza is concerned, might be supposed to have been carried out about the time of Samgivi-putra, when the union of the two lines of teachers seems to have taken place*. But seeing that the tenth Kanda, talled the Mystery, or secret doctrine, of the Fire-altar, was apparently not at first included in the sacrificial canon of the Vaga-<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">6</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">7</a></sup> saneyins', the mystic speculations in which that section so freely indulges would seem to have been left apart from the regular canon, along with other floating material which was not considered suitable for practical purposes, or indispensable for an intelligent appreciation of the hidden import of the sacrificial rites. Once granted that the real purport of all sacrificial performances is the restoration of the dismembered Lord of Creatures, and the reconstruction of the All, it cannot be denied that, of all ceremonial observances, the building of the great Fire-altar was the one most admirably adapted for this grand symbolic purpose. The very magnitude of the structure ;—nay,.its practically illimitable extent ?, coupled with the immense number of single objectsmostly bricks of various kinds—of which it is composed, cannot but offer sufficiently favourable conditions for contriving what might fairly pass for a mintature representation of at least the visible universe. The very name ‘ Agni,’ by which the Fire-altar is invariably designated, indicates from the very outset an identification of cardinal importancethat of Pragdpati with Agni, the god of fire, and the sacrifice. It is a natural enough identification ; for, as Pragapati is the arch-sacrificer, so Agni is the divine sacrificer, the priest of the sacrifice. Hence the constantly occurring triad—Pragapati, Agni, and (the human) Sacrificer. The identity of the altar and the sacred fire which is ultimately to be placed thereon is throughout insisted upon. Side by side with the forming and baking of the bricks for the altar takes place the process of shaping and baking the fire-pan (ukha). ,During the year over which the building of the altar is spread, the sacred fire is carried about in the pan by the Sacrificer for a certain time each day. Inthe same way as the layers of the altar are arranged so as to represent earth, air, and heaven, so the fire-pan is fashioned in such a way as to be a miniature copy of the three worlds*. But, while this identity is never lost sight of, it is not an absolute<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">8</a></sup><sup id="fnref:p17-2"><a class="footnote-ref" href="#fn:p17-2">9</a></sup> one, but rather one which seems to hold good only for this special sacrificial performance. Though it may be that we have to look upon this identification as a seg‘ous attempt to raise Agni, the divine priest, to the position of a supreme deity, the creator of the universe, such a design seems nowhere to be expressed in clear and unmistakeable terms. Nor are the relations between the two deities always defined consistently. PragApati is Ae god above all other gods ; he 1s the thirty-fourth god, and includes all the gods (which Agni does likewise); he is the three worlds as well as the fourth world beyond them? Whilst, thus, he is the universe, Agni is the child of the universe, the {cosmic) waters being the womb from which he springs» Whence a lotus-leaf is placed at the bottcm of the fire-altar to represent the waters and the womb from which Agni- PragApati and the human Sacrificer are to be born. Agni is both the father and the son of Pragdpati ‘inasmuch as Pragdpati created Agni, he 1s Agni’s father ; and inasmuch as Agni restored him, Agni is his father®’ Yct the two are separate, for Pragapati covets Agni’s forms,—forms (such as fsana, the lord; Mahan Deva, the great god; Pasupati, the lord of beasts) which are indeed desnable enough for a supreme Lord of Creatures to possess, and which might well induce Pragapati to take up Agni within his own self. Though, in accordance with an older conception, Agni is still the light or regent of the earth, as Vayu, the wind, is that of the air, and the sun that of the heavens ; it is now explained that really these are but three forms of the one Agni,—that Agni’s splendour in heaven is Aditya, that in the air Vayu, and that on earth the (sacrificial) fire*+. When Pragdpati is dismembered, Agni takes unto himself the escaping fiery spirit of the god; and when he is set up again, Agni becomes the right arm, as Indra becomes the left one, of the Lord of Creatures Upon the whole, however, the peculiar relations between the two gods may perhaps be defined best in accordance with the</p>
+<p>1 IV, 6,1, 4. « 3 VI, 8, 2, 4-6</p>
+<p>3 VI, 1, 2, 26. * VI, 7, 4,4; VII, 1, 1, 22-23. passage already referred to :—Agni is created by Pragapati, and he subseqpently restores Pragdpati by giving up his own body (the fire-altar) to build up anew the difmembered Lord of Creatures, and by entering into him with his own fiery spirit,‘ whence, while being Pragdpati, they yet call him Agni.’ ° The shape adopted for the altar is that of some large bird—probably an eagle or a falcon—flying towards the east, the gate of heaven. Not that this is the form in which Pragapati is invariably conceived. On the contrary, he is frequently imagined in the form of a man, and symbolic features are often applied to him which could only fit, or would best fit,a human body. But, being the embodiment of all things, PragApati naturally possesses all forms ; whence the shape of a four-footed animal is likewise occasionally applied to the altar+. It was, doubtless, both traditional imagery and practical considerations which told in favour of the shape actually chosen. Pragdpati is the sacrifice and the food of the gods?; and Soma, the drink of immortality and at the same time the Moon, is zhe divine food or offering kar’ éfoxynv, the uttamam havis®, or paraméhuti*, or supreme oblation: hence Pragd4pati is Soma®. But Soma was brought down from heaven by the bird-shaped Gayatri; and the sacrifice itself is fashioned like a bird ®. In one passage ", certain authorities are referred to as making the altar (Agni) take the form of a bird in order to carry the Sacrificer to heaven; but the author himself there insists dogmatically on the traditional connection of the altar with Pragdpatj: that it was by assuming that form that the’ vital airs became Pragdpati®; and that in that<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">10</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">11</a></sup><sup id="fnref:p19-3"><a class="footnote-ref" href="#fn:p19-3">12</a></sup><sup id="fnref:p19-4"><a class="footnote-ref" href="#fn:p19-4">13</a></sup><sup id="fnref:p19-5"><a class="footnote-ref" href="#fn:p19-5">14</a></sup> form he created the gods who, on their part, became immortal by assuming the birdlike form—and apparently flying up fo heavén, which would seem to imply that the Sacrificer himself is to fly up to heaven in form of the bird-shaped altar, there to become immortal. It is not, however, only with the Moon, amongst heayenly luminaries, that Pragdpati is identified, but also with the Sun; for the latter, as we have seen, is but one of the three forms of Agni, and the fire on the great altar is itself the Sun!; whilst the notion of the sun being fashioned like a bird flying through space is not an unfamiliar one to the poets of the Vedic age. More familiar, however, to the authors of the Bréhmamas, as it 1s more in keeping with the mystic origin of Pragdpati, is the identification of the latter, not with the solar o1b itself, but with the man (purusha) in the sun, the real shedder of light and life. This gold man plays an important part in the speculations of the Agnirahasya ®, where he 1s represented as identical with the man (purusha) in the (right) eye—the individualised Purusha, as it were, whilst his counterpart in the Fire-altar is the solid gold man (purusha) laid down, below the centre of the first layer, on a gold plate, representing the sun, lying itself on the lotus-leaf already referred to as the womb whence Agni springs. And this gold man in the altar, then, is no other than Agni-Pragdpati and the Sacrificer. above him—in the first, third, and fifth layers—lie the three naturally-perforated bricks, representing the three worlds through which he will have to pass on his way to the fourth, invisible, world, the realm of immortal life We thus meet here again with the hallowed, old name of the Lord of Being, only to be made use of for new mystic combinations. As the personified totality of all being, Pragdpati, however, not only represents the phenomena and aspects of space, but also those of time,—he is Father Time. But just as, in the material process of building up the Fire-altar, the infinite dimensions of space require to be reduced to or the Purusha, tle latter being, on the contrary, imagined in the form of a gigantic man. 1 VI, 1, 2, 203 3, 1, Is. 2X, 5, 2, 1 seqq finite proportions, so, in regard to time, the year, as the lowest complete revolution of time, is taken to represent the Lord of Creation :—he is Father Year ; ancaccordingly Agni, the Fire-altar, takes a full year to complete. And, in the same way, Agni, the sacrificial fire, from the time of his being generated in the fire-pan, as the womb, requires to be carried about by the Sacrificer for a whole year, to be matured by him before the child Agni can be born and placed on the Fire-altar. The reason why the Sacrificer must do so is, of course, that Agni, being the child of the universe—that is of Pragapati and the Sacrificer,—the latter, at the’time when the fire is kindled in the fire-pan, has, as it were, to take Agni Within his own self}, and has afterwards to produce him from out of his own self when mature. But whilst, in regard to Agni-PragApati, the year during which the altar is erected represents the infinitude of time, to the mortal Sacrificer it will not be so until he shall have departed this life; and, as a rule, he would probably not be anxious there and then to end his earthly career. Nor is such an effort of renunciation demanded of him, but, on the contrary, the sacrificial theory holds out to the pious performer of this holy ceremony the prospect of his living up to the full extent of the perfect man’s life,a hundred years ; this term of years being thus recognised as another unit of time, so to speak, viz. that of a complete lifetime. Yet, be it sooner or be it later, the life of every creature comes to an end; and since time works its havoc on all material existence, and carries off generation after generation, the Supreme Lord of generation, Father Time, as he is the giver of all life, so he is likewise that ender of all things—Death. And so the Sacrificer, as the human counterpart of the Lord of Creatures, with the end of his present life, becomes himself Death,—Death ceases to have power over him, and he is for ever removed from the life of material existence, trouble, and illusion, to the realms of light and everlasting bliss.</p>
+<p>1 VIL, 4, 11 And here we get the Supreme Lord in his last aspect; nay, his one true and real aspect, in which the Sacrificer will himself come to share,—that of pure intellectuality, pure spirituality—he is Mind. such is the ultimate source of being, the one Self, the Purusha, the Brahman. The author of the Mystery of Agni attempts to reveal the process of evolution by which this one true Self, through sacrifice carried on by means of the Arka-fires of his own innate fervour and devotion, comes to manifest himself in the material universe; and—as the sum total of the wisdom of SAzdilya—he urges upon the searcher after truth to meditate on that Self, made up of intelligence, and endowed with a body of spirit, a fofm of light, and an etherial nature,.. . holding sway over all the regions and pervading this All, being itself speechless and devoid of mental affects ;—and bids him believe that ‘even as a grain of 1ice, or the smallest granule of millet, so is the golden Purusha in the heart; even as a smokeless light, it is greater than the sky, greater than the ether, greater than the earth, greater than all existing things ; that Self of the spirit is my Self: on passing away from hence I shall obtain that Self. And, verily, whosoever has this trust, for him there 1s no uncertainty.’ As the practical application of the Agni-Prag4pati mystery to the sacrificial ritual consists mainly in the erection of the Fire-altar and the ceremonies connected with the fire-pan, which fell almost entirely within the province of the Adhvaryu priest, it is naturally in his text-books, in the Yagur-veda, that the mystic theory has become fully elaborated. Yet, though the two other classes of priests, the Hotris and Udgatrzs!, take, upon the whole, a comparatively subsidiary part in the year’s performance symbolising the reconstruction of the Lord of Creatures, they have found another solemn opportunity, subsequently to the completion of the Fire-altar, for making up for any<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">15</a></sup> shortcomings in this respect, viz. the Mah4vrata, or Great Rite. The brick Sltar, when complete, might apparently be used at once for any kind of Soma-sacrifice'; but whether, if this were to be merely a one-day performance, it might be made a Mahavrata day (in which case it must be an Agnishfoma), seems somewhat doubtful? As a rule, however, at any rate, the Mahavrata was performed in connection, not with an ekdha or ahina, but with a sacrificial session (sattra) ; and since sacrificial sessions, it would seem, could only be undertaken by Brahmans who would at the same time be the Sacrificers—or rather Grzhapatis (masters of the house or householders) as the Sattrins are calledand their own officiating priests, the Mahavrata would thus generally, if not invariably, be reserved for Brahmans *% Indeed, in our Brahmavza (IX, 5, 2, 12-13) the rule is laid down that no one may officiate for another person at the Agnikayana, the Mah4vrata (sAman), and the Mahad Uktham; and dire consequences are predicted in the case of any one who does so ,—‘ for, indeed, these (rites) are his divine, immortal body; and he who performs them for another person, makes over to another his divine body, and a withered trunk is all that remains.’ And, though other authorities are then referred to who merely prescribe, as a penance for those who have officiated at these ceremonies for others, that they should either perform them for themselves or cause others to perform them again, the author<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">16</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">17</a></sup><sup id="fnref:p23-3"><a class="footnote-ref" href="#fn:p23-3">18</a></sup> adheres to his opinion that there is no atonement for such an offence. There can be no doubt, however, that the Agniayana, at any rate, was not restricted to the Brahmazical order!; and this passage, if it does not merely record a former sacrificial practice, has probably to be understood in the sense that one must not officiate for another at an Agnifayana which is to be followed by a Soma-sacrifice with the Mahavrata. Ifthe Sattra performed was one of the shortest kind, viz. a Dvadasdha, or twelve days’ performance—consisting of a Dasaratra, preceded and followed by an Atiratra—the Mahavrata was inserted, it would seem, between the Dasaratra and the final Atiratra. Usually, however, the Sattra, like the Agnizayana, lasted a full year; the favourite form being the ‘Gavam ayanam,’ arranged, in accordance with the progress of the sun, in two halves, an ascending and a descending one, divided by a central day, the Vishuvat. The Mah4vrata was performed on the last day but one of the year, the day before the final Atudtra, being itself preceded (as it was in the case of the Dvadasdha) by a Dasaratra, or ten days’ performance. Now, the chief feature of the Mah4vrata day is the chanting,—in connection with a special cup of Somajuice, the Mahavratiya-graha—of the Mahavrata-saman %, as the Hotrz’s Przshzha-stotra at the midday service ; this chant being followed by the recitation of the Mahad Uktham®, or Great Litany, by the Hotvz. The special feature, however, of these two ceremonies, which recalls the mystic Agni-Pragapati doctrine, is the supposed birdlike form of both the chant and the litany. The Lord of Creatures, as the embodiment of all things, also represents the ‘tray? vidya,’ or sacred threefold science, the Veda Accordingly, the Stomas (hymn-forms) of the single SAmans (chanted<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">19</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">20</a></sup> verses) composing the Stotra or hymn of praise (the Mahavrata-s4man), on the one hand, and the verses and metres of the recited litany, on the other, are eo arranged and explained as to make up the different parts of a bird’s body. It need scarcely be remarked that, whilst in the case of the altar the task of bringing out at least a rough resemblance to a flying bird offered no great difficulties, it is altogether beyond the capabilities of vocal performances such as the chant and the recitation of hymns and detached verses. But the very fact that this symbolism is only a matter of definition and make-believe, makes it all the more characteristic of the great hold which the PragApati theory had gained upon the sacerdotal mind The question as to whether these compositions themselves might seem to show any signs of comparatively recent introduction of this symbolism requires further investigation before it can be answered. Of the Mahdvrata-siman we have virtually a single version, with only indications of certain substitutions which may be made in the choice of texts and tunes; the parts of the bird’s body represented by the single Samans being in the order—head, right wing, left wing, tail, and trunk. Of the Mahad Uktham, on the other hand, we possess two different versions, those of the Aitareya and the Sankhdyana schools of AXzg-veda theologians. Both of them start with the hymns representing the trunk of the bird; but otherwise there is so marked a difference between them, both as to arrangement and the choice of verses and hymns, that it seems pretty clear that, whilst there must have existed already a certain traditional form of the litany when these two schools separated, it was not yet of a sufficiently settled character to prevent such serious discrepancies to arise as those exhibited by the two rituals. This point being, however, of too technical a nature to be entered upon in this place, its further investigation must be reserved for some other opportunity.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0026.jpg" alt="Page 26 of the scan: a picture, a plate or a page with little text." loading="lazy" width="698" height="910">
+<figcaption><strong>Scan page 26.</strong> Page 26 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 11–26 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Satapatha-Brahmana:_According_to_the_Text_o.../nid=3071015">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p11-1">
+<p>See part 1, introduction, p xxx1 °&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-1">
+<p>Cf, Rig-veda X, 22, 2..&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-2">
+<p>That 1s to say, a sacrifice at which not only portions of the sacniicial dish, or the victim, are offered up to the deities, but where every single part of it 1s offered,&#160;<a class="footnote-backref" href="#fnref:p12-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>Tn its original sense it occurs at the beginning of the Agniayana section, VI, I, 1, 2-4, mm connection with what might almost be regarded as an exposition of the Purusha-sikta The seven original purushas out of which the Purnsha comes to be compacted, aie apparently intended to account for the existence of the seven Azshis (explained m the Brahmawas aserepreSentmg the vital airs) prior to the creation of the one Purusha It would seem that they themselves previously composed the as yet uncorporeal Purusha&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>See I, 2, 3, 13-16 From the woman Vedi (otherwise representing the earth) creatures generally are produced , ef III, 5, 1, 11.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>VI, 2, 2, 21, ‘This performance (of the Agniéayana) assuredly belongs to Pragapati, for 1t 1s Prag@pati he undertakes (to construct) by this performance.’ ? Part 1, introduction, p. xxx1.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>For.this Vamisa, as well as that appended to the last book of the Brahmana, see ibid p. xxkin, aote I “Ibid. p xxxiv, Max Muller, History of Ancient Sanskrit Literature, P 437.&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>Tbid. p xxxn. 2 See X, 2, 3, 17-18; 2, 4, Iaseqd 5 4a 3p 5-8.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-2">
+<p>VI, 5, 2, 1 seq; VII, 1, 2, 7-9&#160;<a class="footnote-backref" href="#fnref:p17-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>See, for instance, [Skt.] 1, 4, 3. 2°V,1, 1, 2.&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>Reg-veda IX, 107, 1. * Sat Br VI, 6, 3,7&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-3">
+<p>See, for instance, VI, 2, 2,16, X, 4, 2, I.&#160;<a class="footnote-backref" href="#fnref:p19-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-4">
+<p>IV, 1, 2, 25. 7 VI, 1, 2, 36; cf XI, 4, 1, 16&#160;<a class="footnote-backref" href="#fnref:p19-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-5">
+<p>This can only refer to the cosmological statement at the beginning of the same Kazda, where the seven /zshis, or vital airs, are said to have combined to form the bird-shaped Purusha or Praga&amp;pati. Though nothing is said there of their having themselves been shaped like birds, this might perhaps be inferred from the use of the term ‘ purusha’ with reference to them. In the Purusha-sikta nothing whatever 1s said of a birdlike foim, either in regard to the Rzshis,</p>
+<p>e . ho&#160;<a class="footnote-backref" href="#fnref:p19-5" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>They take part, however, in such ceremonies as the doing homage to the completed Fire-altar by means of the Pammads; cf. p 288, note 2 of this volume.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Our Brahmawa, X, 2, 5, 16, says that, if a man cannot press Soma for a year, he should perform the Visvagit Atiratra with all the [Skt.] and at that performance he should give away all his property. These, however, were doubtless by no means the only alternatives&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>See, however, Sayava on Aut Ar. V, 1,1, 1, where it 1s distinctly stated that the Mahavrata may either be performed as an Ekéha, or as part of either an Ahina, or a Sattra.—Katyayana, XVI, 1, 2, lays down the rule that (though the building of an altar 1s not a necessary condition for the performance of a Soma-sacrifice) it 1s indispensable in the case of a Soma-sacrifice performed with the Mahavrata.&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-3">
+<p>That is to say, as Sacrificers Persons of other castes of course took part in the proceedings of this day. In the various accounts of these proceedings, no alternative ceremonies seem anywhere referred to im case the Sacnificers themselves belong to different castes&#160;<a class="footnote-backref" href="#fnref:p23-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>See, for instance, Sat. Br. VI, 6, 3, 12-15, where duections are given as to certain alternatives of performance at the mutiation ceremony im case the Sacrificer is either a Kshatriya, ora Purohita, or any other person The ceremonies connected with the consecration of the Sacrificer (IX, 3, 4, 1 seqq.) point chiefly to 2 king.. ? See p 282, note 5 of the present volume.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>See notes to pp 110-113 of this volume.&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="eighth-kanda.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. EIGHTH KANDA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. EIGHTH KANDA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,846 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-3047203-text/virtue.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="explanatory-notes.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. VIRTUE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-virtue" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. VIRTUE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Kural (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-kural.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED KURAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translators-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATOR’S PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. VIRTUE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="virtue.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. VIRTUE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-virtue" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 VIRTUE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="explanatory-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+EXPLANATORY NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="system-of-transliteration-and-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+SYSTEM OF TRANSLITERATION AND PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-virtue" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 VIRTUE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-virtue">Chapter 1: VIRTUE<a class="headerlink" href="#chapter-1-virtue" title="Permanent link">&para;</a></h1>
+<h2 id="11-virtue">1.1 VIRTUE<a class="headerlink" href="#11-virtue" title="Permanent link">&para;</a></h2>
+<p>1. IN PRAISE oF Gop 1. As letters all are based on ‘A’,</p>
+<p>The world is based on God—the First. 2. What use is lore, if the learnéd will not bow</p>
+<p>Before the feet of Him—the All-wise One? 3. They’ll live for ever in the land above,</p>
+<p>Who cling to Him that bides in lotus-hearts. 4. Trouble shall never come to those</p>
+<p>Who cling to the desireless One. 5. The twain dark deeds shall ne’er be theirs,</p>
+<p>Who give the Lord His rightful praise. 6. Forever shall they live, who firmly stand</p>
+<p>In the true path of Him who’s Victor o’er the senses five. 7. Except by clinging to that Peerless One,</p>
+<p>’*Tis hard mind’s sorrow to dispel. 8. "Tis hard to swim this world’s wide sea,</p>
+<p>Unless we cling to Him,—Ocean of grace and good. 9. The head that bows not to our God Supreme</p>
+<p>Is useless as a senseless sense. 10. Who then can swim this mighty sea of births ?</p>
+<p>Not they who cling not to our Sovereign’s feet. iV.B.—Notes on the various stanzas will be found on pp. 69-107.</p>
+<p>2. Tue RAIn-cLoup’s EXCELLENCE 1. When rain comes right, the world goes on;</p>
+<p>"Tis fitting then to call it ‘heavenly food.’</p>
+<p>Rain makes good food for men;</p>
+<p>Itself is food for hungry men.</p>
+<p>Should the clouds deceive this sea-girt world,</p>
+<p>Hunger and thirst will ramp and rage.</p>
+<p>The ploughman cannot ply his plough</p>
+<p>Should the monsoon’s abundance fail.</p>
+<p>’Tis lack of rain that ruins all;</p>
+<p>And the rain’s help that lifts the ruined up.</p>
+<p>If from the sky rain-drops ne’er fall,</p>
+<p>Fresh blades of grass will ne’er be seen.</p>
+<p>E’en the wide ocean’s wealth will fail,</p>
+<p>If bulging cloud-banks pour not down again.</p>
+<p>Worship and festival will fail the gods,</p>
+<p>Should heaven’s rain dry up for men.</p>
+<p>Both poor and gods will lose their gifts,</p>
+<p>Should heaven fail to pour its gifts on men.</p>
+<p>If water fails, the world is lost;</p>
+<p>E’en virtue, if rain fails, is lost for all.</p>
+<p>3. THE GREATNESS OF ASCETICS 1. ’Tis the aim of holy scripture to reveal</p>
+<p>The greatness of those men who all have left for</p>
+<p>Virtue’s sake. 2. To tell their greatness who have left their all</p>
+<p>Is just like counting up the whole world’s dead. 3. Their greatness shines throughout the world,</p>
+<p>Who know both states, and Virtue here have donned. 4.3 He, in the best of states, a seed will be,</p>
+<p>Who rules the senses five with firmness’ goad. 5. Indra himself, heaven’s king, is witness sure</p>
+<p>To the might of him who senses five subdues. 6. Hard things the great will always do;</p>
+<p>Hard things the mean can never do. He holds the world in fief, Who knows the measure of the senses five. The greatness of the men of certain speech</p>
+<p>On earth by hidden word is shown. E’en for a moment, it is hard to check the wrath</p>
+<p>Of those who’ve climbed the mount of saintliness. The learned say that saints alone are Brahmans true,</p>
+<p>For they behave as clothed in grace to every living thing.</p>
+<p>4. THE MIGHT OF VIRTUE Than Virtue true what greater good is there for men?</p>
+<p>It gives eternal bliss and temporal wealth. Than Virtue, greater good doth not exist;</p>
+<p>No greater ill than this to lose. By every means, in every way you can,</p>
+<p>With ne’er a halt, live virtuously. Be pure in mind, for that true Virtue is;</p>
+<p>All else is merely sound and sham. Envy, greed, anger, bitter words—these four Avoiding, and then pressing on, is Virtue true. Say not: ‘We'll see another day,’ but practise Virtue now;</p>
+<p>*Twill be in dying day undying help. There is no need to say; ‘ Here’s Virtue’s path’;</p>
+<p>Just see the palkz-bearer, and its rider too. If wasting ne’er a single day, a man does good,</p>
+<p>"Twill be a stone that blocks the path of endless births. That only which doth spring from good is joy; All else is merely pain and shame. Only the good is fit to do; The bad is ever fit to shun.</p>
+<p>DOMESTIC VIRTUE</p>
+<p>5. HOME-LIFE He lives home-life who stands in Virtue’s path, And helps the orders three in their good paths. He lives true home-life who’s a help To the lost, the poor and to the dead. Pitris, gods, kin, one’s guests and self— To serve these five is duty chief. Ne’er shall be Jack of offspring in his house, Who fearing ill, gives ere he enjoys. If in the home true love and Virtue dwell, Home-life is full of grace and fruit. If home-life’s lived always in Virtue’s way, What good is there in leaving house and home? He, who lives home-life worthily, Shall first among all strivers be. Home-life, that helps the saints and swerves from</p>
+<p>Virtue ne’er,</p>
+<p>Endures more trials than lonely hermit-life. Home-life itself is Virtue’s way; The other, too, is good, if men no fault can find. He, who lives home-life worthily on earth, Will win a place ’mong gods who dwell in heaven.</p>
+<p>6. THE WortH or Homr’s HELPMEET She is true helpmeet of the home, who having homely worth, Spendeth within her husband’s means. If homely worth be lacking in the wife, Whatever worth there be, no home-life can be there, If she be worthy, what doth ever lack ? If she be worthless, then what else remains ? YHOH “fA “2A 49 0704 ATINVd GNV YSCIOHSSAOH TINKVL TYNAN V What is more precious than the wife, If rugged strength of chastity be hers? She who, on waking, bows before her spouse and before no other god, May ask for rain, and rain it will. She is true wife who, guarding self and cherishing her spouse,; With tireless goodness their good name unsullied holds. What is the use of prison’s ward for wife? Her ward of chastity is chief. If wives their husbands cherish well, They shall find glory in the world of gods. They cannot walk with lion-hearted pride,; Whose wives guard not their name ’fore mocking eyes. A man’s good fortune is his wife’s own worth; Its ornaments his good children are.</p>
+<p>7. THE Girt oF CHILDREN Mong all the prizes that men win, there’s none so fine As children that have knowledge surely won. The evils of the seven births shall ne’er touch those Who've upright children, living blameless lives. “Here is our wealth,’ the wise say of their bairns: For through their deeds true wealth will surely come. Gruel that children’s little hands have stirred Is sweeter far than nectar of the gods. To stroke the children’s limbs is sweet to hand; To hear their words is sweetest music to the ear. ‘The flute is sweet, the lute is sweet,’ say those Who’ve never heard the pretty prattle of their little ones. To make him first in the assembly of the wise</p>
+<p>Is all a father for his son can do. To all upon this earth, that children wisdom win</p>
+<p>More precious is than e’en their very selves. The mother, who has heard her son called ‘ great,’ Gains greater joy than even at his birth. To live that men will ask, ‘What penance did his father do ??— This is the greatest help that son can render to his sire.</p>
+<p>8. LovE Is there a bolt that can avail to shut up love?</p>
+<p>The trickling tears of loving eyes would tell it out. All for themselves the loveless spend;</p>
+<p>The loving e’en their bones for others give. The link of soul and body, say the wise,</p>
+<p>Is but the fruit of man’s own link with love. Love doth the trait of tenderness beget;</p>
+<p>That, too, begets true friendship’s priceless worth. The bliss of earth and heav’n the blesséd gain,</p>
+<p>The learnéd say, is rooted in a loving life. The foolish say, ‘Love helps the good alone’; But surely ’tis a help gainst evil too. As the sun’s heat burns up all boneless things, So Virtue doth burn up all loveless things. To live the home-life with a loveless heart</p>
+<p>Is like a withered tree flowering in barren sand. To those who lack the inward means of love What use is there in any outward means? The living soul subsists in love; The loveless are but skin and bone.<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">1</a></sup></p>
+<p>9. CARING FOR THE GUEST The wealth and joy of home-life have one aim:</p>
+<p>To cherish guests and show them kindnesses. To eat oneself while stranger waits without</p>
+<p>Makes e’en immortal nectar undesired. Who daily cherisheth the coming guest</p>
+<p>Shall ne’er by want or woe be hard oppressed. Lakshmi with joyful heart will dwell with him</p>
+<p>Who with a cheerful mien his guest receives. What need is there that he should sow his field,</p>
+<p>Who welcomes guests and eats but what remains ? He’ll be a welcome guest to gods on high,</p>
+<p>Who speeds the parting guest, and coming guest awaits. There is no measure for the fruit of kindliness:</p>
+<p>The guest’s own worth—this is its measure true. ‘We've cherished wealth, but now are helpless left, —</p>
+<p>So say</p>
+<p>Those who’ve not yet begun to cherish guests. The crass stupidity that will not cherish guests</p>
+<p>Is poverty in wealth; ‘tis only found in fools. As in the very smelling fades the anicham flower,</p>
+<p>So at a changing glance the guest’s heart sinks.</p>
+<p>10. KinpLy SPEECH Kind speech is love-filled, guile-free speech The speech of those who've seen the Real. Better than giving with a willing mind Is giving with a cheery smile and kindly word. With smiling face and kindly look kind words to say, If from the heart they come, is Virtue real. Humility and kindly speech are jewels rare; All else are baubles of no worth. Evil will fade and good will grow in him, Who seeking good, speaks kindly words, Kind speech, from meanness free, will bring great joy, Both in this life and in the life beyond. Why does a man speak bitter words, When he has seen the joy that kind words give? To use harsh words when kind words are at hand, Is picking unripe fruit where ripe fruit hangs.</p>
+<p>11. GRATITUDE E’en heav’n and earth avail not to repay The good that’s done spontaneously. . A kind deed done in time of need, though small, Is of more value than the world itself. Though kindly deed be small as millet seed, The wise will think it large as palm-tree nut. A kind deed is not measured by the deed itself; But by the worth of those to whom it’s done. Those who in trouble helped you, ne’er forsake; And ne’er forget the friendship of the pure. E’er to forget a kind deed done is bad; But to forget an ill at once is good. For him who’s killed all good, escape may be;</p>
+<p>But none for him who’s killed a kindness done.</p>
+<p>12. FAIRNESS Fairness to all is good supreme:</p>
+<p>To friends, foes, fellows, acting fair. Give up the wealth that’s gained by unfair means,</p>
+<p>Though it may bring you good alone. Both loss and gain must surely come to all:</p>
+<p>An unwarped mind the wise man’s jewel is. As scales that, even poised, do weigh aright, Unbending fairness wise men’s jewel is. Fairness means freedom from all crooked speech,</p>
+<p>If the mind, too, is free from crookedness. To guard the things of others as their own— This is good trade for those who traders are.</p>
+<p>13. SELF-CONTROL Right self-control will lead a man to heaven; The lack of it will lead to darkest night. . Guard self-control as treasure rare;</p>
+<p>"Tis wealth supreme to everyone. "Tis good for all to have humility;</p>
+<p>But unto wealthy men ’tis riches rare. Whatever else is uncontrolled, control the tongue;</p>
+<p>Or you will come to grief in many a faulty word. The sore that’s made by fire will heal again; Not so the wound that by the tongue is made.</p>
+<p>14. Ricut Conpuctr Right conduct to true greatness leads; It should be held more dear than life itself. Guard well thy conduct ; study as thou wilt, A better help thou canst not find. The strong-souled men will ne’er in conduct fail: They know too well the ills that failure brings. Good conduct—this the seed of goodness is; An evil life is cause of endless ills. Who've not the art of noble living learnt, Though much they’ve learnt, are still unlearnéd men.</p>
+<p>16. FoRBEARANCE As earth bears up the men who pierce her sore, To bear with our revilers, chief of virtues is. Forgive always the ills that others do; But to forget them—this is nobler still. To turn away a guest is poorest poverty;</p>
+<p>But he who bears with fools shows mightiest might. If you nobility would have for aye, Keep on forbearing day by day. The overbearing taste their joy but for a day; The forbearing shall have praise till world shall end. Though others ill may do, ’tis better far</p>
+<p>On their behalf to suffer, to no one doing ill. By their own forbearance let men o’ercome those Who, in their pride, have wrought them grievous ill. Who, willingly, can hunger bear are truly great;</p>
+<p>But yet less great than those who freely bear men’s unkind words.</p>
+<p>17. FREEDOM FROM ENvVy Envy alone is ill enough to envious men; Though they escape their foes, ‘twill surely ruin bring. Lakshmi herself the envious cannot bear;</p>
+<p>She’ll show him to her sister sinister and go. . The wealth of envious-minded men</p>
+<p>And ruin of the righteous, should be pondered well. Never have envious men true greatness reached,</p>
+<p>Nor have the envy-free failed greatness to attain.</p>
+<p>19. FREEDOM FROM BACK-BITING Tis sin to murder Virtue and do vicious deeds;</p>
+<p>But greater sin to smile deceitfully and slander men. The emptiness of that man’s heart, who Virtue prates,</p>
+<p>Is shown by his foul slander, made behind another’s back. 9. Surely for Virtue’s sake alone doth earth bear up the weight</p>
+<p>Of men who foully slander fellow-men behind their back. 10. If each one saw fzs faults, as those of foes,</p>
+<p>Would any ill befall the human race ?</p>
+<p>20. REFRAINING FROM VAIN SPEECH 6. Call him not ‘man’ who makes display of useless words:</p>
+<p>Call him but ‘ chaff of humankind.’</p>
+<p>21. Dreap oF Evit DEEDS 2. Ill deeds give rise to ills alone;</p>
+<p>Ill deeds then must be feared far more than fire. 4. Plan not another’s ruin, e’en in forgetful mood;</p>
+<p>Or Virtue will herself the planner’s ruin plan. 7. Men may escape scot-free from every foe;</p>
+<p>But ill deeds’ wrath will dog the steps and slay at last.</p>
+<p>22. BENEFICENCE 1. True charity ne’er seeks return;</p>
+<p>To rain-cloud what return can men e’er make? 2. Wealth won by toil, ’mong worthy folk,</p>
+<p>Is meant for doing good. 5. The wise man’s wealth, if he doth care for men,</p>
+<p>Is like o’erflowing waters of the village tank. 7. The wealth of generous souls is like the tree</p>
+<p>That healing balm distils for every ill. 10. E’en should beneficence to ruin lead,</p>
+<p>’Tis well worth while to sell oneself for that.</p>
+<p>23. CHARITY 5. The strong man’s strength in hunger’s conquest lies;</p>
+<p>But greater still the strength that others’ hunger stays. 8. The joy of charity how can the hard-eyed know ?</p>
+<p>They only hoard their wealth and lose it all. 9, Th’ enjoyment of one’s hoarded wealth alone</p>
+<p>Than begging surely is more bitter far. 10. ’Tis said that nought more bitter is than Death;</p>
+<p>But if one cannot give, e’en Death is sweet.</p>
+<p>ASCETIC VIRTUE</p>
+<p>25. KINDLINESS 1. The wealth of kindliness is wealth indeed:</p>
+<p>For even vicious men have worldly wealth. 2. Walk the good way, consider and be kind;</p>
+<p>Though many ways you study, this your aid will be. 3. There is no dark and dismal hell ordained</p>
+<p>For those whose heart is full of kindliness. 7. Yon world’s joy is not for those who kindness lack,</p>
+<p>As this world’s joy is not for those who riches lack. 8. Those lacking wealth one day may prosperous be:</p>
+<p>Those lacking kindness for ever will lack all. 9. Ponder the charity of those who kindness lack:</p>
+<p>"Tis like Truth’s vision seen by muddled minds.</p>
+<p>26. ABSTINENCE FROM FLESH-EATING 1. Howe’er can kindness rule that man,</p>
+<p>Who eateth other flesh to make his own increase ? 5. To keep from eating flesh is life’s stability;</p>
+<p>Hell ne’er will ope its mouth the flesh-eater to free.</p>
+<p>27. TAPAS OR AUSTERITIES 1. All pains to bear and then no pain to give to any life—</p>
+<p>This is in Tapas that which matters most. 7. As gold more brightly shines, when stronger burns the fire, So shine the saints more bright, when worse their troubles grow.</p>
+<p>28. INCONSISTENCY 1. The elements five within will surely laugh to scorn</p>
+<p>The evil covert walk of crafty-minded men. 3. The show of power of one, who has no power within,</p>
+<p>Is like a cow in tiger-skin, which quietly grazes on. 4. He who, when doing ill, hideth in saintly garb,</p>
+<p>Is like a fowler snaring birds, while lurking in the bush, 6. None crueller are than those, who are in heart no saints,</p>
+<p>Yet live in covert guise, in show of saintliness. 10. For shaven crown or matted hair there is no further need,</p>
+<p>If men will only shun what noble minds condemn.</p>
+<p>29. FREEDOM FROM FRAUD 2. Think not, ‘We will by fraud another’s riches steal’:</p>
+<p>For e’en to think of doing ill is sinfulness indeed. 3. As riches won by fraud grow quickly more and more,</p>
+<p>So will they, just like that, as swiftly come to nought.</p>
+<p>30. TRUTHFULNESS 1. What is it that men ‘truthfulness’ do call?</p>
+<p>*Tis speech that’s free from any taint of evil fruit. 2. E’en untruth may in truth’s own nature share,</p>
+<p>If faultless good it can produce. 3. Tell not a lie, e’en though your heart alone does know:</p>
+<p>Your very heart will burn you for that lie. 4. Who in his soul doth walk from falsehood free,</p>
+<p>Will live for ever in the souls of noble-minded men. Who speaketh forth the truth with all his heart,</p>
+<p>Is chief ’mong those who do both alms and tapas too. An outward purity by water’s aid is caused;</p>
+<p>But inward purity by truthfulness is shown. Not every kind of lamp is really a light:</p>
+<p>The lamp of Truth alone to wise men is the Light. Of all true things that we have ever known</p>
+<p>Not one with truthfulness can e’er compare.</p>
+<p>31. REFRAINING FROM ANGER Who curbs his wrath, when it has power, curbs it indeed; When power there’s none, what matters if he curbs or not? Both smile and joy it kills: What greater foe than wrath ? Curb well your wrath, if you would guard yourself; For wrath will ruin you, if you will curb it not. The fire of wrath, that burns up all that’s near, Will burn up, too, the pleasant bark of friendship rare.</p>
+<p>32. AHIMSA—REFRAINING FROM Hurt Tis the motto of the pure to no one to give pain, E’en though great glory-giving wealth they win. *Tis the motto of the pure to make no ill return, E’en though with malice men do ill to them. If you would punish those who’ve done you ill, Shame them by kindness in return. If others’ pains you cannot feel, just as your own, What good can ever come from knowledge gained ? Ne’er doing the least hurt to any with intent Is chief of all the virtues rare. If ere noonday you ill to others do, At e’en will ill itself unsought come unto you.</p>
+<p>34. IMPERMANENCE</p>
+<p>1. To think that things of time will last alway,</p>
+<p>Of follies all, the height of folly is.</p>
+<p>8. The bird forsakes its shell and flies away</p>
+<p>So fleeting is the bond of soul and flesh.</p>
+<p>9. Death is like sinking into sleep:</p>
+<p>Birth is like waking after sleep.</p>
+<p>35. RENUNCIATION 1. Whate’er, whate’er a man gives up,</p>
+<p>By that, by that he hath no further pain. 6. He who destroys this pride of ‘I’ and ‘mine,’</p>
+<p>Will gain sure entrance to the realm above the gods. 10. Hold fast to Him who needs no hold;</p>
+<p>Hold fast that Hold, and you'll be free from other hold.</p>
+<p>36. UNDERSTANDING THE TRUTH 2. Darkness departs and bliss results to those,</p>
+<p>Who, from delusion freed, have seen the vision pure. 3. Nearer indeed is heaven than earth to those,</p>
+<p>Who, freed from doubt, have realized the Truth. 4. Whate’er it be, whate’er its nature be,</p>
+<p>In that to see the Truth, is knowledge true. 8. Freed from the folly that leads us back to birth,</p>
+<p>To realize the Good supreme, is knowledge true. 9. Those clinging and destroying ills shall ne’er touch him</p>
+<p>Who the real Refuge knows and from all bonds lives free.</p>
+<p>37. FREEDOM FROM DESIRE 2. If aught you wish, then wish for birthlessness;</p>
+<p>That of itself will come, if wishlessness you wish. 3. There’s here no greater wealth than wishlessness;</p>
+<p>And there, too, nothing is to equal it. 4. For heaven itself is freedom from desire;</p>
+<p>And that will come from longing for the Truth. 5. Freed from desire, then only are we free;</p>
+<p>Others, though free from ills, are not entirely free.</p>
+<p>38. O_p KarMa 4. Twofold indeed does this world’s fashion seem;</p>
+<p>Each is to each unlike, the wealthy and the wise. 5. All good is turned to ill, when winning wealth,</p>
+<p>And ill to good, through tricks by Karma played. 10. What then is mightier than this Karma old?</p>
+<p>Though men contrive another thing, Za? steps before.</p>
+<p>PROPERTY</p>
+<p>KINGSHIP</p>
+<p>39. KINGLY EXCELLENCE 2. Courage, charity, wit and grit—these four</p>
+<p>Unfailing, the kingly nature make. 3. Alertness, wisdom and decisiveness—these three</p>
+<p>Should ne’er be lacking in rulers of the earth. 4, From Dharma’s path ne’er swerving, adharma to remove,</p>
+<p>With courage sure to keep one’s honour bright, is kingship true. 6. If easy of access the king be and from all harsh words free,</p>
+<p>Then all the world will sing high praises of his land. 7. The world will praise and will obey that king,</p>
+<p>Who, speaking kindly words, is able both to give and guard. 9. The world will surely rest under the aegis of that king,</p>
+<p>Whose nature ’tis to bear with bitter words.</p>
+<p>40. LEARNING 1, Learn well whate’er worth learning is;</p>
+<p>And having learnt, live worthily. 5. As beggars fore the rich, the learnéd to their guru bow;</p>
+<p>The learnéd are the high, unlearnéd are the low. 6. The more men dig, the more the water flows from sandy springs ;;</p>
+<p>The more men learn, the more indeed their wisdom flows. 7. All lands to learnéd men belong, all towns are home;</p>
+<p>How then can men remain unlearnéd till their dying day ?</p>
+<p>41. NzaGLecT oF LEARNING 3. E’en ignorant men may pass for men of worth,</p>
+<p>If ‘mong the wise they learn to hold their tongue. 6. The ignorant are like useless brackish land;</p>
+<p>They ave—and that is all that can be said.</p>
+<p>42. LISTENING 1. True wealth of wealth is wealth gained through the ear;</p>
+<p>’Midst all our wealth that is indeed the chief. 2. When to the listening ear food is not close at hand,</p>
+<p>Then let a little to the hungry mouth be given. 5. The words of righteous men are like a staff</p>
+<p>To those whose feet are set in slippery ways. 6. Listen to good words, though they be but few;</p>
+<p>For e’en those few great dignity will give. 10. What matter if they live or die, who only know</p>
+<p>" What’s sweet to tongue, and not what’s sweet to ear?</p>
+<p>43. Wispom 2. Wisdom holds back the mind from wandering where it lists,</p>
+<p>Guards it from ill, and leads it to the good. 3. "Tis wisdom true for men to find the Real.</p>
+<p>In whatso’er they hear, from whomsoever heard. 5. "Tis wise to win the friendship of the wise;</p>
+<p>To keep it without wax or wane is wisdom rare. 8. "Tis folly fearful ills with recklessness to face;</p>
+<p>The wise man fears indeed those things that should be feared.</p>
+<p>44. CoRRECTION OF FAULTS 3. When men who fear dishonour a fault commit, though small as millet seed,</p>
+<p>They'll always think it great as palm-tree’s bulky fruit. 6. What fault can that king e’er commit,</p>
+<p>Who first his own and then the faults of others checks ?</p>
+<p>45. WINNING THE HELP OF THE GREAT 3. Of rare gifts tis the rarest gift of all,</p>
+<p>The great to cherish and to hold them as one’s kin. 4. ’Tis chief of all the powers that men may wield</p>
+<p>To walk in friendship with the greater ones. 9. Without some capital, all gain’s impossible;</p>
+<p>Without good friends’ support, no surety can there be.</p>
+<p>46. Kerpinc AwAy FROM BAD CoMPANY 2. The water’s nature changes with the nature of the soil;</p>
+<p>So changes knowledge with the nature of one’s friends. 5. True purity of thought and purity of deed—</p>
+<p>Both on the purity of friendship rest. 9. By inward purity Heaven may be surely won;</p>
+<p>That, too, will gain in power from good companionship. 10. No greater help is there than good companionship;</p>
+<p>Than bad companionship there is no direr foe.</p>
+<p>47, ACTING WITH FORETHUULn1 6. Ruin may come from doing what should not be done; _</p>
+<p>But also from not doing that which should be done. 7. Think well and then decide to do;</p>
+<p>"Tis folly to decide, then say, ‘ Now let us think.’</p>
+<p>48. KNOWLEDGE OF POWER 5. E’en if with peacocks’ feathers the cart be piléd high,</p>
+<p>The axle-tree will break, if over bulky be the load. 6. Those who have climbed the branch’s utmost tip,</p>
+<p>And still go pressing on, will surely lose their life.</p>
+<p>49. KNOWING THE OPPORTUNITY 1. In clear daylight, the crow will beat the ow];</p>
+<p>The king who'd beat his foe must choose the fitting time. 3. Is anything too hard for men to win,</p>
+<p>If they with fitting means will choose the fitting time? 10. Be like the heron when ’tis time for lying low:</p>
+<p>But like its strike, when time for action comes.</p>
+<p>50. KNOWING THE PLACE 6. The strong-wheeled lofty chariot rides not upon the sea;</p>
+<p>The ocean-going vessel goes not upon the land. 10. The jackal, when in miry soil, in which the feet sink deep,</p>
+<p>Will kill the fearless elephant that goreth arméd men.</p>
+<p>51. SELECTION AND CONFIDENCE</p>
+<p>1. Choose your man well, after the fourfold test</p>
+<p>By dharma, riches, love and fear of death.</p>
+<p>4. Weigh well a man’s good traits and then his faults;</p>
+<p>And value him on seeing which prevails.</p>
+<p>5. For each man’s conduct is the touchstone sure</p>
+<p>Both to his greatness and his smallness too.</p>
+<p>9. Trust no man whom you have not tried;</p>
+<p>When tried, then trust with fitting task. 10. To trust an untried man, or doubt one tried—</p>
+<p>These both will endless trouble bring.</p>
+<p>52. SELECTION AND EMPLOYMENT</p>
+<p>3. Trust one who has the four good traits:</p>
+<p>Love, wisdom, clarity, a greed-free soul.</p>
+<p>53. STEADY PURPOSE</p>
+<p>10. ’Tis easy to achieve an aim,</p>
+<p>If it be firmly kept in mind.</p>
+<p>55. RIGHTEOUS RULE 6. ’Tis not the spear that to the king gives victory;</p>
+<p>But ’tis his royal sceptre, if that ne’er crookéd be.</p>
+<p>58. GRACIOUSNESS 1. The world goes smoothly on when graciousness,</p>
+<p>That beauteous maid, resides in kingly souls. 3. Of what use is a song that can’t be sung?</p>
+<p>What use an eye that hath no graciousness ? 5. The jewel of the eye is graciousness;</p>
+<p>If that be lacking, then ’tis but a sore. 9. To show to those who vex us sore true graciousness,</p>
+<p>And patiently to bear with them, is best of all good traits.</p>
+<p>60. ENERGY 1. ’Tis energy alone makes wealth worth while;</p>
+<p>Who lack it own not even what they have. 5. The lotus’ stalk is just as long as water’s depth;</p>
+<p>So, too, men’s height on inner power depends. 10. Firmness of soul is inward wealth;</p>
+<p>Who lack it are not men, but trees.</p>
+<p>61. UNSLUGGISHNESS 1. The unfailing light of dignity will flicker and will fade,</p>
+<p>When gloomy slothfulness comes near at hand. 5. For tardiness, forgetfulness, and sloth and sleep—</p>
+<p>These four are pleasure-boats of ruin grim.</p>
+<p>62. MANLINESS 1. Never give up nor say: ‘’Tis much too hard’;</p>
+<p>For strenuous effort strength to do will bring. 2. The world leaves those who've left unfinished tasks;</p>
+<p>So take care ne’er to leave a task undone. 7. ‘The black-browed elder Sister dwells with sloth,’ they say;</p>
+<p>The Lotus-maiden dwells in toil of slothless men. 9 Though by the very gods impossible it seem,</p>
+<p>Man’s strenuous effort its due reward will win. 10. Who, undismayed, unwearyingly plod on,</p>
+<p>Will see the back of ancient Fate itself.</p>
+<p>63. Horr IN TROUBLE 1. When trouble comes, keep ever smiling on;</p>
+<p>There’s nought like that to meet and conquer it. 2. A very flood of troubles will surely pass away</p>
+<p>When they are thought out well in wise men’s minds. 3. Those, who in trouble still untroubled are,</p>
+<p>Will themselves surely trouble trouble sore. 5. Even though all at once to men sore troubles come,</p>
+<p>In fearless souls trouble itself will troubled be. 9. He, who in joy seeks not for joy,</p>
+<p>In grief real grief he will not find.</p>
+<p>THE BODY POLITIC</p>
+<p>64. THE MINISTER 1. He for a minister is fit, who can combine</p>
+<p>Means, time and mode and act supreme. 2. Firmness, good rule, sound learning, manly deed—</p>
+<p>These, with the five above, a minister will need. 8. Though the king acts foolishly, and spurns the truth,</p>
+<p>Still to make known the right his minister should strive.</p>
+<p>65. POWER IN SPEECH</p>
+<p>Power of speech a great boon truly is:</p>
+<p>A boon indeed apart from other boons.</p>
+<p>Both wealth and ruin upon this depend;</p>
+<p>So guard and cherish it from any lapse.</p>
+<p>Who are not skilled few faultless words to speak,</p>
+<p>Are often keen to speak in many words.</p>
+<p>66. Purity or ACTION</p>
+<p>The boon of allies brings but worldly gain;</p>
+<p>The boon of pure deeds, every cherished thing.</p>
+<p>Wealth and security through guile to seek</p>
+<p>Is pouring water into pots of unburnt clay.</p>
+<p>67. PowER IN ACTION</p>
+<p>Power in action is just power of will;</p>
+<p>Nought else should ‘ power in act’ be called</p>
+<p>For everyone ’tis easy just to talk;</p>
+<p>*Tis hard howe’er to act up to one’s speech.</p>
+<p>Men get just what they think and as they think,</p>
+<p>If steadfastly they go on thinking it.</p>
+<p>Never look down on people for their size:</p>
+<p>For some are like great chariot’s axle-pin.</p>
+<p>68. ConpucT oF AFFAIRS 2. Sleep on those things that slowly may be done;</p>
+<p>Sleep not on those that sleepless promptness need.</p>
+<p>70. CONDUCT BEFORE KINGS 1. Like men who warm themselves before a fire,</p>
+<p>Let those who stand ’fore kings be not too near and not too far.</p>
+<p>76. THE ACQUISITION OF WEALTH</p>
+<p>7. The infant, kindliness, is born of love;</p>
+<p>"Tis nurtured by its foster-mother, wealth.</p>
+<p>79. FRIENDSHIP 3. A good book’s charm is felt the more ’tis read;</p>
+<p>So with the friendship of the good, the more ’tis won. 6. Not the mere friendship of a smiling face,</p>
+<p>But that of smiling hearts is friendship true. 8. As hastes the hand to catch the slipping cloth,</p>
+<p>So hastes true friend to soothe another’s grief. 9. Friendship’s real throne is in the changeless heart:</p>
+<p>A sure support in every time of need.</p>
+<p>81. INTIMATE FRIENDSHIP</p>
+<p>1. What then is friendship intimate ?</p>
+<p>"Tis friendship that no liberty resents.</p>
+<p>82. Bap FRIENDSHIP 4, ’Tis better to be lonely than be friends with those</p>
+<p>Who, like untrainéd horses, their riders throw and gallop off.</p>
+<p>84. FoLLy 1. This thing called ‘Folly ’—what is it indeed ?</p>
+<p>"Tis grasping ruin, and rejecting wealth. 3. Shamelessness, listlessness, lovelessness, heedlessness—</p>
+<p>These are the four traits of foolish men. 10. The fool’s intrusion in th’ assembly of the wise</p>
+<p>Is like one placing dirty feet upon a lovely couch.</p>
+<p>85. STUPIDITY</p>
+<p>1. The poverty supreme is poverty of mind:</p>
+<p>The wise hold not wealth’s lack as poverty.</p>
+<p>4. Stupidity—ah! what is it ?</p>
+<p>The pride that says, ‘We are the wise.’</p>
+<p>86. ENMITY 2. Though others quarrels seek and do you wrong,</p>
+<p>*Tis best to do no ill and harbour no revenge. 4. If enmity, that ill of ills, decays,</p>
+<p>Then will arise best joy of all the joys. 10. All kinds of ill from ill-will do arise;</p>
+<p>From good-will comes the wealth of righteousness</p>
+<p>90. DISREGARD OF THE GREAT</p>
+<p>1. Chief care of all should be to guard</p>
+<p>’Gainst disregarding might of mighty ones.</p>
+<p>91. OBEDIENCE TO WOMEN</p>
+<p>9. Those who act ever as the wife commands,</p>
+<p>Have neither virtue, wealth nor happiness.</p>
+<p>93. ABSTINENCE FROM ALCOHOL 2. O drink not liquor; but if drink you will,</p>
+<p>Know that you then will lose good men’s esteem. 4. The maiden ‘shame’ will turn her back on those,</p>
+<p>Who the despiséd fault of drunkenness commit.</p>
+<p>MISCELLANEOUS</p>
+<p>96. NosiILity oF BIRTH 2. In three things men of noble birth ne’er fail:</p>
+<p>Virtue, truth-speaking and a sense of shame. 3. Four marks has true nobility, they say</p>
+<p>A smile, a gift, kind speech and courtesy. 10. If a good name you wish, wish for a sense of shame;</p>
+<p>And if nobility, be humble towards all.</p>
+<p>97. Honour oR Izzat 2. Who wish for honour and for glory too,</p>
+<p>Mean deeds will never do, not e’en for glory’s sake. 3. When prosperous, all men should humble be;</p>
+<p>And noble, too, in great adversity. 4. When from nobility men fall, they’re spurned,</p>
+<p>As hairs that fall forgotten from the head. 9. A yak that’s lost its tail cares not to live;</p>
+<p>So some for honour’s sake will give their lives.</p>
+<p>98. GREATNESS 1. Glory is his, who ’s keen hard things to do;</p>
+<p>Disgrace is his, who meekly says, ‘Without it I can live.’ 2. In birth all men are quite alike;</p>
+<p>In worth they differ by their deeds. 3. The high-born, lacking high emprise, are base;</p>
+<p>The low-born, having high emprise, are great. 4. Greatness, like single-hearted wife,</p>
+<p>Belongs to him who guards himself. 8. Greatness is always lowly too;</p>
+<p>Meanness just plumes and boasts itself. 10. Greatness e’er hideth others’ faults;</p>
+<p>Meanness just likes to shout them out.</p>
+<p>99. EXCELLENCE OF CHARACTER Good character for great men is the good supreme; All other good is only good in name. Love, kindness, graciousness, shame, truthfulness—</p>
+<p>On these five pillars doth worth’s palace surely res The strong man’s strength in lowliness is found;</p>
+<p>"Tis great men’s weapon to subdue their foes. If kindness you show not to evil-doers too, What value can there be e’en in your worthiness ? Who ne’er do change, though times may change, They shall be called ‘Shore of the Sea of Worth.’</p>
+<p>100. CourTrEsy Sweet kindliness and high-born dignity—</p>
+<p>These two do form the path of courtesy. Though boorish men may seem as sharp as files,</p>
+<p>Yet truly they are only wooden blocks. Darkness broods o’er the whole wide world at noon</p>
+<p>For those who know not how to laugh. . The churlish person’s ample wealth is spoilt,</p>
+<p>Like good milk poured into a dirty pot.</p>
+<p>102. THE SENSE oF SHAME . To blush at evil deeds is proper shame;</p>
+<p>All else is like the blush of damsels fair. Wise men will call ‘The Home of Honour’ those, Who for their own and others’ sins feel shame. The noble will e’en this wide world refuse to win,</p>
+<p>If they would have to overstep shame’s barriers The deeds of men of shameless heart</p>
+<p>Like puppets are on strings, just apeing life.</p>
+<p>103. ApvANCING Onk’s FAMILY 3. For God Himself will haste to help the man</p>
+<p>Who says: ‘I must advance my house’s weal.’ 6. To seek the weal of one’s own house</p>
+<p>Shows noble manliness in any man. 9. His body is a pot of trouble full,</p>
+<p>Who seeks to shield his house from every ill.</p>
+<p>104. FARMING 1. Roam where you will, the world must go behind the plough;</p>
+<p>Farming, though toilsome, is man’s supreme employ. 2. The linch-pins of society the ploughmen are:</p>
+<p>Supporting other toilers all, who do not plough. 3. Who plough and eat do really live;</p>
+<p>The rest, as followers, just serve and eat. 8. Than ploughing e’en, ’tis better to manure;</p>
+<p>And weeding done, to watch is more than watering now. 9. If farmers quiet sit and go not to their land,</p>
+<p>"Twill sulk and take the huff, like sulking wife. 10. Old Mother Earth will laugh to see</p>
+<p>Men idling, saying: ‘We have nought.’</p>
+<p>107. THE Fear or BRGGING 2. If it be true that men must beg to live,</p>
+<p>May the Creator, also, wander and be cursed ! 5. E’en though it be but gruel and water pure,</p>
+<p>There’s nought that’s sweeter than the food of toil.</p>
+<p>108. VILENESS</p>
+<p>3. The vile, maybe, are like the gods;</p>
+<p>They, too, just do as they desire. 10. Are vile men fit for anything ?</p>
+<p>When trouble comes they quickly sell themselves.</p>
+<p>LOVE</p>
+<p>FURTIVE LOVE</p>
+<p>110. READING THE HEART By SIGNS 1. Two are the looks of this damsel with dark eyes:</p>
+<p>One look gives pain, the other pain-balm is. 3. She looked, and looking, drooped her head;</p>
+<p>And so she watered love’s young shoot. 4. I look at her, she looketh on the ground;</p>
+<p>I look away, she looks and shyly smiles. 10. When eye to eye doth speak with answering look,</p>
+<p>What need is there for any spoken words?</p>
+<p>112. Praistinc Her BEAUTY 4. Could lotus see, twould bend and droop its head,</p>
+<p>And say: ‘We'll ne’er be like this jewelled maiden’s eyes. 6. The stars e’en from their course do wander far,</p>
+<p>Not knowing which is moon and which the maiden’s face.</p>
+<p>113. Love’s ExcRLLENCcE 2. The love between this maiden and myself</p>
+<p>Is close as is the bond of soul and flesh. 3. Begone, O image in the pupil of my eye!</p>
+<p>There’s no room for the fair-browed damsel that I love. 10. My lover in my heart e’er joyfully abides;</p>
+<p>Though people say: ‘ He’s gone, and loves her not.’</p>
+<p>114. GivInc up SECRECY 1. They, who’ve enjoyed love’s bliss and now apart repine, Have nought left, save the palm-tree stalk to ride. 6. But thinking of my lass, my eyes refuse to sleep; I'll plan to ride the stalk in midnight hour.</p>
+<p>MARRIED LOVE</p>
+<p>116. THE PANGS oF SEPARATION 9. Love burneth when my love is far away;</p>
+<p>Will fire so burn, or only at the touch ?</p>
+<p>129. IMPATIENCE FOR REUNION 6. When seeing him, no faults I ever see;</p>
+<p>Not seeing him, nought but his faults I see. 9. Love is more delicate than a flower;</p>
+<p>So few attain its perfect bliss.</p>
+<p>131. BoupDERIE 2. Bouderie in love is just like salt:</p>
+<p>Too much of it is just like too much salt.</p>
+<p>133. THE CHARM OF COYNESS 7. In lovers’ quarrels, the loser always wins;</p>
+<p>When re-united this is surely seen. 10. In coyness is love’s sweetness found;</p>
+<p>Its sweetness in the close embrace consists.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0077.jpg" alt="Page 77 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 77.</strong> Page 77 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0078.jpg" alt="Page 78 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 78.</strong> Page 78 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0081.jpg" alt="Page 81 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 81.</strong> Page 81 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0082.jpg" alt="Page 82 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 82.</strong> Page 82 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0106.jpg" alt="Page 106 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 106.</strong> Page 106 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 73–106 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Sacred_Kural;_Or,_the_Tamil_Veda_of_Tiruval.../nid=3047203">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p82-1">
+<p>AN IMAGE OF THE GODDESS LAKSHMI IN ‘THE</p>
+<p>[Skt.] ‘TEMPLE&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="explanatory-notes.html" class="md-footer__link md-footer__link--next" aria-label="Next: EXPLANATORY NOTES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+EXPLANATORY NOTES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

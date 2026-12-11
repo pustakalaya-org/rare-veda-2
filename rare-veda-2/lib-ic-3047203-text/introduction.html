@@ -1,0 +1,640 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-3047203-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="virtue.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Kural (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-kural.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED KURAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translators-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATOR’S PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="virtue.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. VIRTUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="explanatory-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+EXPLANATORY NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="system-of-transliteration-and-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+SYSTEM OF TRANSLITERATION AND PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>THE AGE, THE POET AND THE BOOK</p>
+<p>DATE OF THE KURAL THE dates to be assigned to the earlier Tamil literature are still far from settled; but a great deal of valuable research work has been done during the past quarter of a century by Dr. S. Krishnaswamy Aiyangar, Sriman M. Srinivasa Aiyangar, Sriman P. T. Srinivas Iyengar, Sriman M. Raghava Aiyangar, Sriman K. A. Nilakantha Sastri and other scholars, and a large number of epigraphical records have been studied and collated; with the result that much light has been thrown upon the early history of the Tamil people. It is becoming possible to date with some degree of accuracy the most important literary productions of the Tamil country during the first ten centuries of the Christian era. Tamil literature is one of the few vernacular literatures of India which, in the early centuries of this era, attained to a development and a standard that bear comparison with the literature of Sanskrit. Even before the tenth century A.c. the Tamil people had produced great literary masterpieces, and from the tenth to the sixteenth century there was no diminution of output or lowering of the high level attained. This Introduction, however, is not concerned with the later developments of Tamil literature, but only with its early history ; for it was during the early centuries of the Christian era that the Aural was produced. Tamil is the only living vernacular of India which has a large body of classical literature, written in a language which is still intelligible to educated people and which is no further removed from the modern literary form than medieval English is from modern English. The Tamil people belong to the Dravidian race which in the pre-Christian centuries was found throughout the whole of South India, from the Vindhya mountains on the north; and perhaps at an earlier period still covered the whole of India. The Arahui language, spoken on the borders of Baluchistan, belongs to the Dravidian family; and the recent discoveries at Harappa and Mohenjo-Daro in Sind suggest that three milleniums before Christ the people of Sind were homogeneous in culture with the Dravidians of the Southern Peninsula.</p>
+<p>The Tamil people, as they finally became separated from the Andhras and the Kanadas, were the last to be aryanized; and so it is not strange to find among them an earlier literature, which reaches back to the first and second centuries before Christ, and shows very little trace of Aryan influence. Writing was probably introduced into South India in the fifth or sixth century before Christ, so that no body of literature could have existed before that time. There is an ancient tradition that three Tamil ‘Academies’ were established at Madura, the capital city of the Pandyas; and early writers give the most fanciful chronology for these Academies, which were apparently bodies of critical scholars who adjudicated upon all new literary productions. It is not possible to say whether there is any historical truth in this tradition of a Madura Tamil sangham, as these Academies were called ; but there is no doubt that the dates given by former scholars are quite untenable. We have abundant evidence from the Mahabharata, Ramayana, and other early Sanskrit works, as well as from Greek and Latin writers, that in the pre-Christian millenium the Tamils were a cultured, vigorous people, doing an extensive trade with the West, as well as with other parts of India, and affording a welcome hospitality to Aryan immigrants from the north. Aromatics and spices, jewels and cotton cloth were regular articles of trade exported from Southern India to Egypt, Greece and Rome. The Arabs and Greeks seem to have been the intermediaries in this trade. The three Tamil kingdoms of the Cholas, Séras and Pandyas were well-known to many Aryan and European authors of the millenium before Christ. The edicts of Asoka refer to these kingdoms as ‘neighbours,’ thus implying that they were not part of his empire (see Edict II); and Agoka says that the Dharma, ie. the Buddhist religion, has been established among the peoples of these kingdoms (Edict XIII). The Greeks, who were the greatest intermediaries in the trade of India with Europe, borrowed many Tamil names, which have found their way into most of the European languages. Among these are the Greek words oryza from the Tamil arisi, rice; karpion from karuva, cinnamon; ziggiberos from injivér, ginger; pepert from pippalz, pepper; beryllos from vaidurya, beryl and so on.* In 20 pc. the Pandyan king is said to have sent a commercial mission to the Emperor Augustus’, and it is stated that the trade between South India and Rome reached the enormous value of one million pounds a year in the early years of the Christian era. Says Vincent Smith: ‘The Tamil States of the far South became wealthy and prosperous in virtue of their valuable foreign trade, and attained a high degree of material civilisation at an early period.’ ® The earliest extant work in Tamil is the Zolkappiyam, a grammar of the Tamil language and literature, written by Trinadhtimagni, usually called Tolkappiyanar from his book. He was a Brahman settler among the Tamils and a disciple of Agattiyanar, another Brahman who had written a grammar before him. The grammar of Agattiyanar, which was called Agattiyam, is not now extant, but the author of the Tolkappiyam quotes frequently from it, and so we can form some idea of it. The Tolkappiyam shows a language highly developed, but very different from Sanskrit, and possessing a considerable body of literature in the form of poetry. The Tolkappiyam itself is in a poetical form, and not only gives an account of the grammar of letters and words and sentences, but also of the subject-matter of Tamil literature, which was very different from that of Sanskrit. The latter part of this monumental work, called Poruladigavam, gives a complete picture of the life of the Tamil people at the time of the author. They were divided according to the regions 1 VS. p. 194. ? ibid. p. 143.<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">1</a></sup> they inhabited, into hunting tribes, desert dwellers, herdsmen, fisher-folk and cultivators. Each of these classes had its own peculiar poetry and social customs, and these are all graphically described. The poetry of the early Tamils had very little to do with religion and was almost entirely concerned with matters of war and love, which were called respectively puryam and aham, and so the early ballads of the Tamils which are extant to-day deal mostly with these aspects of life. They give many glimpses also of the every-day occupations and habits of the men and women of the Tamil land. We shall have something to say of these a little further on. The importance of the 7olkappiyam for the Kural lies in the fact that it is the first Tamil literary work for which a date can be found, and the date of the Aural depends to some extent upon the date fixed for the 7olkappiyam. It has been the custom hitherto to date the 7olkappiyam in the third or second century before Christ. Recent scholars however have brought it Jater to the first century before Christ; and this has been the generally accepted date for some time. Sriman P. T. Srinivas Iyengar in his recent brilliant work, The History of the Tamils, gives strong reasons for fixing the first century of our present era as the date of the Zolkappiyam.’ All that can be said here is that it was probably produced between 100 p.c. and A.c. 100. This fixes the anterior limit for the date of the Aural, as it is evident for many reasons that the Aural must have come after the Tolkappiyam. It is not so easy however to get a posterior limit for the date of the Kural. Dr. Pope dated it between a.c. 800-1000, but in his time there had been very little research into literary and epigraphical data and such a late date is now quite untenable. V. V.S. Aiyar dated it between a.c. 100 and a.c. 300.7 The Kural itself contains no historical or chronological hint that would help us to date it, and the traditional life of the author has no historical foundation to help us. So we are forced to depend entirely upon quotations in other</p>
+<p>1 HLT. p. 216. 2 VV.S. p. ix. works and upon its general style and subject matter. The early Tamils never realised the trouble they would be giving to their successors when they left out every indication which could help to date a work. It never occurred to them that the date of a book would be regarded as of such great importance by subsequent generations. The earliest quotation from the Auval seems to be contained in the Purananiru, a collection of ballads by many different poets of various dates, ranging from the first century before Christ to the fourth or fifth century after Christ. Most scholars have regarded the Purananaru collection as having been made about the third or fourth century Ac, but Mr. P. T. Srinivas Iyengar in his disturbing book now puts the date much later. The quotation occurs in Puyam 34 and reads as follows:</p>
+<p>Qewf) Qarergis GUA IQner wpb ury.pCp</p>
+<p>—Pur. 34:6, 7. which may be translated The Dharma says: ‘ There is no escape for those who kill a kindness done’ i.e. by means of ingratitude. This is certainly a reminiscence, and probably a direct quotation, of Kurval 11: 10. The colophon to this ballad says that it was composed by Alathtrkilar in honour of Killivalavan, (the Chola king) ‘who died at Kulamurram.’ Unfortunately we cannot date any of these with certainty, even if the colophons themselves may be accepted as historical. The next ballad also (No. 35) seems to contain a line reminiscent of two couplets in the second chapter of the Kural—‘ The Rain-Cloud’s Excellence.’ The line reads:</p>
+<p>orf Qurdudgys arh ear pgs</p>
+<p>Though the clouds deceive and the flood fails.</p>
+<p>(vide Kural 2: 3, 4.4)</p>
+<p>The ballads of the Purandndru cannot be later than the sixth century a.c. and are probably a good deal earlier, so that if these are genuine quotations, the sixth century a.c.</p>
+<p>* vide p. 38. must be regarded as the posterior limit for the production of the Kural. The Silappadigaram is the earliest Tamil epic poem extant. Dr. S. Krishnaswamy Aiyangar places this work in the second century after Christ ;* but Mr. P. T. Srinivas Iyengar, for various reasons, which space forbids us to examine here, places it at the end of the fifth century.’ This work contains what seem to be two clear quotations from the Kuval. They are as follows:</p>
+<p>(a) Osta Osryrgys Osrepep Dgyars</p>
+<p>Osuas Ogsrapt sosmu Fewer worw</p>
+<p>—Sil. 23.</p>
+<p>It is sure that the quality of worshipping God belongs to her who worships her husband, though she worships no other god. (vide Kura,</p>
+<p>(6) wpusp Oeigror IperCs® gsorCs®</p>
+<p>Upusp srave grad Oupp srew</p>
+<p>—Sil. 21: 3,4.</p>
+<p>See the ruinous condition which comes upon that man in the evening, who in the morning plans another’s ruin. (vide Kural, 32:9.) These two follow the Aural couplets so closely in form and language that they can hardly be explained, except as quotations from that work. The Manimékhalai is a sequel to the Silappadigaram and has a quotation from the Kural about which thete can be no doubt whatever. It reads:</p>
+<p>Osiat Osryrgae Oare~ep Ogg~Qsmanr cr</p>
+<p>QutQuerts Qudiywcrypy Qusirp sth</p>
+<p>Ourivde your Ourg@eer Camu</p>
+<p>—Manti, 22: 59-61.</p>
+<p>Study well the pithy saying of the poet who uttered nothing false, and said: ‘Who, in waking, bows before her spouse, but before no other god, may ask for rain and rain it will” (vide Kural 6: 5.) The name given to the poet in these lines, ‘the poet who uttered nothing false,’ has stuck to him ever since, and may have also been used in common parlance before that date. Sriman S. Somasundra Bharati, in a little pamphlet on Tiruvalluvar, published in 1928, has brought together a</p>
+<p>1 4./. pp. 373-84. * H.T. pp. 602, 603. large number of apparent quotations from the Kura/ in various works of the so-called Sangham era. It is clear from the above that the date of the Awral is still open to considerable question, and cannot be settled until the dates of other literature of the period a.c. 1-500 have been fixed. All that we can say with certainty is that it must lie somewhere between the second and the sixth centuries a.c. The style and subject matter make it clear beyond doubt that it must have preceded the age of sectarian revival which began in the seventh century. The majority of Tamil scholars still regard it as a second century work; but it is likely that the arguments of Mr. P. T. Srinivas Iyengar will lead some of them to put it later. It is very doubtful if it should be put as late as the sixth century, as he believes, on grounds which depend largely upon subjective analysis. In spite of the very great weight to be attached to Mr. Srinivas lyengar’s opinions, in view of his wide researches into South Indian history, I am inclined to place the Aural not later than the fourth century a.c., judging by its style and the frequency of quotation in works which belong to the sixth century. Probably however, this is a matter which will never be satisfactorily settled; and fortunately the value of the work does not depend upon whether it was composed in the second or the sixth century. It will always be one of the literary treasures of the Tamil people. SOUTH INDIA IN THE DAYS OF TIRUVALLUVAR The uncertainty of date will not markedly affect our conception of the conditions of the Tamil country in the days of our author, because the literature describing that period, whatever it may be, belongs to the same time as Tiruvalluvar. We may think of the period as reaching from the second to the fifth century a.c. There is an extensive literature describing the life of the people and the state of the country during these centuries. It is all written in poetical form in the somewhat archaic style of those days, and requires commentaries if the modern reader is to understand it properly.</p>
+<p>It is evident that the civilization of the south was in its essentials a Dravidian civilization, into which Aryan elements were then only slowly penetrating. The varnasrama system of caste had not been adopted by the Tamils, but the people were classified in accordance with the regions they inhabited and the occupations they followed. Says Mr. P. T. Srinivas Iyengar: Notwithstanding the existence in their midst of Brahmanas and the attempts of Agattiyanar and Tolkappiyanar to import Aryan culture into the Tamil country, the bulk of the people continued to live as if Aryan culture did not exist. They lived and loved just in the same ways as their forebears did in the olden times. Their occupations, customs, and beliefs, superstitious or otherwise, did not at all alter.</p>
+<p>The simple rural life of the pre-Christian centuries continued intact and, notwithstanding its contact with Sanskrit culture, the Tamil muse still sought inspiration from the humble scenes around, which it deserted a few centuries later when the artificial poetry of Sanskrit subjugated the Tamil mind and for all time destroyed the beautiful realistic poetry of the early Tamils.’ One or two quotations from the poetry of the period will show the Tamil people’s love of nature, their freedom from the conventions of Sanskrit literature and their exuberant interest in the everyday things of life: The dwellers of the hill country were loth to part from it, because from bough to bough are hanging the honey-combs, large fruits are ripening in bunches, bright rivulets are running down the hill looking like garlands, on the hill-sides are being raised various kinds of grains and pulses all the year round and the mountainous country is very fertile.?— Nar. 93: 1-5. The broad leaves of the lily growing near the rivulet caught by the long vine of the cane, which grows near the banks of the tank and has small thorns like the surface of a rasp, are moved by the fitful gusts of the north wind, and look like the bellows which are blown in the smithy and grow tense and lax alternately.2—Ahan. 96: 3-7. The following quotation illustrates their early love for and interest in the sea, and incidentally shows that the Tamil land had found a place for the harlot As when the wind grows strong and the storm beats, the ship is upset and the terrified crew fall down and many men seize one plank, so my friend, in the street where the small, beautiful yd@/* is humming</p>
+<p>1 ALT. p. 253. ® ibid. p. 268.</p>
+<p>7 ibid. p. 255. * An ancient lute. like the fair bee, the bejewelled harlots, who once had possession of your heart and are shedding hot tears because you have deserted them, catch hold of you and are pulling you in different directions. I have seen with my eyes this your distress ; but how can I help you ?? —Nar. During these centuries the Tamil land was divided into three important kingdoms, the Chola, Séra and Pandya kingdoms, to whom many petty chieftains gave nominal adherence or paid tribute. The Chola capital was at Uraiytir (now Trichinopoly), the Séra capital at Kariir on the west coast, and the Pandya capital at Madura. The following ode from the Puranadniru gives a poetical description of the Tamil country:</p>
+<p>The pleasant Tamil lands possess</p>
+<p>For boundary, the ocean wide. This land</p>
+<p>Three kings with mighty hosts</p>
+<p>Divide ; but of the three, whose drums</p>
+<p>Sound for the battle’s angry strife,</p>
+<p>Thou art the chief,O mighty one.</p>
+<p>Though the resplendent sun in diverse quarters rise,</p>
+<p>And though the silvery planet to the south decline,</p>
+<p>Thy land shall flourish, where through channels deep,</p>
+<p>Kaveri flows with bright refreshing stream;</p>
+<p>Along whose banks the sweet canes’ white flowers wave</p>
+<p>Like pennoned spears uprising from the plain.?</p>
+<p>—FPur, 35. The poets were usually to be found at the courts of the kings and chiefs, to whom they acted as counsellors and laudators. Kapilar, one of the earliest of the Aryan poets, thus addresses Kari, a petty chieftain:</p>
+<p>Where reigns one Lord, men’s longing eyes are bent;</p>
+<p>From quarters four they come, in gain intent.</p>
+<p>’*Tis hard to measure worth; thy gifts to fling</p>
+<p>Abroad with lavish hand is easier thing.</p>
+<p>O king munificent! full well</p>
+<p>Thou knowest the very truth I tell.</p>
+<p>Cease then to view each suppliant bard</p>
+<p>With undistinguishing regard.’ *</p>
+<p>—Pur. 121. Another poet, who is nameless, addresses a Pandyan king as follows:<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">2</a></sup></p>
+<p>Therefore, O Celiyan, great in war, despise this not;</p>
+<p>Increase the reservoirs for water made.</p>
+<p>Who bind the water and supply to fields</p>
+<p>Their measured flow, these bind</p>
+<p>The earth to them. The fame of others passes swift away !?</p>
+<p>—FPur. 18. Cattle-raiding was one of the favourite pastimes of the braves of those days and is picturesquely recorded in many of these ballads. Youthful warrior, who bearest the wondrous three-pronged dart, go forth, seize and bring home the herds of cattle with the bulls, their leaders! See the foes bending their bows, as though they would cut down whole forests and set them on fire, and inspecting their arrows as they fit them to the string. Put their ranks to flight.’</p>
+<p>—FPurapporul Venba Malai. The three great chiefs were frequently at war with one another or with their neighbours for some outlying territory, and martial heroism was highly esteemed, as the following ballad bears witness:</p>
+<p>Our heart ceases at this dame’s great courage:</p>
+<p>Well may she merit her ancient age.</p>
+<p>In a former war, her father it was</p>
+<p>Who, killed by an elephant, died in the field.</p>
+<p>It was in the other day’s battle, her husband</p>
+<p>Fell overpowered by numerous hosts;</p>
+<p>And now to-day at the beat of drum,</p>
+<p>Delighted and yet how sad was she, this woman with an only son.</p>
+<p>She lovingly oiled and combed his hair,</p>
+<p>Gave him his spear and bade him seek the battlefield?</p>
+<p>—FPur. 279. At the same time there were great towns and ports both on the east and the west coast that did a flourishing trade with outside countries. MuSiri (now Cranganore) had for centuries a Jarge trade with the west by way of Aden and the Arabian peninsula. Puhar or Kaveriptmpattinam was a great Chola port at the mouth of the Kaveri and Kanakasabhabathi Pillay in his book, The Tamils Eighteen Hundred Years Ago, gives a vivid description of this port town, culled from the literature of that time:<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">3</a></sup> The town was divided into two parts, one of which was called Maruvir-Pakkam and adjoined the sea coast, and the other, which was situated to the west of it, was called Pattinappakkam. Between these two portions of the city was a large area of open ground, planted with trees at regular intervals, where the great market was held. The principal streets at Pattinappakkam were the Royal Street, the Car Street and the Bazaar Street. The merchants, Brahmins, farmers, doctors and astrologers resided in separate streets. Surrounding the palace were the houses of the charioteers, horse and elephant riders and soldiers who formed the bodyguard of the king. Bards, minstrels and panegyrists, actors, musicians and buffoons, chank-cutters and those skilled in making flower garlands and strings of pearls, timekeepers whose duty it was to cry out the number of each @/ikaz, or division of time, as it passes, and other servants of the palace, also resided within the limits of Pattinappakkam. Near the beach in Maruviir-Pakkam were raised platforms and godowns and warehouses with windows shaped like the eyes of the deer, where the goods landed from ships were stored. Here the goods were stamped with the tiger-stamp (the emblem of the Chola kings) after payment of customs duty, and passed on to the merchants’ warehouses. Close by were the settlements of the Yavana’ merchants, where many attractive articles were always exposed for sale. Here were also the quarters of foreign traders who had come from beyond the seas, and who spoke various tongues. Vendors of fragrant pastes and powders, of flowers and incense, tailors who worked on silk, wool or cotton, traders in sandal, aghil, coral, pearls, gold and precious stones, grain merchants, washermen, dealers in fish and salt, butchers, blacksmiths, braziers, carpenters, coppersmiths, painters, sculptors, goldsmiths, cobblers and toy-makers, had their habitation in Maruvir-Pakkam.? It is clear that the civilization of the cultured Tamils of the towns and cities was wide and tolerant and not like that of the Chinese and Japanese, restrictive and exclusive in its outlook. There was probably a Roman colony in Madura, as the large discoveries of Roman coins suggest.®</p>
+<p>One of the wandering bards of that day expresses this tolerance and adaptability in the following ode:</p>
+<p>To us all towns are one, all men are kin,</p>
+<p>Life’s good comes not from other’s gift, nor ill;</p>
+<p>Man’s pains and pain’s reliefs are from within.</p>
+<p>Death’s no new thing ; nor do our bosoms thrill</p>
+<p>When joyous life seems like a luxurious draught.</p>
+<p>When grieved, we patient suffer; for we deem</p>
+<p>This much-praised life of ours a fragile raft</p>
+<p>Borne down the waters of some mountain stream,</p>
+<p>1 Greek or Roman. * KS.P. p. 25. ® HT. p. 311.</p>
+<p>That o’er huge boulders roaring seexs the plain.</p>
+<p>Tho’ storms, with lightning’s flash, from darkened skies</p>
+<p>Descend, the raft goes on as fates ordain.</p>
+<p>Thus have we seen in visions of the wise.</p>
+<p>We marvel not at greatness of the great;</p>
+<p>Still less despise we men of low estate.*</p>
+<p>—Pur. 192. The poems in the early anthologies bear witness to the extent of this culture, which had permeated all sections of the population. Of one hundred and ninety-two poets, said to belong to the period of the third Sangham, whose positions and occupations can be traced, fifty-seven were Vellalars or agriculturists, thirty-six were women, twenty-nine were Brahmans, seventeen were Nagar or hillmen, thirteen were Yeyinar or foresters, seven were Kammalar or herdsmen, seven were Vanigar or merchants, seven were Mallar or agricultural labourers, thirteen were Pandyan kings, seven were Séra kings, and one each a shepherd (Ayar), a potter and a fisherman. The fact that these various poets were considered worthy of a place in one or other of these anthologies suggests that in all these classes there must have been a fairly wide extent of education and culture. It is also clear that there was a genuine tolerance in religious matters. The indigenous Tamil religions were largely concerned with ritual dancing and singing to instrumental accompaniment, but Aryan religious influences were gradually making their way in the south. Buddhist vtharas and Jain temples were to be found, together with temples to Aryan and Dravidian gods and goddesses. There is reason to believe that at this period there was a Christian community at Mayilaptr, which was then a small seaside town just a few miles to the north of Mahaballipuram (one of the flourishing ports of the Chola and Pallava kingdoms, and to-day a suburb of Madras, where the Cathedral of St. Thomas stands, beneath which the saint is said to have been buried). Kafichi (Conjeevaram) was evidently an important centre of Aryan culture. This was the capital of the Pallava kingdom from about the second century until it was captured in the middle of the fourth<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">4</a></sup> THE SHORE TEMPLE AT Photo by MAHABALLIPURAM Rev, F.C. Dewick DHARMA'’S RAHA AT Photo by MAHABALLIPURAM (ROCK CARVED) Rev. BC. Dewick century A.c. by Karikala Cholan, one of the greatest of the early Chola sovereigns. Well-known Aryan scholars were living there, and it is said to have been the birthplace of Chanakya (Kautilya), the chief minister of Chanéragupta and the author of the Arthasastra. From Kanchi, Aryan ideas and customs were gradually making their influence felt through the Tamil country. It is stated by Sir John Marshall that the rich decorative ideas of Dravidian architecture had already begun to influence the architecture of North India. The frescoes which have been discovered at Sittanavasal hill in the Pudukottah State show a striking similarity to the Buddhist frescoes of Ajanta, revealing the same boldness of form and a similar feeling for beauty and colour.</p>
+<p>THE POET TIRUVALLUVAR It was into such an age, rich in culture, vivid in its life and adventurous in its commerce, and into a people with a great literary heritage and a tradition of generous tolerance for all that was useful and noble, that the author of the Kural was born. He lived before epigraphical records begin, and beyond what can be gathered from fanciful legends we know almost nothing about him or his family. No genuine historical record has yet been found concerning his origin or his life. Dr. Pope thus greets him in his memorial verses</p>
+<p>Sage Valluvar, priest of the lowly clan,</p>
+<p>No tongue repeats, no speech reveals thy name;</p>
+<p>Yet all things changing, dieth not thy fame,</p>
+<p>For thou art bard of universal man.</p>
+<p>Tradition tells us that he was a weaver of the little town of Mayilapir’—‘ the Village of the Peacock ’—and this may perhaps record the truth. For this reason he is often called ‘the Weaver of Mayilaptr.’ He was said to have belonged to a low caste, the caste of Valluvars, who were then, and are still, the priests of the outcaste groups, and so he has been known from time immemorial, as Tiruvalluvar or Sage<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">5</a></sup> Valluvar. Tradition makes him out to have been one of a family of seven, born of an illegitimate union between a Brahman and an outcaste woman, among the others being the poets Kapilar and Avvaiyar; but there is absolutely no evidence for the truth of this tradition, nor does it appear until very late; so we can discard it without regret, as well as many more fanciful tales of his life. One of the stanzas in praise of his book says that he was born in Madura and came to live in Mayilapur. Another of the laudatory stanzas says that Elélasingan (Lion of the Surf), an owner of surf-boats, which were used up to the beginning of this century for communication between ships and shore at Madras, was his patron and brought him up. His frequent references to the ‘sea-girt world’ and ‘the fearful ocean’ suggest that he lived by the sea; and so it is possible that the tradition which connects him with Mayilapir is founded on fact. To-day in Mayilapur there is a shrine to the poet and his wife, set in the midst of a beautiful garden. It lies in the heart of the Brahman quarter and within sound of the waves that were so often in his thoughts. Every year in the month of April a festival is celebrated in his honour and he is worshipped as a divine guru. In the early centuries of the Christian era, Mayilaptr may have been a busy cosmopolitan port with merchants and weavers, fisher-folk and agriculturists. There may also have been there a small community of Christians, if the tradition which connects St. Thomas with the neighbourhood is historical. There was certainly a shrine of St. Thomas there in the tenth century, as King Alfred is said to have sent an embassy to the shrine of St. Thomas in South India. It is known from Tamil records that Mahaballipuram, which lies twenty miles to the south, was a flourishing Pallava and Chola port in the early centuries A.c., and its wonderful carved temples of the seventh to the ninth centuries bear witness to its importance. It is clear that our poet would have plenty of opportunity of talking with people from overseas, and of getting to know something of different cultures and religions. There were Jains and Buddhists, Vedic Hindus and Agamic Hindus, as well as Dravidians, living and worshipping in haha? DD u13_y sassayyy £9 0204 AVQAOL ANOdVIAN peace and harmony. Sectarian bitterness had not then arisen and the various sects lived happily together in a peaceful tolerance and mutual respect. It was not till the seventh century that the age of sectarian rivalry began in the Tamil country. Kafchi (Conjeevaram) was only a few miles away from Mayilapitr. Sriman S. Somasundra Bharati of Madura has recently published a pamphlet on Tiruvalluvar, in which he maintains that the poet was a Tamil chieftain who held a position corresponding to that of Lord Chamberlain in the court of the Pandyan king at Madura. He brings forward evidence to show that the name ‘ Valluvar’ was used in those days as a title for a high official at the court. While Sriman Bharati has given good reasons for refusing to believe the old stories, it is hardly possible without further confirmation to accept his hypothesis, and to throw overboard the tradition that connects Tiruvalluvar with the humbler classes. Tiruvalluvar is said to have married a Vellala woman named Vasuki, who died before him. About their married life all kinds of fanciful stories are related, which however belong toa later time. Most of them illustrate her complete absorption in, and subordination to, her husband, and at her death the following stanza is put into his mouth:</p>
+<p>Sweet as my daily food: O full of love: O wife</p>
+<p>Obedient ever to my word, chafing my feet,</p>
+<p>The last to sleep, the first to rise,O gentle one:</p>
+<p>By night henceforth, what slumber to mine eyes ?? If we could by any stretch of imagination believe that this verse was actually composed by the poet, then judging even according to the standards of that day and in the light of his own estimate of the place of women, we should be forced to think of Tiruvalluvar as a selfish and arrogant individual, rather than as the shrewd, kindly and humble soul that shines out of the pages of his book. Tradition says that Tiruvalluvar submitted his manuscript to the haughty pandits of the Madura Academy and that they refused to accept it, scorning the work of an</p>
+<p>1 SK. p. xii. unlearned man of the lower orders. Tiruvalluvar, however, placed it upon the raft which floated in the Golden Lily Tank of the temple and upon which the Board of the Academy sat. Immediately the raft shrank to such a small size that it could only provide room for this palmyra leaf manuscript, and the learned pandits were all pre-cipitated ignominiously into the water—an incident that must have rejoiced the hearts of other poets whose manuscripts had been rejected! Realizing through this miracle the divine worth of the book, each of them sang a stanza in honour of the work and its author. These stanzas are called ‘The Garland of Tiruvalluvar,’ (@q@arer @xator&amp;) and are usually included in editions of the book as ‘an appendix. This legend probably enshrines the fact that the poet, being unknown and of somewhat lowly origin, had difficulty in persuading the literary critics of the ancient Tamil world that his book contained anything worth while; and that in some striking fashion, perhaps through the king, the value of the work was made known. Traditions of this nature are usually valuable, not so much for the story they tell, as for the idea they convey. Sriman P. T. Srinivas Iyengar suggests that Madura refused to recognize him because he came from the unknown Pallava country, which was more Aryan than Tamil, and which had not produced one single Tamil poet of merit up to that time. The following are a few of the laudatory stanzas from the Tiruvalluvamalat; one of these is ascribed to the Pandyan king of that date—Ugra-Peruvaludhi—and runs thus:</p>
+<p>sieroempwer QoiiiQurge wuQuragar srer~sgC prox sravopsg ateawmis Sb por ss—0 orp peu abBas OQrarchars arbsgs, worGareere</p>
+<p>Gs Gsss, Corae Oval,</p>
+<p>—Tiru. Mélat, 4. The god Brahma, hiding his own true form, was born into the world as Valluvar, who took the three categories of the Vedas—Virtue, Wealth and Bliss—and expressed them in the form of the Kural; therefore let my head worship this book, let my mouth praise it, let my mind ponder on it and let my ears listen to it. To Sattanar, another poet of the day, is ascribed the following stanza: OLDEN LILY</p>
+<p>TANK, MADURA</p>
+<p>EMPL</p>
+<p>Bhuge Dessdus yorisg Qachaig</p>
+<p>PhuOser Agerenps Qetudsra;—ghud</p>
+<p>Casyorsg, 9b Agargaei</p>
+<p>Bf Sprur yousg.</p>
+<p>—Tiru. Malai, 43. It is difficult to say which of the two is superior, Sanskrit or Tamil; For Sanskrit has the Vedas and Tamil has the Kura/ of Tiruvalluvar. Idaikkadar, another of the poets, puts the opinion of the Tamil world into a nutshell in the following stanza:</p>
+<p>oss ge sCsh s_Wwlh ysyd</p>
+<p>Gxes S955 Spa. The Kural is a semi-perforated mustard seed, into which the poet has poured the contents of the seven seas. Kapilar, a Brahman poet, and pre-eminent in that day for humanity and wisdom, is credited with the following stanza:</p>
+<p>Heruory Curgsré Amryctrofht &amp; err ueruere sriiObd ups sr or—weerwerE agi s GorAGd aerer, act Gat</p>
+<p>Oackrs @piur Mf.</p>
+<p>. —Tiru. Malai, §. O king, who rules over the land where tame birds fall asleep to the music of the rice-pounders! The wonder of the thought contained in one of Valluvar’s little verses is similar to the drop of water on the tip of the tiniest flower, which reflects the whole length of the tallest palmyra tree. These stanzas testify to the very high value placed upon the book by the Tamil people in former days.</p>
+<p>THE CHARACTER OF THE POET The only light we possess on the character of the poet is that which comes from the book itself; and so it is to that we must turn in order to understand him. The Aural shows him to be a man of the people, with simple tastes, of sturdy honesty, self-reliant, god-fearing and gifted with a sense of pawky humour. He loved the simple home-life of the worker, whether weaver or tiller of the soil, and was at home with little children. The greatest virtues to his mind were simple kindliness, truthfulness, sincerity and harmlessness to all life. He was not in any sense an ascetic, but a shrewd man of the world, and knew that many so-called ascetics were imposters and rogues. He was a keen observer of nature and of the habits of birds and animals, and used simple illustrations with telling effect. To him there was only one God, the Supporter and Helper of all who trust Him, the all-perfect One, Who alone gives joy and rest. Idol-worship finds no place in his book, and there is no mention of any of the sects. He has taken the best of Hinduism as he knew it, of Buddhism, and perhaps also of Christian ideas, and woven them together into a strand of beautiful pearls. Open-minded and open-hearted, he is ready to welcome all truth wherever found, and no mocking laugh or abusive taunt against any religion issues from his pages. All the great religions of India—Saivism, Buddhism, Jainism and Christianity—have claimed him as their own. The likelihood is that he belonged to no particular sect, but worked out, from his own experience, in the quiet of Mayilapir, as he wove his many coloured fabrics, a synthesis of the best he could find in all of them. His scorn is reserved only for laziness and by pocrisy—an interesting combination. A dry-as-dust philosopher, who had not entered deeply into the everyday experiences of life, could not have painted these simple and beautiful pictures; an essentially human soul, with vivid human interests and in daily touch with the ordinary things of life, lies behind these imperishable stanzas. We will just cull a few illustrations of the dry humour and vivid picture-making which we find in so many of his stanzas.<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">6</a></sup> When eye to eye doth speak with answering look,</p>
+<p>What need is there for any spoken words? (110: 10.) Those who wish for more will find them in the translations given in this little book. A nameless author and a nameless book; but his kindly, generous soul speaks to us from every stanza.</p>
+<p>THE BOOK</p>
+<p>Tur IDEALS AND TEACHING OF THE ‘KuRAL’ The Xural aims to give a description of the duties and character of the householder, the hermit and the state officers in the Tamil country. Tradition declares that the author composed it in response to a request for a Tamil Veda, to take the same place among the Tamil people as the Sanskrit Vedas do among the Aryans. It is not, however, a religious treatise but an ethical work, dealing with the conduct and character of various orders of society as they existed in his day.. The book consists of 133 chapters of ten couplets each, in the Kwzyal Venba metre, from which it gets its name. Thus there are altogether 1330 couplets. These couplets are models of terseness and vividness, each one expressing in the briefest and most concise form the truth it seeks to convey. The Rev. P. Percival, a missionary of Jaffna, said of it: ‘ Nothing in the whole compass of human language can equal the force and terseness of the couplets in which the author of the Aural conveys the lessons of wisdom.’* Dr. Pope applies to the book the words used by Archbishop Trench of St. Augustine: ‘He abounds in short and memorable, and, if I might so call them, epigrammatic sayings, concentrating with a forceful brevity the whole truth which he desires to impart into some single phrase, forging it into a polished shaft, at once pointed to pierce, and barbed that it shall not lightly drop from the mind and memory.” Many of the couplets are pen-and-ink sketches in words, calling up before the mind a vivid picture, such as ‘the ass, clad in tiger’s skin, cropping the grass,’ or ‘the crane</p>
+<p>1 vide Tamil Wisdom, p. 29. 2 SK p. xv. suddenly striking to seize its prey, or ‘a withered tree blossoming in a sandy waste,’ or ‘the leaden skies and the barren earth,’ and so on.</p>
+<p>The work is divided into three main parts, dealing respectively with Virtue, Wealth and Love—the first three Padarthas or objects of life, called in Sanskrit, Dharma, Artha, and Kama, or in the Tamil language, Aram, Porut, Inbam. The fourth Padartha is Moksha (Salvation) and many reasons are given for the poet not including a fourth part on this subject. Much that he says under the heading of Virtue has indirect reference to the ideal of release or ultimate salvation. Tiruvalluvar is mainly concerned with practical things and with matters that belong to everyday life in this world, and so it is natural that he should have avoided treating of Salvation or Moksha. He is no sectarian, and it is difficult to avoid sectarianism when one enters this theological realm. So he probably decided to leave it alone, believing that if people would but follow his teaching in the first three books they would attain to Moksha.</p>
+<p>In the treatment of Dharma and Artha, ie. Virtue and Wealth, the poet follows the general lines of Aryan ethics, and he had evidently studied many of the Sanskrit works either in the original or through a translation. He clearly borrows from both the Manava Dharma Sastra of Manu and from the Artha Sastra of Kautilya, and shows acquaintance with other Sanskrit works such as the Panchatantra, Hitopadesa, Ramayana, Mahabharata and the Nitisara. His obligation to Kautilya is particularly evident, as is pointed out further on. In the notes also frequent references will be found to Sanskrit works in which the thoughts of our author occur. But in all this ‘he displays an originality of treatment and a sequence of ideas entirely his own.”* The first chapter is a beautiful exposition of bhakti or devotion to God. Dr. Pope rightly says that the word bhakti denotes something which is really a combination of the Greek terms Aistis and agapé, faith and love.” It expresses the living, trustful, adoring attitude</p>
+<p>1 ELT, p. 588. 1 SK. p. vi. of the soul to God. Our poet’s exposition has nothing in it of sectarianism; and Hindus, Buddhists, Christians and Moslems can and do use most of these beautiful stanzas without any reservation whatever. Then follow three introductory chapters, dealing with what may be called three essential factors of life in India; the rain-cloud’s excellence, the greatness of spiritual leaders who have renounced all worldly pleasure, and the power of Virtue or Dharma. It is a significant thing that Tiruvallavur should have singled out these three factors in life as supremely important; and this alone stamps him as a realist, concerned with life as it must be lived. Anyone who has lived in India knows the part that rain plays in every sphere of life. Says Tiruvalluvar, ‘Without rain, neither festival nor worship, neither charity nor virtue is possible’ (2: 8). ‘Every Indian budget,’ said a famous Finance Member of India, ‘is a gamble in rain.’ With the failure of rains in India, life goes to pieces, families are separated, virtue decays, even existence becomes impossible. Even to-day, with improved irrigation and better communications, a failure of rain means an entire dislocation of the machinery of life and government in this land of villages; and in those days, when communications were bad and food could not be obtained for love or money, it meant starvation and death for hundreds of thousands. Again in his emphasis upon the saint who has renounced all, the saznydsz, the ideal religious teacher, he is sounding a note that rings out of India’s heart. Even the king does not occupy the position of importance that the true sannyast or sadhu does. The sadhu brings to men in all walks of life the divine counsel and the divine power, and so is worthy of greater honour than the king. It is said that after the death of his wife Tiruvalluvar himself became a sadhu. It is not the priest but the prophet who is the supreme religious teacher in India. The Brahman sages came down from the north through the trackless forests of Central India and became the gurus and counsellors of many of the kings of the Tamil country. They were not priests, officiating at ceremonies, but men whose power rested on renunciation and moral idealism. The fourth chapter, on the greatness of virtue, is what we should have expected. This is another illustration of the idea that lies behind all Hindu ethics and politics, that there is an ethical norm or standard, independent of all circumstances, eternal and inviolate, by which the deeds of gods and men, kings and citizens must be tested. Following upon these introductory chapters is a section of twenty chapters devoted to virtue in domestic life, which gives a description of the ideal householder in his various relationships. Dr. Pope thus summarizes these chapters: The ideal householder leads on earth a consecrated life, not unmindful of any duty to the living or to the departed. . . . His children are his choicest treasures. Affection is the very life of his soul, of all the virtues the first and greatest. The sum and source of all is Love. His house is open to every guest, whom he welcomes with smiling face and pleasant word, and with whom he shares his meal. Courteous in speech, grateful for every kindness, just in all his dealings, master of himself in perfect self-control, strict in the performance of every duty, pure, patient and forbearing, with a heart free from envy, modest in desire, speaking no evil, refraining from useless words, dreading the touch of evil, diligent and liberal,—he is one whom all unite to praise. The emphasis that Tiruvalluvar places on love, forgiveness, gentleness and forbearance is especially noteworthy. It is possible that this may be due to the teaching of the Buddha, which was well-known in South India at that time; and the people of the south were peculiarly responsive to this gentle note. The same thing is true to-day in the south, where there is far less of the militant spirit than in the fiercer north. It has often been asserted that Tiruvalluvar must have known something of Christ’s teaching, and the possibility of contact with Christian disciples cannot be overlooked. At the same time it must be said that there is no evidence to support the suggestion that he borrowed from Christian sources. It is not impossible that the influence of Buddhism, together with his own meditations upon the problems of life, under the inspiration of God’s loving Spirit, led him to the thoughts and ideals which he has worked out in these chapters. These chapters are followed by thirteen chapters on the Life of the Ascetic or Sannydsi. Indian ethics has always found a place for the sannyasi. It is rather interesting to see that Tiruvalluvar includes the quality of graciousness among the characteristics of the sannyasi. One does not always associate the two, though it is generally true that the man who is most devoted to God partakes of His character of grace. The poet has a scathing denunciation of insincerity in sanny4s, giving us in this connection some of his most vivid word-sketches. The virtue of ahimsda, so distinctive of Hindu ethics, is also a characteristic of the sannyasi, with its concomitant virtue, equability of temper or absence of anger, as Tiruvalluvar calls it. Abstinence from animal food is a characteristic of the ascetic, but not necessarily of the householder. Men who are called to this special vocation have to undergo a special discipline and are not allowed to share in all the conveniences of the householder. It is appropriate that this section should conclude with four chapters, dealing respectively with the impermanence of .earthly things, the meaning of true sannyas, the realization of the truth and the eradication of desire. The chapter on the realization of the truth shows how deep and wide was our sage’s love of truth, and is well worth special study. Then comes a chapter which stands alone, midway between the sections on Virtue and Wealth. There is a lurking shadow in every Indian heart and home, the shadow of relentless fate, or Karma. The Tamil word (2a) used by Tiruvalluvar for Karma or Fate means ‘the ancient Thing,’ —the force which has its roots in the past. This is not a blind force working haphazard, but a force which depends absolutely upon the deeds done by the soul in this or in a former birth. Every deed, (using the word in the widest possible sense to include desires, thoughts and words, as well as acts) carries with it an energy which must work itself out in this life or in another, and which determines the conditions of the soul’s existence. No Indian philosophy can get away from this idea of Karma, and here in this chapter it stands out stark and bare,as Tiruvalluvar says, ‘forestalling every action.’ It has to be remembered that this is a peculiarly Aryan idea and is not found in ancient Tamil literature. One remarkable thing, however, has to be noted in his philosophy. In a subsequent chapter entitled “manliness” he refers again to Fate under the same name, ‘the ancient thing,’ and declares in unhesitating tones:</p>
+<p>Who undismayed, unwearying, plod on</p>
+<p>Will see the back of ancient Fate itself. (62: 10.) So even ‘ancient Fate’ can be conquered, or rather worked out, by intense perseverance and energy. Part II deals mainly with the State, and its functions and factors. In this section, as has been said before, there is ample proof that Tiruvalluvar was acquainted with Hindu books on politics, such as the Artha Sastra of Chanakya. The Kural is so remarkably free from Sanskrit words that it is hardly likely he knew Sanskrit. He must therefore have somehow obtained a very thorough knowledge of the contents of these works. The seven elements of the kingdom—the king, the ministry, the country, defence, wealth, the army, and alliances—all come in the same order as in these Aryan treatises. The agreement of three investigators; the use of four kinds of tests to test the loyalty of servants; these and many other things agree so closely with the ideas of Sanskrit polity that it is impossible to explain them except on the hypothesis of clear and definite knowledge. Some have gone so far as to say that the Kural is a Tamil version of the Artha Sastra. This, however, is not borne out by the book itself. Two important differences must be noted between the Kural’s teaching on politics and that of all other political treatises of that time. First, there is no Suggestion in the Aural that in politics it is admissible to leave the path of true virtue for the sake of good ends. Even the Artha Sastra justifies crooked politics for the sake of the kingdom; but the Aural never strays into these Machiavellian wanderings (see 55: 6; 66: 10; 102: 6). Further, the Aural gives no hint of the theory that the king is in any sense divine or that he wields divine power. The king must act according to the principles of dharma, just as the humblest citizen. The king who swerves from virtue, even to the slight extent of being hard of access and careless in judgment, will be deprived of his sovereignty (55: 8). One chapter deals especially with tyranny and depicts the doom of the king who oppresses his subjects (56). The only verse in which the king is called ‘a god’ makes it very clear that this is a name given to the just and benevolent prince because of his qualities, and not because of his office. ‘The king who rules justly and guards his realm shall be thought of as a god to men’ (39: 8). These two things are very significant, and show how far ahead of his contemporaries was this simple weaver-mystic of Mayilapur. The following is a summary of the chapters 38 to 73, dealing with the qualities and conduct of the prince and his ministers, as given by V. V. S. Aiyar in his edition of the<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">7</a></sup><sup id="fnref:p61-2"><a class="footnote-ref" href="#fn:p61-2">8</a></sup></p>
+<p>In this section on Politics there are many stanzas which, while they refer in the first place to the king or his ministers, have also a general application to all men; as for instance the chapters on learning, listening, energy, manliness and So on.</p>
+<p>At the end of the section on Politics there are thirteen chapters which form an appendix to this part of the book. These deal with general themes such as nobility, honour, greatness, courtesy, agriculture, begging and vileness. In these chapters is summed up the author’s ideal of conduct. His idea of the perfectly foolish man is interesting and reveals in a flash his own aversions and the antithesis of his own ideals:</p>
+<p>Shamelessness, listlessness, lovelessness, heedlessness—</p>
+<p>These are the four traits of foolish men. (84: 3.) Compare with this his ideal of the kingly character:</p>
+<p>Courage, charity, wit and grit—these four</p>
+<p>Unfailing, the kingly nature make. (39: 2.) The chapter on Farming in this appendix again shows how closely in touch with reality our poet lives. Agriculture is the chief industry of India, about nine-tenths of the population having direct connections with it; and just as in the introductory section Tiruvalluvar devotes one chapter to the ‘Rain-cloud’s Excellence,’ so in this concluding section he gives one chapter to the importance of farming. As a village weaver he would know well how much depended upon the farmer and his work. The third part of the Auval is in direct line with the indigenous poetry of the Tamil people. It deals with what is called in Tamil aham or love between the two sexes. Mr. Drew, one of the earlier translators of the Kuval, said of this third part: ‘It could not be translated into any European language without exposing the translator to infamy.’ Dr. Pope dissented entirely from this opinion and has included a complete translation of it in his book. He says of it, ‘I am persuaded that it is perfectly pure in its tendency and in the intention of its wise and high-</p>
+<p>1 SK. p. xii, souled composer.’* The Rev. J. S. M. Hooper agrees with Dr. Pope and says of it: ‘He was altogether free from prudery, so much is perfectly clear; but it is probably equally true to say that there is nothing in the third part of the Kural to destroy the impression of high morality and essential delicacy produced by the earlier parts.’? Vv. V. S. Aiyar, the most recent translator of the Kural, has included a complete and careful translation of Part III in his book. This third part is divided into sections in accordance with the regular Tamil tradition. The first section concerns Kalavu or furtive love, that is the spontaneous union of man and maid without the regular ceremonies of marriage. This was one of the ordinary customs of ancient Tamil social practice, and was recognized as being the prelude to a binding union. It was the custom for the lovers to meet outside the village and when their love was discovered by the others, to proclaim their union and have it formally recognized by the village elders. Here we see the poetry of spontaneous love portrayed with a delightful delicacy of feeling and a wealth of simile very characteristic of the Tamil people. The latter section pictures the course of Karpu or married love, and portrays the joy of husband and wife, the pangs of separation and the bliss of reunion. As Mr. Hooper says, ‘the whole of this Third Book is strongly reminiscent of the Song of Songs.’ Like the Sonxg ot Solomon this also has been interpreted allegorically by many commentators; but there is nothing to indicate that the poet had any such allegorical idea in mind and it would ill accord with the vivid realism that he shows elsewhere. Some of the couplets in this Third Part are very charming and the reader will find a selection of them in this work.</p>
+<p>TIRUVALLUVAR AND WOMANHOOD</p>
+<p>It is rather an interesting problem to attempt to understand the poet’s idea of womanhood. A study in Tamil on this subject by Mr. T.. P. Minakshisundram has</p>
+<p>1S.K.p. xii, * SSH. pp. 11,12. * ibid. p. 11. appeared.” The author points out that we must judge Tiruvalluvar by his time and not by ours. In those days of war and insecurity it was the custom to guard carefully the womenfolk from the fury of raiders. ‘There is nothing however to indicate that women were regarded and treated as mere chattels. As we have seen, there were many poetesses among them, which implies that they as well as the boys were educated. It is probable that the influence of Aryan ideas, which were spreading through the Tamil land, was helping to give woman a subordinate position, but judging from the Aural itself it cannot be said that Tiruvalluvar had a low opinion of women. In Chapter 7 on the ‘Gift of Children,’ he makes use of the common plural in seven out of the ten stanzas and only uses the word ‘son’ in stanzas 7,9 and 10. In Chapter 6 on the wife, whom he calls ‘the Helpmeet of the Home,’ he exalts her position in every possible way. She evidently had charge of the family purse and was the mistress of this side of household life (6: 1). He goes on to declare that there is nothing in the world nobler than a chaste woman (6: 4) and a man’s good fortune lies in the worth of his wife (6: 10). It is true that this chapter contains the couplet which enjoins upon the wife the duty of worshipping her husband as a god. It is most likely that the poet obtained this idea from his study of the Sanskrit Sastras and particularly of Manu’s work. Tiruvalluvar regards the family life as high as the life of the sannyasi, and as bringing all the blessings that can be obtained by means of the ascetic life. Any philosopher who does this cannot think meanly of women. In his chapter on learning he uses words which apply to both sexes and so indicates the necessity of education for both men and women. It is true that he despises what he calls ‘petticoat rule’ in the kingdom, but this refers to the king who, without weighing matters carefully for himself, accepts blindly the opinion of his womenfolk. Further there is nothing in the Kuval to suggest that the poet ever thought of polygamy. The ideal set forth throughout is that of monogamy.<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">9</a></sup> Monogamy always means the elevation of womanhood. Tiruvalluvar has scathing condemnation for those who frequent prostitutes, as well as for the prostitutes themselves. While we cannot expect this humble poet of the Tamil land of fourteen centuries ago to express modern ideas about women, it is clear that he gave them a very high position in life and believed that their function in society was a noble one, for which they should be fitted by suitable education. One of the most noble qualities of men —graciousness—is symbolized in his poems by a beautiful maiden. So while we must not expect to find in the Kuval modern ideas of the place of womanhood, we do find womanhood given a high position.</p>
+<p>THE STYLE AND FORM OF THE BOOK The Kural consists of 1330 terse and brief couplets in the metric form known as the Kural Venda, one of the most distinctive and difficult of Tamil metres, which may be an imitation of the Sanskrit Sava form. It is the earliest extant work in this metre, and the poet reveals a complete mastery of hisform. The first line of the couplet consists of four feet, and the second of three, the last foot being a peculiar kind of incomplete foot. Indian metres are all governed by length and there is no accent. These feet may consists of two long syllables; or of one long syllable followed by two short ones; or of three long syllables; or of one long syllable followed by two short ones and then another long one; or of two short syllables followed by a long one; or of four short syllables; or of two short and two long syllables; or of three short and one long syllable. The rules governing the linking of these syllables are very strict. A long syllable at the end of a spondee (~ —) must be followed by two short syllables at the beginning of the next foot, and a long syllable at the end of an anapzst (Uv -) must be followed by a long syllable at the beginning of the next foot. In addition there must be a certain amount of initial vowel alliteration, as well as second syllable rhyming between the first and fourth or first and fifth feet, as for example Ahara and Bahavan, Malar and Nilam, Kamam and Namam. We reproduce in English letters two of these couplets so as to give readers unacquainted with Tamil some idea of the verse form of the original: Anbilar ellam tamakkuriyar anbudaiyar Yenbum uriyar pirarkku (8: Nandri marappathu nandrandru nandralla Thandré marappathu nandru (11: 8.) The Kurval is a didactic poem, and it is well-known that in such poems it is not always easy to preserve the poetic quality. Tiruvalluvar, however, does so, partly by the use of poetic devices of rhythm and alliteration and partly by means of artistic similes and happy illustrations. Again and again the genuine love of nature, which distinguished the Tamil poetic genius before it was overlaid by the conventions of Aryan verse, is revealed in the couplets of the Auval. The lotus pool, the heron in the paddy field, the green grass, the well in the river-sand, the useless brackish soil—these and many other illustrations show how the poet loved simple natural things. One of the peculiarities of the style of the author of the Kural is an exaggerated emphasis upon a particular virtue or vice, which is the subject of his comment at that particular moment. It is something like the ‘Kathenotheism’ of the Rig Veda, which selects one special god upon whom to concentrate devotion at a particular time, without implying anything derogatory about the others. So also Tiruvalluvar selects one particular virtue or vice for special emphasis, making it for the time being the chief of any or vices (see 16:1; 30: 5; 32: 7; 34:1; 58:9; 84: 4).</p>
+<p>THE ‘KURAL’ IN TAMIL LIFE AND LETTERS From the earliest times up to the present day the Kuval has been one of the most-quoted literary works of the ‘Tamil land. The terse, vivid couplets lend themselves so aptly to memorization and quotation, and there is a charm about them that makes us want to repeat them again and again. We have already shown that it is quoted in the literature produced in the years immediately succeeding the composition of the work, and from that time on we find it continually quoted in all great literature. The literature of subsequent periods bears ample testimony to the influence exercised by this wonderful little work during all the centuries.. During the past fifty years there has been a further considerable growth of interest in the Aural on the part of all classes. It is studied in schools and colleges and forms the ethical basis of many a young man’s life. In the villages many of the couplets are well-known and a quotation from the Aural never fails to win a response. Christians, Buddhists, Muhammadans and Hindus—all the different religious sects make use of the work without reluctance or qualification and find in it teaching that enriches life and helps men and women to fight their moral battles. V.V.S. Aiyar says that the children of zemindars in the Tamil country, up to thirty years ago, were taught the Kural with a view to their instruction in the art of good government.” Thus for centuries the Aural has been ‘ the ethical Bible of the Tamil people.’ Gifted with dry humour and vivid artistry of language, the author has put into unforgettable couplets the essential principles and duties of life in all lands, and has woven into a beautiful picture the various ideals to which India has given expression in her different religions. It is a book that should be studied by all who wish to know what India can contribute to the ethical thought of the ages. In its combination of idealism and practicality, in its insistence upon the inviolability of dharma by ascetic, king or householder, and in its emphasis upon a life of strenuous service and undaunted perseverance, it is as applicable to the world to-day as it was to the India of 1500 years ago. M. Ariel, a great French scholar in Tamil, says of this book:<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">10</a></sup><sup id="fnref:p67-2"><a class="footnote-ref" href="#fn:p67-2">11</a></sup> sovereign morality and absolute reason: that he proclaims in their essence, in their eternal abstractedness, virtue and truth; he presents, as it were, in one group the highest laws of domestic and social life ; he is equally perfect in thought, in language and in poetry, in the austere metaphysical contemplation of the great mysteries of the Divine nature, as in the easy and graceful analysis of the tenderest emotions of the heart.’ This little book, in company with a few others, belongs not merely toa single people, but to the world; and as long as men love virtue for its own sake and esteem goodness as more precious than rubies, it will continue to be treasured as one of the literary and ethical masterpieces of the world. As we study this wonderful little book surely we can re-echo the thought of an ancient bard of the Tamil land, Kavuniyanar</p>
+<p>The Kural’s sweet to mouth and ear and mind;</p>
+<p>’Tis balm for twofold deeds that birth rebind.</p>
+<p>’Twas sung by Valluvar, the poet wise and true,</p>
+<p>That we might know the righteous path of old anew.</p>
+<p>—Tiru. Malai, 51.</p>
+<p>Demgs Dou Oeds@Dafu arwsDafw ass SqgMmaag orogsg—ws Bw<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">12</a></sup> SELECTED COUPLETS TEMPLE ‘TO VASUKL AT MYLAPORE</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0027.jpg" alt="Page 27 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 27.</strong> Page 27 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0028.jpg" alt="Page 28 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 28.</strong> Page 28 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0031.jpg" alt="Page 31 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 31.</strong> Page 31 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0032.jpg" alt="Page 32 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 32.</strong> Page 32 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0044.jpg" alt="Page 44 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 44.</strong> Page 44 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0047.jpg" alt="Page 47 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 47.</strong> Page 47 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0048.jpg" alt="Page 48 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 48.</strong> Page 48 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0051.jpg" alt="Page 51 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 51.</strong> Page 51 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0052.jpg" alt="Page 52 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 52.</strong> Page 52 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0069.jpg" alt="Page 69 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 69.</strong> Page 69 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0070.jpg" alt="Page 70 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 70.</strong> Page 70 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0071.jpg" alt="Page 71 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 71.</strong> Page 71 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0072.jpg" alt="Page 72 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="764">
+<figcaption><strong>Scan page 72.</strong> Page 72 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 27–72 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Sacred_Kural;_Or,_the_Tamil_Veda_of_Tiruval.../nid=3047203">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p33-1">
+<p>ibid. p. 144. cf. also Cambridge History of India, vol. 1, p. 594.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>[Skt.] p. 299. * 7.A. vol. I, No. 6, p. 50. * ibid. p. 64.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>7.A. vol. I, No. 6, p. 48. ? ibid. p. 5. [Skt.] ibid. p. 34.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>? T.A. vol. I, No. 6, p. 45.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>To-day it is spelt ‘Mylapore.’&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>‘The flute is sweet, the lute is sweet’ say those Who’ve never heard the pretty prattle of their little ones. (7: 6.) Lakshmi herself the envious cannot bear; She’ll show him to her sister sinister and go. (17: 7.) Call him not ‘man’ who makes display of useless words; Call him but ‘ chaff of humankind.’ (20: 6.) The show of power of one, who has no power within, Is like a cow in tiger-skin which quietly grazes on. (27: 3.) Be like the heron when ’tis time for lying low; But like its strike when time for action comes. (49: 10.) The deeds of men of shameless heart Like puppets are on strings, just apeing life. (102: 10.)&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>Kural</p>
+<p>The prince should not be above the law and should be impartial and just (55). He should give full liberty of speech to his subjects and to his ministers to criticize him and his rule when he goes wrong (38:9; 44:7; 44:8). The king should not loll in luxury, but should be alert and watchful and accessible to all who demand justice ; should develop the resources ‘of his kingdom and protect his subjects from internal and external warfare (39, 54, 60, 61, 62). He should be learned in all the arts of peace and war. He should choose his friends from among the good and great, and avoid the company of the low and vulgar (45, 46). He should examine his own mind constantly and never allow any vice to enter and obtain a foothold in it (44). He should select his officers with due care (51, 52), and supervise everything personally (51: 10; 55: 3), as well as by means of secret agents (59). He should look after his kindred and treat them worthily. Being almost all-powerful in the State, he should cultivate the quality that should be an automatic check on the extravagant use of his power, namely that of considerateness towards all (58). But above all, he should be firm and daring, and should never be weak or irresolute in his purposes.</p>
+<p>As to the minister, he should be a man of affairs, clever, pureminded, devoted to the prince, and skilful in reading the hearts of men. He should be a courtier in the best sense of the term, knowing when to speak and what to speak, and when to hold his tongue. When representing his master in foreign courts he should be respectful to the prince to whose court he is appointed, and polite and social with the high functionaries of that court; but at the same time and above all, he should have an ever-watchful eye to the interests and honour of his f5i55) , Lastly, he should be well-versed in all the arts of the forum&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-2">
+<p>VV.S. pp. xxiii, xxiv.&#160;<a class="footnote-backref" href="#fnref:p61-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>vide p. 114, No. 7.&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>That which above all is wonderful in the Kwral is the fact that the author addresses himself, without regard to castes, peoples or beliefs, to the whole community of mankind: the fact that he formulates&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-2">
+<p>vide Critical Studies in Kural, pp. 82-89. * VV.S. p. xliii. sarQerf srofu Sriijwemn atemagt usreu Sor Sper Qaewr ur.&#160;<a class="footnote-backref" href="#fnref:p67-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>SK. p. i,&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="virtue.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. VIRTUE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. VIRTUE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

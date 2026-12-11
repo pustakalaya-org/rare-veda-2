@@ -1,0 +1,621 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-3070031-text/lecture-ii-the-vedic-literature.html">
+<link rel="prev" href="lecture-i-introduction.html">
+<link rel="next" href="lecture-iii-the-arrangement-of-the-rigveda.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. LECTURE II THE VEDIC LITERATURE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-lecture-ii-the-vedic-literature" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. LECTURE II THE VEDIC LITERATURE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ghate's Lectures on Rigveda (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lectures-on-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+LECTURES ON RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface to the Second Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-i-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE I INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. LECTURE II THE VEDIC LITERATURE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-ii-the-vedic-literature.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. LECTURE II THE VEDIC LITERATURE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-lecture-ii-the-vedic-literature" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 LECTURE II THE VEDIC LITERATURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii-the-arrangement-of-the-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III THE ARRANGEMENT OF THE RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv-history-of-vedic-studies.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV HISTORY OF VEDIC STUDIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v-history-of-vedic-studies.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V HISTORY OF VEDIC STUDIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi-the-method-of-studying-the-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI THE METHOD OF STUDYING THE RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii-the-different-views-held.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VII THE DIFFERENT VIEWS HELD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii-religion-and-mythology-of-the-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE VIII RELIGION AND MYTHOLOGY OF THE RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix-religion-and-mythology-of-the-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE IX RELIGION AND MYTHOLOGY OF THE RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x-social-life-in-the-rigvedic-age.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE X SOCIAL LIFE IN THE RIGVEDIC AGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi-grammatical-peculiarities-of-the-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XI GRAMMATICAL PECULIARITIES OF THE RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii-vedic-metre.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XII VEDIC METRE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii-the-age-of-the-rigveda.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIII THE AGE OF THE RIGVEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-sanskrit-words-and-proper-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SANSKRIT WORDS AND PROPER NAMES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-lecture-ii-the-vedic-literature" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 LECTURE II THE VEDIC LITERATURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-lecture-ii-the-vedic-literature">Chapter 2: LECTURE II THE VEDIC LITERATURE<a class="headerlink" href="#chapter-2-lecture-ii-the-vedic-literature" title="Permanent link">&para;</a></h1>
+<h2 id="21-lecture-ii-the-vedic-literature">2.1 LECTURE II THE VEDIC LITERATURE<a class="headerlink" href="#21-lecture-ii-the-vedic-literature" title="Permanent link">&para;</a></h2>
+<p>fear pericd—The fourfold @feqr corresponding to the four priests— Rigveda, the most ancient and important— errq and Hey aaa Sas Black and White 7qq Sacr__its his'orical importance— The</p>
+<p>WAG — AAs STeT period—The distinction between qe and sygoy—The tary area — The saqqy aAreo—The literary estimate of the sTaIs—eaNIaseutry4 s—Fareq— The meaning of the word gqfaqyz— The ten principle wis __The gy period—Their character and literary estimate—The six Fares, Prev, STaRTeA, SAT, ET and yTs_e—The sridaneq of Sirs, SACL, SH, fre its contents— ypey prior to UWrPeird—_T wo Tees — Fey, Ae, DE and qT Ss, Say, ATeAMHs, TUTE.</p>
+<p>Before we proceed to discuss the relation which the Veda bears to other Sanskrit literature, let us ask oursel.es the question, ‘What is the Veda ?’ No logically correct definition free from the faults of aati, afeemitr and swe can be given. To begin with, Veda means knowledge (from the root, ff ‘to know’); Veda means.faa; then secondarily the term denotes works (1s) containing the fie, the most sacred and authoritative fem, works whose authority is not to be questioned, and which are the last tribunal in matters of dispute whether in religion, or philosophy, or social customs.</p>
+<p>It is of interest to know how the great Vedic exegetist arm defines' the Veda. In his introduction to the yraret, aver first states the prima facie case thus: “If you define the Veda as the last of the three kinds of evidenceperception, inference and scripture—that will not do. The definition would be too wide, as it would include the “fis of 73 and others. For, by universal consent, ATT or scripture is defined as that which is an instrument of the right apprehension of things not evident to the senses. And such a definition applies to these @ifas as well. You next propose to add ‘ provided it be not of human origin” and think in that way to make your definition faultless ; that also will not do. For the Veda, too, made as it was by Tay, is of human origin. You will perhaps next say that by 4437 you mean * not made by a corporeal living being’. But this will not do. For, from such texts as Teast FN: it is clear that this Lord, too, has a body. But, you say, the kind of body you mean is one which is the result of the works of a previous life; the author of the Veda has no such body, and that is what you mean when you say thatit is ‘not of human origin.” But this also will not do. For the Vedas were produced by such living beings as AM, 37 and anfeet. For we have such texts as, ‘the Rigveda was born from afi, the 434% from ag, the wag from emer,” from which it must be recognised that fax is the maker of the Vedas, as being the director of aft and others. If you define the Veda, as a collection of sayings made up of H=ts and ates, that will not do; for it has<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">1</a></sup> never been definitely decided, what aa=T is and what a atey. Thus there is no adequate definition of the Veda.”</p>
+<p>To all this aa replies as follows: “The definition of the Veda as the sum of Ws and A1HMs isa faultless one: and therefore it is that 27a in his afer says : ‘The Veda is the name given.to the 71s and Tas.’ ”</p>
+<p>Further on, 1 discusses the meaning of A= and ava as follows</p>
+<p>“But it may be said, the definition of the Veda, according to which itisthe sum of 4s and Aas is not a good definition, because no one can say what constitutes a AT ard what a are. Notso. For the nature of both has been clearly determined in the seventh and eighth avers of the first 1 of the second ara. At the ST rite a text is used which runs as follows: 42 Sfwa wer F aTa. Now there is no definition of a A=, because it is impossible to frame a definition which shall not be either too wide or too narrow. If we say that a WT is that which refers to a thing enjoined, we shall exclude the Ft: THM Fftaert aera, which is itself in form an injunction or ff. If we give an etymological definition, and say that WT comes from Aaa ‘thinking’, that would include the a1@ts. If we say that a T= is that which ends in at (pre. 2nd per. sing, of 1%, ‘to be’), that would exclude all hymns ending in the first person forms and so on, . “Not so It is a good definition to say that whatever the sacrificing priest calls a 4-7 is a H=T. This denomination indicates that the texts used for the reminding of the performance of a rite, and others are also 4-s.</p>
+<p>‘gm SRT and similar texts direct the sacrifice. afrate HUAand similar texts are in praise of the gods. *¥ @T and</p>
+<p>1, Op, Cit. p. 24 the texts which follow end in the word a. 3m arnie aiat and texts like it are invocations. Such texts as aulq erat faer are directory. Such texts as 214: feaaritants feaareig are philosophical in character (fateT); and so on. Thus, since the H3s are so very varied in kind, there is no common quality except denomination, which will serve for a definition. But the need of some definition has been shown by old teachers. Even the fs could not come to the end of things taken one by one; it is only when things are comprehended under a definition that learned men can master them.” Se the denomination by experts or learned men (27a) in the words that this is a Mantra is the definition.</p>
+<p>“In the Mania ritual, a text is used which rurs as ‘follows: waatenrea ta eaift. Now there is no definition of a ama. Why? Because, there being no limit*to the divisions of the Veda, any definition which should seek to discriminate between the AT@ parts and the other parts would be either too narrow or too wide. The A= part, of which we have already spoken, is one. The remaining parts have been thus summed up by ancient teachers</p>
+<p>TAT GRET STATTOTRSTAT Ht</p>
+<p>“It will not do to say that to define a Ata we have only to say that it must be one or other of the things just enumerated, For all these classes are found in the 4=s too”. Then there follow illustrations from the Was containing the classes enumerated.</p>
+<p>“Then is there no definition of a are ? There is, and we give it. We have seen reason to hold that the Veda is divided into two parts 4*7 and ATT and we have laid down how the ¥=7 part is to be known. Well, whatever is not FA is Aiet; that is our definition of a arat. This very definitionis given by Sift in the two Gs: A WSF APTTET and By ares.”</p>
+<p>After having shown that what is called efera, Ym, He, Wat and 4nmeT are only different kinds of 3T@#%s mentioned under distinctive names, he concludes : ‘“‘ There are, therefore, besides the 4*7 and Bre no other parts of the Veda. And we have shown how these two are to be distinguished from each other. That definition of the Veda, then, according to which it is the sum of 44s and 31@Ms, is established.”</p>
+<p>You see how very vague is the connotation of the terms e, west and 3; and their denotation is to be ascertained only from tradition. Thus according to the orthodox view both the As (or what we shall call dfeats) and the 81&amp;s go by the common appellation of Veda, notwithstanding the wide gulf between the two in point of language, form, and ideas.</p>
+<p>Generally speaking, Sanskrit literature may be classed under two broad divisions : Vedic literature, and non- Vedic (or rather post-Vedic) literature. The codes of law by Manu and others, the epics, classical literature, philosophical works, commentaries and manuals, all come under post- Vedic literature, of which a beginning is marked by the predominance of the continuous 7X metre. Vedic literature itself may be divided into three yreat divisions; the as (or Heats), the As andthe @ts Of these the first two, as has been shown, are the proper,: while the @s are not.</p>
+<p>Here is the place to refer to the well-known distinction between 3 and tft. As and aes are called aft, while the &amp;3s are called tafe. The 31% is what is heard, as opposed to what is composed or remembered ; it is revealed scripture, self-evident and self-authoritative, not composed. by any human authors. The #fs of the hymns (@%s) are thus called aeaRz, ‘the seers of the Was.” They are not responsible for the contents of the Wis. They are only the mediums communicating between gods and men. 41%, the oldest known expositor of the Veda, while explaining the genesis of the fag, on which he writes a commentary, says’:</p>
+<p>SMRATIAT RM TE: asahalsararareyay swe TAPING: TRAIT werPasst Fea oi eames a Fags!. Here it is distinctly said that 4 (duty) revealed itself to. the fs, who handed it down by oral instruction to their descendants, to whom 44 did not manifest itself. This is the orthodox view; hence the extreme sacredness and im-. portance of the 3ff. It can be easily seen how this view came into existence and continued to gain strength. As we know, oral tradition was the only means, in early days, of communicating learning. A teacher, who learnt his ™TaTt from his preceptor, taught the same orally to his pupil, and this practice, continued from times immemorial, naturally Jed to the belief that the Vedas were handed down in the same manner; it was difficult to believe how they could have been composed by some particular persons.”<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">2</a></sup></p>
+<p>As opposed to the aff, there is the af, or traditional works of human origin, which are solely based on the 3ftts, and which are possessed of authority, only inasmuch as they have their foundation in the gftis. As @amte, the great ayaiat writer, remarks:</p>
+<p>qaaraad Aart sates qaararigar cea: oraey ATT Ta</p>
+<p>Thus everything contained in the tiffs is supposed to be confirmed by something corresponding in the gf and when-there is an antagonism between the dicta of the aft and -eaft, the former prevails: fry arte Sree AGA, It should be noted that often the title *af# is applied not only to the, @t works but also to the metrical codes of Aa and argaeer, which, however, we have not included in the Vedic literature</p>
+<p>To the first or @#f€aT period, belong the four @iits of the four Vedas: ®&amp;, WH, WE and awda, Of these the @Riiee is the oldest and most important, not only from the point of view -ofits contents, but also fromthe orthodox stand-point. This four-fold division of the dffats evidently presupposed an elaborate development of the sacrificial ritual, since- even the simplest sacrifice required the four principal priests €19, 331d, 24a and a7, the more eleborate</p>
+<p>Ral a: TARA GIST arya St arate weatg Nu</p>
+<p>FET AY Tale STAAL qaeq arat &amp; Raia = a</p>
+<p>The 27 priest recites verses from the #747, accompanying the offering of oblations; the gal chants psalms at the sacrificial ritual from the amaz, the 4@#q is a general superintendent, whose duty it is- to watch everywhere and to make corrections whenever any mistakes are committed in the general routine or particular details of the sacrifice. The 34 is thus required to be versed in all the Vedas The aeaqz creates the form or body of the sacrifice. Manual work such as preparing the altar (341), placing the logs of wood in a particular position, making the oblations, and so on is the =47a's duty. For the guidance of this 74% is meant the wa4z, which is a mixture of prose formulz containing practical directions for the sacrifice and metrical portions. It should be noted that orginally there were only three Vedas’, - A, WAL, and WW, known collectively as. the 74 ; the fourth, amaaz, which is evidently far removed in spirit from the. old Vedas, was only afterwards added to the triad. Thus the three Vedas presupposed their character of being subsidiary to the sacrifice. And from the point of view of . the sacrifi-. cial ritual the 4947 of the aad, on whom falls the main, burden of the sacrifice, should deserve precedence, but even orthodox opinion is in favour of regarding the Rigveda as the. first and of primary importance. Even att, who had first</p>
+<p>1. Cf. apetepriiriter Act 1. verse 14:</p>
+<p>aa frreaers qatar Ni - commented on the 494% and then proceeded to comment on the Rigveda has to admit that the Rigveda must be given precedence “in such exercises as the learning of all the four Vedas, the continual study of them and the spiritual sacrifice which consists in the recitation of them.”’ In the well-known gerae, the Rigveda is mentioned first and then the other Vedas :.</p>
+<p>ARTE ANTS VITA: HA: AMAT THRE</p>
+<p>Not only is the pre-eminence of the Rigveda thus established on account of its being mentioned first, it also follows from the fact that it isthe cause of strengthening” or confirming the different parts of a sacrifice, Thus the dtias have the text:</p>
+<p>ae ary arr yan Pega is ae aes TeEee</p>
+<p>The 8401s, too, cite a speech of a1vz’s addresed to waewar, which implies the primacy of the Rigveda: #a= was wwe TAT Ae.</p>
+<p>Leaving aside the Rigveda we shall for the present proceed to the amaag Gear. In the first place, it must be stated that the aT4aq does not really seem to be an independent production, since it has taken many verses, a very large number indeed, from the Rigveda. As we have said ebove the 44 prayer book was specially intended for the s@mq priest, who was to chant the psalms at the sacrifices. The @igat text proper of the Wes consists of two parts, the wifae and the swufze. The first is divided into six lessons (ee), each of which contains ten decades of stanzas, except the last which has only nine. This wife is also called 3, s-qit or Beet. The verses of the wiles are also classified under the following five heads : ei (treating of the god of Fire); 2 &amp;% (treating of Indra); 3 Ta4T* (treating of the god of Wind); 4 #78, and 5 gftea (both treating of the supreme god, so named because these verses were proclaimed to the world by aw, the god of Dawn, and by gm, the preceptor of the Asuras respectively). The %s, when chanted, are called watt. The book of ws belonging to the "aif 1s called seit; while those belonging to the saufae constitute HE and wet. The peculiarity of the garters is that generally three verses are grouped together and form one #%, the first verse being taken from the waaey and this group of verses is chanted in various ways, with the ami so occurring in the wefa. Hence the W44s of the qaifts are called seit. At the end of the wift# comes the wera, which is regarded by some as a part of the watts, by others as a separate work. The swwf4% consists of several sections referring to the following topics in order: aera, 2 daey, 3 tere, 4 adi, 5 a7, 6 wtafira, and 7am.</p>
+<p>Collections of hymns arranged in a particular way, and set to music are called 7s. One mode of récitation is simple and applies only to the &amp;¥s or hymns taken from the Rigveda, and adopts three @%s, the 341d, qaart and waa. The sara is high and emphasized, the 4gqIT is low, and the RiX@ occupies a somewhat middling position. The. other mode, the musical chanting of the waraaa, is far more elaborate and has to do with seven notes called respectively ge, nam, Bis, Gia, Ady, THA, and 3, corresponding to the<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">3</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">4</a></sup></p>
+<p>From the :81#44 we now pass on to the 794%, which is specially and solely meant for purposes of the sacrificial ritual and which is, therefore, quite different in character from the two €fgats mentioned above. The word aW is explained in various ways: afaqaraaalit AT: “a TW*is that, the number of letters in which is not fixed”; Tarra 3g: ; Prat TIAA AAAI AIS:.’ This WAZ is twofold, as (white or pure) and #7 (dark). A very curious story is told by Hera, about this twofold division of the 484%, in the beginning of his "TH on the YR. ANT in view of the gradually degenerating intellectual powers of men, arranged the Veda into four groups, respectively called #%, 43H, WA and Ags and taught them orally to his four pupils te, Saar, TAR and §H* respectively, who, in their turn, handed them down to their pupils. S3iw74 taught the JIT to WHIT and other pupils. Once, Sir got angry with wae" and asked him to give back what he had learnt. agater vomitted the Veda by the power of art; while the other pupils, at the command of the 38, swallowed up the Yajus thus vomitted, assuming the form of fiifufx birds. Thus the Yajus became dark and was called @T and utr. azwgaey feeling aggrieved, prayed to the Sun, who came to him in the form of a horse</p>
+<p>1. The TAT refers to the triad either of SSA, TF and HH, or of SAT, AIWT and BMT—V.S.S.</p>
+<p>2. The cause of anger is elsewhere (Calcutta MSS. Cat. I, p. 39) stated thus: ‘Sapqrpr asked his pupils to practise some austerities in order to make good for the a@eeaITaiy. argaery seeing the inferiority and weakness of his fellows proposed that he should alone be entrusted with the austerities, At this Ystqrepy was enraged and thought him to bea despiser to the Brahmans, ajsit) and gave him back the aq. Hence this ais is called BH owing to the bright form of the Sun and amqaaer after the &lt;Tsit form of the Sun.</p>
+<p>Perhaps the epithet U8 refers really to the fact that the anata is free from a mixture with the ats (or sacrificial directions), as opposed to the s=rrg¥z, which is really a mixture of both 45] and aa.</p>
+<p>Aoaq NH Cent</p>
+<p>WENleT, a commentator on auartdieat observes in his introduction:</p>
+<p>ae ree aa sergrenTdaenes fear: Far Tal: SET: ANAT Tfoo: at Sater ar fare agemermmfine fader eh # ics qatar, Sart ee frees ais sz seat sere ary ah ae qatrrnt ae era art areata The dfgat might have been named @Pn after this fatty.</p>
+<p>The a@ or asveafy feat of the 7WHz, which has fifteen arats (@ra, areas, etc. from ‘the fifteen followers of ager, who first read. them), is divided into forty srarts each of which is again divided into short sections (@fs@Tts) the total number of these sections being 1975. ° The first twenty-five ‘41s contain the formule: for the general sacrificial ceremonial : 7474s and 2, those for the new and full-moon sacrifices (41 and Wate); 3, forthe morning and evening fire sacrifice, as wellas for the sacrifices to be offered every four months, at the commencement of the three seasons; 4 to 8, for the #™ sacrifice in general; 9 and 10, for two modifications of it @rstrmargera) ; 11 to 18, for the construction of altars for the sacred fires; 19 to 21, for the @raraftt, a ceremony. originally appointed to expiate the. evil _effects of too free indulgence in the Soma drink; and 22 to 25, for the. horse-sacrifice (ata). The next fifteen 7s, ‘which are evidently of more recent origin, are called fae (supplements) in the commentaries of az and Het: TAs, 26 to 29 contain sacrificial formule which belong to the ceremonies treated of in the earlier ears; while 74s 30 to 39 contain formule for entirely new sacrificial ceremonies, viz., the ety, wana, fiait and say. The last army stands in no direct relation to the sacrificial ceremonial ; it is what is known as the Srareivirag.</p>
+<p>The afar of the 7H is arranged in seven books (ae%s or fs) containing from five to eight lectures (ereara, TH or Sis). Each lecture is subdivided into aares. The first state corresponds with the first feat of the UF “frat, but all the rest differ, and so does the arrangement of the subjects. Many of the topics are indeed alike in both the dats, but differently placed and differently treated. Thus the ceremony called waet occupies the eighth 7% of the first 3{@ and is preceded by the arava and the mode of its celebration, which occupy fourteen sections in the preceding 32. Consecrated fire is the subject of the fourth and fifth books. The seventh book treats largely of the S#fa#TH, including the forms of preparing and drinking the Soma juice”.</p>
+<p>1. A general idea of the contents of the Yajurveda may be had from the following quotation from Macdonell’s History of Sanskrit Literature (p. 183): “ The religion of the Yajurveda may be described as a kind of mechanical sacerdotalism. A crowd of priests conducts a vast and complicated system of external ceremonies, to which symbolical significance is attributed and to the smallest minutize of which the greatest weight is attached, In ‘this stifling atmosphere of perpetual sacrifice and ritual, the truly religious “spirit of the Rigveda could not possibly survive. Adoration of the power and beneficence of the gods, as well as the consciousness of guilt, is entire -</p>
+<p>We pass on to the last of the @feat, that of the erwaiz, which is much later in origin’ and which thus forms the transition from the #feats to the ates. The text of the amagqaqz consists of twenty %M¥s, each HME is divided into several “gates, and each gate contains a number of as. The contents of #1 to 7 are distributed according to the number of stanzas contained in the hymns. In sre |] the hymns have on the average four stanzas; in 2, five; in 3, six; in 4, seven; in 5, eight to eighteen; in 6, three : and in 7, about half the hymns have only one stanza each. eres 8—13 contain longer pieces. The contents of all these thirteen @Mes are indiscriminately intermingled.</p>
+<p>The following five fs on the contrary, are arranged according to uniformity of subject-matter. se 14 contains the stanzas relating to the wedding rite, which consist largely of Ts from the tenth 4%s@ of the Rigveda. me {5 is a glorification of the Supreme Being under the name of Vyitya, while 16 and t7 contain certain conjurations. The whole of 15 and nearly the whole of 16, moreover, are composed in prose of the type found in the stats. az 18 deals with burial and the manes; like 14, it derives most of its stanzas from the tenth atg@ of the Rigveda. Me 19 consists of a<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">5</a></sup> mixture of supplementary pieces. #2 20, with a slight exception, contains only complete hymns addressed. to Indra, which are borrowed, directly and without any variation from the Rigveda. The-matter of this last sme relates to the #7 ritual, and is entirely foreign to the spirit of the 74494. It was undoubtedly added to establish the claim of the Atharva to the position of a fourth Veda, by bringing it into connection with the recognized sacrificial ceremonial of the three old Vedas.</p>
+<p>From an historical point of view, the 247484 is far more important than the 494%, inasmuch as the former is not at all liturgical in character. The 24494 gives us an insight into the habits and customs of the masses in general. To quote Whitney: “The most prominent characteristic feature of the Atharvan is the multitude of incantations which it contains; these are pronounced either by the person who is himself to be benefited, or, more often by the sorcerer for him, and are directed to the procuring of the greatest variety of desirable ends: most frequently, perhaps, long life, or recovery from grievous sickness, is the object sought ; then a talisman, such as a necklace, is sometimes given, or in very numerous cases, some plant endowed with marvellous virtues is to be the immediate external means of the cure; further, the attainment of wealth or power is aimed at, the downfall of enemies, success in love or in play, the removal of petty pests, and so on, even down to the growth of hair on a bald pate.”</p>
+<p>The #4583 is also named =Waz, or the Veda of the Faq priest, the general director of the sacrificial ceremonial. That this was a mere pretence intended to attract greater sacredness to it, because the 7#{ was supposed to know all the three Vedas, is quite clear from the fact that in’ most of the old books, only ‘the three Vedas are referred to. In wiz ara 5, +33, we have:</p>
+<p>az ea et fers Tersss anit saen ai fren wale torr</p>
+<p>Even mm in his introduction to his 1 on the awiae has a large number of passages arrayed against it, denying the character of a fourth Veda to the work. And =r further remarks Ree a sraase ws ofan admitting thereby the different character of the work before him.</p>
+<p>' From the Fis we now go tothe 31#s and it is like passing from one world to another. The 21a@s are solely liturgical in character and presuppose an elaborate and most artificial development of the cult of sacrifice. All the trifling details of the sacrificial ceremonial are minutely treated and phantastic etymologies of words are given with a sacredness and significance beyond all proportion attached to them.</p>
+<p>Haug, _ in the introduction to his edition of tata, distinguishes between the js and aTes 28 follows: “That part which contains the sacred prayers, the invocations of the different deities, the sacred verses for chanting at the sacrifices, the ‘sacrificial formulze, blessings and ‘curses pronounced by priests is called 7, the produce of thinking... By ser we have always to understand that part of the Veda, which contains speculations on the meaning of the Ws, gives precepts for their application, relates stories of their origin in connection with the sacrificial rites, and explains the secret. meaning of the latter.” Though their professed object is to teach the sacrifice, they allowed a much larger space to dogmatical, exegetical, mystical and philosophical speculations than to the ceremonial itself. Their characteristic feature is deliberation and discussion.</p>
+<p>The 31s are prose works, and their syntax represents the oldest stage in the-development of Sanskrit prose.</p>
+<p>Not only have all the four Vedas their separate Alas but even different Tats of the same Veda have different stems. The title s1@1 may be explained in several ways, either as works written'by the a1@s for the sacrificial ceremonies of the Als, or as works relating to the 3# priest, or as works dealing with #4 i.e. prayer or sacrifice in general. The principal known 1@ of the Rigveda is the tata srart relating to the 7THexrat of the * qs. A curious story regarding the origin of the work and its title is told by art in the introduction to his commentary on that work. There ‘was a sage who had many wives, and one of them was called saz. She had a son whose name was wean. The father neglected him and loved the other sons more than<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">6</a></sup> ZA prayed to the goddess of Earth, who appeared at once and offered a divine throne to HéI¥ and seated him on it. The goddess then made him a great scholar. To WéIz1a taxa, enlightened by the boon of the goddess of Earth, there appeared or was revealed, the 31 and anvae called the Sa ATT and WAT ANTS.</p>
+<p>The 51a is divided into eight tSreis or pentads, each of which contains five 1s. Thus the whole work consists of forty chapters. 34s to 13 treat of the duties of the iq priest in the sf sacrifice; 14 explains the mean- _ing of the term 4fW2hT and several other matters; 15 to 17 describe the 3724, Wee, aff and other sacrifices: 18 contains the rules to be observed by the #i@ priest: as 19 to 24 treat of the duties of the @19 priest at the twelve minor ssacrificies ; 25, the expiatory ceremonies to be performed by the T3414, thetime of performing the aff€m sacrifice .and the duties of the #​#{ priest; 26 to 30, of the duties of the 3, FHF and the six minor priests at the Soma sacrifice; 31 to 40, of the sacrifices to be performed by a ara, and the mutual relation of the 318s and the afrts.</p>
+<p>The other 41a of the Rigveda is called etiiat 1a and represents the 4T=pestrat.</p>
+<p>To the wa belong several 31s of which the ama {or TATE) and the TFT (a supplement of the previous one), are well-known.</p>
+<p>To the SAGs is attached the wes ste, and to the Vetus, the WATT Ale, so called because it consists of 100 ararts. This work is, next tothe Rigveda, the most important production in the whole range of Vedic ‘literature. The =1@%s have not only provided the priests with the details of sacrificial ritual ; but they also contain the basis of grammar and etymology, subjects which were afterwards developed to such a great extent as to attain the dignity of science. lf we bring together all the scattered etymological passages in the several =1a%s they by themselves would make a good fie#, and one may notice in weH’s five the frequent quotations from aTés (ending with sf ¢ fara or gf ate) which he brings forward in support of the particular etymology he proposes. More important than this is the fact that the 41@s contain the germs of the later epic tales. sats the celebrated King of the &#36;¥s in the Ferma is mentioned here for the first time, in this wag7 araTt. ~The umgs however, who proved victorious in the epic war, are unknown to the early literature, either 31@s or 41s and 43a is stilla name of 3%. But as the epic THA isa son of 4 his origin is doubtless to be traced to this epithet of Indra. Of two legends which furnished the classical poet #i@arz with the plots of two of his most famous dramas, one is told here in detail, andthe other is at least alluded to. The story of the love and separation of Je7@ and 3331 alreadydimly shadowed forthin a hymn of the Rigveda, is here: related in greater detail. axa, son of Z==7 and of the nymph 3grdet, also appears on the scene in this Aja.</p>
+<p>To the ewaaz belongs the airrarat which consistsof two books, (the first containing five chapters, the second six), both evidently very late in origin.;</p>
+<p>Though the 31@"s represent, no doubt, a most interesting phase in the history of Indian thought, still, judged as literary productions, they are most disappointing. The</p>
+<p>THR VPs Lis ORATCRE o¢ ‘general impression they produce is one cf pedantry and, if I may say so, sometimes of downright absurdity, There is no lack of striking thoughts, of bold expression, of sound reasoning and curious traditions in these collections, but these are only like precious gems set in a base metal. The general character of these works is marked by shallow and insipid grandiloquence, by priestly conceit, and antiquarian pedantry. The decline and degeneration of the simple and pure spirit of the Rigveda is seen everywhere, accompanied by a complete misunderstanding, of the old Vedic literature, resulting from the idea that everything else is subsidiary to sacrifice. How this spirit affected the traditional course of Vedic exegesis will be more fully explained on another occasion.</p>
+<p>To this period of the Vedic literature also belong works going by the name of 4it@#s and ZfTzZs which often form only the concluding portions of the several at#™s, but which on account of the absolutely distinct character of their contents and language deserve to be reckoned as a distinct category of literature. The 174s are so-called perhaps because they were works to be read inthe forest (2x74) in contradistinction to the regular AT@™s, which were to be read in the village (774). a4 on the HBTs says tar cit sey aratttaedd ay TaeTA Ul</p>
+<p>Orthe reason might be that these aR7¢s were the setts for the vow of the anchorite, as they contain expla-: nations of the ritual and allegorical speculations thereon.<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">7</a></sup> ‘This alone was possible for the amm7ef, as a substitute for the actual sacrificial observances which were no longer practicable. The emxvaqes form a natural transition to the speculation of the stf42s altogether emancipated as these are from the limitations of a formal cult. Thus it may be seen that these three classes of works, the A1@™s proper, the atts and the stf94,s mark three consecutive stages, not only in the Indian thought in general but in the life of everyindividual. The *1@Is advocating the actual observances of the sacrifice are meant for the 7e1; the ar4as whose subject is the allegorical sacrifice, for the a7R7; and the sifi1zs. purely philosophic, for the F=f, They mark the three distinct paths to fra, viz. SF, STAT and FTA.</p>
+<p>The sv9%s mark an absolutely different path from that of the works that preceded them in the Vedic canon. The wift¥Zs comprehended in the Vedas, are, however, included. in the ff and are at present the most popular works. They are popularly called the 4317, perhaps because they form the closing part of the Vedic canon, or because they contain the highest and ultimate goal of the- Veda as they deal with Wet or Supreme Bliss. They are, as: it were, the kernel of the whole revelation. It is to be noted that though they are looked upon as the basis of all the six systems of theistic philosophy, still itis only one of these, the garv#TATeT or Fart, that has received the title as. such. Knowledge, and not mere ceremonial, is the way to happiness; that is the keynote of the works we are now: considering, The overdoing of the sacrificial cult brought on its own downfall, which culminated in the 3uf1¥#s.</p>
+<p>The word 397% originally meant a ‘ sitting, confidential secret sitting * (in contrast to TXTZ or HAE, an ‘assembly °} and then, a ‘ secret teaching, secret doctrine,’ a 41. 314s are frequently spoken of as: sf teem (afte. ¢), Wer ae: (ares 2. 4. &gt;.) et Tet (ee. 75). An attempt to maintain secrecy withregard to abstruse, and therefore easily misunderstood, doctrines seem to be implied in such warnings as : 5% at THSTETT GST Frat Ae TAT TTS TST (SRST 2.72.4.) One who has read the 21f17%s may have been struck by the feature that a teacher refuses to impart instruction to a pupil who has approached him, until by persistence in his endeavour, he has proved his worthiness to receive the instruction, as is illustrated, for instance, by the story of afaerand.the god of death (in #¢) or by that of 7% and wast (etitast.)</p>
+<p>Originally there must have been one 30/3@ for every ara of the four Vedas, just like the s1@Is. At present we know of the following zif¥as, the ttf, the eta, (both belonging to the 332): stra (belonging to the ania) ; fae, BF and Aaraax (belonging to the F°T7ga); Tea TH and st (to the YF TAIZ). The number of siftyEs belonging to the #7447 is large, amongst which the Wes, WrgeT and TH may be mentioned. The ten principal safaszs known as WN4s are: IRIS, UNA, BISA, GNI, HT, HT Ho, TH, Wes, WCET. “Whatis this world?,) ‘Whe am 1?,’ “What becomes of me after death?’: such questions are asked and boldly answered in these safaygs. There is an utter absence of systematic uniformity about them. The freedom and the breadth of thought which one meets with in the sufH%s are remarkable, and may be appreciated if one recalls that not only the aarfaas but also the wets and ats, the atts and 71s profess to base their systems on the teachings of the g7/7%s. It is unnecessary to give a synopsis of the sif¥¢s, as these are easily accessible and much indeed has been written on them both in English and in the Vernaculars. But it would not be out of place to refer here to the question as to what the 37f1%s teach, which has been answered in various ways. Many eminent scholars, along with the orthodox Hindus, especially of Wentz, hold that the {tz represents the true teaching of the sIfT7s. In spite of many inconsistent and mutually incoherent texts met with therein, the #Hzaarrq has best succeeded in accomodating all and evolving one definite system therefrom. The gist. of the siff¥%s according to this view may be summed up as follows</p>
+<p>(1) The aera is the knowing subject within us.’</p>
+<p>’ (2) The ara, as the knowing subject, is itself unknowable.”</p>
+<p>(3) The aera is the sole reality. It is the metaphysical unity which is manifested in all empirical plurality; an indication that all plurality is mere Ar.</p>
+<p>Thus, these people say that though the expression ar, in the strict sense of ignorance oz =a or illusion,</p>
+<p>1. Ch age 3. 8.11: apeqaarster</p>
+<p>AE aesadister era! aeTeaishet</p>
+<p>2.qge 3.4.2: q eee Te T gat Mat Wa 7 ART</p>
+<p>3. go 2.4.5: anerat at ot aT sai ae Agta ee aT fates waft. may be of a later date, still the doctrine that the universe is illusory was taught already in the saf4%s ; and that the older the texts of the s7797%s the more emphatically do they maintain ihis illusory character of the world of experience.</p>
+<p>On the other hand, others hold the view that the ZIWTZs contain no one doctrine, as evidenced from the fact that all the six systems of philosophy try to deduce their doctrines from the 3%f%s; that even the germs of the so-called afers schools like the 7i@s and 34s were present in them. This view is well stated in the very first paragraph of his Vaishnavism Saivism and minor religious systems’ by Dr. R. G. Bhandarkar, which may be quoted here, as it Points out very lucidly the standpoint from which we should regard the 3tfma%s. “The old Vedic gods became indissolubly involved in the elaborate and mechanical system of worship that had grown up. Speculations as regards the appropriateness of the rules and modes of worship and their efficacy as regards man’s good in this world and the next became prevalent. But all this did not satisfy the religious spirit of the people. Religious speculation of a more natural order came to be established about the close of the Hymn-period and was continued into that of the safys. The various problems about God, man and the world engaged the attention of many thinkers and a variety of solutions was arrived at. Itis generally believed that the suits teach a system of Pantheism; but a close examination will show that they teach not one, but various systems of doctrines as regards the nature of God, man and the world and the relations between them. The religio-philoso-<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">8</a></sup> phic systems of modern times, which are mutually inconsistent, quote texts from the 37/#%s as an authority for their special doctrines. These references to the old books are correct in the most prominent cases, but when the advocates. of the systems force into other texts of an opposite nature a meaning consistent with their own special doctrines, they are manitestly wrong. That the svfi9%s teach not one but various systems must follow from the-fact that they are compilations just as the Rigveda datis. The speculations of the old seers were clothed by them in words, and these were handed down orally and came to form a large floting mass”.</p>
+<p>We have now arrived atthe third and last period of Vedic literature, viz. the @f period: from gfq¥ we new pass onto waft. The a works form the connecting link between. ‘the Vedic and the post-Vedic literatures. The style of these works, the @ style, is very péculiar and stands unrivalled in the history of all the literatures of the world. If the 51s erred on the side of verboseness and,repetition, these erred on the side of brevity. A #¥ means an aphorism, a sentence highly artificial, enigmatic and as brief as possible. The as were merely mnemonic catchwords, the rest of the doctrines being stored up in memory or developed in the form of a commentary. They have absolutely no literary or esthetic value and are quite unintelligible without commentaries. For the sake of brevity, certain technical words (or ts) and some conventional rules of interpretation (fis) were invented, which made the Hs mere riddles to one who did not first master the former. The grammar aphorisms of Titif are the most typical product of the @ style. Brevity was valued more-than everything else. The saving of but one syllable was regarded as a matter of greater joy than even the birth of a son. And this desire for brevity may be explained. thus. The a1as and other works relating to the sacrificiak ritual became so voluminous and bulky that it became almost impossible to remember them and utilize them. Hence arose the necessity of short and convenient treatises which could be easily committed to memory. Of course in. the days when the ritualistic observances were actually in full vogue, these @ treatises could not have been as obscure and unintelligible to them for whom they were meant as they became afterwards; for, in early times many things must have been quite familiar and plain which are now perfectly unintelligible..</p>
+<p>The most important works belonging to the @ literature are the six 441s. This name does not imply the existence of six distinct books or treatises intimately connected with the sacred writings, but merely the admission to the Vedic canon of six subjects the study of which was necessary for the reading, understanding or proper sacrificial employment of the Veda. The six treatises known as the 31s are- Rr (pronunciation), 3 (metre), Text (grammar), fee (etymology), 71f¥, (astronomy), and #¢T (ceremonial), which we shall now briefly review in order. _ arm defines a Bret thus: fled Jeqnerst eraqnisar wart frat. It was a name given to works containing rules regarding the proper pronunciation of Vedic texts. The prose work now known as frat (generally printed at the end of the @tat along with other 321¢s) must be, no doubt, a very: modern work and one of the least successful ‘attempts presupposing many similar works in the past. ‘These frat works must have been originally embodied as chapters in the 31@s. but were later included in more scientific treatises known as sTearets. “These e3hets were written for practical purposes; their style is free from cumbrous ornaments and unnecessary subtletics. It is their object to teach and not to edify ; to explain, not to discuss.” The word midget literally means ‘that which belongs to every aeT.’ In the course of time, as ‘the spoken language underwent changes, the language of the scriptures must have beguni to appear archaic. Besides, different persons or groups of persons must have differed from each other in the matter of the pronunciation of the texts, which gave rise to different 31@Ts or recensions of one and the -same Vedic text. So that ultimately the necessity of laying down certain rules regarding the phonetics and metre was felt, in order to stop any further changes. Thus came into -existence the 51fage4s, each intended for a particular aaT.</p>
+<p>Here I may explain the proper signification of the term @rat and other allied words. The word are literally means a ‘branch’, which is very vaguely used by the orthodox people. The four Vedas are often spoken of as the four branches or 2fas of the Veda. But more properly the word applies to a text of the Veda as read and handed down ina particular school, corresponding to our modern readings or recensions. In general :the ats of the same Veda differed very little from each other, except in the matter of pronunciation, or the addition or omission of a few verses. Thus ‘SIRT means a particular text and not a particular school. seq during the performance of his #74744, before uttering his name, says 3#earerarf, that is, one who reads or studies the text of the Rigveda as handed down by the a1z@s (as opposed to the 4s, now extinct).</p>
+<p>strat leads us to S™. a word also very promiscuously used, It is explained by sr@v in his commentary on the ATSdTATH as</p>
+<p>SUA: TATA TOT TAT RA TART.</p>
+<p>A number of men formed into one body, pledged to the reading of a certain 7127 of the Veda. Thus az denotes the aggregate of the students of a particular recension of the Vedic text. UTE is another word in this connection, meaning an assmbly of Als meeting together and containing men belonging to diffrent 47s. According to Wi and WHstey, a TRYZ ought to consist of twenty-one Ams well-versed in philosophy, logic and theology. Ir says:—</p>
+<p>SATS AT AT aT SearashataT:</p>
+<p>aaa aa FTAA aa</p>
+<p>Thus a 932 corresponds to University, which may consist of persons belonging to different 4s or colleges. And. the books or treatises belonging to a TRTZ are. called Wis, which may contain not only the "aes concerning the several Zrats of the xs but other kinds of treatises also.</p>
+<p>There is one "a3TT, written by =A, for the sTezanat of the Rigveda. Another there is for the #942, attributedto =I, and the waxremtret (also by s14%) forms the mifaamet for the amzaz. Of these, I may briefly notice here the contents of the meemraaret by Be, in order to give you an idea of what kind of works these, so-called mites are. This mfasret seems to be a comparatively late work, since itis a mixture of Ws and sage res which latter were the distinguishing feature of the post &amp; works. It is divided into three @4s each of which is again divided into 6 qeeés, of which there are thus 18inall. The Ist 72 called the ThtaTaT2e treats of letters, vowels and consonants, their varieties and peculiarities, and other technical matters. The 2nd w2@ called the @fearize treats of the WitaT and especially the combinations and mutations of vowels. 12% 3 treats of accents; 4,5 and 6, of the combinations and mutations of consonants; 7 to 9, of the circumflex accent; 11, of the elision of nasals, etc.; 12, of compound letters; 13, of the origin of letters, of the different as or internal efforts, which precede the utterance of letters; 14, of the powers of letters: 15, of the rules for reading the Veda within certain prescribed times; and 16 to 18, of metres, their feet and their presiding divinities.;</p>
+<p>The second 441¢ is S44 which is also designed for the purpose of securing the proper reading and reciting of Vedic texts. As we have seen, the closing sections of the #t#’s TTAATET treat of this very subject. The 341 work known at present is a work by ft¥%, which, however, cannot be the oldest 3417. For fige’s treatise deals with the Vedic as well as classical metres, looking upon both as equally important. Asin the case of the fat, we have whole chapters in Stes, and 2s, explaining and accounting for the names of the different metres. Of the Vedic metres 1 shall speak more fully in another lecture.</p>
+<p>- The third 341g is 4rH&lt;T or grammar, which is necessary for the understanding of the Veda, and the work which now passes for this 341 is the aera of wit. This could not have been orginally the 341g proper, since as remarked already the aererit deals mainly with the classical Sanskrit, and only by way of exception with the Vedic Sanskrit,’ It is more reasonable to suppose that the work marks the last attempt in this province, which on account of its great merits acquired such a great celebrity as to supersede almost all that had been written on grammar before it.</p>
+<p>Two other 77 works on grammar deserve to be noticed here, both belonging to a period anterior to TIMft;the Ts on the 31 affixes’ and the fhaaas. The suf affixes arethose by which nouns are formed from roots, the nouns being used in a conventional sense, and not in strict accordance with their radical meaning. They are called gi, because in the Hs, as we have them, 2% is the first-mentioned affix. In their present form, the @s seem to treat the Vedic words as exceptions. The faa@Hs treat only of the accent and as the accent is used in Vedic words only, this second collection of Gs is only meant for the Vedic dialect.</p>
+<p>The fourth 321, to which we shall now tum, is the fae, concerning itself with the derivation or etymology of words, and as such necessary for the understanding of the Vedic text This 431g is at present represented by the work of aren. It is necessary here, in order to avoid confusion, to distinguish the two works from each other, which are both atiributed to aes. One is the aE consisting of mere lists of words, and the other is the commentary on the same; and it must be the former work which is regarded as the 341. The peculiarity of this 441F is that it is solely devoted to<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">9</a></sup> Vedic words, The fratg or TATAM consists of three portions divided according to the subject-matter ‘of the words. The first of these is called the age HIVE, where, for the most part, lists of synonymous words are given. This portion occupies the first three ars. In the first of these, words connected with things relating to space, time etc. in this and other worlds are given. In the second, words connected with men, their limbs, etc., and in the third, words.expressing qualities of both the preceding objects, such-as thinness, shortness, etc., are given. The fourth ararq, which forms the second portion of the WATH or the vocabulary, i is called TT MS; since for: the most part, it consists. of obsolete Vedic words -and homonyms: for this reason, it is also-called weifee are. The fifth and the last chapter of the arart, forming the third portion, is called’ “zaaeIvz ; for the names of the as or deities are giventherein. _-</p>
+<p>“On this vocabulary is written a-commentary which is also called fae# and which is very important for several, reasons. Firstly, it represents the type of the earliest classical style and in this respect stands by itself. Secondly, it is the oldest known attempt in the field of Vedic exegesis, unparalled in respect.of ingenuity and boldness, and at the same time, firmly founded on the material provided by the aes and anv7%s, which are. full of incidental references to. etymological explanations of words.</p>
+<p>This free consists of twelve chapters followed by two more fe chapters: each chapter is further divided into: several @8s (sections). Of these the first three a414s form the MaeEqrS dealing with the words in the first three sas of the original fave. areas 4 to 6 form the Aor tense aims dealing with the obsolete Vedic words contained in arart 4 of the fravg. And the remaining six 244s form the %aa eZ, corresponding to the 5th aeart of the fravg. The most interestirg portion is the discussion which covers the whole of the first #74, and a part of the second, as well as the seventh 2417, which was as an admirable introduction to the study of the Veda.</p>
+<p>arex begins with four parts of speech, 714, area, gTPT and fra (nouns, verbs, prepositions and other indeclinables) which he defines and distinguishes from each other clearly. He then proceeds to establish the main standpoint of the school to which he belongs, viz. that all nouns are derived from verbs, after refuting in his own way all that can be said against that view. I abstain from citing the discussion in full, since a separate course of lectures bearing on Nirukta alone has been arranged for you. However, I cannot refrain from quoting the pertinent remarks of Max Miller? in this connection: “I doubt, whether even at present, with all the new light which comparative philology has shed on the origin of words, questions like these could be discussed more satisfactorily than they were by Yiska. Like Yaska we maintain that all nouns have their derivation, but like Yaska we must confess that this is a matter of belief rather than of proof. We admit with Yiska that every noun was originally an appellative and in strict logic, we are bound to admit that language knows neither of homonyms nor synonyms. But granting that there are such words in the history of every language, granting that several objects sharing in the same predicate, may be called by the same name, and that the same</p>
+<p>I. Op, cit. p. 168, object possessing various predicates, may be called by the different names, we shall find it as impossible as Yaska tolay down any rule why one of the many appellatives became fixed in every dialect as the proper name of the Sun, the Moon, or any other object or why generic words were founded on one predicate rather than another. All we can say is what Yaska says, it was so Svabhiavatah by itself, from accident, through the influence of individuals, of poets or lawgivers. It is the very point in the history of language, where languages are not amenable to- organic laws, where the science of language ceases to be a strict science, and enters into the domain of history.”</p>
+<p>are next proceeds to explain the purpose served by free, in which connection there is avery interesting discussion whether the Wits of the Veda (for whose understanding the fiw is mainly intended) are possessed of a meaning ‘or not. Even in 41's time, it appears, the Vedic language had become partly unintelligible. The first chapter-concludes with some verses eulogising him who knows the meaning of the Vedas. The second chapter opens witha statement of the canons which he lays down for the derivation of words. In the case of those words where the accentuation and formation are grammatically regular and where there is a direct connection between the meaning of the word and the appellative power of the root, there is no difficulty ; but ‘where ‘no such thing is possible, we should only look to the sense of the word and try to derive it either on the ground of some common nieaning or even of some common letters. It is with the fifth ete of the 2nd aenz that the derivation of the regular lists of: words begins.:</p>
+<p>I wish to draw your attention here to two important points regarding ar who is alleged to be the author of both treatises. The first is that af@ is far prior to WHI as is evident from the facts that Thi quotes his name in the &amp; aeeieeat ae (IL. 4. 63), that many grammatical ds occur in wTift’s work which he does not define, being probably well known in his time and having been already well defined and explained by his predecessors; whereas in the very beginning of 41é%'s work, the author thinks it necessary to explain the distinction between nouns and verbs. The same conclusion follows from the fact that an improvement on the treatment of prepositions is to be observed in ftft’s grammar, both as regards the different sub-divisions of them and their meanings. The second point to be noticed is that ares, the’author of the fv, is a diffrent person from ate, the author of the fratg' and for the following reasons: In the first place a1 himself says towards the end of the first aeqTt of the five, that there were #f¥s who had a direct revelation of wa. They communicated the 74s by oral instruction to those who came after them and had not such a knowledge. Their successors again becoming unfit for oral instruction, prepared this work (viz. the TaTaTd or fratg), the Veda and the aa1¥s. Here arep the author of fe distinctly says that the frag was the work of some former sts. In the second place although 41% invariably explains the words, according to their order in the fravg, he in one case makes an exception, viz., with the words 144 and aamret (IV. 17). “In illustrating the use of these words, a quotes a part of a verse from the Veda in which both the words occur, but in a different</p>
+<p>1. Cf, Sarup, op. cit. Introduction, Pp 14.— SS. order. On this, @f in his aft on the fee remarks: “The order of the words in the FS is ARI sat but in the TAHA, the order is reverse.” Hence it is known that the 44TH is related, by some #f%s and that the commentator is different from them. Lastly at the conclusion of his work, a says': “A salutation to ait”. Here he must have been doubtless thinking of his ancestor, who was the author of the warara -</p>
+<p>I cannot leave this subject without asking each and every student of the Rigveda to read the book and to remember that but for 41m’s attempts at explanation, howsoever unreasonable they might appear to us sometimes, (notwithstanding that the existence of some traditional authority for the interpretations and derivations he offers is implied), many a verse of the Rigveda would have remained. absolutely unintelligible to us.</p>
+<p>The fifth 3am is set (ritual), which is specially intended for the proper application of the Vedic texts. The @@q@4s proper are based upon the ates, which are full of rich material, and these pre-suppose a methodical and fixed distribution of the sacrificial rites amongst the different kinds of priests. They contain the rules referring to sacrifices, with the omission of all things which are not immediately connected with the ceremonial. They are more practical than the Stas, which for the most part are taken up with mystical historical, mythological, etymological and theological discussions. The following remarks of 477 in his commentary<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">10</a></sup> on the #rama @s will serve to give you an idea of the nature and purpose of the #?7#4s :.</p>
+<p>at aaeeaASeat Frat qaRaa Tzafe: t fataratears- Rad TIT TTT WaT aa aa RAT War- Td te: Oe Aaiaara ef eerie oiaPaaararcargt WE: GH 1 FETS TIESTO: SRT I ; There are two 27a for the #7 priests, one by AT421, and the other by argaraa. Of these the @taerTM FAS is divided into two main parts, each part consisting of 6 7474s, and each 44 being again divided into serveral fees. They deal with = and Timm and such other Vedic sacrifices.”</p>
+<p>There are several @is for the #7% priest, of which the a of art and erat (belonging to the FoMgaz), and those of #1emat (belonging to the BeIH4) may be mentioned here. The @is for the ceremonial of the FaId priests, who followed the #143, are ascribed to ST and Zara, both following the authority of the TSTaTa1.</p>
+<p>“The @t1@4s are important in the history of Vedic’ Literature, because they not only mark a new period of literature and anew purpose in the literary and religious life of India, but they contributed to the gradual extinction of the numerous 31@™s which to us are, therefore, only known’ by name. The introduction of a #@7@% was the introduction’</p>
+<p>1. Max Muller, op. cil. p. 170: ‘The kalpasutras have the advantage of being clear, short, complete and correct’.</p>
+<p>2. For a synopsis of the contents, see the edition of the text published in the Bibliotheca Indica series.—V. S. S. of a new book of liturgy... Ina short time, the authors of #eqaas became themselves the founders of new 4s, in which the &amp;s were considered the most essential portion of the sacred literature, so that the hymns and Stes were either neglected or kept up under the name of the hymns and aT@s of the new awIs having ceased to form by themselves the foundation of an. independent tradition or school.”</p>
+<p>To the same category of literature belong two other classes of His, the Taada%s andthe amarantseas. Both are included under the common title of “#1@s, in opposition tothe #17#4s, noticed above. These latter deal with rites and sacrifices enjoined by the Vedas and thus derive their authority from 3ff (i.e., Hs and s1@s.) The former, how-' ever, derive their authority only from ft or immemorial tradition. The wedtis deal with ceremonies performed by the married householders, chiefly for the benefit of the family ; whereas the wrraraieeas deal with rules to be observed by the rising generation regulating the various. relations of everyday life. It is these, also called as wHeas in which are to be discovered the originals of the later metrical law-codes such as the Aaeaia, Teaerresi and others. Of the garatts there may be mentioned here, the went Tea (belonging to the araifaa arat of the 7744), the me veer (belonging tothe maz) and the arama and siteataa werent (belonging to the 344.) The eae gear consists of four eis, being sub-divided into 24, 10, 12, and 2 sections respectively. The topics dealt with are = wea the sacrificial ceremony which is intended to impart "1. Max Muller, op, eft. p. 186. f. to a man an aptitude without which he would be excluded from the sacrifices, and from all the benefits of his devotion; aeexm, offering oblations to Gods: eed the ceremony of cutting the hair of the child; st1q4 the ceremony of investing him as a student and handing him over to a U¥, under whose care he is to study the scriptures and to perform all the offices of a A@=athttor a religious student; ward’, re-turning from the 3w’s house, after having served his apprenticeship and grown up to manhood ; ffaté, marriage and other ceremoneis relating to the life of a house-holder, domestic rites in which certainly there is more of human interest than in the great sacrifices described in the #7aas. The offerings themselves are generally of a simple nature and the ceremonial does not require the assistance of a large number of professional priests. A log of wood placed on the fire of the hearth, an oblation poured out to the gods or alms given to the ats ; this is what constitutes a 747%.’ In all this ga ritual is disclosed that deep-rooted tendency in the heart of man to bring the chief events of human life in connection with a higher power, and to give to our joys and sufferings a deeper significance and a religious sanctification.</p>
+<p>The last 441¥ to be noticed is SH1f€F or astronomy, which is represented by one little tract, the object of which is not to teach astronomy, but to convey such knowledge of the heavenly bodies as is necessary for fixing the days and hours of the Vedic sacrifices. In 31@%s and ats, we find frequent allusions to astronomical subjects, and even in the hymns we find traces which indicate a-certain advance in<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">11</a></sup> the observation of the moon, as the measurer of time ; the intercalary month is referred to in the Rigveda (I. 25. 8.)</p>
+<p>In conclusion I wish to draw your attention to some miscellaneous works of less importance belonging to this period, which scarcely deserve the name of literature. Such, for instance, are the 38#aKis or systematic indices to various portions ‘of the ancient Vedic literature. Amongst these the most important is the Watg#ati of the Rigveda, by arearaa. It gives the first wo:ds of ‘each hymn, the number of verses, the name and family of the poets, the names of the deities, and the metres of every verse. Teer tells us in his Tareatitet, a commentary of this Wagan, that before earart there existed one index of the poets, one of the metres, one of the deities, one of the aaarts (the old chapters of the Rigveda), and one of the hymns, and that these indices were composed by a4 to whom the well-known work gé24aT is also ascribed. For the 4944, there are three “awaits one for the a2 aret of afrerts, the other for the arat of the aaa and the third for the araiza aret of the amrmaier. For the amaaz the oldest aa#atitis the aria ata, other existing ara being much later. For the #793 there is one Feraqigeani.</p>
+<p>. Besides these Ha#atis there is a class of works called the 9fRT= (appendices), which deserve a mention in passing. One of them is the 4x79 ascribed to #41, a treastise on the various schools into which the Vedas had branched off, briefly narrating the traditions relating thereto.</p>
+<p>The style of the TRfit#s is less concise than that of the wis. The simple agg% 8H preponderates. Still the wits have not yet fallen into that monotonous uniformity, which we find in works like the AT44779@4 or the later Yv™s. They therefore, may be considered the very last offshoots of Vedic literature, but they are Vedic in their character and they must be supposed to have originated at the expiring moments of the Vedic ages. Their object is to supply information on the theological or ceremonial points which had been passed over in the 4s. most likely because they were not deemed of suffcient importance, or because ‘they were supposed to be well-known to those more immediately concerned. The perfunctory and superficial treatment of the subject matter in these works bears witness to incipient intellectual and literary degeneracy.</p>
+<p>LECTURE Il.</p>
+<p>THE ARRANGEMENT OF</p>
+<p>Rigveda is not a book—but it is a compilation—its unique character— Principles of arrangement— away, ayeqry and RASS, agar and =r, aay and ay —The internal arrangement of the several</p>
+<p><em>Scan pages 27–66 of the <a href="https://www.indianculture.gov.in/rare-books/title=Ghate's_Lectures_on_Rigveda,_2nd_ed./nid=3070031">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p28-1">
+<p>See’ Peterson's Handbook, Pt. I. p. 5. [Compare also Lakshman Sarup’s summary of anti-vedic scepticism in the Introduction to his edition of the Nirukta: The Nighenta and the Nirakta, Oxford University Press,1920-21,—V. S. S.]&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>1. free 1. 20.</p>
+<p>2. Here we need not discuss the view that the Brahmins or priests deliberately spread the idea that the scriptures were ayqjqyey ‘not- of sacrifices requiring not less than sixteen priests. This following: verse from 4tem’s fies states succinctly the. functions of the four priests human origin,’ that aya, afee and others were not the composers but merely the instruments of communication, with the object of attaching greater importance to the Vedas and maintaining their own superjority, since it rests merely on a conjecture.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>[Skt.] TEST, WAT and firaz respectively.’&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>See the verses from the ART quoted in Madras Catalogue of [Skt.] pt. I.&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>ly lacking, every prayer being coupled with some particular rite and aiming solely at securing material advantages, Asa natural result, the formule of the Yojurveda are full of dreary repetitions or variations of the same idea, and abound with half or wholly unintelligible interjections, particularly the syllable om."’</p>
+<p>1. The codex is no doubt a late product; but, as Macdonell (History of Sanskrit Literature, p. 185) rightly cbserves: ‘*The spirit which breathes in it is that of a prebistoric age. A few of its actual charms probably date with little modification from the Indo-European périod.”"—V. s.s.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>aéiare, and at a certain sacrifice, he allowed all the other sons to sit on his lap, but refused the honour to Féa1a. Thereupon</p>
+<p>1, The legend says that tqyq was the son of zqy, ‘the other woman’, not the legally married wife of the king ; hence his neglect by his royal father. Taraporevala (Proceedings and Transactions of the First Oriental Conference, Poona, pp. 95 ff.) seeks with much probability to connect Indiam Aitareya with Avestan Aeora, V.S.S.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>See below Chapter V.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>Encyclopedia of Indo-Aryan Research, vol. [Skt.] fascicule 6, p. 1.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>1, Dr. K. B, Pathak, Annals of the Bhandarkar Institate, 1922-23, pp. 111 ff,, citing Katyayana, Patanjali, Jinendrabuddhi, Kaiyata. and Haradatta contends that Paniniis the author of the Unadi Sutras also.—V.S.S,</p>
+<p>2, On'the Nirukta. see the excellent edition by Lakshman Sarup, The Nighantu and the Niruktc, Oxford University Press, 1920-21.—V.S.S.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>1, Cf. Sarup, op. cit. p. 238—V.S.S.</p>
+<p>“2. The authorship of the frase and the fam hes been also discussed by Karmarkar and Siddheshwar Varma in the Proceedings and “Dransactions of the First Oriental Conference, Poona, pp. 62 ff,—V.S.S,&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>“1, The several kinds of spiritual or metaphorical ggg described in ao IV of wo afro may be noticed in this cénnection..&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-i-introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. LECTURE I INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. LECTURE I INTRODUCTION
+</div>
+</div>
+</a>
+<a href="lecture-iii-the-arrangement-of-the-rigveda.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. LECTURE III THE ARRANGEMENT OF THE RIGVEDA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. LECTURE III THE ARRANGEMENT OF THE RIGVEDA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
