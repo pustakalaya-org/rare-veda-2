@@ -1,0 +1,609 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-20750-text/chapter-five.html">
+<link rel="prev" href="chapter-four.html">
+<link rel="next" href="chapter-six.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. CHAPTER FIVE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-chapter-five" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. CHAPTER FIVE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Shree Shree Chaitanya Charitamritam (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-translators-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE TRANSLATOR’S PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="obeisance-to-lord-shree-chaitanya-chandra.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. OBEISANCE TO LORD SHREE CHAITANYA CHANDRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-two.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER TWO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-three.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER THREE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-four.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER FOUR
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. CHAPTER FIVE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-five.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. CHAPTER FIVE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-chapter-five" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 CHAPTER FIVE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-six.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER SIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-seven.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER SEVEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-eight.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER EIGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-nine.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER NINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ten.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER TEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-eleven.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER ELEVEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-twelve.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER TWELVE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-thirteen.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER THIRTEEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-fourteen.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER FOURTEEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-fifteen.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER FIFTEEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-sixteen.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER SIXTEEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-seventeen.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER SEVENTEEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-chapter-five" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 CHAPTER FIVE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-chapter-five">Chapter 5: CHAPTER FIVE<a class="headerlink" href="#chapter-5-chapter-five" title="Permanent link">&para;</a></h1>
+<h2 id="51-chapter-five">5.1 CHAPTER FIVE<a class="headerlink" href="#51-chapter-five" title="Permanent link">&para;</a></h2>
+<p>Determination of the Principle of Lord Shree Nitydnanda x ivy &gt; a ara sreTydsaet Tae AT KE qawa aqeaua fafa free</p>
+<p>I bow down to Lord Shree Nitydénanda who possesses infinite and wonderful powers and by whose will His Principle can be determined even by an ignoramus. Obeisance to Lords Shree Chaitanya, Shree Nityd4nanda and Shree Adwaitachandra as well as to the devotees of Lord Shree Gauranga.</p>
+<p>In the first six s/okas (of Chapter I) I have described the grandeur of Lord Shree Krishna Chaitanya ; in the next five s/okas I proceed to describe the extent of the Principle of Lord Shree Nity4nanda. Lord Shree Krishna who is god Himself is the incarnating Principle of all Incarnations; Lord Shree Balar4ma is His second Incarnation; both constitute the same Principle with different Bodies; Lord Shree Balaréma is the primary environment (Kdya Vyooha) of Lord Shree Krishna and an accessory to His sports. Zhat Lord Shree Krishna has incarnated Himself at Shree Navadweepa as Lord Shree Chaitanya Chandra with Lord Shree Balarima as Lord Shree Nitydnanda. Thus in the following sloka of the Karaché of Shree Swaropa Goswaémee—</p>
+<p>* VEIT: ATT AANA, mMisarat a watsferarat</p>
+<p>Tey wuimaat: a frat-</p>
+<p>ARAVA: WT AATA |l</p>
+<p>Lord Shree Balar4ma is the Root-Principle of Shree Sangkarshana and He serves Lord Shree Krishna in five forms viz Sangkarshana, Kéranatoyashdyee, Garbhodashdyee, Ksheerabdhishayee and Shesha. He himself helps the sports of Lord Shree Krishna, while his other four forms (mentioned above) do the work of creation. In performing the function of creation and other services they merely carry out the behest of Lord Shree Krishna and in the form of Shree Shesha different personal<sup id="fnref:p248-1"><a class="footnote-ref" href="#fn:p248-1">1</a></sup> services of Lord Shree Krishna are performed (Such as serving as His clothing, bedding etc.) Lord Shree Balardma who enjoys the bliss of serving Lord Shree Krishna in different capacities incarnated himself with Lord Shree Chaitanya as Lord Shree Nity4nanda. The meaning of the seventh s/oka (of Chap I) is expounded in the next four s/okas -from which the Principle of Lord Shree Nity4nanda is known to everybody.</p>
+<p>Thus in the following s/oka of Shree Swaroopa Goswami’s Karaché :—</p>
+<p>&amp; ATaTMHg aify THA,</p>
+<p>Re 0 quvaean Tages<sup id="fnref:p249-1"><a class="footnote-ref" href="#fn:p249-1">2</a></sup><sup id="fnref:p249-2"><a class="footnote-ref" href="#fn:p249-2">3</a></sup> etc are all-pervading, infinite and extensive and they form the abodes of Lord Shree Krishna and all His incarnations. Above the region of Paravyoma lies that of Lord Shree Krishna which is situated in three different spheres viz. Shree Dwdraké, Shree Mathura and Shree Gokula of which the last named sphere (which is identical with Shree Brajza) stands highest ; it is also styled Shree Goloka, Shree Shweta-dweepa and Shree Brinddbana. It is all-pervading, infinite and extensive like the Body of Lord Shree Krishna and it lies both above (in Shree A7zshnaloka) and below (on Earth) without restriction. Its manifestation in this material universe is by the will of Lord Shree Krishna. Both (One in Shree Krishnaloka and the other on Earth) constitute the same Principle without differentiation. On Earth its ground which is composed of chintamanis (a kind of gem which fulfils every desire) and which is wooded with Kalpa trees (which yield the fruit of every prayer) appear to the naked eye (bereft of devotion) as material but to the eye of loving devotion they appear in their essence 1. ¢. in the form in which Lord Shree Krishna sports with cow-herds and milkmaids.</p>
+<p>Thus in Brahmasanghit4 :-—(chap V 25th sloka)</p>
+<p>fantafinatadg aaaawat zag qancfaaraasag</p>
+<p>WAATaITATa AAA,</p>
+<p>Whreatfeqai aad warfa ||</p>
+<p>I worship that PrimarS Principle, Lord Shree Govinda who tends fine cattle (descended from Suradhi, the milch-cow in Heaven) in mansions built of Chintdmants and shaded by millions of Ka/pa trees and is served by thousands of Lakshmees (here milkmaids) with hundredfold attention. (3)</p>
+<p>Manifesting His Own Figure in Shree Mathuréd and Shree Dwéraké Lord Shree Krishna sports in different ways by assuming the forms of His quadruple environment (Chaturvyooha viz. Shree Vésudeva, Shree Sankarshana Shree Pradyumna and Shree Antruddha who again are the pure and transcendent integral Principles of every other quadruple environment (e. g. those in Paravyoma). In the three regions of Shree Mathurd, Shree Dwdraké and Shree Brinddbana Lord Shree Krishna is wholly occupied with pastimes and sports with His retinue for all Eternity. In Paravyoma however, He sports in different ways in the Form of Lord Shree Naréyana who is an identical manifestation of Himself; the essential Figure of Lord Shree Krishna possesses only two arms weilding reSpectively, a conch, a wheel, a club and a lotus which are full of exalted powers. The Attributes of Shree, Bhoo and Leelé serve the Feet of Lord Shree Nér4yana; although His only function is sports, still He performs many items of work out of compassion for living-beings viz. He liberates them by conferring on them four kinds of salvation viz. :—(1) Sdlokya (residence in His abode) Sdmeepya (residence in His Vicinity) Sarshti (Divine powers of creation etc.) and Sdroopya (possession of forms similar to Himself). Those who obtain salvation of the form of Brahma Sdyu- Jjya (absorption in Brahman) have no access to Paravyoma but rest outside the same. - Outside Batkuntha shines a halo of light which is but the bright dazzling, lustre of the body of Lord Shree Krishna ; it is called Siddhaloka which lies beyond the realm of Nature (Prakritz) it is composed of spirit but here there is no variety of spiritual attributes (such as mansions, clothing etc.) which exists in Shree Arishnaloka or Paravyoma. Just as the halo of the Sun appears externally to be homogeneous but inside the same there is differentiation disclosing the chariot of the Sun etc, so also there is distinction between Szddhaloka on the one hand And Krishnaloka or Paravyoma onthe other. Thus it has been said by Shree Roopa Goswdémee (in Shree Bhaktiras4mritasindhu Sddhana Bhakti Laharee :— agawMAUA ae facaTAteATyTT: 11 Where it has been said that the goal of the enemies and the darlings of God is identical it has reference to the ultimate identity of the respective Principles of Brahman and Lord Shree Krishna who can be compared respectively to the halo of the Sun and the Sun itself (the enemies of God killed by Him are absorbed in the halo of His Body known as Brahman while His beloved ones attain Lord Shree Krishna Himself.) (4)</p>
+<p>Thus in Paravyoma there is various play of spiritual attributes (mansions, clothing etc) while the homogeneous mass of light which appears outside Paravyoma is the undifferentiated luminous Principle of Brahman in which those who attain salvation of the form of Sdyuzya are absorbed.</p>
+<p>*Thus in Brahmdndapurdna.</p>
+<p>fasaiag aaa: at aa gata fs fas qaqa amt cata eit Far:</p>
+<p>The region of Siddhas lies beyond the realm of Nescience or Nature Force or tamas or there reside the Siddhas who are absorbed in the bliss of Brahman as well as demons who have been killed by Lord Shree Hari. (5)</p>
+<p>In that Paravyoma around the figure of Lord Shree Né&amp;rdyana shines the second manifestation of the quadruple environment of Shree Dwéraké viz. Shree Vasudeva, Shree Sangkarshana, Shree Pradyumne and Shree Antruddha. This second manifestation is also transcendent and pure ; the Figure of Lord Shree Balar4ma which shines in Paravyoma viz, that of Mahé Sankarshana is the repository of spiritual attributes and the cause of the First Cause (Kédranatoyashdyee). Onejvariety of spiritual attributes is named as pure Sattwa (wewaw@) of which all the abodes of Lord Shree Krishna such as Shree Batkuntha are composed. There are six kinds of Divine powers or Azswaryas * in such abodes, all these powers being spiritual; know them certainly to be the glory (Bibhutz) of Shree Sangkarshana. There is an intermediate (Zatastha) Attribute of God known as /Jeeva (living-beings) of whom _ the said Mahdsangkarshana is the hold. Shree Sangkarshana is also the basis of the first Purusha (Kéranatoyashdyee) by whom this universe is created and dissuived; He is the stronghold of all, being most wonderful and possessed of infinite Divine powers the glory of which can not be adequately described even by Shree Ananta (Shree Shesha). Lord Shree Nityénanda is that Shree Bal/ardma of whom this transcendent Shree Sangkarshana possessed of pure Sattwa is but a fragment. I have thus succintly interpreted the meaning of the eighth s/oka (of Chapter I); now listen to the interpretation of the ninth s/oka (of the same) :—<sup id="fnref:p255-1"><a class="footnote-ref" href="#fn:p255-1">4</a></sup></p>
+<p>% AANA MNIWASTIATE:,</p>
+<p>HA Garg Arcaranifaasy</p>
+<p>Ae Hi Be Atu|e Vaa aifaaraetrat wae 11</p>
+<p>There is a luminous region outside Shree Baikuntha (known as Srddhaloka) beyond which lies the mystic ocean of Primordial cause ( a@icadta ). This ocean which is infinite, boundless and limitless extends all round Shree Batkuntha. The earthand all the other elements of Shree Bazkuntha are made up of spirit; no being begotten of Méyd (the Extrinsic power of God) is born there ; the spiritual waters (of that ocean) constitute the ultimate cause of everything, a drop of the same being the river Ganges which purifies the defiled.</p>
+<p>-In that mystic ocean of Kdérana lies Shree Sangkarshana in (the shape of) His fragment, Shree Kéranatoyashéyee who is also known as the (first) Purusha, being the creator of Mahat (The Universal Intelligence) and the<sup id="fnref:p256-1"><a class="footnote-ref" href="#fn:p256-1">5</a></sup> ultimate cause of the Universe, i.e. the first Incarnation who glances at Méyd. The attribute of Méaydé lies beyond the ocean of Kédrana which is inaccesible to her. Thus, Méyé holds two kinds of position viz. :—(1) as material cause (Upidéna Kérana) of the Universe i. e. Primordial Matter (Pradhana or Prakritt), which however can not be properly termed asa “cause” of the Universe, as Matter per se is inert and is only imbued with Power by the grace of Lord Shree Krishna, so that it becomes, after all, an indirect cause of the Universe. (just as hot iron scalds only by virtue of the heat generated by fire) Lord Shree Krishna being the Ultimate cause of the Universe and Matter being the nominal cause like the loose flesh that hangs down the throat of a goat (which has the semblance of a woman’s breast but is not such breast proper) (2) as instrumental or efficient cause (Nimitta Karanx) of the Universe,as she (Maya) isan ingredient of Matter which however is not the real cause, it being Lord Shree Nérfyana. Just as the potter is the efficient catisé Or agent in creating the pot, so also the first Incarnation of Purusha (Kéranatdyashéyee) is the creator of the Universe. Lord Shree Krishna is the ultimate creator (in the shape of Purusha), Méyé being His instrument just as wheels posts and other instruments are the apparent causes of the pot, (the potter being the real cause.)</p>
+<p>The Purusha glances at Méyé from a distance and impregnates her with the germ of Life (living-beings or Jeeva). He has communion with Mdyd only by the outer halo Brahman of His Body so that Mayé gives birth to myriads of drahmdndas (Universes) their location being innumerable and infinite and the Purusha entering into every one of them (in the Forms of Garbhodashdyee). When the Purusha exhales breath from His ‘nose all these dbrahmdndas come out with His breath. Again, when He inhales breath into His breast these dryahmdndas return to His Body (Creation and Dissolution), Just as fine motes of dust pass along the openings of windows, so also myriads of brvahmdndas pass through the pores of the Purusha’s skin. ’ Thus in Brahma Sambité V-45, aan frafaanraaaaae, safe wafsast ATSUSATAT:</p>
+<p>faye 4 Te ae watfaian, wifaeate yar aad aatfa</p>
+<p>I worship that Ultimate Principle, Lord Shree Govinda during a moment of whose respiration all lords of brahmdndas (Garbhodashdyees) proceeding from the pores of, His skin hold their spans of existence, even the great Lord Shree Vishnu being His particular fragment ( #ator crescent). (7) So also in Shreemadbhégabatam X-14-11 Brahmd’s saying to Lord Shree Krishna ale ddtased watfaatadafeaneacaniaaaara:</p>
+<p>a en feaufanfamueaayaataTaratiafaare a a afar i</p>
+<p>Where am La pigmy of 7 spans of my own measure enclosed in a bvahménda composed of Matter, Universal Intelligence, self-consciousness Ether, Air, Fire, Water and Earth and where is the grandeur of Thyself through the openings formed by the pores of whose skin innumerable brahmdndas like this ever pass on like atoms! (8)</p>
+<p>The sub-fraction of a fraction is called a Kalé ( #at ) referred to in the sloka quoted above from (Brahma-Samhité.) Lord Shree Balarama who is but a reflection of Lord Shree Govinda is identical with Lord Shree Mahésamkarshana whose fragment (Maha) Purusha (also designated Mahé Vishnu) has been described as a Kald (in Brahma Samhité). This Mahdpurusha or (Maha) Vishnu is the incarnating Principle transcending all and the support of the whole creation while the two minor Purushas designated as Garbhodashdyee and Xsheerodashdyee are but His fragments.</p>
+<p>Thus in Laghu Bhégavatémritam Purba Khanda Anka IX it is quoted from Sétwata Tantra :— fawirg sifu earfa geo fae: way ae: ae frata ausdfaay aad wayae ata area faqera</p>
+<p>Lord Shree (Maha) Vishnu is said to have three Forms known as Purushas viz. :—(1) Mahépurusha or Kéranatoyashdyee who is the creator of Mahat (Universal intelligence) (2) Garbhodashéyee who is immanent in each Brahmdnda (Universe) and (3) Ksheerodashdyee who is the innersoul inherent in each living being. One who has a knowledge of these 3 Forms attains salvation. (9)</p>
+<p>Though Lord Shree Ma/dé Vishnu has been described asa Ka/dé of Lord Shree Krishna, still He is the incarnating Principle of incarnations such as Shree Matsya, Shree Koorma &amp;c.</p>
+<p>Thus in Shreemadbhdgabatam I-3-28 Ud SINHA: UA: AU ATT Bae Settarad wa waft Ft Az 1</p>
+<p>That (Mahd) Purusha is the agent of creation, preservation and destruction and He incarnates Himself in several ways, being the sustainer of creation. That Fragment of (Maha) Purusha who is required for the purposes of creation &amp;c. is called an Incarnation while the Mahdpurusha being identical with God is the primary Incarnation, the source of all Incarnations and the ultimate support of all.</p>
+<p>Thus in Shreemadbha4gabatam X-6-40</p>
+<p>Bra sTATT: FAT: UTA<sup id="fnref:p261-1"><a class="footnote-ref" href="#fn:p261-1">6</a></sup></p>
+<p>The Purusha is the primary Incarnation of the Ultimate God &amp;c. (11) Ae tag ad vaaraaserfefr: aad Temeeatet atafaeear</p>
+<p>In the beginning God (Lord Shree Krishna) _ assugned the Form of (Maha) Purusha with the principles of Mahat(Universal Intelligence) &amp;c. manifesting 16 Kalas (inherent in Him), for the purpose of creation. (12)</p>
+<p>Although He (Mahapurusha or Maha Vishnu) is the support of all and the whole Universe rests in Him, He being the hold of the same in the Form of Oversoul so that He has mutual relation with Matter or Nature- Force (Prakritz) still He has not the least touch with or scent of the same.</p>
+<p>Thus, in Shreemadbhdgabatam I-11-39<sup id="fnref:p262-1"><a class="footnote-ref" href="#fn:p262-1">7</a></sup><sup id="fnref:p262-2"><a class="footnote-ref" href="#fn:p262-2">8</a></sup><sup id="fnref:p262-3"><a class="footnote-ref" href="#fn:p262-3">9</a></sup> is always inscrutable. The following interpretation of the Geeta is well-known, v7z. what Lord Shree Krishna said to Shree Arj una :—</p>
+<p>“Tam immanent in the Universe which exists in Me: but at the same time Ido not inhere in the Universe (which does not exist in me.) Zhat Principle whose fragment holds the name of (Maha) Purusha associated Himself with Lord Shree Chaitanya as L ord Shree Nity4nanda Balaréma. I have thus explained the meaning of the 9th sloka (of Chap 1); now listen to the inter-pretation of the 10th sloka (of Chap I) quoted from the Karachd of Shree Swaroopa Goswdmee, Viz :-</p>
+<p>STRAIT: MamTiSq ay,</p>
+<p>AAI AAT ATAAT AT waray: gfaarara wtg-</p>
+<p>@ aiftaraecd waa ||</p>
+<p>That (Maha) Purusha (Karanatoyashdyee) having created myriads of brahmandas entered into each of them, having assumed so many different Forms (of Garbhedashayee).<sup id="fnref:p263-1"><a class="footnote-ref" href="#fn:p263-1">10</a></sup> Having entered the same He found everything dark inside and no (suitable) place to live in. He then mused within Himself and created a fluid from the perspiration of His Body with which he filled half of each brahmanda which measures 50 crores of Yojana (9 miles), its length being twice as much asits breadth. Having filled half of each brahmanda with this fluid which He made His abode, He manifested the 14 regions ( yaatfa) Viz 7 higher Or %, Yai, @, Wa, AE, AG: and gw and 7 lower Viz UATa, TITAS, AVTAG, Tata, yaa, fara, and Waa) in the remaining half, In each brahmanda He manifested His own abode of Shree Batkuntha and rested in the waters of Shesha where He lay on a bed of Shree Ananta (the Divine serpent with thousand heads, thousand faces, thousand feet and thousand eyes). This second Purusha or Garbhadashdyee is the source of all Incarnations and the cause of the Universe. A lotus bloomed from His lotus-like navel which formed the cradle of birth of Shree Brahma, its stem holding the 14 regions (qaarfa specified above) this Garbhadashayee created everything in His shape of Shree Brahma. He sustains the whole creation in the Form of Lord Shree Vishnu who transcends all attributes (gunas) and as such, has no touch with Maya and He also déstroys the whole Universe in the Shape of Shree Rudra. Thus the functions of Creation, Preservation and Dissolution are exercised by His will. He is also called Hivanyagarbha, An taryamee (the Inner soul) and the cause of the Universe, all objects—stationary or mobile resting on his Body. Lord Shree Mityananda of whose fraction this Lord Shree Narayana Garbhodashayee) forms but a_ sub-fractionis the Ornament of all (Incarnations). I have now explained the meaning of the 10th s/oka (of Chap I), now listen to the interpretation of the 11th sloka (of Chap I) quoted from the Karacha of Shree Swaroopa Goswdémee Viz.</p>
+<p>© TSIM: UTES TAT, wet fawatfa caatfararat ooatiiarat aqaret dtsertar-</p>
+<p>@ aifsarrecrd wet |] The World drahmanda liesinside the lotus- stem emanating from the navel of Lord Shree Naraya- - .* Vide translation in page 8 of Chap. 1 na and on the surface of this World lie the seven great Oceans * In one of these Oceans viz. the ocean of milk (at@tefa:) lies the region of Shwetudweepa (waaata: or Batkuntha on Earth) which is the personal abode of the Preserver Lord Shree Vishnu. He is the Principle underlying the souls of all created beings and at the same time the Preserver and Lord -of the Universe. He incarnates Himself in diverse forms in every Yuga and manwantara and establishes:Religion after destroying Irreligion. The Deities (of Swarga) being unable to have a sight of Him approach the shore of this ocean of milk and offer hymns to Him, whereupon He incarnates Himself and supports this world. His infinite Divine powers are countless. Even this Lord Shree Vishnu is bnt a_ sub-fraction of a fraction of Lord Shree Nitydnanda’s fragment; the latter is therefore the Ornament of all. This Lord Shree Vishnu supports the Universe in His capacity as Shesha (Ananta) being as if unconscious of the existence of the same upon His head. The<sup id="fnref:p266-1"><a class="footnote-ref" href="#fn:p266-1">11</a></sup> expansive extent of His thousand hoods is bedecked with dazzling gems surpassing the Sun in lustre ; the World which extends fifty crores of yozanas lies on one of His hoods like agrain ofrye. This Ananta or Shesha is an Incarnation of Lord Shree Krishna’s Devotee and knows nothing but His service; He chants the Latter’s praises in His thousand mouths, but even by constantly doing so He does not attain the limit of the same. Devotees like Shree Sanake listen to the praises of God from Him and He is deluged in a flood of bliss in recounting the same. His single form serves Lord Shree Krishna by assuming different shapes, viz umbrella, sandals, bedding, cushion, clothing, garden, mansion, sacred thread and throne (of Lord Shree Krishna) and thus by dedicating Himself to the manifold service of Lord Shree Krishna He bears the name of Shesha. Now this Ananta being only a sub-fraction of Lord Shree Nityénanda who can realise the sports of the Latter! From these data one can judge the measure of Lord Shree Nity4nanda; it is no estimate of His grandeur to call him infinite ( qa, ) or such statement of devotees may be deemed true, for itis applicable to Him who is the Incarnating Principle which is known to be identical with its Incarnations. Just as it was observed before that Lord Shree Krishna is regarded in the light of different Principles by different people e.g. some call Him Lord Shree Nérdyana Incarnate, others regard Him as Lord Shree Vamana Himself, while others again designate Him as the Incarnation lying in the Ocean of milk—all of which statements are not inapplicable but true. When Lord Shree Krishna who is the repository of all fractional Principles incarnates Himself all such fragments coalesce in Him. He is then designated by such appellations as are within the comprehension of different people but all these are truly applicable to Him. So Lord Shree Krishna Chaitanya Goswamee exhibited before the World all the different sports of different Incarnations. So also Lord Shree Nitydnanda, being a manifestation of Lord Shree Ananta, calls Himself a‘servant of Lord Shree Chaitanya in that capacity. Just as Lord Shree Balarama sported in Braya in the three capacities of elder brother, companion and servant e.g. He sometimes wrestled with Lord Shree Krishna agaiust each other’s heads like bulls, but at other times Lord Shree Krishna massaged His Feet, while at other times again He regarded Himself as a servant of His Lord, Shree Krishna,:as tif was a sub-fraction of His fragment.</p>
+<p>Thus in Shreemadbhdgabatam X-11-40.</p>
+<p>AATAATU AEatt FAVA TWAT</p>
+<p>TARA Vsaaatg TAA TAT 1</p>
+<p>They (Lords Shree Krishna &amp; Balardma) assumed the garb of bulls and fought with each other, bellowing like bulls and strolled like ordinary human boys mimicrying the voices of different animals; Ibid X-15-13(16).</p>
+<p>qfaq atgtafcar Tarargaae ay waa faaraqara’ aredarearfefar: 1</p>
+<p>Sometimes when His elder Brother (Lord Shree Balar4ma) being tired after play reclined on the lap of some other cowherd He (Lord Shree Krishna) refreshed the Latter by massaging His Feet, (17).</p>
+<p>Ibid X-13-34. a aT a Ararat Vat at aTamga Wlat Arata F vaten asfa fattest</p>
+<p>When after the stealth of the cowboys and their cattle by Lord Shree Brahmé Lord Shree Krishna created an identical fresh batch of the same, Lord Shree Balarama exclaimed in astonishment :—What and whence is this delusion! Has it come from the devas or the rzskts or the ashuras ? It must be the Méyd (Divine Power) of my Lord Shree Krishna, as none else can delude me.</p>
+<p>Ibid X-68-26 aafe aga s fara ae:</p>
+<p>Hequadaqafaa dada y</p>
+<p>ARM Walseafa Aa RAT: RAAT, mrateaea fare aaa &amp; _ Lord Shree Balaréma said :—What is a throne to Him (Lord Shree Krishna) the dust of Whose Lotus-Feet is held on the crowned heads of all the rulers of the different Zokas (celestial regions), is revered as sacred by recluses who have worshipped at all shrines and is borne constantly by Lords Brahma Shiva and Myself (who form Sub-fractions of His fragments) as also by Shree Lakshmee !</p>
+<p>Lord Shree Krishna alone is the God-head while the rest are His worshippers who dance according as they are made to do so by Him. So, Lord Shree Chaitanya Goswaémee is the only Godhead, while the rest are either His companions or servants. Lords Shree Nityénanda, Shree Adwaita Achdrya and Shreevdsa are His elders while the rest are either His inferiors, peers or elders. All the Principles other than Himself are, however, His comrades and helpmates of His sports and with their aid Lord Shree Gaurdnga performs His own (self-appointed) task. Lords Shree Nitydnanda and Adwaita Acharya are His two Limbs and He enjoys all His pastimes in Their company. Lord Shree Adwaita Acharya is God incarnate; although the Supreme Lord reveres Him as His elder, - He (Lord Shree Adwaita) is nevertheless the former’s servant. The Principle of Lord Shree Ach4rya can not be described adequately, as He liberated the World by bringing about the Incarnation of Lord Shree Krishna.</p>
+<p>Lord Shree Nity4nanda Swaroopa (the title of all Sannydsees) was formerly Shree Lakshmana, when in the capacity of younger brother He served Lord Shree Rama (in Treté yuga). The career of Lord Shree Rama was full of privations suffered by Him, of His own accord, which were shared by Lord Shree Lakshmana. The latter could not deter Him from His resolution (to undergo privations), being His younger brother and so remained mute in affiliction of mind. In the Incarnation of Lord Shree Krishna, Lord Shree Lakshmana became His elder brother, as Lord Shree Balardma, for ministering to His comforts and made Him enjoy all sorts of bliss. Lords Shree R4ma and Lakshmana are particular fragments of the Principles of Lords Shree Krishna and Shree Balar4ma and at the time of Incarnation of Lords Shree Krishna and Balarama the two former fragmentary Principles were respectively merged in those of the latter, on account of which the relation of elder and younger brothers arose between Them, as explained in the Shdstras in the light of the relation between an Integral Principle and its component part.</p>
+<p>Thus in Brahma Samhité V-39 :— twarfeafug aefqaaa fara,</p>
+<p>STR ICCC MEE GE fara</p>
+<p>AU: Sa TAAAd ata: Gara at,</p>
+<p>Tacarfeqad aae warts 1</p>
+<p>I worship that Primary Principle Lord Shree Govinda who having formerly manifested Himself in the forms of Lord Shree Rama etc as His fragments and thus incarnated Himself in diverse ways in this Universe, has now appeared as the Integral Principle viz. Lord Shree Krishna Himself. (20)</p>
+<p>Lord Shree Chaitanya is identical with Lord Shree Krishna while the Principle of Lord Shree Nitydnanda is the same as that of Shree Balar4ma ; in fact Lord Shree Nitydnanda fulfils the desires of Lord Shree Chaitanya. The Ocean of grandeur of Lord Shree Nity4nanda is infinite and boundless and if I can touch only a drop of the same it is solely through His Mercy.</p>
+<p>Now listen to one more instance of His Mercy which made an inferior being climb the highest limit. This is a narrative which is fit to be kept secret like the Vedas and not to be disclosed before the public, but still I give it out for making His Merey known. I narrate Thy Grace from a feeling of exultation, -for which O Lord Shree Nitydnanda ! do Thou forgive my transgression. A worshipper of Lord Shree Nityananda-Adbadhoota (a kind of -Sannydsee) named Shree Meenaketana Ramaddsa who was a receptacle of Love once visited my house upon invitation on the occasion of continuous Sankeertana (Loud chanting of the name of God to the accompaniment of music etc.) during an entire day and night. Overflowing with deep love, he sat on my yard when all Vazshnavas bowed down to his feet, whereupon in exuberance of love he climbed on some body or struck somebody with his flute or slapped others ; whenever anybody desired tears to flow from either of his eyes there was an incessant flow of the same from that eye; sometimes one saw rings of thrill on one of his limbs while there was numbness. on another and shivering on a third; whenever he shouted the name of Lord Shree Nityénanda it highly amazed the neighbouring multitude. An elderly 6dréhmana named Gundrnava Misra who was serving the Deity in His vicinity did not accost him while he was seated on the yard, whereupon he (Shree Ra4madasa) got angry and called the former a second instance of Soota-Romaharshana * who had not risen from his seat on spying Lord Shree Balaréma. Saying this, he danced and sang to his heart’s content, while the Brdahmana who was serving Lord Shree Krishna took no’offence. At the end of the festival he was going away having conferred his blessings when he had some controversy with my brother who had firm faith in Lord Shree Chaitanya but flimsy trust in Lord Shree Nity4nanda which having come to the knowledge of Shree Ramadasa, afflicted his mind. I then took my brother to task, as both the<sup id="fnref:p275-1"><a class="footnote-ref" href="#fn:p275-1">12</a></sup> Divine Brothers(Lords Shree Chaitanya and Nity4nanda) constituted one and the same Body of identical manifestation, so that by losing faith in Lord Shree Nity&amp;nanda he would lose everything. I told him that by believing in one Deity and slighting the other his tenet was like the parable of the moiety of a hen *and that it was rather better for him to be an infidel disbelieving both the Deities than to be a hypocrite believing in one and disbelieving the other. Shree RAmadésa went away ina fit of anger having broken his flute which at once caused the ruin of my brother. I have thusnarrated the power of Lord Shree Nity4nanda’s worshippers; I am next going to narrate the nature of His compassion.</p>
+<p>Merely because of my merit in upbraiding my brother, Lord Shree Nity4nanda manifested Himself before me that night. In the village of Jh4matapurt near Naihéti He appeared -* A Moslem had a hen which laid several eggs. One ,day, the man thought that as the hinder half of the. hen was the seat of eggs he could cut off and devour the fore half without harm but by so doing the foolish Moslem lost his future source of eggs.</p>
+<p>t These two villages are still extant on the bank of before me in a vision when I prostrated myself at His Feet whereupon He placed His lotus-Feet on my head and repeatedly asked me to getup. On rising Iwas astonished at His beauty. His complexion was vorlet (sama) and glossy and His stature was gigantic like that of Cupid Himself and of a powerful athlete ; His hands and feet were well-formed and His eyes were like the lotus; He wore a hempen stuff on His head as well as His person, golden rings on His ears, golden armlets and bangles (on His arms and wrist) jingling anklets on His feet and a wreath of flowers around His neck; His body was anointed with sandal-paste and He had symmetrical Tilaka (a holy symbol borne by Vazshnavas) on His nose and forehead ; His gait was elegant and gentle surpassing that of a mettlesome elephant ; His face was brighter than myriads of moons and His teeth looked like seeds of pomegranate on accout of His chewing betel; being enraptured with Love His limbs moved to and fro, from right to left and He uttered the Bhageerathee in Katwa Sub-Division of the Burdwan District. The sandals used by Shree Kaviraja Goswamee and his manuscript copy of Shree Chaitanya Charitamrita are still preserved at Jhamatpur. the syllables of Krishna and Krishna in a deep voice. His red stick waved in His hand and He looked like a rampant lion while His worshippers surrounded His feet like so many bees. They were all dressed in the garb of cow-herds and they uttered the syllables Krishna and Krishna being entranced with Love.” Some blew the horn or clarion while others danced and sang and His worshippers handed over to Him betels or waved chémaras (the tufts of tails of Yaks) at Him. On spying the Majesty of Lord Shree Nitydnanda- Swaroopa, His supernatural beauty, merits and sports I was beside myself with intense joy. The Lord then smiled and said to me :—</p>
+<p>“O Krishnaddsa, don’t you hesitate but proceed to Shree Brind&amp;bana where you will attain everything.” So saying, He directed myself thither by waving His hand and then disappeared with His retinue. I then dropped down on the ground in a fit of swoon and on waking found that it was morning.</p>
+<p>‘] then reflected within myself what I had seen and heard (in my vision) and concluded that the Lord had directed me to go to Shree Brindébana where I proceeded at once and by the Lord’s grace reached easily. I bow down to Lord Shree Nity4nanda-Balarama by whose Grace I attained the shrine of Shree Brind4bana. I bow down again to that gracious Lord Shree Nity4nanda by whose Mercy I got the refuge of Shree Roopa and Shree Sandtana and the high-souled Shree Raghunatha as well as Shree Swaroopa. By the Grace of Shree Sandtana I acquired the truths about Devotiou and by the compassion of ShreeRoopa I reached the furthest Depth of the nectar of Devotion. I bow down to the Lotus-Feet of Lord Shree Nitydnanda by whose blessings I have attained (the Grace of) the Deities Shree RAdhdé-Govinda. I am more vicious than Shree Jagdéi and Shree Maédhdi (two former infamous debauchees of Shree Navadweepa who were afterwards reclaimed by Lords Shree Nityénanda and Shree Gaurénga) and even inferior to foecal worms; whoever hears my name loses his virtue, and whoever takes my name earns demerit; who is there in this world so bereft of disgust as to extend his grace to me save and except Lord Shree Nity4nanda! He being an Incarnation of Mercy and intoxicated with Love does not distinguish between the high and the low and liberates whatever being comes in front of Him. Accordingly He reclaimed an ill-behaved person like myself and brought this sinner to Shree Brindébana and conferred the Feet of Shree Roopa to a mean fellow like myself as well as granted the vision of Lords Shree Madanagopdla and Shree Govinda to Him. These are facts not fit to be disclosed. Lord Shree Madanagopdla is the monarch of Shree Brindébana and enjoys the sports of Rdsa being the prince of Braja Himself. He sports in Rédsa with Shree Raédh&amp; and Shree Lalit4é manifesting Himself as the charmer of Cupid.</p>
+<p>Thus in Shreemat Bhagabatam X-32-2. ataiarfaugathe: Wages: Wawel: Bidl AaAAIAAA: ||</p>
+<p>Lord Shree Krishna (descended from Shoora) appeared before them (the milkmaids) with His lotus-face beaming with a pleasant smile, wearing on His person a golden robe as well asa garland and _figuring directly as the charmer of the heart of Cupid. (21)</p>
+<p>He is served by Shree Radha and Shree Lalité respectively on the left and right and He attracts people’s minds by His own loveliness. The Mercy of Lord Shree Nity4nanda enabled me to have a sight of Them and made Shree RAdh&amp; and Shree Madanagopdla the objects of my worship as also blessed my humble self with a vision of Shree Govinda. These are words not fit to be disclosed but worthy of being kept secret. In Shree Brind4bana, in the grove of Kalpa trees on a joint platform ( ataatz ) upona throne bedecked with gems underneath a jewelled enclosure, sits Lord Shree Govinda as the Prince of Braja and charms the whole Universe by exhibiting His loveliness. To His left is seated Shree RAdhik&amp; with Her companions of milkmaids with whom the Lord enjoys His sports of Rdsa ctc with manifold glee. They are meditated upon in Brahmaloka by Shree Brahmaé (the lotusseated) and worshipped by Him by the mantra consisting of eighteen letters ; They form'ithe objects of contemplation in the fourteen worlds(seven upper and seven nether); Their sports are sung in the palaces of Barkuntha etc and Their loveliness attracts Shree Lakshmee Herself. Shree Roopa Goswdmee has described the beauty of Lord Shree Govinda in the following s/oka of Shree Bhaktirasémritasindhu S&amp;dhana Bhakti-Lahareey Poorbabibhaga 87 :— acd afaaifcfaat afafaataete’, pMaaraclaaaagayat Ac HA aifacuai efcaqfaa: Afratatone, a ifasaa afe aa ayqagsface:</p>
+<p>O comrade! If you are desirous of the pleasure of company of your friends and relations do not spy near the shrine of Keshi (in Shree Brinddbana) the smiling figure of Lord Shree Hari named Lord Shree Govinda who is known as bent in three parts, whose broad eyes are inclined askance, who has placed His flute athwart His lips blooming like (rosy) young twigs and who looks bright with peacock-feathers on His crown. (22)</p>
+<p>He is undoubtedly the Prince of Braja Himself and whoever foolishly slights Him as an image has no escape from perdition on account of that dereliction ; he faJls into dire hell, what more shall I say; who can describe the mercy of the Feet of Him (Lord Shree Nity4nanda) who conferred upon me the service of such Lord Shree Govinda ? The Grace of Lord Shree Nitydnanda also vouchsafed to my lowly self the dust and shadow of the feet of the group of Vazshnavas dwelling in Shree Brind&amp;bana who are absorbed in reciting the highly auspicious name of Lord Shree Krishna, whose life’s treasure are Lords Shree Nitydnanda and Shree Chaitanya and who know nothing but devotion to Shree Rddhd-Krishna. This is the full expansion of the pithy saying of Lord Shree NityAnanda (in my vision at Jhéimatpur) that everything would be attainable there (at Shree Brind&amp;bana). All these I attained on coming to Shree Brinddbana and this was the drift of the said saying of the Lord. I have narrated an account of myself without hesitation as the merits of Lord Shree Nityénanda make me do so in a fit of rapture. The grandeur of the merits of Lord Shree NityA4nanda is boundless and unattainable even by lord Shesha (Ananta) on chanting the same with His thousand mouths.</p>
+<p>In Shree Roopa Raghunatha’s Feet whose trust</p>
+<p>Shree Chaitanya Charitémrita chants</p>
+<p>Krishnadas</p>
+<p>Thus in Shree Chaitanya Charitamrita), Early Period, the Fifth Chapter entitled Determination of the Principle of Lord Shree Nitydénanda is concluded.</p>
+<p><em>Scan pages 247–283 of the <a href="https://archive.org/details/in.ernet.dli.2015.20750">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p248-1">
+<p>Vide translation in page 5 of Chapter I.&#160;<a class="footnote-backref" href="#fnref:p248-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p249-1">
+<p>id e</p>
+<p>ei Telatfa aqaUteAl,</p>
+<p>a atfraraecad wot</p>
+<p>Beyond the realm of Nature (Prakritz) lies ‘the region known as Paravyoma (Batkuntha) Just as the Principle of Lord Shree Krishna possesses the attributes of extensiveness etc so also His regions such as Shree Baikuntha&#160;<a class="footnote-backref" href="#fnref:p249-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p249-2">
+<p>Vide translation in page 6 Chapter I.&#160;<a class="footnote-backref" href="#fnref:p249-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p255-1">
+<p>Vide the sloka “‘@aydye’ etc.&#160;<a class="footnote-backref" href="#fnref:p255-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p256-1">
+<p>Vide translation in page 7 of Chapter I&#160;<a class="footnote-backref" href="#fnref:p256-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-1">
+<p>Vide translation page 46 of Chapter II,&#160;<a class="footnote-backref" href="#fnref:p261-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-1">
+<p>UdeMaaineg vafeesta wea: a gma aiaeaa gfeererzar - This doctrine is also repeatedly laid down in Shreemadbhégabat Geet4s#Divine Truth&#160;<a class="footnote-backref" href="#fnref:p262-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-2">
+<p>(3) Vide translation in page 44 Chapter II;&#160;<a class="footnote-backref" href="#fnref:p262-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-3">
+<p>Thus in IX-4 &amp; 5 “amt aafad aa again” watt&#160;<a class="footnote-backref" href="#fnref:p262-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-1">
+<p>Vide translation in page 7 of Chap I&#160;<a class="footnote-backref" href="#fnref:p263-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-1">
+<p>(1) Ksheera (or milk) (2) Dadhi (or curds) (3 Ikshu (or sugar) (4) Sura (or liquor) (5) Lavana or salt (6) Jala (or water) (7) Sarpih (or clarified butter)&#160;<a class="footnote-backref" href="#fnref:p266-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-1">
+<p>Soota neans an offspring of a Kshatriya by a Brahmana wife. Soota Romaharshana was reciting some Shastra when Lord Shree Balarama approached him. He omitted to rise frcm his seat on the approach of the latter Divinity, while the latter hilled him on the spot for his transgression.&#160;<a class="footnote-backref" href="#fnref:p275-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-four.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. CHAPTER FOUR">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. CHAPTER FOUR
+</div>
+</div>
+</a>
+<a href="chapter-six.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. CHAPTER SIX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. CHAPTER SIX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,673 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-20750-text/chapter-four.html">
+<link rel="prev" href="chapter-three.html">
+<link rel="next" href="chapter-five.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. CHAPTER FOUR - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-chapter-four" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. CHAPTER FOUR
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Shree Shree Chaitanya Charitamritam (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-translators-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE TRANSLATOR’S PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="obeisance-to-lord-shree-chaitanya-chandra.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. OBEISANCE TO LORD SHREE CHAITANYA CHANDRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-two.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER TWO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-three.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER THREE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. CHAPTER FOUR
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-four.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. CHAPTER FOUR
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-chapter-four" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 CHAPTER FOUR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-five.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER FIVE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-six.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER SIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-seven.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER SEVEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-eight.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER EIGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-nine.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER NINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ten.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER TEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-eleven.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER ELEVEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-twelve.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER TWELVE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-thirteen.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER THIRTEEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-fourteen.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER FOURTEEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-fifteen.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER FIFTEEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-sixteen.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER SIXTEEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-seventeen.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER SEVENTEEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-chapter-four" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 CHAPTER FOUR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-chapter-four">Chapter 4: CHAPTER FOUR<a class="headerlink" href="#chapter-4-chapter-four" title="Permanent link">&para;</a></h1>
+<h2 id="41-chapter-four">4.1 CHAPTER FOUR<a class="headerlink" href="#41-chapter-four" title="Permanent link">&para;</a></h2>
+<p>Delineation of the Primary or Intrinsic Object of the Incarnation of Lord Shree Chaitanva. Has wares agra fafaaag ataista aaa ata’ zet aafaatfaa: 1</p>
+<p>By the grace of Lord Shree Chaitanya, even achild can, by reference to the Shdstras determine the Principle of Lord Shree Krishna who being identical with the Former sports in Braya (the lovely pasturage in and around Shree Br7nddhana etc). (1)</p>
+<p>All reverence to Lords Shree Chaitanya, Shree NityAnanda, Shree Adwaita and the devotees of Lord Shree Gaurdinga. I have expounded the meaning of the fourth s/oka; now listen to the interpretation of the fifth. In order to explain this original s/oka I pre viously tell its object before proceeding to interpret it. I have ascertained this to be the essence of the fourth s/oka vzz. that the purpose of this Incarnation (Lord Shree Chaitanya) is to promulgate Love and the holy name of God. True, as this object may be, it is still extrinsic. Listen, there is another object which is intrinsic. It is proclaimed by the Shdstras that Lord Shree Krishna previously incarnated Himself for relieving the burden of this World. This, however, is not the task of God Himself but of the Preserver Lord Shree Vishnu whose function is to support the World; but when the time comes for the incarnation of Lord Shree Krishna the task of relieving the burden of this World merges in Him. When the integral Principle of God incarnates all other minor incarnations merge in Him. Thus Lord Shree Ndrdyana, the quadruple environment of Lord Shree Krishna* and minor incarnations begininng with Shree Matsya and the special incarna tions of the different Yugas and Manwantaras are all embodied in Lord Shree Krishna who incarnates Himself as the integral Principle of God. Lord Shree Vishnu is then present in the Divine Body of Lord Shree Krishna who kills demons by the agency of Lord Shree Vishnu so that the extermination of demons is but an incidental action of Lord Shree<sup id="fnref:p199-1"><a class="footnote-ref" href="#fn:p199-1">1</a></sup> Krishna, while the principle object for His incarnation is twofold Vzz. (1) tasting the essence of the nectar of Love and (2) promulgating in the World Devotion of the form of spontaneous Love. Lord Shree Krishna is the most gracious prince of lovers and His desire of incarnation was the outcome of these two reasons. He thus mused within Himself :—‘‘The whole World teems with the conception of my grandeur; but I am not contented with Love which is weakened by a sense of My majesty. Iam not won over by the affection of those who extol Me as God and regard themselves as humble before Me. It is My characteristic that I exactly reciprocate whatever sentiment is borne towards Me by whatever devotee. Thus in Shreemat Bhagabat Geeté IY-XI a aa Ai waar ataaa WSITATA</p>
+<p>Ha aAiqaa AGA: WT WaT: 11</p>
+<p>In whatever way men approach Mc I reciprocate correspondingly O Partha (Arjuna)! men follow My path in every way. (2)</p>
+<p>Whoever evinces&#36;pure devotion towards Me by looking upon Me as his son, his companion or the Lord of his heart and regards himself as high but Myself as his equal or inferior wins Me over by such sentiment. Thus in Shreemat Bhégabata X-82-31.</p>
+<p>afa ufafe qacuccera HU</p>
+<p>RRMA TS BT ATA ASAT: U1</p>
+<p>Devotion to Me on the part of all beings conduces to their salvation ; it is fortunate that you (milkmaids) have borne Me love by which you have attained Me. (3)</p>
+<p>My mother restrains Me as her darling and caresses and rears Me as utterly helpless; My companions climb on my shoulder out of pure friendship telling me ‘You are not a big chap but our equal’, if my consorts chide Me out of cold resentment such reproach captivates My heart more than even Vedic hymns. I shall incarnate bringing with Me such pure Devotion and shall play various wonderful pastimes which are not known in regions such as Batkuntha. I shall perform such sports as will fascinate Me also. Shree Yogamaya by her own mystic powers will inspire in the milkmaids a sentiment towards Me that I am their paramour which (sentiment) is known neither to Me nor to the girls, Our minds will be entranced by Our mutual charms and merits so that Love will bring about Our union at the expense of Religion {Canons of Morality). Destiny will sometimes unite us and separate us sometimes. I shall taste the cream of all these sentiments and confer grace upon Devotees through them so that by listening to the pure Love of Braja they may worship Me by the path of love giving up all religion and action.” Thus in Shreemat Bhigabatam X-33-36.</p>
+<p>WTA warat ATG Seatfaa: wae AEM: AST A: TAT TAT Iq</p>
+<p>Out of Grace to Devotees Lord Shree Krishna plays such pastimes by listening to which embodied human souls yearn after him. (4)</p>
+<p>The verb wa@q which is in “ fafafae” mood directs that such yearning is imperative on human beings and that noncompliance is a dereliction of duty. Just asthe above desire is the real cause of the incarnation of Lord Shree Krishna while the extermination of demons is but an incidental cause, so the real task of Lord Shree Krishna Chaitanya who is the integral Principle of God is not the introduction of thecult of the age. When for some other reason He had a mind to incarnate, the promulgation of the cult of the Age fused in such object. With both these objects in view He incarnated with His Devotees and Himself relished the taste of Love and the chanting of His holy Name and by that instrument promulgated Sankeertana all round even amongst chanddlas and wove a wreath of His holy Name and Love with which He garlanded all the World. Thus He assumed the spirit of a Devotee and promulgated Devotion by practising it Himself. The four kinds of Devotees who cherish the feelings of servitude, companionship, parental love, and amorous love (towards Him) are respectively the repositories of those sentiments; each class of Devotees consider their own sentiment as superior to those of the rest and enjoy the bliss of Lord Shree Krishna by their respective sentiments. If, ‘however, a COmparisOn is made in an impartial mood, amorous love has a sweetness more exquisite than that of other sentiments. Thus in Bhaktirasdmrita-Sindhu Dakshinabibhdga Sthdyee-Bhdba-laharee 22nd sloka</p>
+<p>TAHA SHH TaAA faataaat atet area aria weahaq</p>
+<p>This attachment gradually excelling in enjoyment by the peculiarity of its relish, sometimes, manifests itself to some Devotees by becoming particularly tasteful to them according to the particular variety of their desires. (5)</p>
+<p>I therefore call this amorous love by the name of “sweet sentiment” which has a twofold sphere in the forms of wedded love and unwedded love. This sentiment reaches its ecstasy in the latter form which does not occur any where else but in Brajya. This sentiment has no limit among the damsels of Braja though however the perfection is reached in Shree Rddhd. Her love which being mature and pure surpasses al] others is the means of her tasting the sweetness of Lord Shree Krishna. Lord Shree Gourdfnga Hari, therefore fulfilled His desire by assuming that sentiment. Thus in Stabamdla, first staba of Lord Shree Chaitanya in the second Slokaqiarat ei afacfanaanaferrct, qua aaa’ aaaredai ayfcar fafaate: dat faraaagquranasteni, a aac: fa &amp; yacfa eqratafa aeq 1</p>
+<p>Will that Lord Shree Chaitanya who is the stronghold of the Devas, the ultimate resort of the Upantshadas the be-all and end-all of recluses (A/unts), the ecstasy of all those who prostrate themselves at His feet and the quintessence of love of all lotus-eyed milkmaids, be again the object of my vision? (6)</p>
+<p>Ibid third s/oka :— wot wartla wafer Aqail, Waa wal AYA Kafa a: wd &lt;iaiaa afafae vou wazaq, @ tag aerafaciaact 4: ara</p>
+<p>May that God who having taken the Form of Lord Shree Chaitanya, out of curiosity to taste the unlimited sweetness of the over-flowing sentiment of love of His group of loving damsels, stole the same and hid His own (violet) complexion by manifesting in Himself the effulgence of their lustre, lavish His Grace upon us! (7)</p>
+<p>I have previously stated that the object of His assuming the sentiment of Devotion was toestablish His cult (Vatshnavism) ; but now I shall specify His real object in the next sloka.</p>
+<p>Just listen to the description of His assumption of the said sentiment for which discuss the meaning of the fifth s/oka which Ihave already hinted at; now let me expound that s/oka fully. Thus in the sloka quoted from the Karackdé of Shree Swaroopa Goswdmee. eT wwafataifen wfc Sararaata afa gu Veae aat at Saaial wacayat aragarand, wanna qafad Alfa waaay<sup id="fnref:p206-1"><a class="footnote-ref" href="#fn:p206-1">2</a></sup></p>
+<p>Shree R&amp;dhéKrishna together forming one Soul assumed two different (Divine) _Bodies and sported with each other for tasting the sweetness of Love. Those two Principles have now blended into one in Lord Shree Chaitanya; their unison is for enjoying the sentiment of Love. For understanding this, I, first of all, delineate the Principles of Shree Rddhdé and Shree Krishna from which the grandeur of Lord Shree Gaurdnga will be patent.</p>
+<p>Shree RAdhiké is the development of Lord Shree Krishna’s Love and His essential attribute is known as grfeat (H/adinee or beatifying) which enables Lord Shree Krishna to enjoy bliss and which supports His Devotees. The essential Principle of the integral Lord Shree Krishna is composed of Existence, Spirit and Bliss ; the same spiritual attribute has three factors viz. qifgat (Av/ddinee) in the factor of Bliss, afarat (Sandhinee) in the factor of Existence and afeqq (Samé:t) in the factor of Spirit which is also known as Wisdom. Thusinthe Shree Vishnu Purdna Part I Chap XII 69th s/oka:— wifeat afardl dfrerien waldfertt weetere fon afa at raed i</p>
+<p>O Lord! the three spiritual attributes of Hiédinee, Sandhinee &amp; Sambit, inhere only in Thee who art the support of all; but the attributes of Sattwa, which is gladdening, Tamas which is saddening and of Rayas whrh is a mixture of the aforesaid two, do not occur in Thee who art bereft of all mundane attributes. (9)</p>
+<p>The essence of Sandhinee is known as pure Sattwa on which rests the existence of God; also His parents, abode, mansion, bedding, seat etc. are all modifications of His pure Sattwa. Thus in Shreemat Bhdégabata V-3-21 aa’ faye aqeanfed,</p>
+<p>Alaa WT YATAITLAA:</p>
+<p>we 4 afar Wray aTgea, warrant &amp; aver fadtad ui</p>
+<p>Pure Sattwa is designated as Vasudeva ; I contemplate in my mind Lord Shraq Vdsudeva who openly manifests Himself in that principle of pure Sattwa and transcepds know ledge through the medium of senses. (10)</p>
+<p>The essence of Samdit is knowledge of the Divinity of Lord Shree Krishna. All other knowledge such as Brahman is its component.</p>
+<p>The essence of Hi/ddinee is Preman (Love) and that of Preman is Bhdba. The ecstasy of Bhéba is known as Madhdédhdba of which the Goddess Shree Rddhd is the embodiment, She being the source of all attributes and the crown-jewel of all beloved damsels of Lord Shree Krishna. Thus in Shree Ugwala Neelamani Shree Brinddésaneswaree-Prakarana- Act II.</p>
+<p>aaa Ura AAT TAT</p>
+<p>Aennsagad FUtfaqdaar ii</p>
+<p>Of these two (Shree Radhé and Shree Chandr4bali) Shree Rddhik&amp; is superior in every way She being an embodiment of Mahdbhdba and by far surpassing the other in merits,</p>
+<p>Shree R&amp;dh&amp;’s mind, senses and body are imbued with love for Lord Shree Krishna;</p>
+<p>iérily Lord Shree Krishna’s own</p>
+<p>‘and the Associate of His sports.</p>
+<p>Merabma Samhité-V-37 are farnacanfaatfaarfir:- wihra va fastener aearta:</p>
+<p>mara ua facaafaatanay, afaearfeqad ave ware</p>
+<p>I worship that Primary Principle, Lord Shree Govinda who being the inner soul of the whole creation dwells in Goloka in the «company of His own Manifestations of His Hladinee Shakti ( Beautifying attribute ) in the Forms of His Brides who are glowingly imbued with the sentiment of spiritual Loving bliss. (12)</p>
+<p>Now listen how His consorts confer bliss on Lord Shree Krishna and how they help His sports. They are of three kinds, viz. (1) the Lakshmees (in Shree Baikuntha ), (2) the queens in the capital (of Shree Dwdrak&amp;) and (3) the milkmaids of Braja, who form the cream of the three. All these consorts have proceeded from Shree Rddhik&amp; Just as the incarnating Principle of Lord Shree Krishna ‘causes all His incarnations, so all the three kinds of His consorts emanate from the integral Principle of Shree R&amp;édh4é, The Lakshmeecs form Her partial manifestations, while the group of queens fogm Her. images and “reflections. The Lakshmees constitute Her parts of the nature of Burbhaba-bildsa while the queens form Her Prébhubaprakdsha. These goddesses of Braja being of diverse appearance and nature, form Her satellites and the instruments of: Her enjoyment. As there is no rapture of love without myriads of brides there have ‘been multifarious manifestations of the same for helping the Divine sports. Among them there are different groups in Bruja possessing varie-' ties of spirit and sentiment who confer the taste of different sports such as Rdsa on Lord Shree Krishna. Shree Ra&amp;dhé is the source of enjoyment and charm to Lord Shree Govinda; She is everything to Him and tne crown-jewel of all His brides. Thus in Brihat- Gautumeeys Tanira 2at aay arat Ufaat aaa aaaaiaal aa-atiat: Bae Ke AT Shree. Radhikéis the most resplendent supreme “Goddess and is immersed in the spirit of Lord Shree Krishna; She is an embodiment of all the Lakshmees being possessed of surpassing beauty and superior charms. (13) Its interpretation :—</p>
+<p>By the term Devee is meant a shining paragon of beauty or the flourishing repository of myriads of sports of Lord Shree Krishna; by the term ‘Krishnamayee” is meant one who has Lord Shree Krishna both withtn and without i. e. who has vision of Lord Shree Krishna wherever she casts her eyes or one who is identical with Lord Shree Krishna, the embodiment of the sentiment of Love, as His attribute is always identical with Him. As Her worship consists of the fulfilment of the desires of Lord Shree Krishna, She has been designated as Shree R&amp;dhiké in the Purénas. Thus in Shreemat Bhdgabata-X- 13-24 wraneifaat at warara efcthvat: aal fasta afar: wat araaaze: u</p>
+<p>Verily God Shree Hari (Shree N&amp;rfyana) was worshipped by her (Shree R&amp;dhé), as Lord Shree Govinda, out of affection for her, stole Her away leaving us behind.* (14)<sup id="fnref:p212-1"><a class="footnote-ref" href="#fn:p212-1">3</a></sup></p>
+<p>Shree R&amp;dhdé is therefore the principal Goddess adored by all, being the fosterer of all and the Universal Mother. I have previously explained the term ‘“‘Sarba Lakshmee” ( wearere} ). Shree Rédh&amp; is the support of all the Lakshmees as enumerated before; or the expression qaren” may mean the six Divine Powers of Lord Shree Krishna, Shree Rédhé being their presiding Deity and the foremost among all His attributes. All beauty and lustre inhere in Her and all the Lakshmees derive their grace from Her; or the term “afar”? may cover all the desires of Lord Shree Krishna which rest in Shree Rédh&amp; who fulfils them all. This is the interpretation of the term “wagarfet:’. She charms Lord Shree Krishna who is the charmer of the whole creation and hence She is the ultimate Goddess above all. Sheis the aggregate of all attributes which are possessed by Lord Shree Krishna; the two Principles (of Shree Radh&amp; and Shree Krishna) are identical according to the evidence of the Shdstras. Just as musk is inseparable from its scent, just as flame and its glare are not different from each other, so Shree Rddh4 and Shree Krishna constitute one and the same Principle which assumes two different Forms to taste the delight of sport.</p>
+<p>This One Principle incarnated Itself as Lord Shree Krishna Chaitanya for inculcating Love and Devotion (to the World), having assumed the spirit and lustre of Shree R4dh&amp; This is the explanation of the fifth sloka. In order to interpret the sixth, I hint at its drift beforehand. I have previously indicated that the promulgation of Sankeertana was an extrinsic cause of the Lord’s incarnation. There is another principal object of His incarnation which is the personal task of Lord Shree Krishna, the Prince of lovers. This object which is very deep and which has been revealed by Shree Swaroopa Dé&amp;modara is three fold. Shree Swaroopa Goswdmee being a close confidant of the Lord is aware of all His motives. The Lord’s Heart is a picture of Shree Rédhika’s spirit. Feelings of pleasure and pain, constantly arise therein according to Her predicament ; in His closing period the Lord remained in a frenzy of separation from Lord Shree Krishna which was characterised by delusive efforts and incoherent talk. The Lord remained thrilled night and-day in the sentiment which was evinced by Shree Rédhiké upon the sight of Shree Uddhaba; at night He talked incoherently with His arms round the neck of Shree Swaroopa and spoke out His Heart in a fit of inspiration. Whenever a particular sentiment agitated the Lord’s Heart, Shree Démodara pleased Him by singing an appropriate song. It is no use, now, referring to these things as I shall dilate upon the same in future.</p>
+<p>Formerly Lord Shree Krishna developed three kinds of age in Braya viz. infancy, boyhood, and early youth which last is of deep significance. He realised His infancy under the influence of parental love and His boyhood in the company of His group of comrades ; in His early youth He enjoyed the sports of Rdsa etc. in the company of Shree Rédhiké and other milkmaids and thus tasted the cream of Love to His Heart’s content. He realised His early youth, amorous love and the whole creation in His sports of Résa etc. Thusin Shree Vishnu Purdna V-13-55 Misha Vara ArAATTTST: WW Aiea cea: wag afaerfer:</p>
+<p>That Shree Madhusoodana enjoyed His early youth and sported in the (moon-lit)} nights in the midst of jewel-like damsels, having dispelled the evil of the world. (15) Thus in Shree Bhakitrasdmrtta-sindhu, Daksht na-bibhéga, Bibhaba laharee 115th sloka ararg faa dc frreamnreeran Ufa, aerafgadtraut facqaqa adiaraar VW agiaraaarawan afwwaat az:, AME THatactha aaaqaa fret ete:</p>
+<p>Lord Shree Hari realised His early youth by enjoying sports in (Shree Rddhd’s) bower of which the following is an instance in point :—(One morning,) He placed Shree Rddhé in front of Her companions and while exhibiting His consummate art in portraying a design of a sportive dolphin ( wwat) on Her breasts made her wink Her eyes in modesty at His words revealing Her freedom in. the sports of the night. (I6) Thus in Shree Vidagdha M&amp;dhava Act VII Sloka 5</p>
+<p>Veta: 4 Aeataftaaaa ayefa ! cater a wafanfed an faefe-</p>
+<p>ARUTST AAS VT tt</p>
+<p>O fair-eyed (Brind4)! had Shree Hari ‘not incarnated in Mathur&amp; with Shree ‘RAdhiké, all this creation would have been ‘in vain and especially the existence of Cupid here. (17)</p>
+<p>Although+ Lord Shree Krishna who is the ‘abode of loveliness thus tasted the cream of Love in days of Yore, still He did not realise ‘three of His desires for tasting which He -made efforts.</p>
+<p>Let me discuss His first desire :—Lord ‘Shree Krishna said that He was the object of Love and the integral Principle composed of full bliss and spirit but still Shree Rédhiké’s -love made Him beside Himself so that He did ‘not know what strength lay in Her love which always thrilled Him. He also said that Her love was the master of which He was the dancing pupil and that the said love often made Him dance many wondroug rounds. Thus Shree Govinda LeelAmrita 8th ‘Canto 77th Sloka mag frrafa et: areqerq aatsat, quer fafae aad zara ge: a a ata: ufacwad fenfafeg waren, agile wafa vfcat aeaat ararg</p>
+<p>Shree Rédhiké questioned Shree Brindé :— “OQ beloved companion: whence art thou coming ?”</p>
+<p>The. latter replied that she was coming from the feet of Lord Shree Hari.</p>
+<p>The Former asked again where Lord Shree Hari was to which Shree Brindé replied that He was in the groves of Shree RAédhd kunda.</p>
+<p>Shree RA4dh&amp;é questioned again what He was doing, Shree Brindé replied that He was taking lessons on dancing. Shree Radha interrogated again who His master was, to which Shree Brind&amp; replied :—Thy image manifesting itself in every tree and creeper in all directions is moving about like an expert dancer making Him dance behind.” (18)</p>
+<p>The taste of Shree Rd&amp;dhd’s love confers millionfold bliss compared to that of My love. Just as I am the repository of all contrary attributes so Shree RAdhé’s love is full of contrary Principles. Thus the latter is extensive, having no room for expansion, but at the same time it ever expands every moment; certainly there is no loftier principle than it but at the same time it is bereft of pride which is a characteristic of the great ; there is nothing pure in comparison with it Still its ways are cross and crooked. Thus in Déna-Keh Kaumudee second sloka :— fayuia aaaq werfuate’, gacfa witaaera fasta:</p>
+<p>Avataa-ataarta yer, sata atfata ufsataaa: ||</p>
+<p>May Shree Radhika’s love to Shree Krishna which being infinite tends always to expand largely, which being lofty is bereft of proud bearing and which though ever beset with crossness is pure triumph! (19).</p>
+<p>Shree Radh4 is the ultimate repository of that love of which I am the only object; I<sup id="fnref:p219-1"><a class="footnote-ref" href="#fn:p219-1">4</a></sup> being millionfold compared with the former, My mind hankers after the said bliss which I am unable to taste inspite of my efforts; what ‘means am I to adopt for this? If at any time I can be the receptacle of this love, then only can I enjoy the bliss of the same. Thus musing within himself, Lord Shree Krishna remained eagerly inquistive while His desire for such love waxed fervently in his heart.</p>
+<p>This is one of His desires. Now listen to the nature of the second. On spying his own loveliness, Lord Shree Krishna thought within Himself My loveliness is wonderful, infinite and full and none can attain its limit in the three worlds; Shree Radhika alone constantly enjoys all the nectar of my sweetness by virtue of this love, although the mirror of Shree Rddhd’s noble love is always pure, still its purity goes on increasing every moment; though my loveliness has no room for expansion still in the presence of this mirror (of Shree RAdhd’s love) it reflects itself in ever-: green forms; thus my loveliness and Shree R4dhé’s love compete with each other and mutually go on increasing; neither knowing defeat ; my loveliness blooming ever now is enjoyed by different classes of devotees according to their respective types of love; when I see my beauty reflected in mirrors etc I am tempted to enjoy the same but am unable to do so; after deleberating upon the means of tasting the same my mind hankers after indentity with the Principle of Shree Rédhiké”. Thusin Shree Lalitamadava Act VIII 32nd sloka (Lord Shree Krishna exclaimed on beholding His own image reflected on the shining wall of Nava Bindébana) :— aa tfa wa TMATAS ATTA:</p>
+<p>waaay Sa Te a qaaan:,</p>
+<p>AMAA A AAT TPART 11</p>
+<p>Look, what an unprecedented, amazing and superb mass of splendour shines from me on spying which, even My mind being temp- . ted, I am desirous of enjoying the same, out. of curisity, like Shree Radhé. (20)</p>
+<p>The loveliness of Lord Shree Krishna possesses one spontaneous virtue vz, that it thrills the hearts of all men &amp; women and even of Lord Shree Krishna Himself; all minds are attracted by listening to His loveliness or spying the same and even Lord Shree Krishna made efforts to taste His own loveliness. Whoever always drink the nectar of His loveliness does not get his thirst quenched by the same but the latter ever increases. Such a person being insatiate, blames the Creator saying that the unskilful Creator doesnot know the art of creation well, in as much as He has not confered upon him millions of eyes but only a pair and even that limited by their twinkling and so how he is to spy Lord Shree Krishna with the same.</p>
+<p>Thus in Shreemat-Bhégabatam X-82-27,</p>
+<p>Tag AWA facets’, aq wat ehrg card water zqfay Aaaad fea walmataatgey fragqat eta 1</p>
+<p>The Milkmaids having regained sight of their wished for (lover) Lord Shree Krishna (at Kurukshetra) after an age and having secured and embraced Him closely in their hearts through their eyes, attained such unison with Him as even Yogees or His queens who always hold communion with Him find difficult to attain. These milkmaids used to curse the Creator for creating eye-lashes which obstructed their vision of Lord Shree Krishna, (21) (in the following word ;—)</p>
+<p>Ibid X-31-15 aefa axarats aaa, afe grad ataqsaara qieaqgaad syey 4,</p>
+<p>He vehqat wee</p>
+<p>When Thou roamest in the forest during the day, even a trice appears like an age to us who are deprived of Thy sight; verily the Creator of eye-lashes of those who wistfully spy Thy lovely face graced with Thy curly hairs must be thoughtless. (22)</p>
+<p>There is no other consummation of the eyes then the vision of Lord Shree Krishna; whoever spies Him is blessed. Thus in Shree: mat-Bhégbatam X-21-7</p>
+<p>TAWA wafad a at faera:, * wer unargaratare:</p>
+<p>aH ATTAAIY TE, aa fataaquaacraaraq ||</p>
+<p>The Milkmaids said :—</p>
+<p>O companions! This is the crowning achievment of the possession of eyes and we are aware of nothing else but this, vz to drink one’s fill of the Idveliness of the faces of the two Princes of Braya * (which are served. by Their flutes) by one’s wistful glances when They return home behind Their herds of cattle with Their comrades. (23) ‘Thid X-44-13.</p>
+<p>Tera: farary WA Ti,</p>
+<p>ATAU S AAT eafa: farerquarfiatt gu4aarrara area: fra Face II</p>
+<p>The ladies of Mathuré having spied Lord Shree Krishna remarked :—O! what pious austerities must have been practised by the milkmaids that they drink His spontaneous<sup id="fnref:p224-1"><a class="footnote-ref" href="#fn:p224-1">5</a></sup> loveliness (which is the very cream of splendour, which is peerless and unsurpassed, which blooms ever-new and is hard to attain and which is the ultimate resort of renown, beauty and prosperity) with their glances.(24)</p>
+<p>Lord Shree Krishna’s loveliness which is unprecedented has unprecedented strength ‘by listening to which one’s mind is agitated. His loveliness even perturbs His own mind which is unable to test it fully for which it ever yearns. Thus I have described the second object of Lord Shree Chaitanya’s incarnation.</p>
+<p>Now I hint at the third object of the same This proposition of Love is of unfathomable depth which is known to Shree Swaroopa Goswiémee alone ; if anybody else knows of it, itis from him, for he was a close confidant of Lord Shree Chaitanya.</p>
+<p>The love of the milkmaids bears the name of Roodha Mahdbhéba. It is highly pure and unalloyed love (Preman) which bears no: semblance to passion :(Kdma). ‘Thus in Bhakti Rasdmrita Sindhu Part I, Sédhana-Bhakti Laharee. 143d Sloka.</p>
+<p>Waa TATA ATA TaTAg Was saTaeaisad aafa waTaqiranr: 1</p>
+<p>The Love of milkmaids is known (in common parlance) as Passion; but even devotees like Shree Uddhaba who are dear to God yearn after thefsame. (25)</p>
+<p>Passion and Love bear different characteristics just as iron and gold are substantially different. .The desire for the enjoyment of one’s senses is known as Passion while the desire of pleasing the senses of Lord Shree Krishna is called Love ; the object of Passion is simply self-gratification while the object of all powerful Love is to serve the enjoyment of Lord Shree Krishna. His lovers worship Him leaving aside social virtues, Vedic tenets, physical necessities and duties, modesty, patience, bodily pleasures, the spirit of self-grati-. fication, the path of righteousness which is hard to forsake, their own kindred and the threats and abuses of relations; while they also render Him loving service for His enjoyment. This is deemed firm attachment towards Him, just as there is no stain on a washed linen. There is, therefore, astv difference between passion and love, the former being blinding darkness, and the latter the bright Sun. There is, therefore, no scent of passion in milkmaids whose connection with Lord Shree Krishna is only for His enjoyment.</p>
+<p>Thus in Shreemat Bhégabatam-X-31-19 aa GAAaITAas Wag,</p>
+<p>‘iat: wa: fra edtafe Hasty dar altace agaae a fafaq, quitefsataaeaergat a:</p>
+<p>O dear! Thy lotus Feet are so tender that we gently place them on our rough breasts with solicitude (lest they pain Thy Feet) ; the minds of ourselves whose life rests in Thee are agitated by anxiety lest Thy Feet be hurt by pebbles when roaming about the forest. (26)</p>
+<p>The milkmaids never consider their own pleasure or pain, all their physical and mental activities being solely for the enjoyment of Lord Shree Krishna; (in fact) they bear pure attachment to Him, for His bliss reno- -uncing everything else.</p>
+<p>Thus in Shreemat Bhégabatam ;; X92-20» ud aeninfaa araaeerat fe a aarqanasaan:</p>
+<p>aa atid waat faced, amrafaq’ area aq fir frat:</p>
+<p>* O dear damsels you have renounced society, the Vedas and your relations for my sake ; in order to concentrate your meditation upon Me, I disappeared behind you, but at the same time, attended to you (your discourse etc. in bereavement for me unobserved by you); you should not, therefore, find fault with Me, your lover. (27)</p>
+<p>Ibid X-46-2</p>
+<p>Lord Shree Krishna told Shree Uddhaba :— These milkmaids who have set their minds and hearts in me and forsaken even their bodily necessities for Me, have attained Me in their minds, as their beloved and dearest soul, (28)<sup id="fnref:p228-1"><a class="footnote-ref" href="#fn:p228-1">6</a></sup></p>
+<p>There is an ancient vow of Shree Krishna that whoever worship Him in anyway He aspires after him in the same way.</p>
+<p>Thus in Shreemat Bhagabat Geeté-I-II-</p>
+<p>* F Mat Ai Wud AAaa WSTAAET</p>
+<p>Ha aaiqgaat AAS: VI-AaIM:</p>
+<p>This vow of His was broken by the devotion of the milkmaids to which Lord Shree Krishna’s saying of His own mouth bears testimony.</p>
+<p>Thus in Shreemat Bhigabatam X-32-32.</p>
+<p>qT wtase fataa daa, eargaa’ faqurgarfa a:</p>
+<p>a ay Sar WeTA:, aaa aga: ufaarg argat</p>
+<p>Lord Shree Krishna said to the milkmaids Even in the cycle of a Brahmd Ican not repay the debt of the noble deeds of yourselves whose connection with me is beyond rep-r each and who have Worshipped Me having<sup id="fnref:p229-1"><a class="footnote-ref" href="#fn:p229-1">7</a></sup> snapped asunder all domestic ties which are hard to tear; let them (your good deeds) therefore be repaid by your own goodness!</p>
+<p>Though we find that the milkmaids evince an interest in their bodily welfare, know it for certain, that itis also for the sake of Lord Shree Krishna. Thinking that they have dedicated their bodies to Lord Shree Krishna so that their bodies are His properties and instruments of His enjoyment, in as much as He derives (29) satisfaction from their sight and touch, the milkmaids cleanse and decorate them with this object in view. Thus Lord Shree Krishna saying in Shree Gopee-Premémrita fasigata at ara aafa aqurad ana: wt a &amp; of farsiaaaag</p>
+<p>O Arjuna! There is no object of my deeper affection than the milkmaids who even highly regard their own limbs as mine. (31)</p>
+<p>There is:another wonderful characteristic of the sentiment of the milkmaids the force of which is beyond comprehension. When they spy Lord Shree Krishna they derive infinite bliss, though they have no desire for the same. They enjoy millionfold pleasure compared to what Lord Shree Krishna derives from their sight. They have no inclination towards their own enjoyment, nevertheless their pleasure increases which appears to be a paradox. The only reconciliation which I see of this paradox is that the pleasure of the milkmaids merges in that of Lord Shree Krishna; the Latter’s mirth increases on the sight of the former whose Joveliness increases without parallel; their limbs and face then bloom with pleasure at the idea that Lord Shree Krishna has derived so much bliss from their sight. As the grace of Lord Shree Krishna increases on looking at the beauty of the milk-maids, their loveliness increases proportionately on looking at His charms; in this way their mutual beauties compete with each other, both increasing without acknowledging defeat ; but Lord Shree Krishna derives His bliss from the charms and merits of the milkmaids, while their pleasure increases at His bliss. Thus their pleasure conduces to that of Lord Shree Krishna ; hence their love is not tainted by passion (self-gratification). Thus in the eighth S/oka of Shree Keshavdstake in Stabamdlé of Shree Roop Goswadmee :- ste ufe qetadtfacinataa, farargracfadaceatpHetTa: MaMa AAI ay Ass aa faafad as fafarewa: Srvaq</p>
+<p>I worship Lord Shree Keshava (Shree Krishna) who on His way back to Braya from the forest was met by a galaxy of damsels (milkmaids) who greeted Him with myriads of faint smiles and hundreds of sportive glances whereupon He directed the extremities of His eyes compared to black bees to the series of their breasts. (32)</p>
+<p>There is another natural characteristic of the love of the milkmaids which takes away all the scent of passion viz :—that their Jove conduces to the loveliness of Lord Shree Krishna which (loveliness) again enhances their love out of deep ecstacy; the pleasure of the object of Love (Lord Shree Krishna) confers corresponding bliss on the repositories of Love (the milkmaids), there being in neither case any taint of the desire for selfgratification ; wherever there is self-less love this is the usual course viz., that the repositories of Love derive pleasure from the bliss of their object of Love. When the transport of Love hinders the pleasure of serving Lord Shree Krishna the devotee evinces strong resentment towards such transport. Thusin Bhakti-Ras4mrita Sindhu Paschima Bibhdéga Second Laharee 24th Anka ;—</p>
+<p>ATAUTTAAATTAT,</p>
+<p>Wataes TVA AIA</p>
+<p>HUTCaaiaay Jaq ATAteqrelataatrat ararta 11</p>
+<p>Shree Déruka (the charioteer of Lord Shree Krishna) did not relish his transport. of love which gave rise to a tendency to langour of his limbs which caused a direct and strong impediment to his fanning the adversary of Kangsa (Lord Shree Krishna). (33)</p>
+<p>Tbid Third Laharee 32d sloka.</p>
+<p>ire TaeaTay aragufaafany</p>
+<p>Vatacemearacaaraar |i</p>
+<p>The lotus-eyed (Gandharva girl ChandrakAnti) loudly condemned the rapture of her love which caused a flow of tears that obstructed her vision of Lord Shree Govinda. (34) Pure devotees do not accept divine powers such as Sdlokya (residence in the abode of God) which are for self-gratification ; they accept nothing else but the loving service of Lord Shree Krishna. (34)</p>
+<p>Thus in Shreemat Bhégabatam IIJI-29-12 ATA A-AE-AA AAAH AAA Saar a asta fan aatad aa: 1</p>
+<p>Except My service My devotees do not accept Sdlokya, Sdérshti (concurrent powers of creation etc., with God) Séroopya (possession of Divine forms and figures) Sémeepya (abode in the vicinity of God) not to speak of absorption in God Séyuyya even if they are offered to them by Me. (35)</p>
+<p>Ibid [X-4-49. aqaaar aatd @ aican&lt; aqeaq vata Gam gui aatsaq aTafaqaay i</p>
+<p>They (My devotees) having all their desires fulfilled by My service do not accept the four Divine powers (Sdlokya etc.) which are spontaneously earned by such service far less do they accept other gifts ( such as heaven qu: etc.) which are destroyed by the efflux of time. (36) _ The spontaneous love of the milkmaids which is bereft of all scent of passion ( ata: )} is as stainless, bright and pure as molten gold; they are helpmates, preceptors, friends, darlings beloved consorts, disciples, companions and attendants of Lord Shree Krishna. They know His Heart’s desire and the niceties of loving service as also conduct which is agreeable to Him. Thus in Shree Gopee- Premamrita :— erat axa: fret afar atarat: feat: 1 ae serfs &amp; ara ate: fai &amp; wafer a</p>
+<p>O Partha (Arjuna)! to tell you the truth, the milkmaids are My helpmates, preceptors, disciples, the objects of My enjoyment, friends and consorts—what are they not to Me ! they know My sublime majesty, My service, My devotion and My mentality; others do not ‘know the same essentially. (37)</p>
+<p>Among these milkmaids, Shree R&amp;dhik&amp; ranks foremost, surpassing all others in beauty, merit, luck and love. Thus in Padmapurdna :— wat teat frat faurerat: aug fra aat 1 Saat Sete faeces aT</p>
+<p>Just as Shree Rédh4 is dear to Lord Shree Vishnu, so Her Kunda (tank) is dear to Him; among all milkmaids she alone is the most beloved of Him. (38) Also in Shree Gopee- Premaémrita :— awiaa yfaat wat aa aeetadt gal aarfa afaeant: wa aa cafe aa</p>
+<p>O Arjuna! in the three worlds (Heaven, Earth and Hades) the Earth is blessed where there is the shrine of Shree Brinddbana, there again the milkmaids are blest among whom counts My Shree R4dhé. (39)</p>
+<p>All other milkmaids help to enhance the pleasure of Lord Shree Krishna’s sports with Shree Rédh4, being the instruments of their mutual enjoyment, Shree R4dhd being the darling of Lord Shree Krishna and His life’s ‘treasure, no milkmaid conduces to His pleasure without Her. Thus in Shree Jayadeva’s Shree Geeta-Govinda-Canto II sloka I aafca Waar ate</p>
+<p>WHATATA FAI ATS aaAQed: 11</p>
+<p>The adversary of Kangsa (Lord Shree Krishna) deserted all other damsels of Braya (in the midst of Rdsa Lee/a) having secured. Shree Radh&amp; in His breast, She being His mainstay for realising the inmost core of His desire (the sports of Rdsa). (40)</p>
+<p>Lord Shree Chaitanya incarnated with the spirit of that Shree Rédhé, promulgated the cult of the Age, vzz the Name of Lord Shree Krishna and His love as also fulfilled His own desire (specified in the 6th sloka “sicrarat: uwaafear”’ etc, of ChapterI) which was the main object of His incarnation.</p>
+<p>Lord Shree Krishna Chaitanya is none but the Prince of Braja, Viz Lord Shree Krishna who is made up of Bliss being Amorous Love incarnate. He incarnated Himself mainly for tasting that ( ZyTt or ) amorous love, while He incidentally evinced all the other sentiments.*</p>
+<p>Thus in Shree Geeta Govinda II-12 fasquTaqraaa aaaatae farelat HAPATAA-RAAATAAAS CAS TTT awed aIQelfactia: vagattatee:, TET: afe -faaraa wat gan ee</p>
+<p>; aatetar</p>
+<p>O Companion! inthis spring, charmed Shree Hari is sporting lke Amorous Love incarnate, causing bliss by gladdening all milkmaids and conferring on them the festivities of Cupid by His purple and tender limbs like voilet lotuses, while He Himself is: embraced at ease in every limb by the dameels of Braja from all sides. (41)<sup id="fnref:p238-1"><a class="footnote-ref" href="#fn:p238-1">8</a></sup></p>
+<p>Lord, Shree Krishna Chaitanya who is the repository of Love tasted it in infinite and various waysand by that means promulgated the cult of Kali Yuga (chanting the holy Name of God) ; all this truth is known to His devotees. I reverently place the Feet of Shree Adwaita Acharya, Shree NityAnanda, Skree Shreenivds, Shree Gad4dhara, Shree D&amp;émodara, Shree Murd4ri, Shree Haridd4sa and all other devotees of Lord Shree Krishna Chaitanya on my head. I have thus hinted at the meaning of the sixth sloka and now listen, I expound the same at length.</p>
+<p>Thus in Shree Swaroopa Goswdmee’s sloka @ Sree: wuaafeat slew aaa. warat FaTHaaTylTAT HST at AST: qtargrat Hequad: wed ofadtaraatatar: waafa watrifaat wthe:</p>
+<p>These are profound conclusions not fit to be disclosed, but unless they are stated no body can grasp them ; hence I mention the same with some restraint so that it may be</p>
+<p>Vide translation in page 5 of Chapter, I. understood only by loving devotees but not. by the rabble. Those who hold Lords Shree Chaitanya and Shree Nity4nanda (dearly) in. their hearts will derive pleasure from these conclusions the justice of which, like that of mango twigs, is always dear to cuckoo-like devotees ; those who are bereft of devotion. cannot however appreciate the same, being like camels. From these considerations I am. particularly glad ; for if those before whom I. hesitate to disclose the truth can not grasp it. what more satisfaction can there be in the three worlds: Therefore, after bowing down to all devotees I speak the truth unhesitatingly which will agreeably surprise every-body, Lord Shree Krishna once deliberated within Himself thus: ‘I am said to be an embodyment of full Bliss and Love and by Me all the three worlds are gladdened; where is that. being who can gladden Me again? Only one whose bliss is hundred-fold compared to: Mine can gladden My heart. It is impossible that anybody should be possessed of attributes superior to Myself in this Universe, but I feel this possibility in Shree Rédhé alone for though My beauty excels that of millions of Cupid and My loveliness which is peerless and unsurpassed knows no rival and gladdens the three worlds still My eyes are delighted by the sight of Shree R4dh4; though My tune piped through My flute attracts the three worlds still Shree R4dhé’s words enchant My ears; though the Universe is perfumed by My fragrance the aroma of Shree Rdédhd’s body yet captivates My heart; though the whole Universe is saturated with My love yet the nectar of Shree R&amp;dhd’s lips charms Me; though My touch is cooler than million moons. still Iam refreshed by Shree Rédhiké’s touch, though I am the fountain of Bliss of the whole Universe, the charms and merits of Shree Rédhiké form the elixir of My life. I believe this to be My experience, but upon reflection I find every thing to be the contrary, for though My eyes are gladdened by the sight of Shree RA4dh4 She again is thrilled by the bliss of spying Me; She is enchanted by the murmur of clashing bamboos (mistaking the sound to be the tune of My flute) She embraces the tamdla tree on account of its mistaken identity with Myself and remains entranced with the tree in her arms, in the illusory belief that her life has been blest by embracing Myself; if a favourable breeze wafts the fragrance of My body to her She wants to fly into it being blinded by love; when She tastes betel chewed by Me She is drowned in a flood of rapture forgetting everything else; even if I relate the bliss. which Shree R&amp;dh4 derives from My communion by hundred mouths I can not describe it in ful. The loveliness of her limbs caused by ecstasy at the end of sports is such as to make Me forget Myself in bliss on spying the same; Bharata Muni (recluse)* who laid down that the sentiments of the lover and his beloved (tnamorata) are equivalent has no knowledge of the sentiments of Braja (where the love of the milkmaids preponderates over that of Lord Shree Krishna): Shree Radhé’s bliss is hundredfold that of Mine in Our mutual communion.</p>
+<p>Thus in Shree Lalitamddhava Act IX fifth S/oka where Shree Roopa Goswdmee has determined the mutual bliss of the lovers:—-. faioracarqcafe: venta fararatt, aa ° aeadtoi Beta arafaceaiat:<sup id="fnref:p242-1"><a class="footnote-ref" href="#fn:p242-1">9</a></sup> We Geaslae aged Thera; wlarera aaefateaae Wa qyated 1</p>
+<p>Lord Shree Krishna said to Shree Radha in Nava Brindévana.</p>
+<p>“QO blessed Shree R&amp;dhdé! your lips which are crimson like the bimba fruits surpass the loveliness and fragrance of nectar ; your face bears the perfume of a lotus, your voice sub-dues the pride of the cuckoo; your limbs are (agreeably) cool like sandalpaste and this form of yours is an embodiment of Universal beauty; having possessed you all My senses are ever gratified. (43)</p>
+<p>Ibid:— eu tai yaaa waasfaraas, atTarqentaasta aftae dee ayers waa faaTaqzaqyayaranasi, eanattarenta afecii atergfaarttraqgera i.</p>
+<p>Shree Roopamanjaree thus described the appearance of Shree RAdhd :—Her eyes were attracted by the beauty of Lord Shree Krishna(the adversary of Kangsa); Her body was intensely thrilled by His touch; Her ears were eagerly directed towards His voice; Her nostrils were regaled by His fragrance; Her tongue was hankering after His lips; She hung down Her lotus-like face having exercised great self-control out of sham pretence; but nevertheless She cou!d not help exhibiting exteranl indications of Love. (44) Hence, I know that there is some (unknown) charm in Me which captivates even My charmer Shree Rddhé. I am always eager to taste that kind of bliss which She derives from Me, I make various efforts but fail to taste the same; My hankering for it ever grows in My mind from a scent of its loveliness. I incarnated Myself(as Lord Shree Krshna) for tasting the sentiment of Love which I enjoyed in various ways; by playing My sports I taught to the world how My devotees love Me in a spontaneous way (&lt;raatt ) but My three desires (mentioned in the sixth S/oka of Chap I, “ataravat:” etc) have not yet been fulfilled ; for they can not be. satisfied by any (predicament or mood. other than that of Shree Rédhd ; the bliss of those desires can not be tasted except by assuming the sentiment and lustre of Shree Rédhik&amp; and hence I shall re-incarnate Myself assuming her sentiment and complexion for enjoying the bliss of those three desires.”</p>
+<p>Lord Shree Krishna made this resolve by all means ; just then came the time for the special incarnation of Kak Yuga when Lord Shree Adwaita began worshipping Him ‘and attracted Him by his earnest invocations. Having at first ushered forth His parents and elders and having assumed the sentiment and complexion of Shree RAédhiké Lord Shree Krishna manifested Himself at Navadwipa emerging from the pure (immaculate) womb of Shree Shachee like the ful Moon from the Ocean of pure Milk *. Thus I have interpreted the sixth s/oka having meditated upon the lotus Feet cf Shree Swaroopa Goswdmee My interpretation of these (Sth and 6th of’ of Chap. I) two slokas is supported by the authority of Shree Roopa Goswdémee’s sloka :—</p>
+<p>Thus in Stavamdla, secondstava, third sloka<sup id="fnref:p245-1"><a class="footnote-ref" href="#fn:p245-1">10</a></sup></p>
+<p># Ft Fale wicecsey qa,</p>
+<p>Tees FAT AYTAINTa TAT a:</p>
+<p>wd erarad afafas aetat mazar, a tagaaafacfaati a: AIAG ayaa AW saad UT</p>
+<p>VAATATAAT ARIZA fra fray 1</p>
+<p>The Prayer for Universal good, the traits of the Principle of Lord Shree Krishna Chaitanya and the object of His incarnation have been delineated in the above six s/okas (of Chapter I). (46)</p>
+<p>In Shree Roopa Raghunaéthas Feet whose trust</p>
+<p>Shree Chaitanya Charitémrita chants Krishna Das.</p>
+<p>Thus in Shree Chaitanya Charitémrita, Early Period, the fourth Chapter named the delineation of the Primary or Jnirinstc object of the incarnation of Lord Shree<sup id="fnref:p246-1"><a class="footnote-ref" href="#fn:p246-1">11</a></sup></p>
+<p><em>Scan pages 198–246 of the <a href="https://archive.org/details/in.ernet.dli.2015.20750">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p199-1">
+<p>Viz. Shree Vasudeva, Pradyumna, Anirudha &amp; Sankarshana.&#160;<a class="footnote-backref" href="#fnref:p199-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-1">
+<p>Vide translation in page 4 in Chapter I.&#160;<a class="footnote-backref" href="#fnref:p206-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p212-1">
+<p>This refers to the incident of Lord Shree Krishna’s secret disappearance with Shree Radha alone from the lel of all other milkmaids in the midst of Rasa- Cela.&#160;<a class="footnote-backref" href="#fnref:p212-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-1">
+<p>taste the bliss which is characteristic of an abject of love but the bliss of the repository&#160;<a class="footnote-backref" href="#fnref:p219-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p224-1">
+<p>Lords Shree Krishna and Balaréma.&#160;<a class="footnote-backref" href="#fnref:p224-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-1">
+<p>Lord Shree Krishna addressed this to the milkmaids on His re-appearance at the scene of Rasa-leela after His temporary disappearance from the same.&#160;<a class="footnote-backref" href="#fnref:p228-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-1">
+<p>Vide translation on page 79 of this Chapter.&#160;<a class="footnote-backref" href="#fnref:p229-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-1">
+<p>The seven minor sentiments, viz. agw or pathos, #&lt;or heroism ds or ferocity, waa or horror faq or hideousness, wya or Romance, ya or wit, besides the 4 principal sentiments Viz. ar or serenity, ere or service of God, aa or comradeship with God and areer or parental affection towards God, in addition to wart or Amour which is the highest of all, Vide Shree Bhaktirasamrita Sindhu.</p>
+<p>“stengaaer fe; wew: ez wa fe!</p>
+<p>ware: atta: atrare fret ore: 0”&#160;<a class="footnote-backref" href="#fnref:p238-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-1">
+<p>The founder of the Philosophy of Love (&lt;euta’)&#160;<a class="footnote-backref" href="#fnref:p242-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p245-1">
+<p>This refers to the original discovery of the Moon from Ocean of Milk which was churned by the devas as related in the Puranas. Chaitanya is finished.&#160;<a class="footnote-backref" href="#fnref:p245-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p246-1">
+<p>Vide translation in page 84 of this chapter.&#160;<a class="footnote-backref" href="#fnref:p246-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-three.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. CHAPTER THREE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. CHAPTER THREE
+</div>
+</div>
+</a>
+<a href="chapter-five.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. CHAPTER FIVE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. CHAPTER FIVE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
