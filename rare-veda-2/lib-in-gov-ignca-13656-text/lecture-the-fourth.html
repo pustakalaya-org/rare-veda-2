@@ -1,0 +1,695 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-in-gov-ignca-13656-text/lecture-the-fourth.html">
+<link rel="prev" href="lecture-the-third.html">
+<link rel="next" href="lecture-the-fifth.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. LECTURE THE FOURTH - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-lecture-the-fourth" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. LECTURE THE FOURTH
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Religion of the Veda (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-american-lectures-on-the-history-of-religions.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE AMERICAN LECTURES ON THE HISTORY OF RELIGIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="announcement.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNOUNCEMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-the-first.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE THE FIRST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-the-second.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE THE SECOND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-the-third.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE THE THIRD
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. LECTURE THE FOURTH
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-the-fourth.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. LECTURE THE FOURTH
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-lecture-the-fourth" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 LECTURE THE FOURTH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-the-fifth.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE THE FIFTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-the-sixth.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE THE SIXTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-lecture-the-fourth" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 LECTURE THE FOURTH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-lecture-the-fourth">Chapter 4: LECTURE THE FOURTH<a class="headerlink" href="#chapter-4-lecture-the-fourth" title="Permanent link">&para;</a></h1>
+<h2 id="41-lecture-the-fourth">4.1 LECTURE THE FOURTH<a class="headerlink" href="#41-lecture-the-fourth" title="Permanent link">&para;</a></h2>
+<p>most transparent god: Agni, Fire—Agni as the sacrifice fire—Prehistoric gods of fire—Birth and youth of Agni —Agni as god of the morning—New births of Agni— Agni on the altar, the agent of the gods—Priesthood and divinity of Agni—A hymn to Agni—Other myths of the Fire God—The translucent gods: definition of the term—God Vishnu—God Pishan—God Indra, as an example of an opaque god—Traditional explanation of the myth of Indra and Vritra — Professor Hillebrandt’s interpretation of the same myth—Renewed definition of the religion of the Rig-Veda—Renewed definition of Vedic practicalities—Conflicting prayers and sacrifices—The conception of faith—Faith related to Truth and Wisdom—Faith personified—Faith and works—The reward for faith postponed to heaven— Contrast between early “faith” (craddhi) and later “devotion” (bhakti)—“Gift-praises,” another sop to the sacrificer—The religious feeling of the Rig-Veda— The utilitarian sense—The glory of the gods—Absence</p>
+<p>150 of real sentiment towards the gods—Poetic inspiration the true religious feeling—The complacent master-singers—The poets’ own estimate of their work—The divine quality of devotion.</p>
+<p>OR my part I always come to this theme in the spirit of scientific elation. You know from preceding statements what I mean by transparent gods. They are the gods who are at one and the same time nature object and person. In other words, they are mythic formations whose personification is arrested by the continued action and the vivid memory of the very qualities which lead to personification. Figuratively speaking, just when the chemical is about to precipitate or to crystalise into something unrecognisable, and far removed from its elements, it is shaken and dissolved anew. We are spared the labor of a qualitative and quantitative analysis. In the midst of the uncertainties and intricacies of this subject as a whole the assurance that these processes be renews the courage of the investigator. There is hope that out of the Babel of discordant opinions, many of them grown on the soil of just scepticism, the gods and the beliefs of ethnic religions will reveal their origins. I believe that, next to the Science of Language, the Science of Religion, is the clearest of mental or historical sciences, for the very reason that it is possible to trace some of the most advanced products of religious thought to simple and tangible beginnings in nature and in human consciousness, Comparative mythology has influenced these studies profoundly by extending the field and the time within which we may carry on our observations. At the risk of seeming too insistent, let me point out once more, how it has spanned the distance between prehistoric “ Father Sky” and the strenuous human personality of the Olympian Zeus of the poets. Nowa visit to the Vedic Pantheon brings us into the very workshop where the gods are made. We have encountered before some transparent gods. “Father Sky” (Dyaush Pitar), who comes from olden times, and does not grow in the Veda into anything like the personality of Greek Zeus Pater, but is there submerged by other formations that have gained ground at his expense. We have seen what his daughter Ushas is: Eternally young and beautiful, ageless in distinction from the withering race of man, she appears as a lovely maiden displaying her charms to the world. While doing this she caters at the same time to interests which are the reverse of poetic. She starts the day of sacrifice, her face set towards very practical performances. She secures rewards for pious men and their agents with the gods, namely the priests. Yet, on the whole, the poetic possibilities of this loveliest of nature sights gain the day. She releases from service her sister Night as she rises from the darkened East higher and higher to flood heaven and earth with her waves of light. To the Sun-God she is a bride, opens for him her bosom's splendor. Or, she loves the two Agvins, the Dioscuri, with whom she travels on their car drawn by birds. Divine and gracious maiden, but yet no more than one of nature’s splendors, she is the type of many a heaven-born story, could we but read it aright. Next Sarya(Sol, Helios) appears upon the stage. He is the Sun-God treated as transparently as possible. He is styled the son of Dyaus, the Father Sky ; Dawn is his bride, or, in another mood, the Dawns are said to be his mothers. On a car drawn by seven tawny steeds, his course is guided by other great gods, the old Adityas, Mitra, Varuna and Aryaman. Again, he is the eye of Mitra, Varuna, or Agni (Fire). He is the preserver and soul of all creation, of everything that stands or moves. Enlivened by him men pursue their vocations. He is far-seeing, man-beholding, takes note of the good and bad deeds of mortals. They in turn look up to him, rejoicing in the security and the inspiration which his light affords.</p>
+<p>I shall let speak for itself the hymn, Rig-Veda 1.50, in the attractive metrical translation (with slight changes) of the late Dr. John Muir; see his Original Sanskrit Texts, vol. v., p. 160, and Metrical Translations from Sanskrit Writers, p. 179:</p>
+<p>Hymn to Sirya</p>
+<p>By lustrous heralds led on high,</p>
+<p>The fire Sun ascends the sky;</p>
+<p>His glory draweth every eye.</p>
+<p>The stars which gleamed throughout the night,</p>
+<p>Now scared, like thieves slink fast away,</p>
+<p>Quenched by the splendor of thy ray.</p>
+<p>Thy beams to men thy presence show;</p>
+<p>Like blazing fires they seem to glow.</p>
+<p>Conspicuous, rapid, source of light,</p>
+<p>Thou makest all the welkin bright.</p>
+<p>In sight of gods and mortal eyes,</p>
+<p>In sight of heaven thou scalest the skies,</p>
+<p>O fiery God, with thy keen eye,</p>
+<p>Thou scannest, like God Varuna,</p>
+<p>The doings of all busy men.</p>
+<p>Thou stridest o’er the sky’s broad space,</p>
+<p>Thy rays do measure out our days;</p>
+<p>Thine eye all living things surveys.</p>
+<p>Seven tawny steeds thy chariot bear,</p>
+<p>Self-yoked, athwart the fields of air,</p>
+<p>Bright Sarya, god with flaming hair.</p>
+<p>That glow above the darkness we</p>
+<p>Beholding upward soar to thee,</p>
+<p>For there among the gods thy light</p>
+<p>Supreme is seen, divinely bright. And there are other gods, not a few, whose origin in nature is positively on the surface. So the two wind-gods Vata and Vayu, the former of whom, on the likely evidence of Teutonic Wotan-Odhin, is probably prehistoric. A good bit of profound human philosophy is contained in the mere fact that Vata is described as a real person in language such as that of the following hymn,’ and that he may finally be invited to partake of oblations:</p>
+<p>Hymn to Vata</p>
+<p>Now Vata’s chariot’s greatness! Breaking goes it,</p>
+<p>And thunderous is its noise. To heaven it touches,</p>
+<p>Makes light lurid, and whirls the dust upon the earth,</p>
+<p>Then rush together all the blasts of Vata</p>
+<p>To him they come as women to their trysting;</p>
+<p>With them conjoint, on the same chariot travelling,</p>
+<p>Hastes the god, the king of all creation.</p>
+<p>Sleepless hastes he on his pathway through the air,</p>
+<p>Companion of the watery flood. First-born and holy,<sup id="fnref:p176-1"><a class="footnote-ref" href="#fn:p176-1">1</a></sup></p>
+<p>Whence, forsooth, arose he, and whence was he created ?</p>
+<p>The breath of gods and source of life is Vita.</p>
+<p>This god doth journey whithersoe’er he listeth,</p>
+<p>His sound is heard but no one sees his figure.</p>
+<p>With our oblation let us this Vata honor !</p>
+<p>But there is one figure that looms far above all others in ancient Hindu religious history from Veda to Mahabharata, as the classical illustration of how a phenomenon of nature may be itself and personal god at oneand the sametime. Itis the god Agni “Fire,” who is element and god at the beginning and remains so tothe end. Richard Wagner adoptsin the Nibelungen tetralogy the doubtful interpretation of the Norse god Loge (Loki) as fire; Wotan calls upon this red-haired, impish god to appear when he wishes to hedge with fire his erring child Brunhilde. This is interesting, because it shows how even the modern poetic fancy may get itself to bridge over, uncritically, as behooves the poet, the great gap that is between the reality of nature and the unstable speculation of myth-makers. Native Hindu theologians in their scholastic mood find time to worry over the fact that a god like Agni can be devouring element and intelligent god at one and the same time. Even the Epic poet in the Mahabharata stops to wonder: “There is but one Agni, yet is he kindled manifold"”;' and Agni himself is made to say: “Because I can multiply myself by the power of mental concentration (yoga), therefore am I present in the bodies (of men, as vital fire).”* Agni is, next to Indra, the most prominent god of the Rig-Veda, quantitatively speaking. He is the theme of more than two hundred hymns, and owes his special prominence to the personification of the sacred fire which is present at all Vedic performances. In the hieratic (in distinction from the popular) hymns of the Rig-Veda there will be few cases in which Agni is not more or less directly connected with the sacrifice. And it is well now to take this simple article, the sacrifice fire, and let it unfold its own story step by step. How it turns in the hands of these priestly poets into a person gifted with the thinly disguised qualities of fire ; into a messenger mediating between men and gods; into an archpriest typical of holy rites; and finally into a god. But to the end, as we shall show, the origin of all these ideas is never forgotten ; the god remains a more or less well-assorted bundle of fire qualities and fire epithets. Therefore, too, he remains to the<sup id="fnref:p178-1"><a class="footnote-ref" href="#fn:p178-1">2</a></sup><sup id="fnref:p178-2"><a class="footnote-ref" href="#fn:p178-2">3</a></sup> last an indifferent vehicle for far-reaching speculations, or the finer sort of religious feeling.</p>
+<p>The Sanskrit word aguzs, “ fire,” at all events, is Indo-European; Latin igwzs, Lithuanian uguis, Old Slavic ogni. Some kind of worship of the sacrifice fire, and with it some degree of personification, is likely to have taken place in Indo-European times. The Grecks and Romans, as well as the Aryans, offered libations to the fire when using it to convey offerings to their gods. But there was no definite result that we know of; the chaste figure of Hestia of the Greeks, or Vesta of the Romans, contrasted with boisterous male Agni, shows that the initial conception must have been faint and unstable, to enable it to produce shapes so thoroughly diverse. In the main God Agni is in every essential a product of the poet-priests of the Rig-Veda.</p>
+<p>In India, as elsewhere, fire was produced by friction, and this mode of starting fire was obligatory as far as the sacrifice fire was concerned. The two fire-sticks, or drills, called avani, are therefore Agni’s parents, the upper stick being the male, the lower the female. They produce him under the name of Ayu “ Living” ; wonderful to narrate, from the dry wood the god is born living. At once he becomes the type of human progeny, and faintly figures as, or suggests the first man and the originator of the human race.’ The new-born infant is hard to catch; he is born of a mother who cannot give him suck. The child as soon as born devours the parents. With a different touch, because powerful exertion is required to produce Agni by friction, he is frequently called “ Son of Strength.” The pronounced ritualist quality of the poetry of the Rig-Veda fixes Agni as a divinity of the morning, rather than of thenight. Interpretations of Rig- Veda passages which involve reference to something like the cosy family hearth, the tea-kettle simmering, the wind soughing outside, are generally moonshine. Nor is his definite association with the morning just what we should expect it to be from our point of view; no suggestion, perchance, of the merry dairymaid milking the cows, or the housewife busy with acomfortable breakfast. Familiar, home-life touches are not absent altogether even in the Rig-Veda; they are more abundant in the “ House-books” (Grhya-Satras). But in the main Agni is cosmic and ritualistic, and little else. He dispels the darkness, destroys the demons of night. He throws open the gates of darkness; earth and sky are seen when Agni is born in the morning. He is even<sup id="fnref:p180-1"><a class="footnote-ref" href="#fn:p180-1">4</a></sup> supposed to lift daily the eternally youthful sun to the sky to furnish light to the people.’</p>
+<p>Such is his cosmic aspect in the morning. On the other hand his ritualistic character betrays itself in his epithet usharbudh, which means “ waking at dawn.” We have seen before that he is also regarded as the son of Dawn.’ All this emphasiscs the opening of the sacrificial day, ushered in by the Goddess Dawn, God Agni, and the gods that wake in the morning and come in the morning, like the Agvins and others.</p>
+<p>Every morning Agni is produced anew for the sacrifice ; this secures for him the appropriate epithet “the youngest.” On the other hand he is the same old Agni, and now comes a good deal of playful or mystic handling of this paradox. His new births are contrasted with his old; having grown old he is born again as a youth, Thus it happens that he is called “ ancient” and “ very young” in the same passage; the Vedic poets delight in this kind of mental see-saw. The mystery is shallow; what is meant is, that the vigorous life of the present-day Agni recalls his traditional importance in the past. There is no sacrificer older than Agni, for he conducted the first sacrifice. Just as he flames up to-<sup id="fnref:p181-1"><a class="footnote-ref" href="#fn:p181-1">5</a></sup> day at dawn so he shone forth under the auspices of former dawns at the sacrifice of many a great forefather: Bharata, or Vadhryacva; Divodisa, or Trasadasyu. After having been kindled Agni is placed upon the altar or, if we trust the testimony of the ritual texts of the Veda, upon three altars.’ Fagots are now piled on, fat oblations are poured in; he waxes big; his tongues, three, or seven, shoot up; he has four eyes, or a thousand cyes—both things mean that he is sharp-sighted ; his jaws are sharp; and his teeth shine golden, or his iron grinders clutch. Then the figure is changed: he is flame-haired, tawny-haired, tawny-bearded ; his glowing head faces in all directions. Ghee, or melted butter, is his food: he is therefore called ghee-backed, ghee-faced, gheehaired. Once, even more boldly, Agni himself says, ghee is hiseye. This is the point where Agni begins to take on a little more of the flesh and blood of personality upon the skeleton of his elemental qualities. For he receives the offerings neither passively nor selfishly. At as late a time as that of the great Epic, the Mahabharata* he is made to say: “The ghee that is poured into my mouth, in the way pre-scribed in the Veda, nourishes the Gods and the<sup id="fnref:p182-1"><a class="footnote-ref" href="#fn:p182-1">6</a></sup> Manes .. . called by my mouth the Gods and the Manes come to eat the ghee.” In fact the gods cannot subsist without him. A very neat story which, as usual, remains one of the stock themes of story-telling India in later times, tells in two hymns of the Rig-Veda* how Agni on a certain occasion tired of this service. Agni has it born in upon him that his older brothers have worn themselves out in their job, and concludes that he had better dodge a like fate. Whereupon he cscapes into the waters. But the god Yama discovers and betrays him, and Varuna, as the spokesman of the gods, finally induces him for a consideration to resume the task of expediting the sacrifice to the gods.’ The names which he obtains in this capacity, such as “oblation-eater” and “ oblation-carricr,”* reappear familiarly in the Mahabharata and later. There they are pigeon-holed, along with numerous other names, to be selected in the manner of the Norse kennings, to vary the diction, to swell its dignity, and to ease the task of the verse-maker.<sup id="fnref:p183-1"><a class="footnote-ref" href="#fn:p183-1">7</a></sup><sup id="fnref:p183-2"><a class="footnote-ref" href="#fn:p183-2">8</a></sup> rifice, and seats them on the strewn grass. He thus becomes familiar with the roads that connect heaven and earth, and becomes the regular messenger between the two. In this capacity he is associated with the Angiras, a race of mythic semi-divine priests whose name seems to be identical with Greek ayyedos (angel), “ messenger.” They also mediate between gods and men, and naturally Agni is an Angiras, the first seer Angiras, the ancient Angiras, the most inspired of the Angiras. Agni officiates at the sacrifice and becomes the divine counterpart of the earthly priesthood: housepriest, serving-priest, and priest in general, as states the very first stanza of the Rig-Veda. As such he also inspires, or invents the brilliant speech and thought of prayer, and, what is very important, he frees from sin. For the sacrifice, of course, is the staple means of conciliating the gods when they are supposed to be angry. The idea of priesthood blends with that of seer and sage. He is so expert and well-travelled as to assume in a very pronounced sense the qualities of omniscience and omnipresence.’ He knows everything by virtue of his wisdom; he embraces wisdom as a felly does the wheel. The adjective kavikratu, “possessing the intellect of the<sup id="fnref:p184-1"><a class="footnote-ref" href="#fn:p184-1">9</a></sup> sages,” applies to him particularly, and the epithet Jatavedas, “having innate wisdom,” is exclusively his own,. From the function of archpricst and archsage to godhead it is but a step. Agni is the divine benefactor of his worshipper who sweats to carry him fuel; him he protects with a hundred iron walls, or takes across all calamities, as in a ship over the sea. And then, finally, he is divine monarch, surpassing mighty heaven and all the worlds, is superior to all the other gods who worship him, or takes his place in the long line of supreme gods whom the poets indifferently, or henotheistically, as Max Miller put it, praise at convenient times with all the fervor and all the resourceful verbiage which marks the diction of the Rig-Veda: I have followed the main current of Agni'’s life in order to make clear the meaning of arrested personification, or arrested anthropomorphism. The Vedic poets are far from restricting themselves to this one view. Fire is not only in the sacral fire-sticks, but he is visible everywhere: as sun and lightning in the sky; as glint on the surface of the waters; as the embryo of plants and trees that willingly give it up when in flames; as the spark of flint and the rocks; and even in the heat of the body, and as vital force latent in all living things. Especially remarkable is the certainly Indo-European myth which deals very clearly with a twin descent from heaven: the descent of fire, and the descent of the heavenly fluid. In its Vedic treatment the heavenly fire is Agni of the lightning; the heavenly fluid is soma, the ambrosial drink: ‘The one (namely, the heavenly fire) Ma&amp;tarigvan brought from heaven; the other (namely, soma) the eagle brought from the rock.”' I have spoken before of the descent of the heavenly fluid*; the descent of Agni from heaven is doubtless connected with the lightning fire. Matarigvan, however, who brings Agni, belongs to the class of mythic persons for whom I have reserved the attribute “ opaque.” Even this dramatic nature<sup id="fnref:p186-1"><a class="footnote-ref" href="#fn:p186-1">10</a></sup><sup id="fnref:p186-2"><a class="footnote-ref" href="#fn:p186-2">11</a></sup> act, which the plastic spirit of the Greeks shapes for all time into the main motif of the Prometheus tragedy, appears to the Vedic poets merely as heaven's method of furnishing fire and soma for the sacrifice: it does not turn into a real humanised myth. And what I have deduced here in detail is true of all of Agni’s traits in the Veda; he is at one moment element and phenomenon, at another person and god, at all times as clear as his own light to teach the nature of the gods. I have used the term transparent in connection with divine personifications whose naturalistic basis and whose starting point in human consciousness is absolutely clear. Now the term translucent, figure of speech though it is, I wish to be understood in its plain physical sense. It refers to mythic formations whose structural outline may still be traced with a great deal of truth, although it is obscured by incrustations of secondary matter. It is often merely the loss of the original simple name which is the cause of the obscuration. Divinities of the name “ Dawn” (Ushas), “Sun” (Sarya), or “Fire” (Agni), bring credentials that every one can read. But the quick substitution of an attractive, or pointed epithet for the original name may plague the investigator for all time to come, and deprive him of mathematical certainty, even though every instinct draws him in the right direction. An unusually unsympathetic sceptic will not find it hard to rest his feet upon some projecting ledge of doubt, and all history cries out that we must not try to dislodge sceptics by violence. Every middle-aged student of Comparative Mythology and Comparative Philology recalls the time when even the most complex myths were blandly explained as nature processes; nothing in that line could be too fanciful and far-fetched to find adherents. No cock might crow in a fairy-tale without becoming party to an involved and profound sunmyth. We have all sobered much; there is now, perhaps, too much insistence upon the element of uncertainty which goes with the term “probable,” no matter how closely the probable may approach certainty. Tho two Agvins, the Dioscuri, are translucent gods. They harbor some phenomenon of morning light as one part of their dual character. The other is probably the corresponding phenomenon at eve. But just what this duality is we were unable to say.’ It is something to have limited this brilliant Indo- European myth so far, and to find behind it reason rather than idle fancy. The god Varuna, as we have seen, belongs also to this class; for better or for worse interpretation will turn to some phenomenon<sup id="fnref:p188-1"><a class="footnote-ref" href="#fn:p188-1">12</a></sup> of heaven which suggests the god’s salient quality of overseer, be it encompassing sky, be it moon. I choose two other gods as the type of translucent gods, Vishnu and Piishan ; in both cases we shall be engaged with variant aspects of the sun. This may seem to some minds a suspicious monotony of explanation, in fact it is the so-called solar theory. But I am nothing daunted: the sun is important and ever present with carly observers; I shall let him fight his own battles. If I am not mistaken, I have done the cause of Vishnu a service in pointing out that the name itself is compounded of the two words vi and sux, meaning “through the back.""" The leading fact in Vishnu’s activity in the Veda is that he takes three strides (tredha vi kram). A passage in the Sima-Veda states that “ Vishnu strode through over the back of the earth.”* Here the word for “through” is vi; the word for “ back” is sduu (snu)—the two parts of the name Vishnu. The third of these cnormous strides lands Vishnu in the highest heaven, in the bright realm of light, where even the winged birds do not dare to fly.*. There in the highest stepping<sup id="fnref:p189-1"><a class="footnote-ref" href="#fn:p189-1">13</a></sup><sup id="fnref:p189-2"><a class="footnote-ref" href="#fn:p189-2">14</a></sup> place is Vishnu’s fount of honey.’ This place is identical with the highest place of Agni; Vishnu guards the highest, or third place of Agni, the fire on high, the sun." There the gods and pious men rejoice. Liberal sacrificers ever look forward to this place; it is fixed like an cye in heaven.’ Later Veda texts clearly define the three steps as earth, atmosphere, and heaven. Vishnu represents the sun in his ascent from the horizon of the earth, through the atmosphere to the zenith, considered as the solar paradise. His swift climb over the back of the universe through the cosmic triad justly arrested the fancy of the poets, and they name him accordingly. Instead of holding to the proper name of the sun, or to his more familiar functions of giver of light and life, they express in the name Vishnu, and in the fancies connected with it the sufficiently remarkable fact that his ascent from earth to the paradisiacal zenith involves but three stations: earth, atmosphere, and heaven. From the earliest time Hindu records show the greatest interest in this threefold division of the universe.‘ Other notions, such as that Vishnu marks off with his wide steps for his<sup id="fnref:p190-1"><a class="footnote-ref" href="#fn:p190-1">15</a></sup><sup id="fnref:p190-2"><a class="footnote-ref" href="#fn:p190-2">16</a></sup><sup id="fnref:p190-3"><a class="footnote-ref" href="#fn:p190-3">17</a></sup> worshippers corresponding breadth or wide scope for success and prosperity, and that he frees them from restraint and trouble, follow as an almost inevitable consequence. In a later time Vishnu is clevated to the highest place; he is one of the so-called Hindu Trinity. To the end he remains the Vishnu of the solar paradise to whom go the spirits of the departed pious. But at the same time he represents to his sectarian worshippers the pantheistic Brahma, or “all-soul,” with which the soul of man is ultimately destined to unite.</p>
+<p>I choose as the second example of a translucent god, the shepherd god Piishan. His chief claim to usefulness is that he knows the roadways; protects from their dangers, such as wolves and robbers; guards cattle, so that they be not dashed to pieces in the ravine; brings them home unhurt when they have gone astray; and, in general, restores lost things. Pishan personally drives the cows to pasture; he weaves the sheeps’ dresses, and smoothes their coats; he carries a goad, and his car is drawn by goats. And seeing that he lives on mush or gruel, whereas the other gods revel in soma or ghee, his bucolic nature is pretty clear. His name means “Prospero,” which may, of course, be the epithet of any benevolent god, and therefore veils rather than tells his particular character. The following specimen shows the tone of the not too numerous hymns addressed to him:</p>
+<p>Guide us, O Pashan, to a man</p>
+<p>Who, wise, straightway shall point the way,</p>
+<p>And say to us; “ Lo, here it is!”</p>
+<p>With Pashan joined let us go forth;</p>
+<p>He points our houses out to us,</p>
+<p>And saith to us: “ Right here they are!”</p>
+<p>His chariot’s wheel doth never break;</p>
+<p>Its seat doth never tumble down;</p>
+<p>Nor doth his wheel’s rim ever crack.</p>
+<p>Whoso payeth tribute to the god</p>
+<p>Him Pashan never doth forget;</p>
+<p>That man is first to gather wealth.</p>
+<p>May Pashan follow our kine,</p>
+<p>May he protect our horses too,</p>
+<p>And furnish us with solid wealth !</p>
+<p>May naught be lost, nor aught be hurt;</p>
+<p>May naught be injured in the pit;</p>
+<p>Our cattle sound bring back to us!</p>
+<p>May Pashan pass his good right hand</p>
+<p>Around about and far and wide,</p>
+<p>And drive our lost goods back to us! The standard interpretation of this god is again as asun-god. This is well supported by some higher mythic traits in which this god is not altogether wanting. He is lord of all things that stand or move ; almost the same words describe Sarya (Helios), He also is the lover or husband of the Sun-Maiden Sarya, that arch-flirt who carries on affairs with the male Strya, the Agvins, and Soma. He alone has the very ancient cpithct dgirui “lowing.” This fits the sun, and besides hardly any other article than fire. Now fire Pashan is not. ‘To consider him, under these circumstances, a mere “god Prospero,” or an abstract “ Lord of the Paths,” is a good deal like begging the question. Contrariwise his abilities as path-finder, cattle god, and restorer of lost things point to an overseeing heavenly body,</p>
+<p>\~~ aa ee particularly if we may trust another Lithuanian folk-song (daina) which I may be permitted to quote:</p>
+<p>Oh, at the yester even tide</p>
+<p>I lost my little lamb!</p>
+<p>Oh, who shall help me go and seek</p>
+<p>My only little lamb ?</p>
+<p>Iwent and asked the morning star,</p>
+<p>The morning star replied</p>
+<p>“T have to build the dear sun's fire</p>
+<p>At morrow’s morning tide.”</p>
+<p>I went and asked the evening star,</p>
+<p>The evening star replied</p>
+<p>“T have to make the dear sun’s bed</p>
+<p>At every even tide.”</p>
+<p>I went and asked the waning moon,</p>
+<p>The waning moon replied</p>
+<p>“T have been smitten with a sword,’</p>
+<p>My sorry face I hide.”</p>
+<p>I went and asked the lovely sun,</p>
+<p>The dear sun gave reply;</p>
+<p>“Nine days I'll seek, and on the tenth</p>
+<p>I'll not set in the sky.”* The familiar notion that the sun oversees everything’ appeals in this instance to the simple reasoning power of shepherd folk. A more suitable origin for a shepherd god it is not easy to imagine. They therefore dress him out in shepherd's clothes, feed him on shepherd’s food, and turn him into a heavenly bellwether of their flocks. But his real natural history docs not sccm to me to be very much disguised by the simple-minded fable. We may safely call Paishan a translucent god. The most prominent of the gods of the Rig-Veda is Indra. About two hundred and fifty hymns are devoted to his praise, perhaps one-fourth of all the hymns of the collection. Noaccountof Vedic religion can pass by his big personality, and yet his essence and quality are that of lower, rather than higher<sup id="fnref:p194-1"><a class="footnote-ref" href="#fn:p194-1">18</a></sup> religious conceptions, even if we adopt no higher standard than the Rig-Veda. To the growingly finer religious thought of the later Veda Indra contributes nothing positive. Negatively, the coarse grain and the fleshliness of his character which, taken all in all, are foreign to the gods of the Vedic Pantheon, arrest very unfavorable attention. Indra is so grossly anthropomorphic, that is, he embodies so completely the human qualities of brag and bluster, gluttony, drunkenness, and lust, as to make him the peg upon which to hang scepticism. In that way he contributes negatively to the advance of Hindu thought. Of this later on. This god has remained opaque to the eye of Vedic study. He is not wanting in superlative cosmic qualities. In fact the poets never, unless except perhaps in the case of Varuna, come nearer biting off more than they can chew, than when engaged in lauding Indra. He has nocounterpartamong those born or to be born. No one, celestial or terrestrial, has been born, or shall be born, like unto him. All the gods yield to him in might and strength.’ He supports earth and sky, or spreads out the earth.’ More particularly, he is the Hindu Hercules and demiurge* the doer of great deeds for the people.<sup id="fnref:p195-1"><a class="footnote-ref" href="#fn:p195-1">19</a></sup> He slays dragons and monsters; he is the typical slayer of the foes of the pious sacrificer. To these deeds of heroic valor he is stimulated by immense potations of intoxicating soma. In order to accomplish the slaughter of the arch-dragon Vritra he drank on one occasion three lakes of that delightful beverage, so that decidedly he had a jag on, which, it has been noted, rhymes well with dragon. Accordingly he has a tremendous body, strong jaws and lips. He is tawny-haired and bearded, carries a club in his hand, and fights on a chariot drawn by two bay steeds. In general the Vedic poets cannot be accused of coarseness; yet it seems that, in this instance, they were irresistibly attracted by the mighty deeds of this, “ Lord of Strength,” as they call him. This is probably owing to the fact that he is felt to be the national hero of the Aryan invaders in their struggles against the dark-skinned aborigines, whom they must overcome in order to hold possession of the land which they invaded. And nations are never coarser than when they put their own nationality into antagonism against another nation. Ina recent war, familiar to all of us, a prominent warrior on the side of the stronger nation expressed his consuming desire to make, by his own valorous deeds, the language of the weaker nation the vernacular of Hades. This is the spirit of the worship of Indra. But it would be a mistake to suppose that Indra is a mere coarse embodiment of the jingo valor of a superior race exercised against a weak enemy fated to subjection. Indra’s character is not even translucent, that is, we can no longer define his origin with certainty, but there is no doubt that he originated somewhere in visible nature. The difficulty is to tell where. To begin with, there is no belittling the fact that Indra’s origin is prehistoric. His name occurs in the Avesta (Andra) where, as is often the case with earlier Aryan divinities, he is degraded to a demon. But his chief Vedic epithet, Vritrahan, “Slayer of Vritra,” is the same name as that of the abstract genius of Victory, Verethraghna in the Avesta, and the Armenian dragon slayer Vahagn.’ On the other hand there is no real Indra literature outside of India. If then we are forced to turn to India in order to explain Indra, we must not forget that his origin is outside of India and precedes Hindu history. The following specimen, Rig-Veda i. 32, is done into prose, rather than into metre, in order to show clearly how Indra and his principal exploit, namely,<sup id="fnref:p197-1"><a class="footnote-ref" href="#fn:p197-1">20</a></sup><sup id="fnref:p197-2"><a class="footnote-ref" href="#fn:p197-2">21</a></sup> 1. Let me now tell forth the heroic deeds of Indra, which he that wields the club performed of yore. He slew the dragon, broke the way for the waters ; he cleft the belly of the mountains. 2. He slew the dragon who lay upon the mountain. God Tvashtur forged for him his heavenly club, Like roaring cattle, down came the waters, owing swiftly to the sea, 3. Lusty as a bull, Indra demanded soma ; from three vats drank he of the pressed drink. His missile bolt he took in hand, the generous god, and slew the first-born of the dragons. 4. When thou didst smite, O Indra, the first-born of the dragons, when thou didst make naught of the wiles of the wily, then, bringing out both sun and heaven and dawn, thou verily didst not find a foeman worthy of thy steel. 6. A drunken weakling, Vritra, did challenge the great hero, the mighty, dashing fighter. He did not withstand the impact of his weapons; with broken nose lay shattered he whose foe was Indra. 7. Over him lying so, like a broken reed, the waters go flowing at will. Those (very waters) which Vritra had encompassed with his might, at the feet of them the dragon prone lay stretched. 13. Nor thunder, nor lightning did help him ; nor the hail-storm which he cast about him. When Indra and the dragon fought their battle, then even for future times the liberal god won the battle. These stanzas carry us into-the very midst of a myth whose three elements bring with them three questions: First, what are the waters? Secondly, who is Vritra that shuts them in? Thirdly, who is Indra that liberates them after a struggle that puts him so very much on his mettle? Hindu tradition, commentators and later classical Sanskrit literature, has always had an unhesitating answer: The waters are rain; Vritra is the cloud that shuts them off from the earth; Indra, therefore, is the storm or thunder god that rends the clouds with his lightning bolt and frees their waters. This interpretation, at first sight thoroughly sensible and most satisfactorily suggestive, was for a good while held to be good by most western students of the Veda and Comparative Mythology. The trouble with it turned out to be that the Veda has the real storm and rain god Parjanya,* and that the hymns addressed to him describe thunder-storms in language that is very different, and cannot be mistaken for anything else than the phenomena of the thunder-storm. The sober facts of the Indra-Vritra myth are as follows: A god armed with a bolt fights a dragon or serpent who holds the rivers in confinement within the mountains. He kills the dragon, cleaves the mountains. The rivers flow from the mountains to the sea. Thus the texts: there is nothing to show that<sup id="fnref:p199-1"><a class="footnote-ref" href="#fn:p199-1">22</a></sup> the mountains mean clouds, and the rivers the flow of rain. After such and other premonitory symptoms of scepticism and unrest, Professor Hillebrandt has recently advanced a new theory of Indra, Vritra, and the waters, which he expounds with great ingenuity and learning.’ He argues that the streams of India and the neighboring Iranian countries are at their lowest level in the winter; that the confiner of their waters is the frozen winter, conceived as a winter monster by the name of Vritra, “ confiner;” that Vritra holds captive the rivers on the heights of the glacier mountains; and that, consequently, Indra can be no other than the spring or summer sun who frees them from the clutches of the winter dragon: “ Behold, in winter's chain sleeps the song of the waterfall under the dungeon roof of crystal ice!” So sings a Swedish poet, Count Snoilsky. And another Swedish poet, Andreas Aabel, rings out the antistrophe: “ Hear the mountains proud cascade! Just now it has broken winter's check and prison, and now it courses free along its road!"’*</p>
+<p>Now it is true that the emergence of spring from winter is sometimes treated poetically as a battle. We can understand this much better in a north coun-<sup id="fnref:p200-1"><a class="footnote-ref" href="#fn:p200-1">23</a></sup><sup id="fnref:p200-2"><a class="footnote-ref" href="#fn:p200-2">24</a></sup> try like Sweden where the conflict is hard and long. Even there these phenomena seem hardly to suggest so fierce and Herculean a contest as that which is supposed to take place between Indra and the frost giant Vritra:</p>
+<p>Released from ice are stream and brook,</p>
+<p>By spring-tide’s enchanting, enlivening look.</p>
+<p>These words of Gocthe seem to come so much nearer to what might be expected.</p>
+<p>But over and beyond, Indra performs in his professional capacity of Hercules a large assortment of other “stunts.” He releases the cows from the stables of the avaricious who confine them and will not sacrifice them to the gods. He also performs the heavenly analogue of this deed: he breaks open the stables of darkness, presided over by another demon of the name of Vala, and releases the heavenly cows, that is, the light of dawn and the sun. It seems impossible to hold aloof this important myth from the classical myths of Heracles and three-headed Geryon, and Hercules and three-headed Cacus. Hercules carries off the cattle which belong to the monster, or, in the case of Cacus, which the monster had stolen from the hero, and had hidden away in his cave.' Indra, moreover, kills a great variety of other demons. To the immediate con-<sup id="fnref:p201-1"><a class="footnote-ref" href="#fn:p201-1">25</a></sup> ception of the Veda he is indeed a sort of Hercules, the most personal of all the gods, so personal that people begin to doubt his existence, and ask, ‘‘ Who has seen him?” I have brought much sympathy to Professor Hillebrandt’s interpretation which I hope may in the end turn out to be the right one; for the present it has left me in the frame of mind indicated by the word opaque. I confess, I cannot pass over as lightly as docs Hillebrandt the unanimous Hindu tradition that Vritra is the cloud. The partnership of Indra with Vayu ‘‘ Wind” is paralleled suggestively by the association of Parjanya and V4Ata, “Wind.” Parjanya is beyond peradventure a god of the thunder-storm. It is therefore still possible that the myth of Indra, Vritra, and the waters represents a specialised poetic treatment of a myth of thunder-storm, cloud, and rain. The myth may have, so to speak, been brought down to earth: Indra, the storm god, becomes a Hercules, and kills a dragon who hoards in the mountains (formerly, the clouds), the rivers (formerly, the rain of the clouds). For a final solution of this most important theme in mythology it seems to me that we must look to the future. The confirmation of Hillebrandt’s masterly theory, if it comes at all, must come from Iran or Western Asia. Such confirmation should establish more definitely Indra’s and Vritra’s character in the Indo-Persian time from which, if not from a still earlier time, dates their beginning. If these earlier data should by any chance ever show Indra and Vritra in the mutual relation of summer and winter, then Hillebrandt’s hypothesis, and I fear not until then, would be triumphantly vindicated. RELIGIOUS CONCEPTIONS AND RELIGIOUS FEELING</p>
+<p>IN THE VEDA. The religion of the Rig-Veda, as we have seen, is in its most superficial aspect a priestly religion of works designed to propitiate and to barter with personal gods. The outer form in which it presents itself is as poetry of the sacrifice. The sacrifice with its ceremonial formalities is, as I have ventured to say, the epidermis of Vedic religion. In its next layer the religion of the Veda is expressed in hymnal worship of the same personal gods who get the offerings. Whatever we may say about the origin of these gods, one by one, they are to the Hindu conception for the most part related to the visible and audible forces of nature. Nature in its larger aspect, cosmic nature, is the prime source of inspiration of the Vedic religious bard, just as it was the inspiration of his prehistoric Aryan and Indo- European ancestors. The conception of nature and the nature gods, notwithstanding many crudities, is singularly poetic. I shall show later that the religious consciousness, in so far as it concentrates itself upon their admiration and praise, marks in fact the highest point in the Vedic Rishis’ mental and spiritual possibilities, In the end it will be found to be something more than religious poetry; it is rather religion or religious sense expressing itself as poetic inspiration. Anyhow we must not believe that the ritual has swamped everything. The delight in the gods, especially the half-personalised nature forces which are treated as gods, is too unstinted and generous to allow us to doubt its genuineness. I am sure that many, if not all, of these poets addressed their beautiful hymns to the goddess Dawn, or to the sun-god Sarya with the full swing of creative poets, delighting in their theme for the theme's sake, and chiseling their poems for the poems’ sake. We may believe that these priest-poets at times, when in their best vein, asked the favor of the gods not as greedy beggars, but as joyously unconscious beneficiaries of divinities whose power to reward is incidental to their inherent generous nature, and who, therefore present themselves as a brilliant and worthy theme of song.</p>
+<p>But the every-day existence of these men is something different. It is loaded down with those dreadful practicalities. They must live by this very trade of theirs, namely, praise of the gods and purveyance of the sacrifice. When they turn their minds away, as they constantly do and must do, from those well-conceived personifications they tend downward. As middle-men between the gods and men they must, above all, take care of men, their own selves not least of all. Men can subsist and prosper only if the gods return in kind. The gods, on the whole, are good; they do not beat down the requests of him that comes with prayer and cup of soma. Reciprocity, frank unconditional reciprocity, thus becomes an accepted motive: “Give thou to me, I give to thee,” is the formula.’ The sacrificing king, or rich householder, is thereby placed between the upper and the nether mill-stone : he must satisfy both gods and priests, each of whom show a surprising habit of becoming more and more exacting as time goes by. In this way the high poetic quality of Vedic religion is crowded and choked by many conceptions mean from the start, or bent by these © circumstances into a mean shape. The gods themselves, notwithstanding their luminous origin, arc brought down to the plane of human weakness. Open to adulation, they become vain; eager for ad-<sup id="fnref:p205-1"><a class="footnote-ref" href="#fn:p205-1">26</a></sup> In the first place, Vedic poets engage in a sort of scramble for the gods. The gods cannot be in one and the same place at the same time, and cannot grant all the conflicting wishes of their numerous suppliants. I have dealt with this theme which may interest the broader students of the history of religions, in a recent paper presented to the XIVth International Congress of Oricntalists, held at Algiers in 1905.’ The title of the paper, On Conflicting Prayers and Sacrifices, tells a good deal of the story. The notion which comes out quite persistently is that it requires art to “hog” the gods, and it is not a very delectable notion either from the wsthetic or the ethical point of view. Yet not less so perhaps than the Te Deum laudamus over the slaughter of enemies, which has been known to be chanted by both sides at the same time when each side claimed victory.”<sup id="fnref:p206-1"><a class="footnote-ref" href="#fn:p206-1">27</a></sup><sup id="fnref:p206-2"><a class="footnote-ref" href="#fn:p206-2">28</a></sup><sup id="fnref:p206-3"><a class="footnote-ref" href="#fn:p206-3">29</a></sup> So, for instance, poets of the ancient family of bards, the Vasishthas, on a certain occasion brag that they made Indra prefer their own soma libations to those of Pagadyumna Viyata, though the latter had gone to the trouble of fetching Indra from a great distance. Frantically emphatic prayer ; imprecation of the man who is praying at the same time; and naughty tricks of various sorts show us under this aspect the whole world of praying and sacrificing men engaged in a sort of universal game of tag: the hindmost is “it.” The Vedic Hindus have made a sad botch of this matter. I am glad to say that this particular crudity passes out at the end of the Vedic period with the slow “twilight of the gods” which shifts the interest from polytheism, myth, and sacrifice to the theosophic speculations of the Upanishads. When the personal gods emerge again in later Hinduism, they are much clarified; at least the risky question about their presence in many places at one and the same time, and the equitable distribution of their favors is, as far as I know, never asked again. There is scarcely any idea which has suffered so much from the utilitarian aspects of Vedic religion as the Vedic idea of faith, To begin with, the word itself is of interest; it is ¢raddhd, the sound for sound equivalent of Latin and our own credo. The etymological meaning of this word is absolutely transparent. It means “to set one’s heart upon. " This etymology, which is still quite clear to the Vedic poets, shows it full of ethical possibilities. The word starts well in the Rig-Veda. It means first of all belief in the existence and godhead of the gods. So, a poet is anxious to make certain the position of the god Indra, that blustering, pinchbeck, braggart, Herculean god whose shortcomings have gone far to establish a certain position for the Vedic freethinker. The poets say of him: “The terrible one of whom they ask, where is he? Nay verily they say of him, he is not at all. He makes shrink the goods of his enemy like a gambler the stakes of his opponent : Put your faith in hin—He, O folks, is Indra.” “As a strong warrior, he verily fights with might great battles in behalf of the people. Aye, then they have faith in strong Indra, as he hurls down his weapon.” “Who, what mortal, can overcome him whose treasure thou art, O Indra? Through faith in thee, O liberal God, on the decisive day, does he that strives obtain booty.”</p>
+<p>So there is no doubt that faith means the belief in the existence of the gods, and their interference in the life of man. It would be doing injustice to those early believers to say that they did not develop the idea beyond this stage of mere primary utility. A later text of the Yajur-Veda says: Faith is truth, and unfaith is lies</p>
+<p>“The creator (Prajipati) having beheld two qualities separated truth and lie from one another. He put unfaith into lie, faith he placed into truth.”</p>
+<p>(Vajasancyi Samhita 19. 77-)</p>
+<p>Next, faith is wisdom ; faith is the sisterof wisdom: The fool saith in his heart, “ there is no god.” In order to disprove his folly it becomes needful to couple the ideas of Faithand Wisdom. Fromalater time we have very interesting accounts of the initiation of disciples, and their instruction in the Vedas. Teacher and pupil in a kind of dramatic dialogue carry on the solemn action: “ Teach me the revealed books (of the Veda), my Lord!” saith the pupil. “Iteach thee the revealed books,” replieth the teacher. “Teach me the Vedic tradition, my Lord!” saith the pupil. ‘I teach thee the Vedic tradition,” replieth the teacher. “Teach me Faith and Wisdom, my Lord!” saith the pupil. “I teach thee Faith and Wisdom.”’ In another text, as the pupil puts on the sacred girdle which he wears during disciplehood, he addresses it:<sup id="fnref:p209-1"><a class="footnote-ref" href="#fn:p209-1">30</a></sup> “ Daughter of Faith, born of Zeal, sister was she of the Seers that did create the beings. Do thou, O girdle, assign to us Thought and Wisdom ; also assign to us Zeal and Strength.”</p>
+<p>(Atharva-Veda 6. 133. 4.) Faith kindles the sacrifice-fire and, by way of return, the sacred fire, this chief emblem of Brahmanical religion, is in charge of both Faith and Wisdom</p>
+<p>“Through Faith the fire is kindled,</p>
+<p>Through Faith the oblation is offered.</p>
+<p>Faith, that stands at the head of fortune,</p>
+<p>Her do we with our song proclaim.”</p>
+<p>(Rig-Veda 10. r5r. 1.) On the other hand, the Brahmanical disciple appeals to Agni Jatavedas (the holy fire) to preserve for him faith and wisdom, to keep intact his memory, so that he may not forget the sacred texts, and to secure him in well-being.’ Next, Faith becomes a person, a goddess. That would not be bad but for the mechanical character which she then assumes. Imagine—and in order to imagine this one must be pretty well steeped in Hinduism—the frame of mind of a poet who skilfully exalts the goddess Faith, but finally asks her to<sup id="fnref:p210-1"><a class="footnote-ref" href="#fn:p210-1">31</a></sup> “Through Faith the gods obtain their divine quality; Faith, the goddess, is the foundation of the world. May she pleased come to our sacrifice, Bring our wish as her child, and grant us immortality! “Faith, the goddess, is the first-born of divine order, Upholder of all, foundation of the world, That Faith do we revere with our oblations; May she create for us an immortal world.”</p>
+<p>(‘Taittirlya Brihmana 3. 12. 3. 1, 2) “Paith dwells within the gods, Faith dwells upon this world, Faith, the mother of wishes— With oblations do we prosper her.”</p>
+<p>(Taittiriya Brahmana 2. 8. 8). So far so good. All that is still a development of the idea of faith in harmony with a decent belief in personal gods. Unfortunately, the Vedic conception of faith, at least the prominent or average conception sinks to a much lower plane. In the main and in the end, faith expresses itself in works, and the Brahmans who are anything but mealy-mouthed have seen to it that they shall be benefited by these works. In other words, he who gives baksheesh (dakshind) to the Brahmans, he has faith (¢raddhd). Inahymn that is otherwise not badly pitched the poet requests the personified goddess Faith to make his poetic work take well with the liberal sacrificer, and to make him persona grata “with him that giveth, and him that shall give.”* An exceedingly interesting hymn of the Atharva-Veda, not at all wanting in poeticinspiration, isaddressed to the demoness “ Grudge,” or “ Avarice.” The name of the lady is Arati. Of course she is primarily an abstraction. Yet she appears as a fullfledged person: she has a golden complexion, is lovely, rests upon golden cushions; is in fact quite an Apsaras, or “schoene Teufelinne,” as the old German poetry has it in for Venus. With all her charms she is coaxed to go away: “Bring (wealth) to us, do not stand in our way, O Ar&ti; do not keep from us the sacrificial fee when it is being taken to us! Homage be to the power of grudge, to the power of baflling! Adoration to Ardti! “Him whom I implore with holy word (Vac Sarasvati), the yoke-fellow of thought, may Faith enter him to-day, aroused by the burnished soma drink!”</p>
+<p>(Atharva-Veda 5. 7. 1, 5.) That is to say, when the burnished soma drink sparkles in the cup, when the pious emotion that comes from the skilful hymn stirs the heart of the rich sacrificer, then enters into him Faith. But what kind? The kind that drives out niggardliness. Then he gives to the Brahmans. How the Brahmans do long for baksheesh, especially when they are poor!​<sup id="fnref:p212-1"><a class="footnote-ref" href="#fn:p212-1">32</a></sup> There is the record of one who plaintively ejaculates: “What gentleman, desirous of more possessions will get us out of this wretched misery ? Who desireth to sacrifice, and who is willing to give presents? Who desireth long life from the gods?”* Even this mean and selfish construction of Faith, on one famous occasion at least turns forth a better side. A zealous young Brahman, Naciketas by name, observes that baksheesh is by way of being freely given. In fact his father Vajagravasa has performed a desperately pious sacrifice, the “ All-his-propertysacrifice"—luscious morsel for the Brahmans. He has given away in sacrifice and attendant fees all that he possesses. Then Faith enters into the boy Naciketas. He wishes, so to say, “to get into the band-wagon.” Hestartles his father by asking: “To whom wilt thou giveme?” The father replies: “To death””—we can imagine the formula that would come from the lips of a modern fond father, if his son were to ask him a question so very awkward. Naciketas takes him literally and goes down to Yama, the God of Death. He manages, however, to get the better of Yama, not only enjoying his hospitality, but also extracting from him certain<sup id="fnref:p213-1"><a class="footnote-ref" href="#fn:p213-1">33</a></sup> profound information concerning the riddle of existence.’ Now I shall not claim that this important concept was unmixedly mean and unspiritual. Indeed we have seen that it is not wholly so. This much, however, is clear that the anxious mind of the ritual is almost entirely fastened upon Faith as the promoter of the sacrifice and its attendant gifts to the Brahmans. In the end agraddha, “ devoid of faith,” is the typical epithet of the demons of avarice, the Panis, who withhold the cows from the gods and the Brahmans. One ortwo writers have the hardihood to put up a chain of four links: Faith, Consecration, Sacrifice, Bakshcesh.’ Since consecration (dihshd) in this connection means really nothing but ancient hocus-pocus preliminary to the sacrifice, where, we may ask, is there a franker avowal of shady motives that ordinarily present themselves elsewhere with a thick coat of whitewash ?</p>
+<p>But what is there in it for the sacrificer, we may ask? It is all very well for him to silence those raucous voices of demand, and keep giving—for a while. He must in the long run get something in return, or he will balk. Our texts, explicit if nothing else, leave no doubt in our minds as to the way in which<sup id="fnref:p214-1"><a class="footnote-ref" href="#fn:p214-1">34</a></sup><sup id="fnref:p214-2"><a class="footnote-ref" href="#fn:p214-2">35</a></sup> the sacrificer was rewarded, or thought he was rewarded, under this otherwise monotonously one-sided arrangement. We have seen that Faith, Craddhi, is personified. Now the sacrifice, called ishta, and the baksheesh, called (by another name) purta, enter into a close compound, the ¢shfapirta. They, in their turn, get to have a kind of personal reality, and turn into a kind of beneficent genius, or perhaps better a kind of solid asset which becomes useful with the gods during life, and, mark you, after death as well. During life, the god helps him who sacrifices and gives baksheesh ; he adds to, does not rob his property.’ But it is for the most part a question of future reward. In a well-known funeral hymn of the Rig-Veda the corpse is addressed most realistically “Do thou join the Fathers, do thou join Yama, join thy ishfdpdrta (that which thou hast sacrificed and given to the priests) in the highest heaven !” And the following is a particularly realistic treatment of the same ideas, Again a dead man is blessed as he goes to heaven:<sup id="fnref:p215-1"><a class="footnote-ref" href="#fn:p215-1">36</a></sup><sup id="fnref:p215-2"><a class="footnote-ref" href="#fn:p215-2">37</a></sup> to him his is/fdpiérta (that is, the merit which he has accumulated through sacrifice and liberality to the priests) !”</p>
+<p>(Taittiriya Samhita 5. 7. 7. 1.) And so another poet, in a better vein, says in a verse that has become famous in India: “'The highest step of Vishnu (that is the solar paradise) is ever seen by thé liberal giver : it is fixed like an eye in the heavens.” At a later time when the Hindus in their highest mood turn the ordinary gods into supernumeraries, when metempsychosis takes the place of a journey Erne eee to heaven, when they have sloughed off priests, sacrifice fire, spoon, and ghee, all that is changed. The degraded Graddha or Faith is replaced by Bhakti, “ Devotion,” that is, devotion to the Eternal True, Only Being that is at the root of all things. The ishtaparta, piled up in the savings-bank of heaven, where Yama and the Fathers are engaged in everlasting feasts, is replaced by arma, the accumulated deeds of a given lifetime and the attendant evolution which these deeds have worked upon the spirit. This so definitely shapes character as to determine the nature of the next rebirth, until a perfect life shall free the mortal from the toils of all existence, and replace him in the bosom of the One True Being. Of all this later on.</p>
+<p>However, even these saccharine promises about the accumulated credit given in heaven for sacrifice and baksheesh seem not to have been regarded by the poet priests as a sufficient guarantee that they might securely count upon that faith which meant works useful to them. They employ another device. Being skilled verse-smiths, they begin to use their craft to forge chains of poetry which shall hold rich patrons willing captives. They compose the so-called déna-stutis, “ gift-praises,” or gathd nédragansyah, “stanzas singing the praise of men.”* In dithyrambic language exorbitant gifts on the part of generous givers of old, mythic kings and patrons, are narrated, so as to stimulate the potential patron of the present day. They sing these praises so stridently that the Vedic texts themselves, in their soberer moments, decry the “ gift-praises” as lies and pollution. The poet of a “stanza singing the praise of men” and the brandy-drunkard are likened unto one another: they are polluted, their gifts must not be accepted. I question whether the religious literature of any other people contains anything that resembles either in character or extent the “ gift-<sup id="fnref:p217-1"><a class="footnote-ref" href="#fn:p217-1">38</a></sup> praises” of the Veda ; the type is thoroughly Hindu in its naiveté and its boundlessness. To begin with, there is in the Rig-Veda a doubtless late hymn consecrated to Dakshina, or “Baksheesh.” It is only a poetaster who undertakes, as he says, to unfold “the broad road of Bakshcesh,” 4. ¢. to show how important it is to keep giving. Then, with refreshing obviousness he claims: “Those that give dakshinéd dwell on high in the heavens; they that give horses dwell with the sun. They that give gold partake of immortality; and they that give garments, O Soma, prolong their lives.” There are forty or more “ gift-praises ” in the Rig- Veda alone; they continue throughout the rest of the Veda. I do not mean to dwell upon them beyond a single example. We may remark, however, that some of this baksheesh must have proved a veritable elephant on the hands of the receiver, except for the fact that it was as a rule imaginary baksheesh “ Listen, ye folks, to this : (a song) in praise of a hero shall be sung! Six thousand and ninety cows did we get (when we were) with Kauruma among the Rugamas ! “Kauruma presented the Seer with a hundred jewels, ten chaplets, three hundred steeds, and ten thousand cattle.”</p>
+<p>(Atharva-Veda 20. 127. 1, 3.) Operations on such a scale are calculated to show the magnates of the present day meat-packing trust that they have yet to iearn from these arch-flatterers a trick or two in the way of collecting cattle. If my hearers shall ask now what, after all this, is the essence of Rig-Vedic religion, Iam for my part not unready to answer in accordance with hints thrown out before. It is poetry, or rather, more preciscly, poetic exaltation, or the pride and joy of poetic creativeness. This is at first conceived to be favored and promoted by the gods, because they get the fruit of it in the form of praise and flattery. The finer the frenzy of the poet and the more finished the product of his art, the better pleased are the gods. Therefore the gods, next, co-operate with the poets, promoting their devotion and its expression. Finally, these twin factors of devoted fervor and its successful utterance in hymns and stanzas create sensations of satisfaction which are easily taken for sanctification. At first the article is not very genuine. But it goes on being the receptacle of better thoughts until it grows into what we may consider real religious feeling. To some extent we can test this statement by showing what the religious feeling of the Veda is not, rather than what it is. The frank system of barter of the sacrificer’s soma and ghee for the god’s good gift and protection, with considerably more than one-eighth of one per cent. brokerage for the priest—that, surely, is not the religious feeling in the souls of the composers of the Rig-Veda hymns. I have taken pains to show how constantly present is this external side of their religion: may the religion that is free from all external considerations, the religion from which is absent every form of safe-guarding self, throw the first stone. The contemplation of the glory of the gods as a matter of intellectual wonder is expressed times without end. It does not seem to me to have quite the true ring. It is perfunctory; itis told by rote. God after god steps into line and gets it. They each in turn establish the heavens and the earth; they start the sun on his course, almost indifferently well. Perhaps, as I have hinted before, their rotation in the ritual, rather than forgetfulness of the virtues of the preceding god, is the truth at the bottom of this kathenotheism or henotheism, as Max Miiller called it. Itis polytheism grown cold in service, and unnice in its distinctions, leading to an opportunist monotheism in which every god takes hold of the sceptre and none keeps it. Anyhow it is very mechanical. No one who reads in the hymns the endless accounts of the wonderful performances of the gods will deny that the poets at times grow truly warm and feel their theme. Sometimes they are ‘really carried away by it. But I do not believe that either the greatness and majesty, or the incomprehensibleness of the gods, have produced a permanent impression of their superiority and perfection which should permit us to speak of settled intellectual religious consciousness in the Rig-Veda. Most conspicuously there is no sentimental relation of any great depth between gods and men, and therefore no piety in the higher sense of the word. I mean piety that is not mere emotional self-excitement, but reasonable and settled reverence of tried and true gods. As a matter of fact the gods are good, and, at least in a general way, they are just also. In India, as we have seen, the gods have in charge especially the order of the world, and that is at the proper time, to the advantage of the suppliant mortal. Conversely, and especially, god Varuna stands ready to punish the wrong-doer. The poets sometimes describe Varuna’s power, and the sense of their own unworthiness or sinfulness in language that reminds us of the Psalmist. Varuna, however, is no longer pre-eminent even in the Rig-Veda: he has left no really lasting impression on India’s religions. If Varuna had prevailed India would have become monotheistic and theocratic, which it never did. Occasionally a start is made towards a warmly glowing relation of love and confidence ; the singer in need of help trusts that the god will help him. But there is no permanent, clarified, unselfish love of the gods such as overrides the experience of their instability, such as lives down the melancholy fact that they do not always help. And we have seen what faith ism the Veda: it is the faith that manifests itself in works. The Vedic poets are trained “ master-singers.” Such poets are not likely to penetrate far into the soul of man. There is no real warmth or depth, no passionate indistinct feeling, no unsatisfied longing which can be made hopefully endurable, or even pleasurable and exalting, through the mystery of a relationship with perfect beings, understood by each individual soul in its own way. Anything like a contemplative, trustful joy in the perfection of the gods comes much later: it is of the Bhagavadgita, rather than the Rig-Veda. But these master-singers do believe in their own art; in their wonderful poetry, and in the exaltation of mind which goes with its composition. The gods accept both the poetry and the devout mind at the value put upon them by the poets; the poets are serenely certain that the gods are well satisfied.* This<sup id="fnref:p222-1"><a class="footnote-ref" href="#fn:p222-1">39</a></sup> then is the state of mind that approaches genuine and lasting religious feeling in the Rig-Veda: belief in the beauty and fitness of those glittering, rhythmical, and assonant stanzas; genuine rapture over the excited, throbbing mind, while the glow of composition is upon the poet. The poet calls himself vifra, “inspired”; calls his compositions vi~ak, “inspirations” ; and when he composes, wepate mati, “he is inspired in his mind.” In the poet's pride of exquisite workmanship and the gods’ unresisting admiration, the Rig-Veda makes us forget at times that unpleasant economic foundation of the performance, namely flattery and cajolery of the gods—for what there is in it.' Soon both gods and men are engaged fraternally in promoting devotion and its best possible expression in hymns, as things of intrinsic worth, as beautiful clevated cosmic potencies. And so we finally find at the summit of this thought, the captivating and impor. tant prayer of the poet of the Savitri stanza,’ that the god himself shall inspire his devotion.</p>
+<p>Ihave used the word “ master-singers.” We may take this word quite stringently and scriously. The hymns often allude to the songs of old that were com-<sup id="fnref:p223-1"><a class="footnote-ref" href="#fn:p223-1">40</a></sup><sup id="fnref:p223-2"><a class="footnote-ref" href="#fn:p223-2">41</a></sup> posed by the Rishis of the past. The very first hymn in the Rig-Veda strikes this note in its second stanza: “ Agni, worthy to be adored by the ancient Rishis and the present ones—may he conduct the gods hither!” Another time a poet of the family of Kanva sings 1: “In the spirit of the olden times do I dress out my songs like (the poet) Kanva, through which (god) Indra gets his ficry strength.” Or again: “ (Hear), O Indra, him that hath produced for thee a new and lovely song, with comprehending mind a pious song such as of yore has strengthened the divine order of the universe.’”” In more confident or ecstatic temper, the poets often declare that they have produced new songs of praise, and that, in their opinion, these are first-rate songs. One poet recommends his “new, beautiful song of praise, that comes from the heart;” another exclaims: “I bring forward my word, the new, the fresh-born.’’ With all due respect to their predecessors this pretty nearly amounts to saying that the new hymns are just as good as the old, in addition to having the charm of novelty. One thing is certain: we have nothing like beginnings before us. The Rig-Vedais pretty nearly the final expression of its own type of composition. What comes later in the way of sacred poetry<sup id="fnref:p224-1"><a class="footnote-ref" href="#fn:p224-1">42</a></sup><sup id="fnref:p224-2"><a class="footnote-ref" href="#fn:p224-2">43</a></sup> is distinctly epigonal, or after-born. We are face to face with the finished product of this past age. If we consider that the theme is the worship of unclarified polytheistic gods, but little advanced beyond the point where they originated somewhere in nature, or in a tolerably primitive consciousness, we may say, taking the fat with the lean, that the pride of these poets in their work is justified. Of course we must not apply the chaster standards of a later time, nor can we expect perfectly even results. Anyhow, in the poet’s own eyes the Rig-Vedic hymn is a thing of blameless, finished beauty. He has fashioned it as a skilled artisan a war chariot. He has filedit until itis free from all blemish, “ as grain is winnowed in the winnowing-basket,” “as ghee is clarified for the sacrifice.” The heart of the poets is in their work, they are unquestionably giving the best they have. The poems are their inspirations. In so far as they rise above their all too human interests, in so far as they are something higher than blarneying beggars, they lift themselves up through their own art rather than the intrinsic qualities of the gods upon whom they spend their efforts. In the end the gods themselves take a hand in these valuable and delectable poetic performances. Although they cannot directly furnish the metres, alliterations, beautiful words, and bold figures of speech, they can perform another service. They may furnish the devout mind, the inspiration that is behind the hymn. In fact the gods themselves perform prayers, and fashion hymns: “ May the gods who perform drahma (that is, prayer) furnish us their thrice-covering protection from evil!"' “ Sing ye a drahma given by the gods!"" exhorts a poet of the house of Kanva.* Prayer, or devotion, is so beautiful as to be imagined dressed out in glowing colors and bright garments: “ May God Agni lift up our devotion that hath glowing color!” or: “ May God Agni place on high our brightly adorned devotion!” * Heaven and Earth, stable and orderly, guide the’ sacrifice, aglow with shining hymns.‘ Prayers, personified, go by the path of the divine order to the gods Indra and Agni; they are the messengers between the two worlds.” Hymnal beatification of prayer can scarcely reach higher than the follow-<sup id="fnref:p226-1"><a class="footnote-ref" href="#fn:p226-1">44</a></sup><sup id="fnref:p226-2"><a class="footnote-ref" href="#fn:p226-2">45</a></sup><sup id="fnref:p226-3"><a class="footnote-ref" href="#fn:p226-3">46</a></sup><sup id="fnref:p226-4"><a class="footnote-ref" href="#fn:p226-4">47</a></sup> The last step, namely that Prayer or Devotion itself becomes divine and assumes a tolerably distinct personality, deserves to hold our attention. The epithet “Goddess” is freely given to numerous designations of prayer and devotion. There is the “Goddess Devotion” (Dht); the goddess “ Lovely Praise” (Sushtuti); the goddess “ Holy Thought” (Manisha), and others.’ And by an almost comical tour de force, such as is possible only in India, Devotion, having become divine, turns into a real personage who might in the company of the other gods call out a second layer of the same article: “ Drink the soma, O ye Acvins, in the company of Agni and Indra, of Varunaand Vishnu . . . in the company of all pious Devotions."’* For the history of the human mind this last outcome, present in the ancient literature of this gifted people, is of unusual importance. The rather mystic idea of the divinity of Devotion and its expression, the notion that the sacred inspired thought and word can itself be god, will concern us more later on. From the point of view of religious feeling it is the last and best word of the Hindus as to the nature of the divine. There comes to mind the first verse of the Gospel of John: “In the beginning was<sup id="fnref:p227-1"><a class="footnote-ref" href="#fn:p227-1">48</a></sup><sup id="fnref:p227-2"><a class="footnote-ref" href="#fn:p227-2">49</a></sup> the Word, and the Word was with God, and the Word was God.” Here the original Greek for “Word” is Logos. This is not quite the same as the Hindu “ Devotion,” or“ Holy Utterance,” which we shall mect again in its finished expression as Brahma. The Logos originated in the philosophy of the Stoics and the Neo-Platonists: it is intellectual rather than emotional. But the two are alike in this: they seck the creative power and the crea. tive plan in the mind or heart of the universe rather than in its mechanical manifestations. We shall see farther on how very peculiar is the treatment which the Hindus gave to this important and original concept, led on thereto by the melancholy genius that may be supposed to preside over the hot sombre land. For the present, and in this connection, we may be satisfied to see the origin of this seemingly mystic idea exposed to our eyes with a degree of clearness that is not obscured by its mythological coloring. Like almost all other important religious ideas of the Hindus this idea, when analysed</p>
+<p>LECTURE THE FIFTH. Statement of the problem—Time when theosophy originated</p>
+<p>—Metempsychosis and pessimism unknown in the earlier Vedic records—Place where the higher religion originated—Priest philosophy «at the sacrifice—The theosophic charade—Specimens of the theosophic charade—The riddle hymn of Dirghatamas—Interre-</p>
+<p><em>Scan pages 171–228 of the <a href="https://archive.org/details/in.gov.ignca.13656">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p176-1">
+<p>Rig-Veda 10,168, reproduced with some changes from Professor Hopkins’s translation, The Religions of India, p. 88.&#160;<a class="footnote-backref" href="#fnref:p176-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-1">
+<p>MahabhZrata 3. 134.8=10658.&#160;<a class="footnote-backref" href="#fnref:p178-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-2">
+<p>[bid., t. 7. 6=916.&#160;<a class="footnote-backref" href="#fnref:p178-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-1">
+<p>See above, p. 139.&#160;<a class="footnote-backref" href="#fnref:p180-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-1">
+<p>Rig-Veda ro. 156. 4.</p>
+<p>? Above, p. 73+&#160;<a class="footnote-backref" href="#fnref:p181-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-1">
+<p>Cf. Rig-Veda 2. 36. 43 5. 11, 25 10. 105. Qe</p>
+<p>1.7.7 f=9O17It- With a different turn, he brings the gods to the sac- 110, sr and 52.&#160;<a class="footnote-backref" href="#fnref:p182-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-1">
+<p>For other later tales of Agni lost and found again see the Mahibharata legends in Holtzmann, Agni nack den Vorstellungen des Mahdbhtrata, p. 12 ff.&#160;<a class="footnote-backref" href="#fnref:p183-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-2">
+<p>Hutitca, hutdcana, hutabhuj, havyabhaksha, etc.; hutavaha, havyavah, havyavdhana, etc.&#160;<a class="footnote-backref" href="#fnref:p183-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-1">
+<p>Cf. Holtzmann’s essay, cited above, p. 5. Then hail to Agni on his brilliant chariot, The shining signal of every holy sacrifice, Of every god in might divine the equal, The gracious guest of every pious mortal ! Dressed out in all thy ornamented garments, Thou standest on the very navel of the earth, The hearth of sacrifice. Born of the light, Both priest and king, shalt hither fetch th’ immortals ! For thou hast ever spread both earth and heaven, Tho’ being their son thou hast spread out thy parents, Come hither, youthful god, to us that long for thee, And bring, O Son of Strength, the bright immortals ! (Rig-Veda ro. 1. 5-7.)&#160;<a class="footnote-backref" href="#fnref:p184-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-1">
+<p>Rig-Veda, 1. 93. 6.&#160;<a class="footnote-backref" href="#fnref:p186-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-2">
+<p>Above, p. 146.&#160;<a class="footnote-backref" href="#fnref:p186-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-1">
+<p>See above, p. 116, American Journal of Philology, vol. xvii., p. 428.&#160;<a class="footnote-backref" href="#fnref:p188-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-1">
+<p>Sima-Veda 2. 1024, yato visknur vi cakrame prthivyd adhi sénavt,&#160;<a class="footnote-backref" href="#fnref:p189-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-2">
+<p>Rig-Veda 1. 155. 3, 5.&#160;<a class="footnote-backref" href="#fnref:p189-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-1">
+<p>Rig-Veda i. 154. 5.&#160;<a class="footnote-backref" href="#fnref:p190-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-2">
+<p>Jbid,, 10. 1. 3+&#160;<a class="footnote-backref" href="#fnref:p190-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-3">
+<p>bid,, 1. 22. 20,</p>
+<p>*See above, p. 91.&#160;<a class="footnote-backref" href="#fnref:p190-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-1">
+<p>Cf. the Lithuanian folk-song, above, p. I14. [Skt.] Professor Chase's rendering, 7vansactions of the American Philolosical Association, vol, xxxi., Pp. 193. 3"Hlios xavdnrns, Iliad 3.277 ; ZEschylus, Prometheus Bound, gt. 'Rig-Veda 4, 18. 4; 7. 92. 2; 8, sx. 7.&#160;<a class="footnote-backref" href="#fnref:p194-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-1">
+<p>Jbid., 2. 15. 2.&#160;<a class="footnote-backref" href="#fnref:p195-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p197-1">
+<p>the slaughter of the dragon Vritra and the liberation of the waters, really presents itself to the mind of the poets:&#160;<a class="footnote-backref" href="#fnref:p197-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p197-2">
+<p>See Hillebrandt, Vedisehe Mythologie, vol. iii., p. 188 ff&#160;<a class="footnote-backref" href="#fnref:p197-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-1">
+<p>See above, p. 111.&#160;<a class="footnote-backref" href="#fnref:p199-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-1">
+<p>See Hillebrandt, Vedische Mythologie, vol. iii., p. 157 ff.&#160;<a class="footnote-backref" href="#fnref:p200-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-2">
+<p>See ibid, p. 187.&#160;<a class="footnote-backref" href="#fnref:p200-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-1">
+<p>See Oldenberg, Die Religion des Veda, p. 143,f7.&#160;<a class="footnote-backref" href="#fnref:p201-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-1">
+<p>vantage, they become shifty; reflecting human desires, they become sordid, and in some cases even indecent. dehi me dadimi te. Cf. the Roman do xf des, See Yohns Lopkins University Circulars of 1906, Nr, 10, p. 1 J&#160;<a class="footnote-backref" href="#fnref:p205-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-1">
+<p>Or consider&#160;<a class="footnote-backref" href="#fnref:p206-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-2">
+<p>Gicb regen und gich sonnenschein Fir Reuss und Schleuss und Lobenstein; Und wollen andre auch was ha'n So mbgen sic’s dir selber sa’n. My colleague, Professor Gilderslceve, proposes the following English transfusion&#160;<a class="footnote-backref" href="#fnref:p206-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-3">
+<p>Give rain and sunshine we implo’ For us upon the Eastern sho’; If any others want a share Themselves may offer up the prayer.”&#160;<a class="footnote-backref" href="#fnref:p206-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-1">
+<p>See Cankhiyana Grihyasitra 2. 7, and compare Aovalayana Grihyasittra 3. 9. I. accept oblations&#160;<a class="footnote-backref" href="#fnref:p209-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p210-1">
+<p>Cinkhayana Grihyasitra 2. 10, 6.&#160;<a class="footnote-backref" href="#fnref:p210-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p212-1">
+<p>Rig-Veda 10, 151. 2, 3&#160;<a class="footnote-backref" href="#fnref:p212-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-1">
+<p>Atharva-Veda 7. 103. 1. Cf. Ludwig, Der Rig- Veda, vol. iii., p. 283 7; the author, American Fournal of Philology, vol, xvii, p. 408 ff.&#160;<a class="footnote-backref" href="#fnref:p213-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-1">
+<p>See the first book of the Katha Upanishad.&#160;<a class="footnote-backref" href="#fnref:p214-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-2">
+<p>Atharva-Veda 15. 16, 4. ff. ; Gopatha Brihmana 1. 1.39.&#160;<a class="footnote-backref" href="#fnref:p214-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p215-1">
+<p>Know him (the pious dead), O ye associated gods in the highest heaven, recognise his form! When he shall have arrived by the paths that lead to the gods, disclose&#160;<a class="footnote-backref" href="#fnref:p215-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p215-2">
+<p>Rig-Veda 6, 28, 2,&#160;<a class="footnote-backref" href="#fnref:p215-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p217-1">
+<p>Cf. Ludwig, Der Rig-Veda, vol. iii., p. 274 .; Bloomfield, Tike Meera Atharva-Veda (Indo-Aryan Encyclopedia), p. 100.&#160;<a class="footnote-backref" href="#fnref:p217-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-1">
+<p>Like (a cow) her calf so do the poets lick (the gods) with their prayers,” says Rig-Veda 10, 123. 1.&#160;<a class="footnote-backref" href="#fnref:p222-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p223-1">
+<p>Rig-Veda 8. 21. 6 puts this baldly to god Indra; ‘‘ We cite you hither with this prayer ; don’t bethink yourself a minute, We have wishes, you have gifts. Here we are with our songs.”&#160;<a class="footnote-backref" href="#fnref:p223-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p223-2">
+<p>Sec above p 86.&#160;<a class="footnote-backref" href="#fnref:p223-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p224-1">
+<p>Rig-Veda 8.6. 11; of. 8 44. 12; 8, 76, 6,&#160;<a class="footnote-backref" href="#fnref:p224-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p224-2">
+<p>Rig-Veda 8. 95. 5.&#160;<a class="footnote-backref" href="#fnref:p224-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-1">
+<p>ing: “Prayer born of yore in heaven, Eagerly chanted in the holy assembly, Delightfully dressed out in bright array, Ours is that father-inherited prayer of old !”</p>
+<p>(Rig-Veda 3. 39. 2.)&#160;<a class="footnote-backref" href="#fnref:p226-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-2">
+<p>Rig-Veda 10.66. 5. 4 Jbid., 1. 37. 4; 8. 32. 7.&#160;<a class="footnote-backref" href="#fnref:p226-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-3">
+<p>Jbid., I. 143. 7; 144. 1- « Tbid., 4. 56. 2&#160;<a class="footnote-backref" href="#fnref:p226-3" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-4">
+<p>Jbid., 3. 12. Jand 1. 173. 3.&#160;<a class="footnote-backref" href="#fnref:p226-4" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-1">
+<p>See Rig-Veda 3. 18. 3; 4. 43. I; 7. 34. 4andg; 8. 27. 13.&#160;<a class="footnote-backref" href="#fnref:p227-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-2">
+<p>Joid 8. 35. 1 ff. patiently with the help of their rich literature, sheds light on the seeming mysteries of other religions.&#160;<a class="footnote-backref" href="#fnref:p227-2" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-the-third.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. LECTURE THE THIRD">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. LECTURE THE THIRD
+</div>
+</div>
+</a>
+<a href="lecture-the-fifth.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. LECTURE THE FIFTH">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. LECTURE THE FIFTH
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

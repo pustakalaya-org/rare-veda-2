@@ -1,0 +1,552 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-in-gov-ignca-13656-text/lecture-the-first.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="lecture-the-second.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. LECTURE THE FIRST - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-lecture-the-first" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. LECTURE THE FIRST
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Religion of the Veda (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-american-lectures-on-the-history-of-religions.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE AMERICAN LECTURES ON THE HISTORY OF RELIGIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="announcement.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANNOUNCEMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. LECTURE THE FIRST
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-the-first.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. LECTURE THE FIRST
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-lecture-the-first" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 LECTURE THE FIRST
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-the-second.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE THE SECOND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-the-third.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE THE THIRD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-the-fourth.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE THE FOURTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-the-fifth.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE THE FIFTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-the-sixth.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE THE SIXTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-lecture-the-first" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 LECTURE THE FIRST
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-lecture-the-first">Chapter 1: LECTURE THE FIRST<a class="headerlink" href="#chapter-1-lecture-the-first" title="Permanent link">&para;</a></h1>
+<h2 id="11-lecture-the-first">1.1 LECTURE THE FIRST<a class="headerlink" href="#11-lecture-the-first" title="Permanent link">&para;</a></h2>
+<p>Symptoms of revulsion against caste—Other pernicious religious institutions—Continuity of India’s religious history—Date of the conception of ria, or “cosmic order '’—Close relationship of the religions of India and Persia—Slight connection between India and Persia in secular history—The Parsis in India— Close relation between Veda and Avesta—The Veda and the Indo- European period—The Veda as a whole—The date of the Veda—Its great uncertainty—Nature of Vedic tradition—The Crotriyas or ‘Oral Traditionalists "—Uncertain character of Vedic life and institutions—Origin of the Veda—Contents of Vedic literature as a whole —The four Vedas—The Rig-Veda—The books of the Rig-Veda—Theme and character of the Rig-Veda—A hymn to Goddess Dawn—The Yajur-Veda—Character of the yajus-formulas—The Siima-Veda—Origin and purpose of the Sima-Veda—The Atharva-Veda—Contents of the Atharva-Veda—Religious quality of the Atharva-Veda—Two Atharvan hymns—The Brahmana Texts—Some legends of the Brahmanas—The Aranyakas, or “Forest Treatises”—The Upanishads—Literary history of the Upanishads—The Upanishads in the West—Critical estimate of the Upanishads.</p>
+<p>NDIA is the land of religions in more than one sense. It has produced out of its own resources a number of distinctive systems and sects, two of which, at least, are of world-wide interest and importance.</p>
+<p>Brahmanism, in its manifold aspects, is to this day the religion of about 200 millions of people in India herself, a matter of interest on the face of it. But its universal importance lies with the Brahmanical systems of religious philosophy, especially the two known respectively as Vedanta and Sankhya. These are two religio-philosophical, or theosophical systems which essay to probe the twin riddle of the universe and human life. They do this in so penctrating a way as to place them by the side of the most profound philosophic endeavors of other nations. The beginnings of this philosophy are found in the so-called Upanishads, a set of treatises which are part of the Veda. The Upanishads contain the higher religion of the Veda. The essence of higher { Brahmanical religion is Upanishad religion. The religion of the Upanishads is part of the theme of these lectures. Buddhism started in the bosom of Brahmanism. Its radical reforms, concerning both doctrine and practical life, are directed in good part against Brahmanism. Yet Buddhism is a religion genuinely Hindu in its texture. It shares with Brahmanism its dominant religious ideas. Transmigration of souls, pessimism, and the all-absorbing desire to be released from an endless chain of existences, linked together by successive deaths,—these are the axioms of both Brahmanism and Buddhism. After spreading over the continent of India Buddhism crossed ever into Ceylon, Farther India, and the islands of the Asiatic Archipelago. To the north it passed into and across the great Himalaya Mountains to Nepaul, Thibet, Turkestan, China, Korea, and Japan. In its various forms it is to this day one of the world’s great religions. There are no absolutely reliable statistics as to the number of Buddhists upon the surface ‘of the earth; 300 millions may be regarded as a conservative estimate of the number of people who either are Buddhists, or whose religion has been shaped by Buddhist ideas. Brahmanism and Buddhism, both Hindu products, together supply the religious needs of 500 millions of the earth's inhabitants. %</p>
+<p>In another sense India is the land of religions. * Nowhere else is the texture of life so much impregnated with religious convictions and practices. At a very early time belief in the transmigration of souls (metempsychosis), whose precise origin in India is still something of a problem, planted itself down in the Hindu mind as the basis and funda.- mental axiom of all speculations about the soul and future life. This of itself is merely atheory. The practical importance of this theory is, that it is coupled almost from the start with a pessimistic view of life. According to this the everlasting round of existences is a nuisance, and release from it an imperative necessity. It would be difficult to find anywhere else a purely speculative notion which has taken so firm a hold upon practical life. It pervades the Hindu consciousness in a far more real and intimate way than its great rival, the belief in an eternal future life, pervades the religious thought of the Western world.</p>
+<p>From the beginning of India's history religious institutions control the character and the development of its people to an extent unknown elsewhere, Hindu life from birth to death, and even after death in the fancied life of the Fathers, or Manes in heaven, is religious, or Sacramental/thyoughout. It is surrounded by institutions and practices, and clouded by superstitions which are discarded only by them that have worked their way to the highest philosophical aspects of religion. The religious life of the Brahmanical Hindu is divided into the four stages’ of religious disciple; god-<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">1</a></sup> fearing and sacrificing householder; contemplative forest-dweller; and wandering, world-abandoning ascetic. Such at least is the theory of their religious law. Even though practice at all times fell short of this mechanical and exacting arrangement, yet the claim is allowed that life is an essentially solitary religious pilgrimage, the goal being personal salvation. There is no provision in such a scheme for the interests of the State and the development of the race. Unintentionally, but none the less effectively, they are left out of account, leaving a corresponding blank in India’s national character. Over this hovers, like a black cloud, another institution, the system, or rather the chaos, of caste. Its grotesque inconsistencies and bitter tyranny have gone far to make the Hindu what he is. The corrosive properties of this single institution, more than anything else whatsoever, have checked the development of India into a nation. They have made; possible the spettacle of a country of nearly 300} millions of inhabitants, governed by the skill of 60,000 military and 60,000 civilian foreigners. } In olden times there were four castes: the Brahman, or priestly caste; the Kshatriya, or warrior caste; the Vaicya, or merchant and farmer caste; and the Cadra, or servitor caste. Then came many cross-castes, the result of intermarriages between members of the four original castes. Such marriages are now strictly taboo. Gradually, differences of occupation, trade, and profession, and, to a considerable extent also, difference of geography, established themselves as the basis of caste distinction, until the number of castes became legion. At the present time there are nearly 2000 Brahman castes alone. According to an intelligent Hindu observer of our own day’ the Sarasvata Brahmins of the Panjab alone number 469 tribes; the Kshatriyas are split up into 590; the Vaigyas and Gadras into even more. There is a Hindustani proverb, “cight Brahmins, nine kitchens.” In the matter of food and intermarriage all castes are now completely shut off one from the other. &lt;A tailor may not, as is the custom with all other peoples, invite his neighbor, an honest shoemaker, to share his humble fare. The son of the shoemaker may not woo and wed the blooming daughter of the barber. Even a minor deviation, some new trick of trade, will at once breed a new caste. In certain parts of India fisher-folk who knit the meshes of their nets from right to left may not intermarry with them that knit from left to right. In Cuttack, the most southerly district of<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">2</a></sup> Bengal, there is no intercourse between potters who turn their wheels a-sitting and make small pots, and them that stand up for the manufacture of large pots. A certain class of dairymen who make butter from unboiled milk have been excluded from the caste, and cannot marry the daughters of milkmen who churn upon more orthodox principles. Even as late a census as that of 1gor reports, and in a way gives its sanction to the Cimmerian notion that the touch of the lower caste man defiles the higher: While a Nayar can pollute a man of ahigher cast only by touching him, people of the Kammalan group, including masons, blacksmiths, carpenters, and workers in leather, pollute at a distance of twenty-four feet, toddy drawers at thirty-six feet, Palayan or Cheruman cultivators at forty-eight feet; while in the case of the Paraiyan (Pariahs) who eat beef, the range of pollution is stated to be no less than sixty-four feet. *</p>
+<p>Thus Hindu society is split into infinitely small divisions, each holding itself aloof from the other, each engaged in making its exclusiveness as complete as possible. Members of a lower caste cannot rise into a higher caste; the individual is restricted to such progress only as is possible within the confines of his caste. To the Pariah the door of hope<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">3</a></sup></p>
+<p>is shut forever. There is little chance for national or patriotic combination.</p>
+<p>Moreover the laws, or rather the vagaries of caste have taken largely the place of practical religion in the mind of the average Hindu who has not emancipated himself through higher philosophy. The supreme law which really concerns him in his daily life is, to eat correctly; to drink correctly ; to marry correctly, The broader, more usual, dictates of religion, such as worship of the gods and ethical conduct, are not ignored, but they take a distinctly secondary place. India has at all times put the stamp of religion upon much that Europe counts as social habit, or social institution. There is not, and there seems never to have been, fixed creed in India. Hinduism has always been tolerant, liberal, latitudinarian in matters of abstract belief; tyrannous, illiberal, narrow-minded as regards such social practices as can be in any way connected with religion. Fluidity of doctrine, rigidity of practice may be _ regarded as the unspoken motto of Hindu religion at all times.</p>
+<p>Fortunately there are not wanting signs of a revulsion of feeling which bids fair to sweep the entire system of caste with all its incredible foolishness off the face of the earth. The great Hindu reformer Raja Rammohun Roy declared as early as the year 1824 that “caste divisions are as destructiveof national union as of social enjoyment.” The late Svami Vivekananda, the brilliant representative of Hinduism at the “Parliament of Religions,” held in Chicago in connection with the Universal Exposition in 1893, passed the last years of his too short life (he died in 1902) in a suburb of Calcutta, doing philanthropic work, denouncing caste and the outcasting of those who had crossed the ocean, and recommending the Hindus to take to the eating of meat. The voices of other reformersare lifting. Especially the two great native religious reform associations, the Brahma Sam4j, or Theistic Association of Bengal, and the Arya Samaj, or Vedic Association of the United Provinces and the Panjab, different as are their aims in other respects, are marshalled on the side of opposition to caste, as an anachronism, anomaly, and bar to social and national progress. The dreadful institution of Suttee, or widow-burning abolished in 1829, under the administration of Lord William Bentinck, by decree of government; the car of Juggernaut; the sect of the Thugs; and the practice of self-hypnosis to the point of prolonged trance or apparent death, are evidences of the frenzying quality of Hindu religion, and the way it has of overshadowing individual sanity and public interest. There has been, and there still is, too much so-called religion in India: Brahmanical hierarchy, sacerdotalism, asceticism, caste ; infinitely diversified polytheism and idolatry; cruel religious practices; and bottomless superstition. All this the higher Hindu religions, or rather religious philosophies, blow away as the wind does chaff. In their view such rcligiosity is mere illusion or ignorance, to save from which is their profession. But they can save only the illumined of mind. On the real life of India the great philosophies are merely a thin film. Anyhow they have not as yet penetrated down to the Hindu people, and we may question whether India's salva. tion will come that way, rather than through the growth of social and political intelligence which so gifted a people is sure, in the long run, to obtain. The student of the History of Religions has good reason to think of India as the land of religions in yet another sense. Not only has India produced out of its own mental resources many important religions and theosophic systems, but it has carried on these processes continuously, uninterrupted by distracting outside influences. The Moghul conquests in Northern India introduced Mohammedanism to a limited extent, and Mohammedanism fused with Hinduism in the hybrid religion of the Sikhs. A small number of Zoroastrian Parsis, driven from Persia during the Mohammedan conquest, found a friendly refuge for themselves and the religion of Zarathushtra (Zoroaster) in the West of India. Aside from that there is no record of permanent outside influence on a larger scale, until, in the last century, the above-mentioned Brahma Sam§j, a kind of religious Volapiik, or Esperanto, undertakes, in the most praiseworthy spirit, upon a universal theistic platform, to blend and harmonise the best in Hindu religious thought, with the best that may be found in other religions. In this way Hindu religion is more strictly native than any of the great religions of mankind. This is no doubt due mainly to India’s geographical isolation, and to her insular secular history. It has had the merit of keeping her religious development continuous and organic. Every important idea has a traceable past history; every important idea is certain to develop in the future. We may say that a body of 3500 years of organic religious growth lies more or less open before the eyes of the student of India’s religions, to dissect, to study, and to philosophise upon. This great period of time has of late become definite in a rather important sense. Within recent years there were discovered at Tel-el-Amarna, in Upper Egypt, numerous cuneiform tablets containing letters from tributary kings of Babylonia, Assyria, Mitani, Phoenicia, and Canaan, addressed to certain Egyptian Pharaohs, their liege lords. These tablets have thrown much new light upon the history of Western Asia. There is among them a Ietter written by a king of Mitani in Syria, Dushratta by name, Jn this letter figure among others the names of his brother Artashuvara and his grandfather Artani Dae bee. 4 tama. These names are obviously Iranian (Persian), or “Tranoid"; with the tablets themselves they date back to at least 1600 B, C.!. The names Artashuvara and Artatama open out with the syllables arfa-,</p>
+<p>LE BEE eS ee Oe ee familiar to Western students of history as part of the numberless Persian names like Artaxerxes, Artaphernes, etc, This stem arta is identical with arlaof the Western Iranian, Achemenidan inscriptions, with asha of the Avesta, and with rta of the Veda. The word means “cosmic order," or “order of the universe,” We shall find it later on, figuring as one of the most important religious conceptions of the Rig-Veda. We have here at any rate a definite lower date for the idea; it is likely to have existed a long time before 1600 B.c. From the point of view of the history of religious ideas we may, in fact we must, begin the history of Hindu religion at<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">4</a></sup> least with the history of this conception. Broad as the ocean, and as uninterrupted in its sweep there lies before us a period of thousands of years of the religious thought and practice of the most religious people in the history of the world. Now this brings us face to face with the tried and true fact that the religious history of India does not really begin at the time when the Veda, the earliest ~~ literature, was composed, but that it begins much; earlier, In the first place, it shares a fairly clear common life with the ancient religion of Iran (Persia) in a prehistoric time, the so-called Indo-Iranian or Aryan period.’ The reconstruction of these common religious properties is purely prehistoric. It partakes of the fate of all prehistoric studies; it is not definite, but more or less hazy. Yet, such as it is, it counts fairly with the best that may be achieved in this way. It is based upon the plainly evident cle relationship between the Hindu Veda and the es Persian Avesta, the most ancient sacred books of the two peoples. No student of either religion en ee a 8 ee questions that they drew largely from a common source, and therefore mutually illumine each other. I am sure that the full meaning of this last statement will appear clearer after a word of explanation. Students of profane history are accustomed to see ancient Persia with her face turned westward. It is to them the Persia that conquers, or controls through her satrapies, Assyria and Babylonia, Palestine, Egypt, or parts of Asia Minor. It is to them the Persia that falls down before Grecce. In the day of her greatest glory Darius I. Hystaspes carved into the Behistan rock, 300 feet above the ground, the hugh trilingual cuneiform inscription, in which he claims suzerainty over twenty-three countries. To all intents and purposes he claims the earth for his own. Among the countries mentioned are parts adjacent to the extreme north-west of India: Drangiana, Arachosia, Gandhira, ctc. Between 500-330 B.C., the rule of the Achemenidan Persian dynasty had without doubt sent out its loosely attached satrapies to the land of the Indus River. But this did not result in the permanent attachment of one country to the other. Again, the so-called Graeco- Parthian rulers, successors of Alexander the Great in the Persian countries of Parthia and Baktria, from about 200 B.C. to 200 A.D., established principalities in the north-west of India, notably the Indo-Parthian kingdoms of Taxila and Arachosia.' But this political relation, again, proved unstable and transient. A small number of Parsis, after the Mohammedan 1See Vincent Smith, The Jndo-Parthian Dynasties, in Fournal of the German Oriental Society, vol. Ix., p. 49 7.</p>
+<p>ee eT, conquest of Persia, fled to India with their priests, sacred fire, and the manuscripts of the Avesta, their holy scriptures. Their descendants, about 80,000 in number, still adhere to their ancient religion’ They form one of the most esteemed, wealthy, and philanthropic communities on the west shores of India, notably in the city of Bombay. It is not of record that they had even the faintest idea that they were fleeing into the hospitable bosom of a people related by blood and language, or that the Hindus who gave them shelter knew that they were receiving their very own kin. As far as we know, the Aryan Hindus at any rate, throughout their history, are entirely unconscious of the important fact that, across the mountains to the north-west of: their country, dwelt at all times a branch of their own stock—the other half of the so-called Indo-Iranians or Aryans. And yet, the languages of the Hindu Veda and the Persian Avesta, the respective bibles of the two peoples, are mere dialects of the same speech. Students regularly enter upon the study of the Avestan language through the door of the Veda. Entire passages of the Avesta may be turned into good Vedic merely by applying certain regular sound changes. It is said sometimes that there is less difference between the Veda and the Avesta than between the Veda and the later Hindu Epic, the Mahabharata. This is, in my opinion, an exaggeration, but it is significant that the statement could be made at all. The carly religions and the religious institutions of the Hindus and Persians show, to be sure, far greater independence from one another than their languages, but they are, never. theless, at the root much the same. So it has come to pass that a not at all mean part of the Vedic Pantheon and Vedic religious ideas begin before the Veda. Or, to put it even more paradoxically, Indian religion begins before its arrival in India. Yet further, beyond the common period of the Hindus and the Persians, there is a still remoter period which is not entirely closed to our view. It is the common Indo-European time, the time when the Hindus and Persians still shared their language and home with the remaining members of the same stock, the Hellenes, Italians, Celts, Teutons, and Slavs. In this altogether prehistoric time there also existed certain germs of religion, and some of these germs grew into important features of the later religions of these peoples. The religion of the Veda is indebted to this carly time to an extent that is not negligible. We shall see later on in what way the two layers of prehistoric religious matter have contributed to and affected a eee the shaping of Vedic thought. For the present it will be advantageous to turn to the Vedic religion of historic times, so that there may be some basis for discriminating between what is old and what is new. And as it would not be gracious to presume too much knowledge of so remote a theme as the Veda, we must first describe briefly the documents of which consists the Veda, the most ancient literary monument of India, the most ancient literary document of the Indo-European peoples—the foundation for all time of India’s religious thought.</p>
+<p>THE VEDA The word veda means literally “ knowledge,” that is, “sacred knowledge.” It is derived from vid, “to know,” and connected with Greek (F )oida, Gothic wait, German weiss, English wit, “ to know.” The term Veda is used in two ways: either as the collective designation of the entire oldest sacred literature of India, or as the specific name of single books belonging to that literature. So then, on the one hand, we speak of the Veda as the bible of ancient India; or, on the other hand, we speak of Rig-Veda, Atharva-Veda, etc., as individual books of that great collection, The number of books which, in one sense or another, are counted as Veda is a hundred or more. The Hindus oe nt ew themselves were never very keen about canonicity; quasi-Vedic books, or, as we should say, I’seudo- Vedic books were composed at a very lite date, when the various and peculiar sources of early inspiration had dried up; they kept pouring new, mostly sour wine into the old skins. The huge Concordance of the Vedas, which it has been my fate to publish this year (1906), absorbs about 120 texts more or less Vedic.</p>
+<p>It is truly humiliating to students of ancient India to have to answer the inevitable question as to the age of the Veda with a meck, “ We don't know.” As regards their texture, the books of the Veda claim great antiquity with no uncertain voice, One should like to see this intrinsically archaic quality held up by actual dates ; those same, almost fabulous, yet perfectly authentic dates that are being bandied about in the ancient history of Assyria, Babylonia, and Egypt. The late Professor William D. Whitney left behind the witty saying that Hindu dates are merely ten-pins set up to be bowled down again. This is notaltogetherso. Buddhadied 477 B.c. Alexander invaded India in 326 Bc. In the year 315 B.C. Candragupta, or Sandrakottos, “ Alexander-Killer,” as Greek writers ominously mouthed over his name, led a successful revolt against Alexander's prefects and established the Maurya dynasty in Pataliputra, the Palibothra of the Greeks, the Patna of to-day. The most important date in Hindu secular history is that of Candragupta’s grandson, the famous Buddhist Emperor Agoka or DPiyadassi, who ruled India from north to south around about 250 B.c. His edicts, carved into rock all over his great empire, show us the singular spectacle of a great ruler who used his power to propagate his religion peacefully. Lis inscriptions upon pillars and rocks boast not of victory or heroic deed ; they exhort his people to virtue, warn against sin, and plead for tolerance and love of humanity. This is an important date in the, history of India, but an even more important date in the history of good manners.</p>
+<p>Unquestionably a century or two must have passed between the conclusion of the Vedic period and the beginnings of Buddhism. Buddhist literature presupposes Brahmanical literature and religion in a stage of considerable advancement beyond the Vedas. We are, therefore, reasonably safe in saying that the real Vedic period was concluded about 700 B.C. We are further on safe ground in demanding a number of centuries for the much stratified language, literature, and religion of the Veda. But how many? It is as easy to imagine three as thirteen or twenty-three. Only one thing is certain. Vedic ideas are very old, Ihave noted the fact that the concept raz, “cosmic or universal order,”’ is found in cut and dried Iranian names in Western Asia as early as 1600 B.C. (Lam, for my part, and I think I voice many scholars, now much more inclined to listen to an carly date, say 2000 8.C., for the beginnings of Vedic literary production, and to a much earlier date for the beginnings of the institutions and religious concepts which the Veda has derived from those prehistoric times which cast their shadows foryard into the records that are in our hands, Anyhow, we must not be beguiled by that kind of conservatism which merely salves the conscignce into thinking that there is better proof for any later date, such as 1500, 1200, or 1000 B.C., rather than the earlier date of 2000 B.C. Once more, frankly, we do not know. Vedic tradition is in some respects the most remarkable in recorded history. From the entire Vedic period we have not one single piece of anti-quarian or archzological material, not one bit of real property; not a building, nor a monument; not a coin, jewel, or utensil ;—nothing but winged words. Even the manuscripts of these precious texts, splendid as we know their authority to be on inner evidence are of comparatively recent date. We do not know when the Vedas were first committed to writing. Even if they were written down during the Vedic period itself, as I think altogether likely, the early manuscripts were certain to perish in the furious Indian climate. They must, in that case, have been saved by diligent copying and recopying. The majority of the manuscripts upon which are based our editions of Vedic texts date from recent centuries. Manuscripts that date back to the fourteenth century of our cra are rare; only a very few go back to the twelfth, ] Here, however, enters one of the curiosities of Hindu religious life. The adherents of a certain Veda or Vedic school, no matter whether the text of that school was reduced to writing or not, must, in theory, know their texts by heart. These are the so-called Crotriyas or “Oral Traditionalists.” They live to this day, being, as it were, living manuscripts of their respective Vedas. The eminent Hindu scholar, the late Shankar Pandurang Pandit, tells us in the preface to his great Bombay edition of the Atharva- Veda how he used three of these oral reciters of the Atharva-Veda out of a total of only four that were at that time still alive in the Dekkhan; and how their oral authority proved to be quite as weighty as the written authority of his manuscripts. These living manuscripts were respectively, Messrs. Bapujt - Jivanram; Kecava Bhat bin Daji Bhat; and Venkan Bhatji, the last “the most celebrated Atharva Vaidika in the Dekkhan.” Mr. Pandit cites them by sigla, quite in the manner of inanimate manuscripts, respectively, as Bp, K, and V. They are, I believe, now all dead.</p>
+<p>We are waiting now for the time when the India Exploration Society shall step out from its existence on paper, and take hold of the shovel and the spade. With bated breath we shall then be watching to see whether great good fortune will make it possible to dig through the thick crust of centuries that arc piled upon the Vedic period. If so, it will be something like the revelation of the Mycenean age that was found at the root of Hellenic civilisation. Until that time Vedic life and institutions, reported only by word of mouth, must remain an uncertain quantity. The hymns of the Veda are to a considerable degree cloudy, turgid, and mystic; taken by them. selves they will never yield a clear picture of human life that fits any time or place. We have from the entire Vedic period no annals except priestly annals, or such at least as have been edited by priests. It is as though we relied upon cloister chronicles alone for our knowledge of the politics and institutions of a certain time. Or, to use an even homelier comparison, as though we had to reconstruct the social conditions of a more modern time from an intercepted boarding-school correspondence. The poets, or priestly writers of the Veda are entirely preoccupied with their own interests; if we want anything like secular records of India we must look to a later time. We do not even know exactly what aterm as familiar as raja (réx) “ King,” meant in those early days. Was a Raja a great potentate, or merely a tribal chieftain? We know that the early Vedic period was a cattle-raising age. The lowing of kine was lovely music to the ear of the Vedic poet. But there were also workers in metals, chariots, navigation of some kind, gold, jewels, and trade. This is all too vague, and to some extent introduces uncertain quantities into our estimation of Vedic religion. At an unknown date then, as we have had to confess reluctantly, Aryan tribes or clans (vig") began to migrate from the Iranian highlands to the north of the Hindu-Kush Mountains into the north-west of India, the plains of the river Indus and its tributaries, the Panjab, or the land of the five streams.’<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">5</a></sup><sup id="fnref:p44-2"><a class="footnote-ref" href="#fn:p44-2">6</a></sup> The river Ganges, so essential to a picture of India in historical times, and even more bound up with all Western poetic fancies about India, is scarcely mentioned in the Rig-Veda. This same text is full of allusions to the struggles of the fair-skinned Aryas with the dark-skinned aborigines, the Dasyus. The struggle is likely to have been bitter. The spread of Aryan civilisation was gradual, and re-sulted finally in the up-building of a people whose civilisation was foreign and superior, but whose race quality was determined a good deal by the overwhelmingly large, native, dark-skinned, non-Aryan population. At the beginning of our knowledge of India we are face to face with an extensive poetical literature, in set metres. This is crude on the whole, even when compared with classical Sanskrit literature of later times. Yet, it shows, along with uncouth naiveté and semi-barbarous _ turgidity, a good deal of beauty and elevation of thought, and a degree of skill bordering on the professional, in the handling of language and metre. That this product was not created out of nothing on Indian soil follows from the previously mentioned close connection with the earliest product of Persian literature, the Avesta? Even the metric types of Veda and Avesta are closely related, Vedic literature, in its first intention, is through- _~ out religious, or it deals with institutions that have come under the control of religion. It includes hymns, prayers, and sacred formulas, offered by priests to the gods in behalf of rich lay sacrificers; charms for witchcraft, medicine, and other homely practices, manipulated by magicians and medicinemen, in the main for the plainer people. From a later time come expositions of the sacrifice, illustrated by legends, inthe manner of the Jewish Talmud. Then speculations of the higher sort, ' philosophic, cosmic, psycho-physical, and theosophic, gradually growing up in connection with and out of the simpler beliefs. Finally there is a considerable body of set rules for conduct in every-day secular life, at home and abroad, that is, a distinct literature of customs and laws. This is the Veda as a whole. The Veda consists, as we have seen, of considerably more than a hundred books, written in a variety of slightly differentiated dialects and styles. Some of the Vedic books are not yet published, or even unearthed. At the base of this entire canon, if we may so call it, lie four varieties of metrical composition, or in some cases, prayers in sacred, solemn prose. These are known as the Four Vedas in the narrower sense: the Rig-Veda, the Yajur-Veda, the Sama- Veda, and the Atharva-Veda, These four names come from a somewhat later Vedic time; they do not coincide exactly with the carlier names, nor do they fully correspond to the contents of the texts themselves. The carlicr names refer rather to the different styles of composition, than to canonical collections, They are reef, “ stanzas of praise"; yajuna penne shi, “liturgical stanzas and formulas"; sd@mant, “melodics”; and atharuingirasah, “ blessings and curses.” ' The book which goes by the name of Rig-Veda contains not only “ stanzas of praise,” but—in its later parts—also “ blessings and curses,"as well as most of the stanzas which form the text to the sémax-mclodies of the Sima-Veda. The Atharva-Veda contains reak, “stanzas of praise,” and yaj#ashi, “ liturgical stanzas,” mostly worked over for its own purposes, as well as its very own “ blessings and curses.” The Yajur-Vcda also contains materials of the other Vedic types in addition to its main topic, the liturgy. The Sima-Veda is merely a collection of a certain kind of rcak, or ‘stanzas of praise,” which are derived with some variants and additions from the Rig-Veda, and are here set to music which is indicated by musical notations, The Rig-Veda is, on the whole, the oldest as well as the most important of the four collections. Its language is a priestly, very high, or very literary speech. This we may call by distinction the hieratic language of the Veda. It is based upona very old popular dialect, into which the poets, to serve their own needs, have introduced many new words and speech-forms. So, for instance, the great liking of the hieratic language for verbs derived from nouns, the so-called denominative or dcnominal verbs, surrounds the style of the Rig-Veda with an air of turgidity and stiltedness which is far from being archaic. A hieratic poet prefers to say “ give battle "(prtandyati, prtanyati), rather than “fight”; “cultivate the gods” (devayati), rather than “be pious”; “show a kind disposition” (sumanasyate), rather than “be friendly,” etc. A little over 1000 hymns, containing about 10,000 stanzas, equal in bulk to Homer’s poems, are divided into ten mandalas, “ circles,” or, as we should say, books. Inside of these books the hymns are arranged according to a regular scheme: first, in the order of the number of hymns addressed to a particular god, beginning with the largest number and continuing in a descending scale. Next, each god’s hymns are arranged according to the length of each single hymn, again in a descending scale. Six of these ten books (ii-vii), the so-called “family-books,” form the nucleus of the collection. Each of these is supposed to have been composed by a different Rishi, poet or seer, or rather by some family of poets who would fondly derive their descent from such a Rishi. The hymns themselves state this repeatedly—such and such a poet has seen" such and such a hymn—: the exact value of this claim is not easily estimated. The names of these traditional Rishis have a good ring in India at all times. They are in the order of Books ii-vii, Grtsamada, Vigvamitra, Vamadeva, Atri, Bharadvaja, and Vasishtha. The cighth book and the first fifty hymns of the first book are ascribed to the family of Kanva; they are marked off even superficially from the rest, because they are arranged strophically in groups of two or three stanzas. These form the bulk of those stanzas which, set to music, reappear in the Sdma-Veda. The ninth book, a kind of Bacchic collection or text-book, is addressed to the deified plant soma, and the liquor pressed from it.’ This soma drink furnishes by far the most precious libation to the gods, They are supposed to intoxicate themselves with it unto great deeds of valor, The remainder of the first book and the entire tenth book are more miscellaneous in character and problematic as to intention and arrangement. To some extent, though by no means entirely, they are of later origin and from a different sphere, in part of distinctly popular character, very<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">7</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">8</a></sup> much like and often identical with the hymns of the Atharva-Veda. On the whole and in the main, as we shall see, the Rig-Veda is a collection of priestly hymns addressed to the gods of the Vedic Pantheon. The chanting of these hymns is regularly accompanied by libations of the intoxicating drink called soma, and of melted butter, or ghee (g/rta). The enduring interest of the Rig-Veda as literature lies in those old priestly ‘ poets’ vision of the beauty, the majesty, and the power of the gods, and in the myths and legends told of them, or, more often, merely alluded to in connection with them. But the paramount importance of the Rig-Veda is after all not as literature, but as philosophy. Its mythology represents a clearer, even if not always chronologically earlier stage of thought and religious development than is to be found in any parallel literature. On one side at least it is primitive in conception, and constructive under our very eyes: how a personal god develops by personification out of a visible fact in nature (anthropomorphosis) no literary document in the world teaches as well as the Rig-Veda. The original nature of the Vedic gods, however, is not always clear, not as clear as was once fondly thought. The analysis of these barely translucent, or altogether opaque characters makes up a chapter of Vedic science as difficult as it is important. In any case enough is known to justify the statement that the key-note and engrossing theme of Rig-Vedic thought is worship of the personified powers of nature. In order to make good this last statement, and at the same time by way of fore-taste of the Rig-Veda, I present here some stanzas of one of its finest hymns.’ It is addressed to the goddess Ushas, Dawn personficd, whom the Vedic poets sing with special warmth and liking ; the metre imitates the original This light hath come, of all the lights the fairest, The brilliant brightness hath been born, far-shining, Urged on to prompt the sun-god’s shining power, Night now hath yielded up her place to morning. The sisters’ pathway is the same unending, Taught by the gods, alternately they tread it. Fair-shaped, of different forms, and yet one-minded, Night and Morning clash not, nor yet do linger. Bright bringer of delights, Dawn shines effulgent, Wide open she hath thrown for us her portals. Arousing all the world, she shows us riches, Dawn hath awakened every living creature. 'T is Heaven's Daughter hath appeared before us, The maiden dazzling in her brilliant garments. Thou sovereign mistress of all earthly treasure, Auspicious Dawn, flash thou to-day upon us!​<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">9</a></sup> On heaven's frame she hath shone forth in splendor; The goddess hath cast off the robe of darkness. Awakening the world, with ruddy horses, Upon her well-yoked chariot Dawn approacheth. Showering upon it many bounteous blessings, She spreads her brilliant lustre—all may see her. Last of the chain of mornings that have passed by, l'irst of bright morns to come Dawn hath arisen. Arise ! the breath of life again hath reached us ! Dread darkness slinks away and light is coming! She hath blazed a pathway for the sun to travel, We have found the place where men prolong existence, The Rig-Veda presupposes a tolerably elaborate and not uninteresting ritual, or scheme of priestly practices, in connection with the hymns addressed to the gods. How this may be read between the lines of the Rig-Veda's poetry I hope to show quite clearly later on. The Yajur-Veda represents the exceeding growth of this ritualism, or sacerdotalism, as time went by. Gradually the main object, namely, devotion to the gods, is lost sight of: solemn, pompous performance, garnished with lip service, occupies the centre of the stage. This performance is supposed to have magic or mystic power of its own, so that its every detail is all-important. It regulates mechanically the relation of man to the divine powers by its own intrinsic power, but yet a power controlled and guided by the wonderful technique of the priests, and their still more wonderful insight into the meaning of all the technical acts. A crowd of priests—seventeen is the largest number —conduct an interminable ceremonial full of symbolic meaning down to its smallest minuti«. The priests seat themselves on the sacrificial ground strewn with blades of sacred darbha-grass, and mark out the altars on which the sacred fircs are built. They handle and arrange the utensils and sacrificial substances. And then they proceed to give to the gods of the sacrifice, each his proper oblation and his proper share. Even the least and most trivial act has its stanza or formula, and every utensil is blessed with its own particular blessing. These stanzas and formulas, to which a description of the rites is more or less directly attached, make up the numerous redactions of this Veda. The Yajur-Veda is a later collection in the main, though it contains much substance that is old, old enough, indeed, to be prehistoric. But like all other Vedic collections, its redaction, at any rate, pre supposes the Rig-Veda. A good many verses of the Rig-Veda reappear in the Yajur-Veda, usually not in the exact form of the Rig-Veda, but taken out of their connection, and altered and adapted to new ends which were foreign to the mind of the original composers. There are also many new verses in the Yajur-Veda which are in the main ritualistic rather than hymnal, concerned with technical details of the sacrifice rather than with the praise of the gods. But the characteristic element of this Veda are the yajus, or formulas in prose, often more or less rhythmic prose. To these this Veda owes its name. They are, by the way, unquestionably the oldest prose on record in the literatures of the Indo- European peoples. These formulas are often brief and concise, mere dedications or swift prayers, accompanying an action, and sometimes hardly addressed to any one in particular. So, for instance, “Thee for Agni” (agnaye tua), or “This to Agni » (idam agneli), indicate that an object is dedicated to the god Agni. Or, “Thee for strength "is the briefest prayer, or rather magically compelling wish, that the use of a certain article may give strength to the sacrificer. But they swell out from this brevity to long solemn litanies that betray at times such a measure of good sense as may at best be expected in these doings. Often, however, they are sunk in the deepest depths of imbecility, mere verbiage intent upon silly puns on the names of the things used at the sacrifice. When an animal victim is tied to the post the priest addresses the rope with the words, “Do-not turn serpent, do not turn viper!”’ The Hindus have always had reason to fear serpents; they must have at times been stung by serpents whom they mistook for ropes, because the two things are often correlated in their literature. A Hindu figure of speech (or kenning) for serpent is “toothed rope.” For instance, a theosophic text of Upanishad character establishes the following comparison: “As a rope which is not clearly seen in the dark is mistaken for a serpent, so the unenlightened mistake the character of their own self."* That is to say, they do not comprehend the divine nature of their self. This is sensible, and there is sense also in the following: Kings are conceived as rulers of the earth. Therefore, at the ceremony of consecration the king looks down upon the earth, and prays: “O mother Earth, do not injure me, nor let me injure thee!" But often prayer passes over into litany, here as in other secondary stages of religious literature. The following is an all too typical case: “ May life prosper through the sacrifice! May life’s breath prosper through the sacrifice! May the eye prosper through the sacrifice! May the ear prosper through the sacrifice! May the back prosper through the sac-<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">10</a></sup><sup id="fnref:p55-2"><a class="footnote-ref" href="#fn:p55-2">11</a></sup> rifice!"” And finally—O deepest bathos !—‘ May the sacrifice prosper through the sacrifice!” * The many thousand formulas of this sort which occur in the Yajur-Veda and its accessory literature are now for the first time collected in my Vedic Concordance. I am sure that the enduring impression which they leave upon the mind, aside from their partial foolishness, is that of a formalism and mental decay upon the very brink of dissolution. The practices which accompany these formulas, though they contain much that is natural and vigorous, are also covered up by silly details of formalism, so that it is often difficult to discover their real human meaning. It is remarkable, however, that new life springs up on this arid waste. It is as though this phase of Hindu religion had prepared itself by its very excesses for a salutary and complacent hara-kiri. In its last outcome, in the very same Brahmanical schools where all this folly runs riot, spring up the Upanishads, those early theosophid treatises of India which pave the way for her enduring philosophies. The Upanishads in reality, though not professedly, sweep aside the ritual like cobwebs, and show the Hindu mind, not yet perfectly trained, but far from choked; and quite capable of carrying<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">12</a></sup> on the development of Hindu religions to the really great results which they eventually reach.</p>
+<p>The Sama-Veda is of all the Vedas the least clear as regards its origin and purpose. As a literary production it is almost entirely secondary and negative. The Sima-Vedais interesting chiefly, because it is the Vedaof music. In addition it contains some original practices to which tradition has attached a number of legends unknown in the other Vedic schools, There are no connected hymns in this Veda, only more or less detached verses, borrowed in the main from the Rig-Veda. Even the sense of these verses is subordinated to the music to which they are sct. The verses are grouped in strophes which, when accompanied by their music, are known as sdmani, “melodies.” The sdman-stanzas are preserved in three forms. First, in the Rig-Veda, as ordinary poetry accented in the usual way, and not accompanied by melodics. They are contained mostly in the first fifty hymns of the first book, and in Books viii and ix. Most of these stanzas are composed in the metre gayatri, or in strophes known as pragdtha, which are compounded of géyatri and jagati verselines. Both the words géayatri and pragdtha are derived from the verb gat, “sing,” and show that the stanzas and strophes composed in these metres were from the start intended to be sung. Secondly, they occur in the Sama-Veda itself in a form called arcika, that is, “ collection of stanzas.” This is a kind of libretto, or text-book containing the stanzas which are to be memorised for “making upon them,” as the Hindus say, the sd@man-melodies. Here also there is a system of accents, peculiar in its notation, but apparently still with reference to the unsung sdmans, In the third séman-version, the Ganas' or song-books, we find the real sémans as they areto be sung. Here not only the text but also the musical notes are given. Still this is not a complete sdman yet. In the middle of the sung stanzas certain phantastic exclamatory syllables are introduced, the so-called stobhas, such as om, hau, hai, hoyi, or him ; and at the end of the stanzas certain concluding exclamations, the so-called nidhanas, suchas atha, a, im, and sat? They remind us in a way of the Swiss and Tyrolese “yodels” which are introduced into the songs of these countries as a sort of cadenzas, intended to heighten the musical effect.</p>
+<p>The Sama-Veda is devoted a good deal to the worship of Indra, a blustering, braggart god, who<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">13</a></sup><sup id="fnref:p58-2"><a class="footnote-ref" href="#fn:p58-2">14</a></sup> has to befuddle himself with seve, in order to get the necessary courage to slay demons. He, and he alone, has in the Rig-Veda the epithet rcishama, that is, “he for whom the sémans are composed upon the the rés,” or, as we should say, “out of the rés.”* It seems likely that the Sama-Veda is built up out of remnants of savage Shamanism—the resemblance between the words Saman and Shamanism, however, is accidental. Shamanism, as is well known, at. tempts to influence the natural order of events by shouts, beating of tam-tams, and frantic exhortation of the gods. The Brahmans were in the habit of blending their own priestly practices and conceptions with a good deal of rough material which they found current among the people. The semen melodies, too, betray their popular origin in that they seem to have been sung originally at certain popular festivals, especially the solstitial festivals.? The ex. clamations interspersed among the words of the text are likely to be substitutes for the excited shouts of the Shaman priests of an earlier time. It is perhaps worth while to note that in later Vedic times the "See my articles, On Reishama, an Epithetaf Indra, in Fournal of the American Oriental Society, vol. xxi, p. 50 M2: and, The Cod Indra and the Sima-Veda, in Vienna Oriental Fournal, vol, xvii., p- 156 Jf. Sama-Veda is held in small regard. The Brahmanical law-books prescribe that the recitation of Rig- Veda and Yajur-Veda must stop whenever the shout of sdémans is heard. One of these law-books, for instance, counts the barking of dogs, the bray of asses, the howling of wolves, and the sound of the sdman as noises so obnoxious or defiling that, when heard, the study of the other Vedas must stop.* The interest of the Sama-Veda for the history of Hindu religion and literature amounts to very little. It represents in fact little more than the secondary employment in the service of religion of popular music and other quasi-musical noises. These were developed and refined in the course of civilisation, and worked into the formal ritual of Brahmanism in order to add an element of beauty and emotion. In more modern times the sdsanchants at the sacrifice are said to be quite impressive.”</p>
+<p>The oldest name of the Atharva-Veda is atharvangirasah, a compound formed of the names of two semi-mythic families of priests, the Atharvans and Angirases. At a very early time the former term was regarded as synonymous with “holy charms,” or<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">15</a></sup> “blessings” ; the latter with “ witchcraft charms,” or “curses.” In addition to this name, and the later more conventional name Atharva-Veda, there are two other names, used only in the ritual texts of this Veda. One is dhrgvangirasah, that is, Bhrigus and Angirases. In this the Bhrigus, another ancient family of fire priests, take the place of the Atharvans. The other is Brahma-Veda, probably “Veda of the Brahman,” that is the Veda of the supervising fourth priest at the Vedic (¢raufa) sacrifices. The latter name may, however, be due to some extent to the fact that the Atharva-Veda contains a surprising number of theosophic hymns which deal with the brahma, the pantheistic personification of holy thought and its pious utterance. This, as we shall see later on,” becomes in time the ultimate religious conception of the Veda. The Atharvan isa collection of 730 hymns, containing some 6000 stanzas. Aside from its theosophic materials, which look not a little strange in a collection of charms and exorcisms, and some hieratic stanzas which were employed by the Brahman or fourth priest,’ the collection is almost entirely of a popular character. It consists of hymns and stanzas<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">16</a></sup><sup id="fnref:p61-2"><a class="footnote-ref" href="#fn:p61-2">17</a></sup> for the cure of diseases ; prayers for health and long life; charms for the prosperity of home and children, cattle and fields; expiatory formulas designed to free from sin and guilt; charms to produce harmony in the life of families and in the deliberations of the village assembly ; charms concerned with love and marriage, and, indirectly, with the rivalries and jealousies of men and women in love; conjurations against demons, sorcerers, and enemics ; charms for kings in peace and war; and charms calculated to promote the interests of the Brahmans, especially to secure for them the abundant baksheesh for which they clamor with the most refreshing directness.</p>
+<p>The Atharva-Veda is of unrivalled importance for the history of superstition, of folk-lore, and popular practices. Related in character are the so-called “ Fouse-books ” (Grhya-Satras). These were composed as formal treatises at a comparatively late Vedic period, yet they report practices and prayers of great antiquity. The Hindus, then as now, took an intensely religious view of their lives. Inits even daily course, as well as in its crucial moments, such as birth, investiture, disciplehood, marriage, and death, the life of the Hindu was both sanctified and enlivened by acontinuous chain of religious formalities, acts, and festivals. These were codified in the “ House-books” with nice minuteness. The Atharva-Veda and the “ House-books” togetherlay bare with unrivalled precision of detail the religion of the obscure and the hum- ‘ble. For many a Hindu, through many centuries, these fond time-honored customs of the fathers, the schéne sitte, was the true religion, which turned inward, irradiating and sustaining the spirit of 2 people whose masses live the life of dark toil and do not see the light revealed to their own elect. ‘To the development of the higher and ultimate religion of the Veda these homely practices and superstitions contribute very little.</p>
+<p>Charm against Jaundice. 1. Up to the sun shall go thy heart-ache and thy jaundice: in the colour of the red bull do we envelop<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">18</a></sup></p>
+<p>A Woman's Incantation against her Rival, 1. L have taken unto myself her fortune and her glory, as a wreath off atree. Asa broad-based mountain may she sit a long time with her parents ! 2. ‘This woman shall be subjected to thee as thy bride, © King Yama (Pluto): till then let her be fixed to the house of her mother, or her brother, or her father ! 3. This woman shall be the keeper of thy house, O King Yama: her do we deliver over to thee! May she long sit with her parents, until her hair drops from her head ! 4. With the incantation of Asita, of Kacyapa, and of Gaya do I cover up thy fortune, as women cover things within a chest.</p>
+<p>(Atharva- Veda, i. 14.)*</p>
+<p>The poetic stanzas of all sorts, and the ritualistic prose formulas of the Veda collectively go by the name of mantra, “ pious utterance" or “ hymn.” In the texts of one group of Yajur-Vedas, the so-called Black Yajur-Vedas,’ these stanzas and prose formulas alternate with descriptive prose chapters which tell how these mantras are to be used at the sacrifice, and why they are to be used in a given way. The passages are designated as bradhmana. In the case of the so-called White Yajur-Vedas and also all the other Vedas the Brahmanas are compiled into sep-<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">19</a></sup> arate works whose object, again, is to expound the combination of prayer and ritual at the sacrifice. The meaning of the word éréhmaya is not altogether clear. Either it means “ holy practice,” or “ religious performance” in distinction from mantra, “holy utterance,” or “ religious text.” Or, perhaps rather it means the theological explanation by Brahman priests of the religious ritual as a whole, including both prayer and performance. As regards both contents and literary quality, the Brahmanas are closely analogous to the Hebrew Talmud. In the main they are bulky prose statements of the details of the great Vedic sacrifices, and their theological meaning. Both the performances and their explanation are treated in such a way, and spun out to such</p>
+<p>—~searrees eee ee length, as to render these works on the whole monuments of tediousness and intrinsic stupidity. And yet the Brahmanas compel the student of Hinduism that comes to scoff to stay to pray. In the first place they are important because they are written in</p>
+<p>«can &gt; meaner? connected prose—the earliest narrative prose in the entire field of Indo-European speech, only little less archaic than the prose formulas of the Yajur-Veda.' They are especially important for syntax: in this respect they represent the old Hindu speech far better than the Rig-Veda, whose syntax and style are distracted by the licenses and restrictions that go with poetic form. Secondly, the Brahmanas are an almost inexhaustible mine for the history of the sacrifice, religious practices, and the institutions of priesthood. These institutions in time became so systematic and formidable as to make the names Brahman and Brahmanism typical everywhere for priest and priesthood. Thirdly, the Brahmana texts not only describe and expound the sacrifice, but they illustrate and enliven it by numerous stories and legends. While engaged in expounding the technicalities of the ritual, they at the same time unconsciously supplement the poetic Vedas. The Hebrew Talmud interrupts the hair-splitting, logic-chopping expositions of its ritual Hallacha, by picking from time to time rare flowers from the garden of its Haggada, or legendary lore. The Brahmanas no less make drafts upon the past and present of the great storehouse of myths and stories that India has cherished from the beginning of her time. The poetic value of many of these stories may be judged from the fact that they remain stock themes for the Hindu poets of later times.</p>
+<p>Here we find, first of all, the story of the flood, wonderfully analogous to the flood legends of all Western Asia, and especially the account of the book of Genesis.’ Many echoes are called up by the story of Cyavana the Bhargava who, old and decrepit as a ghost, is pelted with clods by the children of the neighborhood. Then he punishes their families by creating discord, so that “ father fought with son, and brother with brother.” Cyavana finally, through the help of the divine physicians, the Agvins, enters the fountain of youth (gueckbronn) and marries the lovely Sukanya’.? Jike an oasis in the desert comes the ancient tale of Purdravas and Urvagi, whose mythic meaning has been much disputed or altogether denied.’ Already the Rig-Veda knows the story, and the Hindu master-poet Kalidasa, perhaps a thousand years later, derives from it one of his loveliest dramas. It is a story which contains the same mofif as the Undine, Melusine, and Lohengrin stories. A heavenly nymph (Apsaras), Urvagt by name, loves and marries King Purdravas, but she abandons him again because he violates one of the conditions of this intrinsically ill-assorted<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">20</a></sup><sup id="fnref:p67-2"><a class="footnote-ref" href="#fn:p67-2">21</a></sup><sup id="fnref:p67-3"><a class="footnote-ref" href="#fn:p67-3">22</a></sup> union. Not, however, through his own fault, but on account of a trick played him by the Gandharvas, a kind of heavenly “ sports,” the natural mates of the heavenly nymphs, the Apsarascs. Fle must not be seen in astate of nudity by his wife. But on a certain occasion the Gandharvas cause lightning to play: she sees him and vanishes, Then Purdravas roams wailing through the land of the Kurus, until he comes to a lotus pond in which nymphs in the form of swans disport themselves. One of them is Urvagi. They engage in a poetic dialogue which is preserved without the rest of the story as one of the hymns of the Rig-Veda (10.95). This fifially relieves the intolerable situation. The Brahmana story tells: “Then she was sorry for him in her heart. And she spake: ‘A year from to-day thou shalt come; then thou mayest tarry with me one night. ‘Till then thy son whom I am bearing shall have been born.’ And that night a year he returned. Behold there was a golden palace. Then they said to him, ‘Enter here,’ Then they sent Urvaci to him, And she spake: ‘To-morrow the Gandharvas will grant thee a wish; choose one,’ He said, ‘Choose thou for me.’ She advises him to say, ‘I desire to become one of you.’ The next morning the Gandharvas grant him a wish. And he says, ‘I wish to become one of you.’” Then the Gandharvas teach him a particular fire-offering, by means of which a mortal may become a Gandharva; thus he becomes a fitting mate for Urvagi. Now the reason why this story is preserved is that the Brahmana text is engaged in describing this very fire-offering ; the story proves the magic of this sacrifice which is, aye, powerful enough to turn a mortal into a demi-god.</p>
+<p>Here area couple of short legends, crisp and clearcutas cameos. They show that, just as the early gods of India are nature-gods, so the carly legends are engrossed with problems of nature and the world. The first of these snatches’ may be entitled</p>
+<p>A Legend of the First Pair. “Yama and Yami (‘the twins’) are the first man and woman. Yama died. ‘The gods sought to console Yami for the death of Yama, When they asked her she said, ‘To-day he hath died.” They said: ‘In this way she will never forget him. Let us create night!" Day only*at that time existed, not night. ‘The gods created night. Then morrow came into being. ‘Then she forgot him. Hence, they say, ‘Days and nights make men forget sorrow.’” The second legend * may be entitled</p>
+<p>The Mountains as Winged Birds. “The mountains are the eldest children of Prajapati (the Creator). They were winged (birds), They kept<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">23</a></sup><sup id="fnref:p69-2"><a class="footnote-ref" href="#fn:p69-2">24</a></sup><sup id="fnref:p69-3"><a class="footnote-ref" href="#fn:p69-3">25</a></sup> time this earth was unstable. (God) Indra cut off their wings, By means of the mountains he made firm the earth. The wings became clouds. Therefore these clouds ever hover about the mountains. For this is their place of origin.” At the end of the Brahmanas appears a class of texts known as Aranyakas, or “Forest Treatises.” The meaning of this name is not altogether clear. It seems probable that these works were recited by ~ hermits living in the forest, or, more precisely, those who went to the forest to live, at the time when they entered the third stage of Hindu life, preparatory to final emancipation.’ According to another, less likely, view they are texts which were taught by teacher to pupil in the solitude of the forest, rather than in the profaner surroundings of the town or village: this because the quiet of the forest harmonised better with the sanctity of their contents. In either view it is difficult to see why so much ado should have been made about them. The Aranyakas are later than the Brahmanas; this follows from thé position they occupy at the end of these texts, and from their contents. On top of descriptions of sacrificial ceremonies we have here symbolism of the sacrifice and priestly philosophy of the most fantastic order. The real ritual perform.<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">26</a></sup> ance seems for the most part to be supplanted by allegorical disquisition. But the themes of the Aranyakas are by no means of one sort only; on the contrary they are heterogeneous and haphazard. Thus the Taittirtya Aranyaka deals in its first book with the Arunaketuka Agni, a particular method of building the fire-altar; its second book makes the rather astounding lcap over to Brahmanical education and Veda study; its third, fourth, and fifth books deal with parts of the Vedic sacrificial ceremonial; and its sixth book describes the old Vedic funeral ceremonies (pitrimedha). Still more variegated are the contents of the Aitareya Aranyaka. What governs the choice of these “ forest themes” escapes our notice almost altogether. In any case these books are of lesser importance from the point of view of Vedic literature and religion, except for the following fact, which is of paramount importance: The Aranyakas are symptomatic and transitional. The important symptom, if we understand the matter aright, is the subordination of the mere act of the sacrifice to its allegorical, or, as we might say, spiritual meaning. This suppression of the material side of the ritual bridges over to the last class of , texts which the Veda has to offer along this line of evolution. They are the famous Upanishads, the early philosophical or theosophical texts of India, which have become fateful for all subsequent higher Hindu thought. In these the ritual together with every other manifestation of the religion of works is negated, sometimes by cautious and delicate innuendo, always by the inherent antagonism of the Upanishad themes. The older Upanishads are for the most part either imbedded in the Aranyakas or, more frequently, attached to the end of these texts. From very early times, therefore, they have the name Vedanta, “End of the Veda.”' End of the Veda they are, as regards their position in the redactions of the long line of the so-called revealed (crauta) texts, and as regards the time of their composition. But they are the end of the Veda in a higher sense as well. They are the texts of the Veda's highest religion and philosophy. In particular that system of Brahmanical philosophy which controls at the present time nearly all the higher thought of Brahmanical India bears the name Vedanta. And there is no important form of Hindu thought, heterodox Buddhism included, which is not rooted in the Upanishads.</p>
+<p>The philosophic and religious quality of the Upanishads will occupy a good deal of our attention when we come to the higher religion of the Veda in the fifth and sixth lectures of this course. For the<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">27</a></sup> present we may content ourselves with some facts in the literary history of these extraordinary compositions. As regards their date we can say at least this much, that the older Upanishads antedate Buddha and Buddhism. The production of after-born Upanishads continued, however, many centuries after Buddhism, into very modern times, Next to the Rig-Veda the Upanishads are decidedly the most important literary document of carly India. For the history of religion they are even more important. In the year 1656 the Mogul (Mussalman) Prince Mohammed Dari Shukoh invited several Hindu Pandits from Benares to Delhi, and induced them to translate the Upanishads into Persian. Dara Shukoh was the oldest son of that Mogul Emperor Shah Jehan, who built at Agra, as a mausoleum for his favourite Sultana, the Taj Mahal, perhaps the most beautiful edifice on earth, He was afterwards deposed from the throne by another son of his, the bloody and powerful Emperor Aurengzeb. Dara Shukoh was a man of another sort. He was the spiritual follower of the famous liberal Emperor Akbar, and wrote a book intended to reconcile the religious doctrines of the Hindus and Mohammedans. Hence his extraordinary desire to spread the knowledge of infidel writings. Three years after the accomplishment of the Upanishad translation he was put to death (1659) by his brother Aurengzeb, on the ground that he was an infidel, dangerous to the established religion of the empire; as a matter of fact, because he was the legitimate successor to the throne of Shah Jehan.’ India, in more than one respect the land of origins, is also the country from which came the first suggestions of a comparative study of religions. The Buddhist Emperor Agoka, 250 years before Christ, had the spirit of perfect religious freedom. Emperor Akbar, Prince Dara Shukoh, and Raja Rammohun Roy are another trifolium of this sort. The last-named enlightened prince wrote in 1824 a book entitled Against the Idolatry of all Religions; told the Hindus that caste divisions “are as destructive of national union as of social enjoyment”; expressed belief in the divine authority of Christ; and yet confidently did regard the Upanishads as the true source of the higher religious life of the Hindus. This class of men are the advance guard of the modern scholars who study gentile religions in a spirit of sympathy and fairness.</p>
+<p>I would ask you to remember in this connection my friend, the late Professor Max Miiller, one of the translators of the Upanishads—Mokshamilara, as<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">28</a></sup> the Hindus called him during his latter days. It happens that moksha is the Sanskrit word for “ salvation,” and w/a means “ root.” Tothe Hindus his name means “ Root-of-salvation,” or, as we might say, witha different turn, “ Salvation Miiller.” I do not imagine that Miiller believed in the Hindu salvation, which is release from the chain of lives and deaths in the course of transmigration. But if freedom of mind partakes of the flavor of salvation, “ Salvation Miller” he was. Max Miiller’s eminence asa scholar and writer is well known to you; less generally well understood, perhaps, is the liberalising quality of his thought, which he exercised untiringly during more than half a century. Among Europeans he was pre-eminent for the spirit of sympathy and fairness which he brought to the study and criticism of Hindu religious thought. The Persian pronunciation of the word Upanishad is Oupnekhat. It happened that the Frenchman Anqucetil du Perron, the famous pioneer in the study of the Zoroastrian religion of the Parsis, was living in Indiain 1775. There he became interested in the Persian Oupnekhat, and later on made a Latin translation of Dara Shukho’s version. This was published in Strassburg in two volumes (vol. i. in 1801; vol. ii. in 1802). This translation proved eventful in the West. At that comparatively recent time the Upanishads were yet unknown in Europe. Notwithstanding its double disguise, first the Persian, and next the Latin, Anquetil’s Latin rendering proved to be the medium through which Schopenhauer became acquainted with the thought of the Upanishads. As is well known, Schopenhauer, who is the father of Western pessimism, was powerfully impregnated with their pantheistic, or, more precisely, monistic philosophy. His own system is really based upon conceptions that coincide in one way or another with the more detached teachings of the Upanishads. Schopenhauer used “to have the Oupnekhat lie open upon his table, and was in the habit, before going to bed, of performing his devotions from its pages. His own estimate of the character of the Oupnekhat is preserved to us in the following statement: ‘‘ Next to the original it is the most rewardful reading possible in the world. It has been the solace of my life; it will be the solace of my death.” Schopenhauer himself tells us the reason for his faith in the Upanishads. The fundamental thought of the Upanishads, he says, is what has at all times called forth the scoffing of fools and the unceasing meditation of the wise, namely, the doctrine of unity; the doctrine that all plurality is only apparent; that in all individuals of this world, in whatsoever endless number they present themselves, one after another, and one beside another, there is manifested one and the same true being. Therefore the Upanishads are in his eyes the fruit of the profoundest insight that the world has ever seen; almost superhuman thought, whose authors can scarcely be imagined to have been mere men.</p>
+<p>Schopenhauer unquestionably caught with lynxlike perspicacity, through the murky medium of the Oupnekhat, the spirit of the Upanishads, which are now before us in many editions of their Sanskrit originals. It is what is known in philosophy as monism—the most uncompromising, perfervid monism that the world has ever seen. Nor is his estimate of the religious or philosophical quality of the Upanishads to be brushed aside lightly. Professor Deussen, one of the profoundest living students of Hindu philosophy, himself a trained philosopher, does not fall far behind Schopen- _ hauer when he says that the thought of the Upanishads has not its equal in India nor perhaps anywhere else in the world; that to these thinkers came, if not the most scientific, yet the most intimate and immediate insight into the ultimate mystery of being. This is not far behind Schopenhauer’s estimate; both estimates reflect pretty nearly the position of the Hindus themselves, who regard the Upanishads as divine revelation. With all due respect for these great thinkers, I believe that Sanskrit scholars in general incline to a soberer estimate of the Upanishads. With the Hindu view of revelation we need not quarrel. As to the question whether the Upanishads are inspired, we may safely intrust its decision to the broadening spirit of the conception of inspiration, which at the present time is everywhere in evidence in the world. More to the point is, that the Upanishads contain in fact no system of thought, though they did un- ~ questionably inspire later Hindu systematic philosophy. We are often vexed with their unstable, contradictory, and partly foolish statements. The commanding thought of the Upanishads—monism, or the doctrine of unity precedes the Upanishads in the Rig-Veda; unfortunately we do not know by how many years or centuries. Above all, we cannot and should not forget that underneath Upanishad thought, as underneath all advanced Hindu thought, is found the belief in transmigration of souls, a picturesque notion which to the very end retains the quality of folklore, rather than the quality of philosophy.’ But to the Hindus of the Upanishads<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">29</a></sup> of the Upanishads is literary and historical, We are captivated by the quality of the endeavor more than by the quality of the thing accomplished.</p>
+<p>From the literary side the Upanishads captivate not because they are finished products—they are anything but that—but because they show great power and originality as a kind of rhapsodie philosophic prose poems. From the point of view of the history of human thought, what entitles them to enduring respect is that they show us the human mind engaged in the most plucky and earnest search after truth—and let me add that this search is carried on in the swectest of spirit, without fear of offending established interests, and entirely free from the zealotism that goes with a new intellectual era,</p>
+<p>But the Upanishads do not contain consummation. On the contrary, it is the dear, familiar, earnest human fight, doomed rather to disappointment, which very early Hindus here carry on, to find the secret of the world and the secret of self-conscious man in the hiddenmost folds of their own heart—that is what always holds attention, and that is the endearing quality of these texts. Therefore it is true that, wherever the spirit of the Upanishads has been carried there has sprung up genuine human sympathy, if not final intellectual consent. How this isso I shall hope to show later, at the proper point in the development of the religion of the Veda. But fora good while we shall be occupied with more primitive religious forms, though even through these sounds from time to time, almost in the manner: of a Wagnerian /eztmoftif, the clarion note of the leading Hindu idea.</p>
+<p>LECTURE THE SECOND. The Ilicratic Religion.—The Pantheon of the Veda. Pundamental traits of carly Vedic religion Fale view of the nature of Vedie poetry — ‘The RigeVedie as sacrificial poetry—Difliculty of understandings the riteml ela:</p>
+<p>acter of the Rig-Veda—Poetry addressed to the Goddess</p>
+<p>Dawn—A hymn to the sucrifiee post—The poddess</p>
+<p><em>Scan pages 22–80 of the <a href="https://archive.org/details/in.gov.ignca.13656">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p25-1">
+<p>Called [Skt.] literally, hermitages,””&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Rai Bahadur Lala Baij Nath, B.A., of the North-western Province Judicial Service, and Fellow of the University of Allahabad, in his very interesting little book, Hinduism, Ancient and Modern (Meerut, 1889), p. 9&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>Quoted from New Jdeas in India, by the Rev. Dr, John Morrison (Edinburgh, 1906), p. 33-&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>See the author, American Journal of Philology, xxv., p. 8: F, Hommel in Siteungsberichte der Kiniglich Bihmischen Geseilschaft der Wissenschaften, 1898, Number vi,&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>From this word is derived vaigya, the later name of the third, or agricultural and merchant caste.&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-2">
+<p>Professor E. W. Hopkins, Yournal of the American Oriental Society, vol. xix., pp. 19-28, argues that the majority of the Vedic hymns were composed farther east than the Panjab, in the region of the modern city of Amballa, between the rivers Sarasouti and Ghuggar.&#160;<a class="footnote-backref" href="#fnref:p44-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>That is, has had revealed to him.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>See below, p. 145.&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>Rig-Veda 1.113 in Professor A. A. Macdonell’s translation, in his History of Sanskrit Literature, p. 83. I have taken the liberty of making a few slight alterations.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>See the author in Alymns of the Atharva-Veda (Sacred Books of the EZast, vol. xlii,), pp. 147, 368.&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-2">
+<p>Mandiikya-Kirika, 2. 17. Cf the adage in Petronius, 45: colubra restem non parit, ‘*a serpent does not beget a rope.”&#160;<a class="footnote-backref" href="#fnref:p55-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>Cf. Winternitz, Geschichte der Indischen Litteratur, Part First, p- 155 f-&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>The word gina, again, is derived from the root gai, *‘ sing.”&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-2">
+<p>The Pancavinca Brihmana relates that the poet Kanva was for a good while puzzled to find a nidhana for his séman, until he heard a cat sneeze ask/ Then he took ask for the xidhana of his sdman, ? See A. Hillebrandt, Die Sonnenwendfeste in Alt-Indien, Festschrift fir Konrad Hoffmann, (Erlangen 1889), pp. 22. fand 34/7. of the reprint.&#160;<a class="footnote-backref" href="#fnref:p58-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>Compare on this point Professor Ludwig's remark in Der Rig- Veda, vol, v., p. 8. See the author in the Vienna Oriental Fournal, vol. xvii., p. 162.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>Cf. Caland, Vienna Oriental Yournal, vol. xiv., p. 115 f7.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-2">
+<p>See below, p. 273. *See Caland in the article just cited.&#160;<a class="footnote-backref" href="#fnref:p61-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>thee!</p>
+<p>2. We envelop thee in red tints, unto long life. May this person go unscathed, and be free of yellow colour! 3- The cows whose divinity is Rohinl, they who, moreover, are themselves red [roAénzis]—in their every form and every strength we do envelop thee. 4. Into the parrots, into the ropandhds (thrush) do we put thy jaundice ; into the Adridravas (yellow wagtail) do we put thy yellowness.</p>
+<p>(Atharva-Veda, i. 22.)' "See the author, Hymns of the Atharva-Veda (Sacred Books of the East, vol. xiii.) p. 7. For the very interesting symbolic practices that accompany the recital of this charm against jaundice, see p, 263 #7. of the same work.&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>See the same work, pp. 107 and 252 .ff &#36; For the distinction between Black and White Yajur-Veda see Mac. donell, History of Sanshrit Literature, p. 177.&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>"See Eggeling’s translation of the version of this legend in the Catapatha Brihmana, Sucred Books of the Fast, vol, xii., p, 216 SD. For the story of the flood in general see Usener, Die Sintflutsagen (Bonn, 1899); Andree, Die Flutsagen (Brunswick, T89T); and Winternitz in Mittheilungen der Anthropologischen Geselischaft in Wien, vol. xxxi ( 1g0r), p. 305.&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-2">
+<p>Catapatha Brihmana 4. 1. 5, 1 Br.&#160;<a class="footnote-backref" href="#fnref:p67-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-3">
+<p>See, last, the author in Journal of the American Oriental Society, vol. xx., p. 180,&#160;<a class="footnote-backref" href="#fnref:p67-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>flying forth and settling wherever they liked. At that&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-2">
+<p>Maitriyant Sanhitaé 1. 5. 12.&#160;<a class="footnote-backref" href="#fnref:p69-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-3">
+<p>Maitriyant Sanhita 1. 10, 13, [Skt.] Pischel, Vedische Studien, i., 174 ff.&#160;<a class="footnote-backref" href="#fnref:p69-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>See below, p. 288,&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>Cvetiigvatara Upanishad 6, 22 ; Mundaka Upanishad 3. 2. 6.</p>
+<p>yore</p>
+<p>Lue&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>1See Elphinstone, J/istory of India (edited by Cowell), p. 610; Max Miller, Sacred Books of the East, vol. i., p- cvii-&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>this belief is an axiom. After all, the prime interest 'See below, p 254.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="lecture-the-second.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. LECTURE THE SECOND">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. LECTURE THE SECOND
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
