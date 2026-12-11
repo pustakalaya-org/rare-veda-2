@@ -1,0 +1,1205 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-3072516-text/the-sama-veda.html">
+<link rel="prev" href="the-translator-s-preface.html">
+<link rel="next" href="part-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. THE SA°MA VEDA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-the-sama-veda" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. THE SA°MA VEDA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Translation of the Samhita' of Sa'ma Veda (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sama-beda-sarwmbita.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Sama Beda Sarwmbita’
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-translator-s-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE TRANSLATOR'S PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. THE SA°MA VEDA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-sama-veda.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. THE SA°MA VEDA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-sama-veda" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE SA°MA VEDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PART II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-end.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE END
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-sama-veda" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE SA°MA VEDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-the-sama-veda">Chapter 1: THE SA°MA VEDA<a class="headerlink" href="#chapter-1-the-sama-veda" title="Permanent link">&para;</a></h1>
+<h2 id="11-the-sama-veda">1.1 THE SA°MA VEDA<a class="headerlink" href="#11-the-sama-veda" title="Permanent link">&para;</a></h2>
+<p>PRAPA’THAKA I.</p>
+<p>FIRST DASATI. Ricn I. By Bharadwéja Rishi. Come, O Agni,* to the banquet of him who celebrates thy praise, to forward the offering. Heraldt+ (of the gods), sit down on the sacred grass.</p>
+<p>2. Thou, O Agni, hast been solemnly ordained by the gods to be inviter to all sacrifices performed in the world inhabited by men.</p>
+<p>3. By Medhatitht. We invoke Agni, tthe messenger and herald of the gods, the possessor of all wealth,t that he may prosperously conduct our present sacrifice,</p>
+<p>(From Rig Veda, t Adh, 22 Varga, 1 Rith.)</p>
+<p>4. By Bharadwija, Agni has ever been the slaughterer of our foes. He is the possessor of wealth ;§ he is celebrated in many various songs of praise; he is the shining and resplendent divinity, the object of our invocatory hymns,</p>
+<p>5. By Usand. O Agni, 1 praise thee our beloved guest, || dear to me as a friend; lke a chariot (for celerity), and worthy of being considered the source of wisdom. 6. By Purumidha. O Agni, save thou us, by thy mighty aids, {from every foe, and ftom every man that hates<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">1</a></sup> a * PRAPA’THAKA i.</p>
+<p>7. By Bharadwaja. O Agni, whether I now speak with true intonations or with false, I mean to,praise thee. Come hither, therefore, and grow great by drinking this moon-plant juice.</p>
+<p>8. By Vatsa. O Agni, I Vatsa, captivating thy mind, desire, by my song of praise, thy presence; therefore do thou come to me, even from the highest heavens.</p>
+<p>9. By Bharadwija. O Agni, the Rishi Atharvan churned thee, in the beginning, from the lofty firmament, for the benefit of every offerer of sacrifice.</p>
+<p>10. By Vémadeva. O Agni, destroyer of darkness, come to us for our effectual preservation, and to grant us an audience ; for thou art a divine personage.</p>
+<p>SECOND DASATI.</p>
+<p>I. By Ahi. O divine Agni, these men praise thee, that they may obtain strength. Destroy their foes, together with their diseases.</p>
+<p>2. By Vémadeva. 1* propitiate yout by my praises, who are the messenger of the gods, the possessor of alf wealth, the presenter of the offering, the immortal, the great performer of sacrifice..</p>
+<p>3. In thy immediate presence are ranged thy sacrificedevouring, wealth-bestowing, . offering-produced, everywheregoing sisters.t</p>
+<p>4. By Madhuchhanda. O Agni, dispeller of darkness, day by day do we approach thee with enlightened minds, making: our prostrations.</p>
+<p>(See Rig V. 1 Adh. 1 V.1 RB.)</p>
+<p>5. By Sunahsepha, when ordered to praise Rudra. O (Agni), acquainted with the method of offering up praise,t<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">2</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">3</a></sup></p>
+<p>DASATI Il. * 3 thou knowest* that kind of praise which procures the favour of Rudra, who caries on to perfection every sacrifice performed in the abodes of men.</p>
+<p>(Rig V 2 Adh, 24 V. 10.)</p>
+<p>6. By Medhatithi. Thou art invited to the excellent sacrifice, to drink the“moon-plant juice; therefore, O Agni, come attended by the Maruts.t</p>
+<p>(Rig V. 1 Adh. 36 V. 1 R2)</p>
+<p>7. By Sunahsepah... 1 desire to worship thee, with religious rites, who art like a war-horse and blazest over the sacrifices.f ‘</p>
+<p>(Rig V. 2 Adh. 22 V.1R,)</p>
+<p>8. As Aurva and Bhrigu called on him, so do [ call on the pure Agni, who resides in the ocean.§</p>
+<p>9. Letthe man who lights up Agni perform the ~cere- -mony|| with an attentive mind. I am the man who lights up Agni with darkness-dispelling offerings.</p>
+<p>to. By Vatsa. Now men gage at the surpassing radiance, which in the days of old was united to the waters, and - now shines forth in the firmament,</p>
+<p>THIRD’ DASATI.</p>
+<p>. ‘I long for thee, Agi who growest super-eminently ereat amid sacrifices, that thou mayest strengthen our children. “a</p>
+<p>2. By *Bharadwaja. Agni, by his fierce irradiations, restraing every cannibal foe. Agni gives us wealth equal to ous Aécites,<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">4</a></sup> 4 * PRAPA’THAKA I.</p>
+<p>3. . By Vémadeva. O Agni, thou art great, and in motion all around; confer happiness on the people who desire to perform sacrifices to the gods. And come thou, and take thy seat on the sacred grass.*</p>
+<p>4. By Vasishtha. O divine Agni, preserve us from sin, and also from murder; and consume by thy burning flames every one who celebrates not thy praise..</p>
+<p>x. By Bharadwéja. O divine Agni, yoke thy horses, those excellent horses, that speedily convey thy chariot, and wade i are manifested in all directions.</p>
+<p>6. By Vasishtha. O Agni, lord of the world, and the subject of our invocations, having laid hold of thee all-res- Pe, Lngaares ma ot plendent, and super-eminently heroic, we place thee (in thy sacred recess.),</p>
+<p>7. By Virupa. Agni, as the head of the heavenly hosts, stands pre-eminent, like the hump on a bull’s neck. He, too, is lord of the earth, and refreshes us with the waters of the</p>
+<p>8. By Sunahsepha. Do thou, O Agni, mention among the gods this our gift, and repeat to them this our immortal . hymn of praise.</p>
+<p>(Rig V. 2 Adh, 22 V. 4 R.)</p>
+<p>9. By Gopavana. O Agni, maintainer of our bodily heat, the Rishi Gopavana first brought thee ferth by his songs. Do thou, our purifier, listen to our invocations.™.,</p>
+<p>10, By Vémadeva. The lord of provisions, the wise Agni, forwards the offerings to. the gods, and confers rich rewards on the sacrificer. :.</p>
+<p>11. By Kanwa. The vivifying rays draw forth, into the \~ view of all, the divine Sun, the parentt of wealth.</p>
+<p>emt on,<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">5</a></sup></p>
+<p>DASATI IV. ° 5</p>
+<p>12. By Medhdtithi. Praise Agni the, wise, the divine, whose actions are guided by equity, who bestows gifts in lieu of sacrifice, and who is the destroyer of diseases.</p>
+<p>(Rig V.1 Adh. 23 V.7 R.)</p>
+<p>13—14. By Sindhudwipa and Ambarisha. May the watergoddesses become to us sources of pleasure, in supplying us with water for ablutions ; and of pleasure, by supplying us with water for drinking ; and may they abanduntly rain down happiness on us.</p>
+<p>15. O lord of holy men, whose enlarged mind ‘dost thou now fill with pleasure &gt;—his whose voice is “employed i in praising thee during this moon-plant sacrifice.</p>
+<p>FOURTH DASATI.</p>
+<p>1. By Bharadwéja. We extol in every sacrifice, and in every song of praise, you, the powerful Agni, the immortal, the parent of wealth, and who is dear to us as a friend.</p>
+<p>2. By Bharga. Save us, O Agni, by the first ;* save us by the second ;¢ save us, O lord of provisions, by the songs of the three; save us, O possessor of wealth, by those of the four, (Vedas).</p>
+<p>3. By Trinpani. O Agni, the source of manifold irradiations; O divinity encircled with unsullied splendour, as thou manifestedst thy glory in Bharadw4ja Rishi, so, O _. possessor of riches, our purifier, ever-young, do thou irradiate me..</p>
+<p>4. By Vasishtha. O Agni, who. assumest the form of the sacred oblation, let the wise men be dear to thee, who invoke thee, and come laden with sacriffcial goods, and divide among themselves the vast herds of cows} given by<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">6</a></sup> 6 . PRAPA’THAKA I.</p>
+<p>5. By Bharadwdya, -O divine Agni, thou art the utterer of our praise, the sovereign of men, fiery in thy disposition, and ‘ever watching the Rakshas. O lord of houses, thou art the mighty guardian of the heavens, and lovest the abodes of men.,</p>
+<p>6. By Praskanwa. O immortal Agni, origin of wealth, do thou, this morning, carry aloft thy variegated, darkness. dispelling treasures, for the benefit of the maker of the sacrifice, to the gods, who rise at the early dawn, _ 7. By Trinpani. O thou mine of wealth, thou art possessed of all various glories: along with protection, confer on us riches. Thou, O. Agni, art the forwarder to us of wealth; do thou also remember to give us deep cisterns of water for</p>
+<p>8. By Bharga. O hen thou art truly great in every our sons. place; thou art the preserver, the faithful, the wise. O all. resplendent, all-bounteous ; the learned Brahmans ever take mn "P their abode close by thee. . 9 By Bharga. O Agni, our purifier and our creator, liberally bestow on us, in reputable ways, food-increasing wealth, such as may make us honoured, such as is “desired by many ands attended with the highest fame,</p>
+<p>10. By ‘Saubhari, The inviter of ‘the gods, praised by all men, confers all the wealth any one possesses. The principal dishes of sweet liquid (moon-plant juice) are re. served for Agni; and let these eucharistic songs also be . dedicated to the same divinity,</p>
+<p>FIRTH DASATI,</p>
+<p>1. By Vasishtha. 1 invite, by this act of worship, Agni, the grandson of food,* the beloved, the omniscient who repairs to (the sacrificial hall), the canductor of sacrifices to a ad ‘The geneology is, thus reckoned in th e Bha Be Food makes th -Bahinay, and he the sacred fire, , nist m</p>
+<p>DASATI V. , q fotihate issue; the hetald appointed for the benefit of all the immortals.,</p>
+<p>2: By Bharga: Men cause thee to blaze forth for the benefit of their descendants, and to obtain those primeval waters from which the world has sprung. Thou, full of activity, beatest away the offering and the accompanying praises, and shinest among the gods.</p>
+<p>3. By Saubhari. He; in whose hands the gods have placed all sacred rites, is eminently skilled in discerning the justness of sacred music; therefore let our voices spread abroad the praises of Agni, who has been produced in propitious circumstances, and exalts the institutor of sacrificial tites.</p>
+<p>4. By Manu. During the sacred recitations, and while offering the oblations, I supplicate, in laudatoty verses, to obtain special protection, Agni, the high-priest, the lifter up of the pestal, who sits on the sacred grass; and also the Maruts Brahmanaspati, and the other gods.</p>
+<p>5- By Purumidha. (O my soul), do thou, in songs of ptaise, extol Agni, whose head is surrounded with glory,* that he may protect thee. O.Purumidha, for the attaining. of wealth and the procuring of excellent gifts for your family, extol the famous Agni, who assumes the human form.</p>
+<p>6. Hear, O open-eared Agni, and ye sactifice-receiving divinities that accompany him. Let Mitra and Aryama, along with all the gods who come to our morning ceres monies, sit down on the sacred grass during the sacrifice. 7: By Saubhari. The divine Agni, brought down by Divod&amp;sa, employs himself about mother Earth, with his mighty energy, after the manner of Indra,t and afterwards<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">7</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">8</a></sup> 8 ° BRABATHAKA i. 8. By Medh@tithi. O possessor of all merit, do thot come from the earth, or from the lofty, shining heavens, and ébtaining increase in thy bodily proportions, by my songs, satisfy the desites of our children.</p>
+<p>9. By Vishwémitra. O Agni; when worshipped, thou comest to the sacréd wood and the maternal waters, nor dost thou suffer dissolution when thou disappearest to us, for thou art still present with us. -</p>
+<p>10. By Praskanwa. O Agni, Kanwa Manu first. established thee, the possessor of radiance (in a sacred recess as an object of worship,) to men for ever; then didst thou, oblation-born, all-expansive, whom men worship, display thy radiance. a , SIXTH DASATL i, By Vasishtha. The divine Agni, the conferrer of wealth, longs for your well-filled laddles; therefore pour them out (on the sacred fire) after you have filled them, in order that the god may prosper you.</p>
+<p>2, By Kanwa. Let Brahmanaspati* come, let the sweet-voiced goddéss come, to obtain hero-producing, than-preserving sacrifice in ‘which the peritoneumt is offered; and let the gods bear away for themselves our sactifice:</p>
+<p>3. By Kanwa. Standup on high for our protection, like the divine Sun, (stand) on high to grant us food, when we callin sublime hymns and by out oblation-presenting priests.</p>
+<p>4. By Saudhari.. O possessor of riches, the man, who, to obtain wealth, takes thee from the sacred household recess to place thee in the sacrificial recess, and gives thee offerings, he, O Agni, receives an heroic son, an adept in sacred song; and the supporter of thousands. Bae Agni, as lord of food: the goddess afterwards: mentioned is his wife. + Relative to the word ‘ petitoneum':see the introduction,</p>
+<p>DaS’AT! Vil. iv)</p>
+<p>%. By Kanwa. We pray to thee, the lord paramount of the multitudes whose minds are intent on the perfortnance of sacrifice. (We praise,) in- laudatory hymns, that Agni whom our friends cause to shine forth (in all his splendour).</p>
+<p>6. By Trayukil. This Agni has thé conferring of vital power; he has the conferring of happinéss, producing wealth, and of renowned descendants, and the herds of cows: hé, too, has power to gtart the destruction of our foes. 9. In our sacrifice thou are the householder, thou art the invoker of the gods, thou att the preparer of the oblationf; thou art praised by all, and art possessed of insctutable wisdom; thou servest the gods, and thou askest riches, to confer favours on us.</p>
+<p>8. By Vis'wémitra. We, the men who are thy friends, beg of thee, all-resplendent, to grant us aid,—of thee, the - grandson of the watery element,* possessed of all valuable lsinds of riches, the performer of illustrious actions, the extirpator of our enemies, and void of wrath.T</p>
+<p>SEVENTH DAS’ATI. _ t. By Vémiadéva. Do ye serve with oblations, purify, and place with hymns of praise, in his recess at the altar of offering, the herald of the gods, and the sacrifier’s household lord. Serve that Agni, who receives the offerings, and is worshipped by sacrifice ; (serve) also the household gods:</p>
+<p>2. By Upastuta. Truly wonderful is the method of acting exhibited by the recipient of praise, the ever-young; Fae for he goes not to his mother to be suckled, but as soon as the breastless (wood) has produced him, he instantly lays<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">9</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">10</a></sup> io ° PRAPA’THAKA 1. hold on the offerigg, and all at once arriving at manhood, performs his duty as messenger of the gods.</p>
+<p>3. By Vrikadukta. (O Agni,) cause thy first and principal (lightning-produced) radiance, and thy second radiance (residing in the Sun), along with thy third (earth-born) radiance, to enter into their proper places in our sacred enclosure. Continue to be the all-resplendent, and the beloved of the gods; manifest thyself also in our sacrifice.*</p>
+<p>4. By Xu¢sa. We forward this hymn of praise to thee, who art worthy of all worship, the parent of riches, with a mind as much on the alert as that of the charioteer who urges .on his chariot. For, O Agni, thou art present in this our assembly, as the bestower of good things, and of a heart inclined to sing thy praise. May we never be guilty of extinguishing thee.;</p>
+<p>5. By Bharadwija. Yobea head for themselves, the gods produced Agni, the indefatigable traveller from earth to heaven, who resides in,all mankind, is brought forth in sacrifices, is the all-wise, the all-resplendent, the guest of the gods, our lord. oak Que WR</p>
+<p>6. By Bharadwaja..O Agni, the divine Brahmans obtain (wealth) from thee by their songs, as the winds (obtain) water from the ridges of the clouds. O recipient of praise, with, our eucharistic voices do we come eagerly to thee, as warhorses rushing into the field of battle.</p>
+<p>7. By Vamadéva. Secure the approbation of your own Agni, the lord of sacrifices,f the causer of grief,t the inviter of the gods, the faithful offerer of sacrifice for the two worlds, who existed before the clouds, yet without vitality, and who shines with golden radiance.</p>
+<p>8. By Vasishtha. The radiant lord shines when praised; and his mouth, the receptacle of the offerings of clarified</p>
+<p>SAPS butter, is celebrated by the oblation-presenting sacrifiters. . * Orin the excellent trees that produce thee.<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">11</a></sup></p>
+<p>DAS’ ATI. VHT. . Il This is that Agni who manifests his splendour at the natal place of the coruscatigns of the morning dawn.</p>
+<p>9. By Tris'tras. Agni traverses, by his own mighty power, the two worlds, and when he sends down rain he causes his mighty roarings to extend from the farthest to the nearest extremity of heaven; and, great in might, he grows greater still in the (ethereal) abode of waters.</p>
+<p>10. By Vas’ishtha. O fellow-priests, bring forth by your manual labour from the sacred wood (Arani) the everywhere-diffused Agni, who is borne on the priests’ hands (to his recess), who appears from afar, who is the protector of the sacrificer’s family, and comes to his solemnitins:</p>
+<p>EIGHTH DASATI.</p>
+<p>1, By Budhagarishti. Agni is possessed of all wisdom, and comes with his brilliance to the sacrificers, like a milch-cow in the morning; and then his irradiations proceed aloft to the heavens, like the flocks of maying birds.</p>
+<p>2. By Vatsapriya. The Brahmans lay hold on the mighty Agni, who subdues the earth, who is seized by the priests’ fingers, who though in the company of fools is untainted by folly, the destroyer of the enemies’ cities, and rendered propitious by praises, who is possessed of a most excellent understanding, has green mustachios, and a habitation of his own, and is worshipped with valuable productions.</p>
+<p>3. By Bharadwiéje. Thou, O Agni, like the Sun, hast one lustre, which is white, and another which is red; thou art manifested in the two forms of day and night, and art expanded like the canopy of heaven. © possessor of food, thou preservest the understandings of all men. O nourishing Sun, grant that we may receive prosperity-causing presents<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">12</a></sup> 12 " PRAPA’TUAKA E.</p>
+<p>4. By Vis'wamitra. O Agni, grant to us, the performers “of sacrifice, those supplies, by which many sacred rites can be performed, and cows which remain always profitable, O Agni, may ‘we have sons and grandsons, the fathers of a numerous race, and may thy favourable regards be ever towards us.</p>
+<p>3. By Vutsapriya. The herald of the gods, who is born in all the vigour of manhood, and who knows the heavens, goes to the dwellings of men, and also to the regions of the waters; he gives us riches, he lays hold of the moon-plants and other sacrificial viands, is the destroyer (of darkness), the possessor of wealth, and the protector of the body.</p>
+<p>6. By Vas'ishtha. Agni delights in the priest of excellent qualities, who sings the praise of the shining, life-giving, illustrious god, who is possessed of a most merciful disposition towards man, and worthy of all praise, whose acts are like those of the mighty Indra.</p>
+<p>7. By Vis wamitra. Agni, the producer of wealth, wha is.enclosed in the sacred wood, like a growing foetus in a pregnant woman, is daily praised by watchful attendant priests. -</p>
+<p>8 By S’aya. O Agni, thou slewest the ancient. Yatudhana giants, and the Rakshasds cannot conquer thee. Do thou .slay the malicious fools that rise. against us; but the eaters of flesh are not to be liberated by thee,—they are re.<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">13</a></sup></p>
+<p>DAS’ATL IX. , 13</p>
+<p>NINTH DAS’ATL</p>
+<p>1. By Garga. ,O Agni, to whose going no obstruction can be made, bring us strength-imparting provisions, lead us into the way of acquiring wealth and abundant supplies of food.</p>
+<p>2, By Vimadéva. Ifa man lights up Agni,* and regu. larly presents him offerings, he becomes prosperous, and_ wilt enjoy happiness in'a heavenly mansion.</p>
+<p>3. By Bharadwija. Those large volumes of white ex. panding smoke go up to the heavens ; and thou the purifier, when praised, shinest forth like the Sun, in all thy bright. ness.</p>
+<p>4. By Bharadwija. Thou, O Agni, like a_ friend, _conferrest fame, spreading wide as the world, on thy worshippers. O beholder of all things, as thou suppliest them with nourishment, so do thou supply us.</p>
+<p>5. By Dwaita. Agni, beloved by many, praised by mortals, in whose immortal fire all men cause the offering to blaze, is this morning our guest.</p>
+<p>6. By Vasuyava. O thou, possessed of all various treasures, do thou greatly applaud the invocatory hymns addressed to Agni; for thee riches, thee provisions, ever attend, as the queen, the king.,</p>
+<p>7. By Gopavana. By words, and hymns of praise, uttered with all my might, do I praise thee, Agni, the guest of every sacrificer, greatly beloved by the offerer of sacrificial viands, and who art present at the out-door sacrifice.t</p>
+<p>8. By Puru. Provide abundance of food for the resplendent god Agni, whom, regarding as a friend, mortals place in the eastern receptacle, to celebrate his worship.<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">14</a></sup></p>
+<p>9. By Gopavana. We approach the foe-destroying, ancient, incarnate Agni, who shone forth most illustriously in the form of S’rutavana, the son of Arksha.</p>
+<p>10. By Vdémadéva. Agni, who is produced by the most excellent of all rites, is in an especial manner present, along with the other gods, in that same rite. He, too, is the father of Kas’yapa, the all-faithful, the mother of the human race,* the supreme lawgiver,t the all-wise.</p>
+<p>TENTH DAS’ATI.</p>
+<p>1. By Vémadéva. We take refuge in King Soma, Varuna, Agni, A’ditya, Vishnu, Sirya, Brahma, and Vrihaspati.</p>
+<p>2. By Vémadeva. Those men who conquer the earth ascend to the lofty mansions of the sky from this nether world; even as the descendants of Angiras went up to heaven.</p>
+<p>3. By Vémadéva. We light thee up, O Agni, that thou mayest confer on us great riches. Do thou therefore, O rainer of blessings, applaud Our heaven-and-earth-produced, excellent, sacrificial viands.</p>
+<p>epeaeemeney</p>
+<p>4. By Grttsamada. What my soul utters, Agni lays to heart ; he knows where sacrificial viands are served up. As the ring embraces the wheel, so does Agni all our eucharistic hymns.</p>
+<p>5. By Payw. O Agni, by thy splendour destroy on every side the destructive splendour of our foes, and break down the might and prowess of the giant race of YAtudhana.</p>
+<p>6. By Praskaywa. O Agni, prepare here an excellent sacrifice for the Vasus, the Rudras, the A’dityas, and for the other gods, descendants of Manu, the givers of rain.<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">15</a></sup></p>
+<p>* PRAPA’THAKA IL.</p>
+<p>FIRST DAS’ATI.</p>
+<p>t. By Dirghatania. O Agni, I offer to thee mary oblations. I call on thee, lord of sacrifices: I am thine, as all in the house of 4 great man is his.</p>
+<p>2, By Vis'wémitra. Do ye satisfy the wise Agni, the herald of the gods, and holder up of light for the destruction of darkness, as of old, with many songs of praise.</p>
+<p>3» By Gautama. O Agni, thou art lord of food and cows, and the offspring of Strength.* O thou parent of wealth, bestow on us stores of provisions.t 4. By Vis'wémitra. O Agni, do thou, for the benefit of those who desire the divine favour, offer the oblation to the gods in this solemn sacrifice ; for thou art conspicuous as the offerer of oblations, the inviter to the sacred rites, the re« cipient of praise, and the destroy&amp;r of murderous fiends.</p>
+<p>5. By Tyrita, The seven motherst entreat the wisdom of the sacrificers, for the prosperity of Agni, who is immoveable, and knows the place of riches.</p>
+<p>6. By Trimati. May we rest daily under the influence of Agni’s blessing, and may the wise Aditi§ come to our protection ; ‘may she, the bestower of bliss, confer on us happiness, and destroy the murderers of our children.</p>
+<p>7. By Vis'wamanas. Praise the all-expanded sacrifice, to him who is the parent of wealth, distinguised by hig wandering smoke, and possessed of irresistible radiance.</p>
+<p>8. By Vis'wamanas. The enemy cannot prevail against the wisdom of the man who gives to Agni,—the man who<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">16</a></sup> iG PRAPA’THAKA Ii.</p>
+<p>g. By Rigiswana. O Agni, lord of holy men; remove far from us that repulsive, thi¢vish, abominable foe, and make us the possessors of heaven. ‘</p>
+<p>1o. By Vis'wamanas. O heroi¢ Agni, lord of men, threugh the hearing of my new song of praise, Burn up, with thy fervid heat, the deceitful Rakshasds.</p>
+<p>SECOND DAS'ATI.</p>
+<p>1. By Sdwbhari. O ye who come to utter praises, laud Agni, the bountiful giver, the bestower of watet,* the mighty, Who is encircled with shining radiance.</p>
+<p>2. By Saubhari. O Agni, thou presetvest thy friends by the. production of food, and they are saved by thy aids and by heroic descendants.</p>
+<p>3, By Saudhkari. (O my soul), ptaise him whom, like dose the Sun, the gods have appointed to be the giver of gifts, and the fleet messenger, who presents the offerings to the gods..</p>
+<p>4. By Saubhari, Let not Agni, the possessor of wealth, the recipient of many praises, the messenger and welcome inviter of the gods, and the ptosperer of the Sactilice, be angry with us or our guests.</p>
+<p>“RSs</p>
+<p>3. By Saudhari. O ‘possessof of all valuable things, lef Agni, appointed to be the inviter of the gods, be propitious to us, and let our offeting be prosperous, our splendid sacrificial rites ptospefous, and our hymns of praise prospe fous..</p>
+<p>6. By Saudhari. We pray to thee, the offerer of sacrifice, the bestower of gifts, the inviter of the gods, the immortal, that thou wouldest prosper this sacrifice.</p>
+<p>7. By Saushari. Bring such food, O Agni, as shall, in the sacrificial hall, subdue the cannibal Rakshasds, and the rage of malicious men.<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">17</a></sup></p>
+<p>DAS’ATI If. iy</p>
+<p>8. By Vis'wamanas. Agni, the lord af men, the graceful, who is propitious tothe descendant of aman, such as 1 am, will surely, without fail, slay all the RAkshasas.</p>
+<p>[Here end the praises of Agni.]</p>
+<p>THIRD DAS’ATIL i. By Bharadwdja. While the moon-plant sacrifice is in progress, do thou, O my seul, in union with the other (chanters), sing the happiness of Indra, worshipped by multitudes, the bestower of gifts, with the eagerness with which the husbandman extols the happy condition of a powerful bull.</p>
+<p>2. By S’rutakaksha. O Indra, performer of a hundred sacrifices, most resplendent (divinity), who rejuicest in the hymns of the celebrators of thy praise, do thou gladden them with a joy similar to thy own.</p>
+<p>3. By Haryata. O my voige, do thou celebrate the cloud-shaped divinity, both whose ears are adorned with golden pendants; and the earth which furnishes water for our sacrifice.</p>
+<p>4. By S’rutakaksha. O sons of S'rutakakgha, celebrate the praises of the gods, with all your soul, for the obtaining of horses; with all your soul, for the obtaining of cows; and with all your soul, to obtain a place in the heaven of Indra.</p>
+<p>5. By Srutakaksha. We present sacred viands to that Indra, who is the slaughterer of Vritra. May he, like a ball, become to us the rainer down of water,* 6. By Dévajdmya. O Indra, sender of rain, thou over comest, by thy own internal strength, and by the aid of foreign powers, and by thy all-subduing patience: thou, too,<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">18</a></sup> 18 ° prapa’THAKA Ii.</p>
+<p>can a eR 7. By Goshikta and Sukti. Our sacrifice magnifies Indra, who whirls round the earth,* and who causes thunder in the heavens.</p>
+<p>8. By Goshikta and Sikti. O Indra, as thou art lord of wealth, so may I become its sole monarch; and may the chanter at my solemnities become the possessor of herds of cows.</p>
+<p>9. By Médhdtithi. O performers of the moon-plant sacrifice, do ye, with all your might, advance the praise of the joyful Indra, and the moon-plant sacrifice of the all-prosperous hero.</p>
+<p>10. By Médh4tithi. O possessor of wealth, drink of this moon-plant juice, and eat to satisfaction of the sacrificial viands. O void of fear, we eat to please thee.</p>
+<p>FOURTH DAS’ATI.</p>
+<p>1. By Sukaksha. O Sun, thou presentest thyself to Indra, famed for his richés, the sender down of rain, the prosperer of the rites of men, the foe-destroyer.</p>
+<p>2. By Sukaksha. O slayer of Vritra, thou art the forwarder (to thy heavens) of whatever may be produced to-day (in our sacrifice) ; for, O Indra, all this world is under thy control.</p>
+<p>3. By Bhavadwéja. That youthful Indra, who conducted far and near, under his secure guidance, Turvas’a and Yadu, is our friend.</p>
+<p>4. By Sukaksha. O Indra, thou, who art the leader and conductor of great expeditions, let not our foes advance upon us, but grant that by thy aid we may gain the victory over them. , 5: By Madhuchhanda. O Indra, bring for our protection wealth worthy of our acceptance, such that by its means we<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">19</a></sup></p>
+<p>DAS’ATI V. . 19 may completely conquer our foes, wealth ever enduring and ever increasing. ..</p>
+<p>6. By Madhuchhanda. In every great battle, and in every lesser conflict, we invoke the thunder-bolt-holding Indra to be our ally in contending with our foes.</p>
+<p>7. By Trtsoka. Indra drank the moon-plant juice of Kadru (the wife of Kas’yapa: in the full assembly, and there do ye magnify the might of Indra.</p>
+<p>8. By Vas'tshtha. O Indra, dispenser of rain, and possessor of wealth, we, the aspirants after thy favour, especially praise thee. Do thou acknowledge this our sacrifice.</p>
+<p>g. By Trts’oka. (Happy are) those who kindle up Agui, and at the same time spread the secred grass, and of whom Indra, ever-young, is the friend.</p>
+<p>10. By Sas’oka. Cleave asunder all who hate us and oppress us, slay those who oppose us in war; and, © possessor of wealth, bring with thee the object of our desire.</p>
+<p>FIFTH DAS’ATI.</p>
+<p>1. By Aanwa. Even here the smack of the whip they hold in their hands is heard, as well as the noise of their variegated chariots as they rattle along.</p>
+<p>2. By Tris’oka. O Indra, drinker of the moon-plant juice, these thy friends (the attendant priests) look on thae, with the affection that the cattle-feeder looks on his cattle.</p>
+<p>3. By Vatsa. All the sacrificers employ th-.aselves in appeasing Indra, and do homage to him as the rivers do to the sea.</p>
+<p>4. By Kusidina. We entreat the gods, the senders down of rain, to render us their all-powerful protection for our preservation.</p>
+<p>5. By Médhétitht. O (lord of food) Brahmanaspati, do thou for me, the chanter at the moon-plant banquet, as thou didst for Kakshivan, the son of Us'’ija. 20 PRAPA’THAKA It.</p>
+<p>6. By Sukaksha. Let the slayer of Vritra convey know. ledge to my -mind; and the possessor of many excellent qualities, the powerful Indra, hear me.</p>
+<p>7. By Sukaksha. O divine Savita,* provide for us abun ° dant wealth, along with a numerous progeny; and keep the causer of death’s fatal dream far from us.</p>
+<p>8. By Pragétha. Wherever he who is the sender of rain, ever-young, all-embracing, unsubdued, takes up his abode, there the officiating priest performs his service.</p>
+<p>g. By Vatsa. In the region of the conglomerated _ clouds, and where the many waters meet, the wise Indra was produced by Intellect...</p>
+<p>to. By /rimirt. Do ye praise with your voices (Indra), king of men, who is worthy of all praise, the subduer of heroes, and the bestower of gifts.</p>
+<p>SIXTH DAS’ATI.</p>
+<p>1. By S’rutakaksha. Indra, whose featurest have a divine gracefulness, has ever"been in the habit of partaking of the strengthening sacrificial viands offered up by me, and of drinking the moon-plant juice, along with the barley-bree.</p>
+<p>2. By Médhdtitht. O possessor of immense richés, these our voices, ever uttering thy praises, delight thee, as the voices of the milch-cows delight the herd of calves. ee ns</p>
+<p>3. By Gautama. Doubtless, at the going down of the Sun, the rays of light reverently bend themselves towards the upper world, the region of the moon.§</p>
+<p>4. By Bharadwdja. Wherever Indra, the dispenser of copious showers of rain, goes, he brings along with him ee A oa ie abundance of water, and in doing so he is joined by (the Sun in the character of) Pusha (the nourisher).<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">20</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">21</a></sup></p>
+<p>DAS'ATI Vii. °* ay</p>
+<p>5. By Yudtadakshnd. The mother of the wealth-possessing, chariot-loving Maruts,* herself desirous of fame, and united to her sons, whom she brings forth from their residence, sends us down rain.</p>
+<p>6. By Sukaksha. Come, O lord of the joy-inspiring juice, to our moon-plant banquet, along with thy horses named Harf. Come, with the horses Harf, to our moon-plant banquet.</p>
+<p>7. By Sukaksha. Prepare pleasant offerings, such as magnify Indra, at this sacrifice. Get ready also the defectatoning offering,t with all your might.</p>
+<p>8. By Vatsa. I have embraced the wisdom derived from my truth-regarding father (Kanwa), and, like the Sun, I have become the beholder of all things.</p>
+<p>9. By S’unahsépha. Let our praises, the procurers of wealth, and of stores of provisions, rest in the ever-joyful Indra ; for we desire by means of these to obtain renown.</p>
+<p>10. By Vamadéva. Soma and Pusha both know all the "blissful abodes, and they are appointed to convey to the gods the offering of the sacrificer and his wife.</p>
+<p>SEVENTH DAS’ATI.</p>
+<p>1, By S'rutakaksha. Drink yet of the prepared moon-plant juice, and extol Indra the all-subduing,§ the performer of a hundred sacrifices, || and the bestower of gifts on men.</p>
+<p>2. By Vas’ishtha. Celebrate, my friends, the juice that inspires delight into Indra, who drives the golden-coloured** horses, the drinker of the moon-plant juice. * Winds. t #2. The defects of this sacrifice,<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">22</a></sup> 22 ° PRAPA’THAKA IL</p>
+<p>3. By Médh&amp;tithi. We, the descendants of Kanwa, thy friends, the performers of sacrifice, anxious to worship thee, celebrate thee, O Indra, in sacred hymns.</p>
+<p>4. By S’rutakaksha. Let our voices praise the moon-plant juice offered to the joyful Indra, and let our sacrificing priests worship the god Soma.*</p>
+<p>5. By Jrtsn1. O Indra, this moon-plant juice has been purified for thee, and placed on the sacrificial grass: come quickly, and drink of it. 6. By Madhuchhanda. We call on thee, the performer of meritorious acts, day by day, as men call on the cow to the milking.</p>
+<p>7. By S’oka, O dispenser of rain, I am preparing moon-plant juice for thee to drink in this moon-plant sacrifice. Partake of it, and enjoy the delight (it inspires).</p>
+<p>8. By Kusidima. O Indra, the moon-plant juice has been expressed for thee, in many spoons, and by many expressers. Drink of it, for thou art lord of all..</p>
+<p>9. By S’unahsépha. O my friends, we call for protection, in every time of war,t on Indra, superior in might ; on him we call in every engagement.} to. By Madhuchhanda. O my friends, offerers of praise, sit down without delay, and sing to the honour of wore emai eee Indra.</p>
+<p>EIGHTH DAS’ATI.</p>
+<p>1. By Vis’wémitra. O lord of wealth, worthy of all praise, drink of this moon-plant juice, prepared by the might (inherent in the sacrificers).</p>
+<p>2. By Madhuchhanda. Indra is celebrated as mighty from the times of old, therefore let might be ascribed to us by the holder of. the thunderbolt; for his strength is<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">23</a></sup></p>
+<p>DASATI IX. 23 3, By Kusidina. O Indra, having laid,hold of the vessel with thy mighty right hand, drink our renowned sparkling moon-plant juice, truly worthy of thy acceptance. 4. By Priyamédhas. 1 celebrate with my voice, as far as my knowledge permits, Indra, the lord of the moon-plant banquet, the son of truth,* the lord of holy men.</p>
+<p>8. By Vémadéva. Let him, who is possessed of manifold excellences, who is always increasing, and our friend, be with us for our protection, by greatly forwarding the present sacrifice. 6. By S’rutakaksha. (O my soul), thou approachest, for thy protection, the ever-victorious Indra, extolled by the voices of all. 7. By Médhatithi. 1 beg wealth of Indra, the lord of the sacred assembly, the distinguished, the beloved, the graceful, who remains near (the sacrificer).</p>
+<p>8. By Vémadéva. Wherever, under the lofty heavens, thy goings may be, and in whatever paths like a fleet horse thou performest thy movements, there let our earth-born praises reach thy ear.</p>
+<p>g. By Sukaksha. O Indra, performer of many meritorious acts,t bring to us stores of excellent meat and drink; for it is by this means that thou conferrest happiness on us.</p>
+<p>10. By Pitakaksha or Sukaksha. Here is placed the juice of pressed moon-plants ; let the Maruts drink of it, and and let the twin sons of As’wini join in quaffing the royal beverage. [End of the laudatory hymns addressed to various atvinities.]</p>
+<p>NINTH DAS’ATI.</p>
+<p>1. By Devaja. Our praises, moving towards Indra, go and reside in him, and beg of him superior might.<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">24</a></sup></p>
+<p>2. By Godhae O ye gods, we slaughter no victim, we use no sacrificial stake, we worship by the repetition of sacred verses.</p>
+<p>3. By Vémadéva, 1 am now come, while the night is but departing O offerer of praise, sing loudly and well. O thou, who walkest within the sacred enclosure, praise the (generative) god Sarita.</p>
+<p>4. By Praskaywa. The matchless, lovely dawn has but just come to take up her abode in the heavens. I praise you, twin sons of As’wini, with all my might.</p>
+<p>5. By Gotama. The invincible Indra slew ninety times wine of his foes with the bones obtained from the Rishi, Dadhicha’s head.*</p>
+<p>6. By Madhuchhanda. Come, O Indra, delight in our food, along with our preparations of moon-plant juice ; for thou art the mighty one that excellest in strength.</p>
+<p>7. By Vémadéva. O Indra, slayer of our enemies, come to our sacred enclosure. O mighty god, come with all-prevailing aids.</p>
+<p>8. By Vatsa. His might, whereby he encircles heaven and earth, as the skin does the body, appears in all its splendour.</p>
+<p>9. By S’unahsépha. Thou approachest the sacrifice with the eagerness the male pigeon does his mate: let then these prayers of mine enter thine ear.</p>
+<p>10. By Ullovatayana. Let him come as our medicine, and the conferrer of happiness, and the inspirer of vigour into our breasts; and let him prolong our lives.</p>
+<p>YENTH DAS’ATL<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">25</a></sup><sup id="fnref:p38-2"><a class="footnote-ref" href="#fn:p38-2">26</a></sup></p>
+<p>pas’art 4, 25</p>
+<p>2. By Matsa. ifluenced by the desire of cows, of ‘horses, and of chafiots, we praise thee as aforetime; for ‘thoi art worthy to be raised by all offerers of sacrifice.</p>
+<p>3. Vitsa. These hymns of praise (are being sung) for ‘thee, where they prepare the clarified butter and the mingled ¥noon-plant juice.</p>
+<p>4. By Sukaksha. Yn this sacred con-pirocuriig cere- ‘mony, O subdier of hosts, and recipient of the praise of ‘crowds of worshippers, we adore thee; for thou art present ‘in every moon-plant sacrifice.</p>
+<p>5. By Madhuchhanda. Let Saraswati, who is our purifier, and by the sacrificial viands the supporter of ‘strength, ‘and the protectress of sacred fites, set her affec- ‘tions on Our sacrifice. 6: By Vémadéva. Who is there that will satisfy Indra With the rites termed Nahdsha?* I will join such a one in ‘offering the mdon-plant juice to the god: at the sanie time Jet Ira heap wealth upon us.”</p>
+<p>7. By /rimi. O Indra, céme to the banquet of the ‘sweet-flavoured expressed modn-plant juice, which is here ‘set on the sacred grass in the niidét of the holy assembly.</p>
+<p>8. By Satyadhriti. Let me have all the glorious irresistible aids of thé mighty trio, Mitra, Aryania, and Varuna.</p>
+<p>9. By Vatia. O Indra, possessor of unbounded wealth, the subduer’of foes, the lord of Horses, niay we ever continue td Be the celebrators of the praise of such a one as thou art.</p>
+<p>FIRST DAS'ATI.</p>
+<p>t. By Pragatha. Let these moon-plants fill thee with delight, O holder. of the thunderbolt; do thou procure for<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">27</a></sup> us wealth, and at the same tinie kill outright all who hate the Brahmans.</p>
+<p>2. By Vis'wamii¥a. O Indta, recipient of praise, save us; and since thou aft a partaker of our sttedms of pleasant moon-plant juice, and all our provisions are thy gift; (come to our solemnities).</p>
+<p>3. By Vamadéva (addressed to his sons and grandsons). Your Indra is the unceasing operative agent ;* he is tke a constant attendant, a beneficent divinity, worthy of the election of all, ever victorious, the supreme lord.</p>
+<p>4. By S’rutakaksha. O Indra, let the moon-plant juice flow into thee, as the rivers flow into the sea, since thete is no god that surpasses thee.</p>
+<p>5. By Madhuchhanda: The (Sama Véda) singers with loud songs celebrate Indra; the (Rig Véda) chanters by their sacred verses celebrate Indra; and (the Yajur Véda priests celebrate) Indra with their voices.</p>
+<p>6. By Sukaksha. May Indra, along with food, give us the treasure of an illustrious and tatented progeny; and may he, the fleet divinity, confer upon us horses.</p>
+<p>7. By Gritsamada. Indra quickly dispels the great fear with which I am seized ; for he is unchangeable, and the observer of the. actions of men..</p>
+<p>8. By Sanyu. O recipient of praise, our voices ever encircle thee in every moon-plant sacrifice, as milch-cows' do their calves. a,</p>
+<p>9. By Bharaddwéja. O'Indra, to obtain’ thy friendship’ and our own’ comfort, we call on thee to come quickly, along. with Pusha (the Sun), for the reception’ of our sacrificial viands.</p>
+<p>10. By Vémadéva.. ©' Indra, there is no god thy superior, none more powerful than thou art; nor, indeed; O slayer of Vritra, is there one that can be put on-a level: with thee.<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">28</a></sup></p>
+<p>DAS’ATI IL. 27</p>
+<p>SECOND DAS’ATI. ° acer</p>
+<p>1. By Viripa. i heartily praise thee, the destroyer of the men who hate us, and the unfailing procurer of food and cows.</p>
+<p>2. By Madhuchhanda. O Indra, let the praises, suited to please, which I have presented, reach thee, the sender down of rain, and lord of all.</p>
+<p>3. By Vatsa. It is the man of good morals, and who is without malice, that the Maruts, Aryamaé and Mitra protect. ;,</p>
+<p>4. By Tris'oka. O Indra, wherever, whether in some strong chest or in some hill or well,* treasure worthy of regard is laid up, thence do thou bring it to us.</p>
+<p>5. By Sukaksha. I come to thee, desiring thee to bestow on me great wealth, thou renowned slayer of Vritra, more powerful than any of the race of heroes.</p>
+<p>5. By Vémadéva. O Indra, we come to thee with stores of sacrificial viands prepared for thee. O brave S’akra, in our most solemn sacrifice, we come with stores of vian ds for such a one as thou art.</p>
+<p>7. By Vis’'wamitra. O Indra, this morning accept our sacrifice, accompanied with rice, curds, sweet cakes,t and praises.</p>
+<p>8. O Indra, thou didst with the spray of water cut off the head of the Daitya Namuchi, when thou slewest the rest in the field of battle.</p>
+<p>9. By Vimadéva. O Indra, these moon-plants, worthy of being subjected to pressure, are pressed for thee. O possessor of immense riches, do thou satisfy thyself with them. 4a<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">29</a></sup></p>
+<p>10. By Vémagéva. O,Indra, possessed: of: resplendent, wealth, these. pfessed moon-plants are placed for thee on, the regularly spread sacred grass :. do thou, confer happiness, - on the celebrators of thy praise,</p>
+<p>_ THIRD DAS’ATI.</p>
+<p>1. By S’unalsépia.. We, thy worshippers,* are anxigus to drench thee, Indra, the performer of a hundred sacrifices, the lavish bestower of gifts, with, our moon-plant, juice, as ee a ete men do the road, to the. well.t.</p>
+<p>2. By S’rutakaksha. O, Indra, come from, heaven, into, gur presence with all thy speed, bringing food consisting of, viands of a thousand different kinds.</p>
+<p>3. By Zris’okg. The piercer of the clouds,t the moment, he was born, seizing an, arrow, said, to his mother, Who are the men of violence, and who, the heroes that, possess. renown ? 5. By Médhatichii We call on, thee, the much-eylogized, and long-armed Indra, for at¢,—on thee, the slayer of,. Vyitra, for protection.,</p>
+<p>5. By. Saungka. Let Varuna, and, the sage Mitra, and. Aryama, with the other, gods, take delight in ys, and lead us, ‘in the straight road.</p>
+<p>6. By. Vrismétithi. The goddess, Aurora, iu the, form, of: the dawn, comes from. the. distant regions. of the.moon, to this nether. world, and diffuses her splendour al] around.</p>
+<p>7. By Vis'wémitra. O Mitra and Varuna, performers of meritorious acts, do ye, with, showers, irrigate the pasturelands, and refresh with waters the two worlds.<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">30</a></sup></p>
+<p>DAS'ATE IVY. . 24,</p>
+<p>8. By Mranyasthipa. The. sons (of Prishni the Maruts) send forth their voices and the showers from, on high, at the. time of our sacrifice; and desirous of our oblations, they. thus act with the greatest readiness, that they may obtain a welcome reception.</p>
+<p>g. By Médhdtithz. Vishnu traversed the world, taking. but three steps, and coyered with his, foot this terrestrial, world.*</p>
+<p>FOURTH DaS’aTI.</p>
+<p>1. By Médhétithi. Come hither, O. Indra, to, me, the. preparer of the excellent moon-plant juice, with the readiness, thou goest to the other pressers of the plant: drink the. moon-plant juice we offer thee.</p>
+<p>2. Vémadévg, Why is the praise of him who is of surpassing wisdom, and the mighty god, celebrated by us? Fhat it may be the means of i incyeasing his glory.</p>
+<p>3. By Médhétithi. The possessor of wealth will not listen to his praise sung by a man who, speaks with an indistinct voice, neither will he listen to a murmuring chant, but to, hymns distinctly sung.</p>
+<p>4. By Vémadéva. Indra is greatly celebrated in our. eucharistic hymns ; he ig the giver. of food, the lord of provisions, the possessor of the horseg named Harf, and the lover of prepared moon-plant juice.</p>
+<p>5. By S*rutakaksha. Come into our presence, to partake. of the moon-plant juice and other viands. Do not get angry: with us, (but bear with us,) as an elderly man does with a, young wife. 6. By Sumitra, O possessor of wealth, when, i is it that praise offered’ to thee, the lover. of glory, is received in the manner that water is taken up by the water-course? It is<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">31</a></sup> 80 , PRAPA’THAKA Ill. when we perform* our long sacrifice for the obtaining of yain.</p>
+<p>7. By Méghétithi. Come and drink, throughout all the seasons, the moon-plant juice from the Brahmanas’ golden bowl; for thy friendship prevents the shedding of our blood.</p>
+<p>8. By Médhétithi. O Indra, recipient of praise, we are: the persons wha extal thee. O drinker of the moon-plant juice, da thou satisfy us with good things,</p>
+<p>9. By Vamadéva. O Indra, inform us in what sacrifice thou bestowest wealth. O ever-victorioys and most awful lord, do thou implant strength in our bodies.</p>
+<p>10. By S'rutakaksha. O Indra, thou art to be worshipped, because thou lovest the offerer, art courageous, and immoveable, and also begause thy heart delights in divine worship.</p>
+<p>[End of the first half of the Invecation.</p>
+<p>FIFTH DAS’ATI.</p>
+<p>1. By Vas'ishtha, O heroic Indra, we praise thee, who. art the Sun* of this world, the lard of all things animate and inanimate, with the feeling newly calyed cows (low for their calves).,</p>
+<p>2, By Sanyu. QO Indra, .we, the singers of thy praise, ewes eee invite thee that we may obtain wealth and food; and we, the test of the priests, call on thee, the protector of holy: men, to destroy our enemies, and give us supplies of rain. from the clouds,</p>
+<p>3. By Vémadéva. 1 praise thee, Indra, the giver of riches; for thou art skilled in all science, liberal to those who sing thy praise, and the possessor of vast riches which thou bestowest in a thousand ways.<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">32</a></sup></p>
+<p>Dasati ¥. , 44</p>
+<p>4. By Nandhasd. We titter praise in the hall of oblation to thee, the supremie lord; who art the* destroyer of Gur foes, the subduer of the hosts of our enémies, who eatest the wealth:conferring sacrificial food with the eagerness that the milch-cow lows fot her calf:</p>
+<p>5: By Kéleya. I atid my assistant piiests, who sing With loud voices during the pressed moort-planht banquet, call for protectidn 6n Indrd, the acquirer of wealth by his Own inherent merit, with the edgéfness the wartiot in battle shouts against his opponent.</p>
+<p>6. By Vas'ishtha. The Supréfne Artist 18 willing to give us food along with exalted wisdomi;* therefore do I with my voice glorify that Indta, who is adored by crowds of worshippers; as the carpentef brighteris the beduteows wood by planing: )</p>
+<p>7. By Médhétithi. O Indra, drink of our savoury mixed thoon-plant juice, satisfy thyself with it, and listén to us in the joyous; prospering, sactificial assembly, and let thy wisdom aid in preserving us. °</p>
+<p>8. By Bharga. Do thou come td me; the possessor of wisdom, get a¢quainted with my wealth, rain down blessings’ -ofi the lovers of cows and the lovets of hofses:</p>
+<p>9. By Vas'ishtha. I; Vas'ishtha,t do net know your ifiovemeiits; nevertheless let the lovely Maruts drink at our moon-plant banquet to-day along with all the gods.</p>
+<p>10. By Pragéthd. Do not celebrate any other god, O my friends: do not destroy yourselves. Praise Indra, the givet of rain, again and again, in the moon-plant sacrifice, aiid éelebiate him in sacred hymns.<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">33</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">34</a></sup> 32 _ - BRAPA’THAKA II,</p>
+<p>\~ SIXTH DAS/ATI..</p>
+<p>t. By Puruhanman. No foe can By any act slay the ‘offerer of oblations, who by sacrifices makes a friend of Indra, who ever Advance’ his worshippers, is the slayer of every ‘enemy, the mighty, the invincible, 4nd, through innate ‘strength, ever victorious.</p>
+<p>2. By Pragttha. We ‘Braise Indra, the wealthy, thé possessor of immense riches; who obliterated the fissure in the Vajra,* ever piesent in sactifices, when it had been in: juréd by strokes with collar-bones; and again perfectly united it after it had been broken.</p>
+<p>3. By Pragdtha. O flowing-haired fiidra, let thy hui- ‘dreds and thousands of sacrificial-fodd-loving horses be yoked t6 the golden chariot, ard bring thee td the nidon-plaiit ‘banquet. _ Lo _4 By ViS'wamitra. Come, O Indra, with thy sdioroiésly ‘heighing horses, whose hair ig marked like peacocks’ féAthers.t Let no one, fowler-like; dare td} entangle thee and prevent thy coming; or, should any one venture to do so, march Sgainst him with thy bow, and hdrour us with thy presence:</p>
+<p>5. By Gautama. O all-powerful, thou art the god that renders a man truly illustrious. Posgessor of wedlth, there is no one besides thee that tan confer happiness: Indta, I will speak abroad thy praises.</p>
+<p>6. By Puruniidha. Thou, O Indra, art the possessot of foud'st thou art the Superintérdent of the purification of moon-plant juice, the lord of bédily strength; thoujsingle and alone, slayest thy intimidated foes by the maty-forit;<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">35</a></sup></p>
+<p>DAS’ATI VII. 43</p>
+<p>3. We invite Indra to come to the feast of the gods,— Indra, who is ever’ ready to proceed to the sacrifice. We invoke Indra, of moon-plant juice-quaffing renown, to stand by us in the battle,—Indra, to givé us wealth.</p>
+<p>8. By Médhétithi: O possessor of untold riches, Ict the soiigs of praise in which my friends extol thee meet with acceptance; and do ye who cover up the consecrated viands, my all-glorious learned priests, sing the praises of Indra in eucharistic hymns.</p>
+<p>9. By Médhdtithz. Truly our sweetest and miost melodious notes of praisé shall ascend to thee with the celerity of ever-conquering, tréasure-bearing, safe-conveying, swift-flying chariots.</p>
+<p>10. By Aédhdtithi. As the light-coloured (stag),* having quitted the desert, approaches the water pools when thirsty, so do thou come at the time of our banquet, and drink with our wise Hen.</p>
+<p>SEVENTH Das’att.</p>
+<p>i. By Bharga. Furnish us with wealth and all kind of protection ; for, O hero, we worship thee, who, like a wealthy man, art the provider of food and the possessor of riches.</p>
+<p>2. By #itw. O Indra, bring those provisions they possess from all the wealthy Asurs. O possessor of riches, nourish with them me; the singer df thy praise, and all those who sit on thy regularly disposed sacrificial grass.</p>
+<p>3. By Fanadagnt. Sing ye to the resplendent ones, Mitra, Aryam&amp; (Indra), the conferrer of riches in reward of sacrifice; and Varuna, an adoratory, laudatory, melodious, and eucharistic song. 4: By Médhétithi. O Indra, the preparers of the sacrifice, our mighty united band of pathetic singers, unite<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">36</a></sup> 34 PRAPA’THAKA Ili. their voices, itiviting thee to the early banquet, accompanied with hymns of praise, and celebrate thee, the god of remote ages.</p>
+<p>5. By Purumédhas. O etherial priests, do ye extol my sacrificial food to the mighty Indra, who is the slayer of Vritra, the performer of a hundred sacrifices, and is ever now ready to strike our cloud-shaped foe with his hostslaughtering thunderbolt.</p>
+<p>6. Médhétithi. O etherial priests, do ye celebrate the praises of the mighty Indra, chief among the’ slayers of our foes, by whom light was produced, the maintainer of sacred rites; who, in union with the god Soma, truly acts the part of a divinity, and who is ever alive to the interests of his ’ worshippers.</p>
+<p>7. Sékti (addresses Indra). O Indra, do thou, enter. taining for us the affection a father does for his son, bring for us wisdom: do thou,ethe object of worship to adoring multitudes, grant in this sacrificial assembly of the gods, that we, the possessors of tiatural life, may obtain divine illumi- _ tation.</p>
+<p>8. By bh. Do not, O Indra, cast us off; thou art the only source of our delight, and of that of the thousands of animated beings; thou art our protector; thy favour we must obtain. Do not, O Indra, cast us off. 9. By Médhétithi. O slayer of our foes, we, the performers of the moon-plant sacrifice, who take our seats on the sacrificial grass along with the sacrifice- consecrating priests, who sing thy praises, encircle thee all around, as the waters do the continental shores.</p>
+<p>10. By Sanyu. O Indra, bring along with thee whatsoever power and wealth is to be found among the descendants of Nahusha,* and other beings, and whatever may be<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">37</a></sup></p>
+<p>DAS’ATI VIL. 35 in the five divisions of the earth; and, at the same time, confer on us all bodily strength. ’</p>
+<p>EIGHTH DAS’ATI.</p>
+<p>1. By Médhdtithi. Thou, O rainer of blessings, art in truth, whilst our protector, the universal perambulator. O awful god, pourer down of rain, thy voice is heard in ‘the most distant regions, while thy fame is spread abroad in our vicinity, in this lower world..</p>
+<p>2. By Rebdhas. Sine, O foe-destroying Indra, always accompanied by thy long-saned horses, thou art omnipotent in the far-distant regions of heaven as well as in the nether sky, the performer of the moon-plant sacrifice continues paying his devotions to thee in hymns of praise.</p>
+<p>3. By Vatsa. Extol, with loud voices and feelings corresponding to your words, in the midst of the pleasant banquet of sacred food, the name of Indra, the all-wise hero, the renowned and all-powerful god.</p>
+<p>4. By Sanyu. O Indra, grant me, for my well-being, an abode composed of the three elements,* and the three destinations,t and magnificence like that enjoyed by the wealthy; and scatter not such things away from us by thy thunderbolts.</p>
+<p>3. By Trimédhas. As the rays of light proceed from the Sun as their centre, so are Indra’s watery treasures distributed abroad by his mighty power for the benefit of previously subsisting and incipient existences; therefore, as we offer a portion (of sacred food) to the manes of our fathers, so do we offer a portion to him.</p>
+<p>6. By Puruhanmdn. O ever-enduring soul, the man who does not give cannot receive food; hut the bountiful<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">38</a></sup> man drives his well-matched chariot-horses like Indra, who drives his golden-cdloured* steeds.</p>
+<p>q. By Trimédhas and Purumédhas. Put on, as your ornament, in every field of battle, the adorable Indra; and do, thou, O slaughterer of our foes, ever victorious, worthy of the highest praise, come to partake of the viands offered in our three daily sacrifices.</p>
+<p>8. By Vas'ishtha. Thou, O Indra, producest the most precious metals, as well as those of inferior value: thine they are, and thou art ever lord paramount over them; but there is nothing that can confer additional dignity on thee, the shepherd of men.</p>
+<p>6. By Pragaétha. What regions art thou traversing ? where art thou to be found? for thy spirit is in so many places. O. belligerent hero, maker of war, raoter up of thy enemies’ cities, wherever thou mayest go, our songs of praise will extol thee.</p>
+<p>12. By Kali. Here do we this day approach the holder of the thunderbolt. Do ye bring the moon-plant juice for him to-day, and celebrate anew the possessor of all fame.</p>
+<p>NINTH DAS’ATI.</p>
+<p>1. By Puruhanmdn. praise that chief of warriors wha is the king of men, the performer of journeys in chariots, the incomparable traveller, the subduer of all, the slaughterer of our foes.</p>
+<p>2. By Garbha. Since, O Indra, we fear thee, do thou render us void of every other fear. O possessor of riches, it is for our preservation we ask this. Do thou, therefore, slay<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">39</a></sup></p>
+<p>DAS’ATIE EX. - 37</p>
+<p>3. By Miré. O lord of mansions, they art the supporting beam of our house, the coat of mail of the performer of moon-plant sacrifice, the god who is bedewed with moon-. plant juice, the overturner of cities, the lord of many hosts, the bosom-friend of sages.</p>
+<p>4. By Famadagni. Truly thou art mighty, O Sun: truly thou art mighty, descendant of Aditi: we adore the splendour of thy essence, thy majesty, and thy glory; for mighty art thou, O divine (Sun).</p>
+<p>5. By Dévatithi. O Indra, thy friend the performer of the moon-plant sacrifice, the possessor of steeds, who drives his chariot and is of the most engaging appearance, is coming with his travelling horses to thy solemn assembly, bringing with him that food thou art ever ready to accept, and with which thy service is always performed.</p>
+<p>6. By Purukanman. O thunderbolt-wielding Indra, were there a hundred heavens, and a hundred earths, and in addition to them a thousand suns, and any other supposable creatures, they could nat contain thee; for thou encirclest heaven and earth.</p>
+<p>7. By Dévdtithi. Since, O Indra, thou art invoked by: mankind towards the east, the south, the north, and the west, and art the sender of abundance to multitudes of men, for their children, do thou, illustrious exploder of wind, send abundance to King Turvasa.,</p>
+<p>8. By Vas'ishtha, What man is he that can overcome him whose treasure thou, O Indra, art? for, without doubt, possessor of riches, the owner of provisions, who prepares sacrificial viands to obtain heaven, is regarded as peculiarly thine. 9: By Bharadwija. O Indra and Agni, the footless Morn is now advancing, outstripping all the tribes of men, and even the Sun himself, with her silver tongue,* and<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">40</a></sup> swift continued pace, passing over the heavens in thirty steps.* ).</p>
+<p>10. By Médhatithi. Come close to us, O Indra, bringing with thee the aids resulting from sacrifices to the spirits of the departed. Come, O most felicitous divinity, with those most happy beings to whom we, in a special manner, offer oblations. Come, O Great Father, along with the spirits of our fathers.</p>
+<p>TENTH DAS’ATI.</p>
+<p>1. By Zrimédhas. We call for protection from hence on thee, the undecaying, the slaughterer of our foes, the unchangeable, the fleet, the victorious, the slayer of enemies, the famed charioteer, the invulnerable, the increaser of the supplies of water.</p>
+<p>2. By Vas’ishtha. Let not thy usual place of pleasure and relaxation be far distant from our sacrificing priests; but, on the contrary, come from afar to our deity-delighting assembly, and dwell among us and listen to our invocations.</p>
+<p>3. By Vas’ishtha. Offer ye up expressed moon-plant liquor to the moon-plant-drinking, thunder-bolt-wielding Indra. Prepare the sacrificial viands for his nourishment, subject them to the necessary purifications, and fill up his joy with the satisfying offerings.</p>
+<p>4. By Sanyu. We call upon Indra, who is always the slaughterer of our foes, who surveys all creation, is mighty in splendour,t of surpassing might, and lord of saints. Be thou present, to exalt us in every conflict. 5. By Puruchchhésha. O (sons of As’wini) wealthy through meritorious acts, grant to us as the fruit of our solemn rites, day and night, all we desire, and never by any<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">41</a></sup></p>
+<p>DAS ATI I. 39 means destroy our gift, never (destroy) the sift we present to you. °</p>
+<p>6. By Vémadéva. Whenever the priest who chants the sacred verses praises the sender of water,* the famous Indra, the supporter of the various kinds of religious rites, let hint celebrate his praises in a highly laudatory tone.</p>
+<p>q. By Vatsa. O Indra, who art a guest at our sacrifice, preserve the sacrificial food with the pleasant moon-plant juice, for thyself, the possessor of the party-coloured horses, the golden Indra, the wielder of the golden thunderbolt.</p>
+<p>8. By Bharga. Let Indra listen to both our praises and our prayers, till he grant us our desire; anid may the ever-moving, the possessor of wealth, who is powerful through merit, come to the moon-plant banquet.</p>
+<p>9 By Pragdtha. O wielder of the thunderbolt, thou art not impoverished by a noble and surpassingly splendid gift, not by one of a thousand pieces’ value, no, nor by one of ten thousand; not even, possesor of wealth, by such a gift a hundred times repeated.</p>
+<p>10. By Pragdétha. O Indra, thou abidest more closely by me than a father or a generous brother; thou protectest me like a tender mother; therefore, as thou hast taken up thy abode with us, do thou surround us with all thy wealth.</p>
+<p>PRAPA’THAKA IV.</p>
+<p>FIRST DAS’ATI. ot By Vas'ishtha. This well-pressed moon-plant juice, mixed with sour curds, is for Indra. O holder of the 40 ~ PRAPA’THAKA IV. thunderbolt, come to the sacrificer’s house, along with thy pair of horses, to partake of the delight-inspiring banquet.</p>
+<p>2. By Vdmadéva. These moon-plants, accompanied with sacred hymns, are prepared for thy delight, O Indra. Drink the pleasant juice, listen to our songs, and grant the singer his request, O recipient of praise.</p>
+<p>3. By Soma. I invite Indra to be present with us tos day ; for he is the cow producing the water of life, and is manifested in the form of the sacred Brdéhmanical verse. He is the good milch-cow, the inexhaustible, the provider of provisions for sacrifice, who pours forth large streams of milk, and is richly adorned with ornaments:</p>
+<p>4. By Nodka. The mighty and inaccessible mountains do not keep thee back, O Indra, when thou comest to confer wealth on one like me, who celebrates thy praise; nor can any thing destroy what has been acquired by thy blessing.</p>
+<p>5. By Médhdtithi. Who, besides me, knows Indra? Do thou, therefore, with thy attendants, drink my moon-plant juice; for who else prepares the life-giving food? Indra, by his might, beats cities to dust. May he, then, famed for his beautiful countenance, be gratified by our viands.</p>
+<p>6. By Ywuras’vavasa. While Indra, the possessor of riches; punishes the neglecters of sacred rites, by driving them beyond the pale of the sacred assembly, let him, at the same time, carry forward our much-desired moon-plant_ sacrifice to a prosperous issue, for the benefit of our host.</p>
+<p>7. By Ywishta. Let the Divine Artist preserve to us the divine gift of speech, and Brahmanaspati give us rain, and Aditi save us, and our sons and grandsons, from the malicious violence and reproach of our enemies.</p>
+<p>8. By Vaémadéda. Thou, O giver of riches, art lord supreme, and yet thou regularly findest thy way to the: sacrificer’s; and the valuable gift sent by thy divine majesty, without fail, reaches its destination.</p>
+<p>DAS’ATI 1. ° At</p>
+<p>9. By Médhdtithi. O Indra, most mighty slaughterer of our foes, possessor of riches, inspirer of dread, do thou yoke thy golden-coloured horses, and come forth with all thy speed into our presence, to drink the moon-plant juice.</p>
+<p>10. Nrimédha. O Indra, holder of the thunderbolt, our actively moving fellow-sacrificers are to-day extolling thee Indra, the offerers of praise ate here; listen to their songs, - and come to our abode.</p>
+<p>SECOND DAS’ATI.</p>
+<p>1. By Vas'ishtha. The Morn, daughter of heaven, now begins to appear, and to advance along with the heavens, shedding her light abroad, subduing with her brilliant cye the mighty power of darkness, and, united with bands of illustri- ‘ous men, Causing the day to shine.</p>
+<p>2, By Vasishtha. These heaven-meriting sacrifices call upon you, O twin sons of As’wini, as the cow calls on her calf; and since ye are ready to come to all, ye bestowers of wealth in reward of merit, my soul also calls on you for protection.</p>
+<p>3. By As’wina. O divine sons of As’wini, who is the man, or where is his‘ abode, who, distressed by destructive famine, has applied to you, and offered up to you sacrifice with moonsplant juice in vain ?</p>
+<p>4. By Kutsa. O twin sons of As’wini, this most pleasant juice of pressed moon-plants is prepared for you in the heaven-meriting sacrifice. Having come this day to our sacrifice, drink of it, O twin sons of As'wini, and afterwards bestow precious gifts on our host, who presides at the solemnities.</p>
+<p>5. By Pragétha, Ever, by the dripping noise of the moon-plant juice, as well as by articulate sounds, am I inviting thee (O Indra); wherefore, then, shouldst thou rage at the sacrifice like a fierce lion? for who will not pray to thee, the supreme lord ? 42 ° PRAPA’THAKA IV.</p>
+<p>6. By Dévftithi. O officiating priests, Indra wishes to drink the moon-plant juice, and, with , his powerful golden-coloured horses yoked to the chariot, the foe-destroyer* comes into our presence.</p>
+<p>q. By Vas'isktha. O wealthy Indra, grant to me, who am of low degree, a large portion ; for thou art the possessor of riches, and the god invoked in every war.</p>
+<p>8. By Vas’ishtha. O Indra, I am lord of as many treasures as thou art, and I support him who sings the praises (of the gods). Distributer of wealth, I, too, give without any evil intention..</p>
+<p>9. By Nrimédha. Thou, O Indra, art ever ready to slay thy foes, and overcomest all that war against thee. O thou destroyer of the impious, our father, the foe-slaughterer, thou slayest all who wish to slay thee.</p>
+<p>10. By Médha. Thou, by thy mighty power, ‘slayest thy foes, and from thy heavenly abode, (like a cloud of) dust, envelopest the earth, and with thy embrace surroundest all the world.</p>
+<p>THIRD DAS’ATI.</p>
+<p>1. By Vas'ishtha. 1, the preparer of sacrifice for the gods, offer the produce of the cow and other viands, in these solemn rites, to Indra, who, fromm the first, has been longing for our praise. O possessor of the golden-coloured horses, we acknowledge thee by these oblations, and do thou acknowledge our sacred songs presented to thee along with sweet viands.</p>
+<p>2. By Vas'ishtha. O Indra, worshipped by adoring multitudes, come to the sacred enclosure constructed by the priests in thy hall. Since thou art our protector and nourisher, grant us wealth, and satisfy us with moon-plant juice.<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">42</a></sup></p>
+<p>DAS’ATI HL. 43</p>
+<p>3. By Gritsamada. He who rends sthe clouds and creates the waters, whe is the sender and restrainer of rain, and the giver of gifts, is Indra, who forms the mighty clouds, ’ and sends down torrents of water, is the bestower of blessings, and the undecaying god.</p>
+<p>4. O Indra, possessor of riches, we, when preparing the moon-plants, praise thee ; and thee we praise while presenting the offering of sacred food. Bring thou for us a posterity possessed of wealth derived from thee, and grant that through thy protection we may be enabled to keep our inferiors in subjection and conquer our enemies.</p>
+<p>5. By Sahkago. We, who are eager for the possession of riches, take hold of thy right hand, O Indra, lord of wealth. We know thee, O mighty god, to be lord of cattle; give us then that wealth which consists in cows that yield large supplies of milk.</p>
+<p>7. By Vas’ishtha, Men call on Indra while engaged in _ war, that they may obtdin merit,. and thus insure success. Do thou grant (Indra) to the illustrious attendants on the sacrifice, that they may have their cow-houses filled with desirable cows.</p>
+<p>7.. By Gourtviti. O ye fleet rays, that, like birds, ascend’ to the seat of your lord, that delight in sacrifice, survey all things, and present our petitions, do ye veil the waters, and dissipate the darkness, grant us clear vision, and release us from the snare in which we are entangled.</p>
+<p>8. By Vena. Those who from their hearts desire union with the Divine Being, in the heavens in the bosom of Yama, look with steady vision to thee, glorious in thy gait and in thy goings forth with golden plumage, the messenger of Varuna, the powerful, the magnificent..</p>
+<p>9. By Kula. The first-born glorious Brahma has, from of old, shed abroad his brilliant rays to the utmost bounds of space, and now sheds them abroad to the regents of all the. different points in the heavens, which are the reducers to 44 * — PRAPA’THAKA IV. form of this world, and everywhere residing m the wombs of truth and falsehood.*.</p>
+<p>10. By Suhotra. Let all newly invented and all long approved delight-conferring hymns of praise be sung in honour of the. mighty, the heroic, the powerful, the foe-destroying, large-bodied god, who is the holder of the thunderbolt, and the ancient of days.</p>
+<p>FOURTH DAS’ATI.</p>
+<p>z. By Dyutana. The water that resides in the river Azhs’umati,t dark by its whirlpools, resembling moon-plant juice, and to be approached only with tens of thousands of followers, came to Indra, the subduer of foes by accumulated merit, when he stopped the slaughtering army by the river’s current ; for Indra regards with favour the performers of sacred rites.</p>
+<p>2. By Dyutana. O Indra, when fleeing from Vritrdsura’s. wrath, all the gods, thy- friends, deserted thee ; thow alone, with the Maruts,t didst conquer the enemy’s army. Let thy friendship be manifested to us.</p>
+<p>3. By Brihadukta. praise the sustainer of the ?world, lim who laid hold of the whole multitude of his herd of cattle during the conflict, who, though aged, is ever young. Behold the wisdom of the god Indra; even at this day it is. he who stops the breath of life.§.</p>
+<p>4. By Dyutana. O Indra, thou becamest the conferrer of happiness when brought forth by the seven friendly (ishis). Then didst thou frony thy hiding-place manifest thyself to the heavens and to. the earth, and enter the field<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">43</a></sup><sup id="fnref:p58-2"><a class="footnote-ref" href="#fn:p58-2">44</a></sup></p>
+<p>DAS’ATE V. 45)</p>
+<p>‘5. By Vémadéva. 1 praise thee, the holder of the thunderbolt, thee wha speakest like the god of eloquence, who wearest the crown, the possessor of immense wealth, the lord of all, the constant participator in our sacrifices, the dweller in heaven, and slayer of the cloud-shaped demon Vritra. Desirous of circumventing (mine enemies), I praise thee, the lord supreme, and slayer of foes.</p>
+<p>6. By Vas’ishtha. As for you (my priests), do ye bring offerings for the mighty one, who, for his intellectual benefit, greatly exalts the sacrificer; and, at the same time, sing your best songs of praise: and as for thee, O satisfier of the wants of mankind, do thou come to our people who are stationed all around.</p>
+<p>7. By Vis'wamitra. In this war, I call on Indra, the conferrer of happiness, the possessor of wealth, the greatest of heroes, who hears our prayers, and is most forward to. confer on us the provisions of our foes, and to aid usin battle; for he is the slayer of our enemies, and the victorious spoiler of their wealth.</p>
+<p>8. By Vas’ishtha. O Vas’ishtha, do thou send sacrificial viands to Indra, and praise him in the war; for it is he who, by his might, everywhere preserves all religious rites, and is the hearer of our praises, which we cause to ascend from _ every quarter.</p>
+<p>g. By Gauri. This .circle,* fiexd in the waters, and growing up to the very heavens, solicits for the inhabitants of this world the sweet aqueous liquid, which resides in the rays of light, which Indra gives forth for the supply of food.</p>
+<p>FIFTH DAS’ATI.</p>
+<p>1. Tarkshya. 1, Tarkshya, call on the provider of food,. the leader of the gods, who exists by his own power, the destroyer of our enemies’ chariots, who is possessed of the<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">45</a></sup> 46 “ PRAPA’THARA IV. indestructible thunderbolt, the victorious in the field of battle, the ever-moving Indra, to come quickly hither for our ease and happiness.</p>
+<p>2. By Garga.. Icall, in every contest, on Indra the deliverer, the preserver, who deserves to be specially invoked, the heroic, the powerful, who is adored by all the numerous tribes of men. Let that wealth-possessing Indra partake of our offering.</p>
+<p>3. By Vemada. We worship Indra, who grasps with his right hand the thunderbolt, the driver of the excellent, manceuvre-performing gold-coloured horses, who causes the hair of his foes to stand on end through terror, and inspires them with dread by his armies seizing their wealth.</p>
+<p>4. By Vémadéva. We worship Indra, who ever slays his foes, and ever subdues them like a mighty hero, (Indra) the great, the unequalled, the supreme, the eminent holder of the Vajra, the slayer of the cloud-shapped demon, the accepter of the sacrificial .food, the giver of wealth, the wealthy, the possessor of excellent precious stores. ‘5. By Védmadéva, The man who slays us and bestows our goods on others, and who, though a murderous wretch, boasts. of his liberality, I will destroy, O Indra, either in battle or by my bodily strength. This I am. determined to execute through thy aid, O supreme lord.</p>
+<p>6. By Vémadéva. It is Indra, whom warriors invoke when engaged: with their enemies, and whom those who: bound along in chariots, those who: stand in the field of battle, and those who desire rain. invoke, and whom the’ learned Brahmans supply with their offerings.</p>
+<p>7. By Vts'wémitra. O Indra:and Parvata, come in your Spacious chariot to the house of him who invites you to the acceptable sacrificial viands; of him who, with his sons and grandsons, partakes of the sacred food: O ye gods, praised! in hymns.and satisfied with food, grow great by the offerings presented.in our sacrifice.</p>
+<p>DAS’ATI VI. * 47</p>
+<p>8. By Rinw. (The worshipper) sends up many collected hymns of praise, for the obtaining of water, to Indra, who from the top* of the skies, turning round on all sides, renders the heaven and-earth stable, as (the carpenter does) the wheels of a chariot by joining them to the axle.</p>
+<p>g. By Vasu. Truly these, my friends, come into close contact with thee by their friendly offices; do thou, therefore, the possessor of water, come to us in floods, advancing, most wise lord, with the speed a son comes to save his father, while protecting the accumulated household treasures.</p>
+<p>10. By Gautama. Who is the first of men? It is he who strengthens by food the hard-working, foe-scorning, rampant, rain-dispensing, delight-conferring cattle attached to the pole of Indra’s chariot.</p>
+<p>[End of the verses in the Trishtup Measure.]</p>
+<p>SIXTH DAS’ATI.</p>
+<p>1. By Madhuchhanda. The (Sama Véda) singers sing thy praise, the (Rig Véda) chanters chant to the god of song, and the officiating (Yajur Véda) priests extol thee, O Indra, the performer of a hundred sacrifices, with the eagerness they extol their ancestors.</p>
+<p>(Rig. Vet Mo 3 A. 3S. 1 R.)</p>
+<p>2. By Vata. Let every voice extol Indra, who is diffused on every side like the ocean,{ is the most excellent ‘conductor of chariots, lord of food, and the protector of holy men.</p>
+<p>3. By Gautama. O Indra, drink this ancient, immortality-conferring, moon-plant juice, the intoxicator of Svukra§ Let the sacrificial streams flow into thee in the sacred enclosures.<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">46</a></sup> 48 ‘ PRAPA’THAKA IV.</p>
+<p>4. By Aéri. 0 variegated Indra, there is nothing in my house worthy of being presented to thee. O thunderer, possessor of wealth, convey to us riches with both thy hands.</p>
+<p>5. By Ziras’chi. O Indra, hear the invocation of me the brave, moon-plant sacrifice-performing Tiras’chi, who comes as thy suppliant. Satisfy me with wealth, for thou art of a noble disposition.;</p>
+<p>6. By Gautama. O Indra, subduer of thy foes, powerful god, let the pressed moon-plants yield satisfaction to thy senses, as the Sun does by his rays to the world under his influence.</p>
+<p>7. By Médhétitht. Come, O Indra, possessor of brilliant treasures, with thy golden-coloured horses, down from thy heavens to our concert, excellent as that of the Aishi Kanwa, and then proceed from this world to the heavens of the “supreme ruler.</p>
+<p>8. By Ziras’chi. O worthy of all praise, let our eucharistic songs fix thee, as firmly as the charioteer is fixed in his seat, and let their symphony sound before thee, like the lowing of newly calved cows for their calves.</p>
+<p>9. By Vis'wamanas. We desire to praise that ‘Indra who mightily exalts his worshippers with pacificatory songs and sacred. verses. May he, the quaffer of the sacred mixed moon-plant juice, drink even to repletion.</p>
+<p>10. By Sanyu. O wealthy Indra, who art superior to all in riches, and possessest the largest store of sacrdd viands, lord of the food offered to the manes, this pressed moon-plant juice is prepared for thee: drink of it even to repletion. the son of Vrihaspati, the Asuras kilied him, burnt him, and mingled his ashes with spirits, which they made S’ukra drink. But it was of no avail. S’ukra revived Kacha in his own belly, taught bim the resuscitative Mantra, bad himself ripped up, Kacha taken out, and his own life again restored by the Mantra. Annoyed, it is said, at this transaction,, he cursed alt drinkers of spirits.</p>
+<p>BAS ATi Vii. . 49</p>
+<p>SEVENTH DAS’ATI..</p>
+<p>te By Bhardwijd. Bring all the vessels ; for the wise indra, who desires our drink-offerings, is a heroic god, the mighty traverser of space, going forth and returning back again.</p>
+<p>2. By Vaémadéda. Thou didst utterly contemn the fixed cloud (Vritra) reposing on the mountain top, and the mighty sacrificer, and the harsh words of thy foes.</p>
+<p>3. By Priyamédha. We engage in thy worship, O Indra, of great bodily might, to obtain thy succour. Increase thou our happiness progressively, like the motion of a chariot ; for thou art the performer of many meritorious acts, the subduer of armies, and the protector of holy men.</p>
+<p>4. By Pragétha. He holds the first place among the wealthy, who renders himself conspicuous by the performance of sacrificé, and whom Indra, our patriarch and father, through whose favour the means of performing sacrifice are procured, renders conspicuous among the gods.</p>
+<p>5. By Vémadéoa. Wherever the swift brilliant horses carry thée in thy chariot, there they drink the pleasant sweet juice, and there they prepare the sacred provisions.</p>
+<p>6. By Sanyu. I praise thee the indestructible, the lord of strength, the subduer of all, the hero, thee who art possessed of stores of provisions, and the possessor of al! knowledge.</p>
+<p>q. By Vaémadéva. 1 celebtate the tamer of multitudes of horses, and his victorious fleet horses. May he bestow on us all the excellent things that occasion happiness, and preserve. our lives..</p>
+<p>8. By Fefé. It is Indra who was the destroyer of the Cities of the Asurfs, who is evef young, who is of incalculable might, the sustainer of all the works of man, the holder of the thunderbolt, and the recipient of the praises of myriads.</p>
+<p>\~ sii 50 PRAPA’THAKA IV.</p>
+<p>EIGHTH DAS’ ATI.</p>
+<p>1. By Pramédha. 1 offer, with all my heart, the thricesacred song of praise to the all-resplendent lord, while my friend, with all his skill, serves him in performing the sacrifice and presenting the offering.</p>
+<p>2. By Kas’yapa. Indra’s pair of courageous horses are said to belong to the creation of the all-wise Kas’yapa, through whom all our rites and sacrifices become glorious.</p>
+<p>3. By Priyamédha. O my friends, praise ye—O sons of Priyamédha, praise Indra, and let his grandsons also join in praising him, with all the fire a mighty man displays in attacking a powerful enemy.</p>
+<p>4. By Madhuchhanda. We offer the eucharistic magnifying song of praise to Indra, the rebuker of hosts of foes, with the affection that that mighty god rejoices in our moon-plant offerings and friendship.*</p>
+<p>5. By Priyamédhé, 1 call on you, the lord of all, the preserver of strength undiminished, and of all other ‘desirable things, for the protection of our footmen and charioteers.</p>
+<p>6. By Bharadwija. He who with all his heart praises ‘the indestructible hero is the man who subdues his foes, and who, glorious in himself, escapes, through thy aid, from every formidable enemy, and from all sin.</p>
+<p>7. By Atrz. O Indra, our lord, the performer of merit- ‘ conferring acts, bestow on us large gifts from thy treasures. Above all things, O all-surveying and most bountiful divinity, grant us wealth.</p>
+<p>8. By Praskanwa. Like the swift-moving birds at the ‘refulgent dawn, thou visitest all the biped and quadruped ‘tribes, and movest through all the stages of time, encircling the whole heavens.</p>
+<p>* Ct. Rig V.1.M.3A.35S.5R.</p>
+<p>DAS’ATI IX. . BY</p>
+<p>9. By Trita.* O all ye gods that are stationed in the shining firmament of heaven, this long-continued invocation ts addressed to you, from the place where there is a sincere offerer, and the water of life prepared for you.</p>
+<p>ro. We are worshipped in chanted hymns and songs of praise by him who performs these rites. Heis presenting a sacrifice for the gods in the brilliant assembly of priests.</p>
+<p>NINTH DASA’TI..</p>
+<p>1. By Tris’oka. All the armies and heroes come together to Indra, the subduer of our foes, the indestructible, the inspirer of awe, the possessor of great bodily strength, the fleet, the preserver. Prepare and offer up the excellent glorious sacrifice in the sacred place.</p>
+<p>2. By Sumédha. 1 offer sacrifice to thee, the chief of the shining hosts. Thou slewest the cloud-shaped demon, and dispersedst water for the benefit of mankind. The two shining worlds and the earth come to thee with fear and awe, on account of thy might, holder of the thunderbolt.</p>
+<p>"3. By Vémadéva. Come all of you and join in praising him, who, on account of his might, is lord of heaven, who alone is honoured as a guest by all men. Anxiously desirous to come to the newly prepared sacrifice, he proceeds the first to the place where the solemnities are being conducted.</p>
+<p>4. By Satya. O Indra, recipient of the praises of myriads, meeting no obstruction, do we approach thee. O possessor of much wealth, and worthy to be extolled, there is no one worthy of praise equal to thee, who graciously<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">47</a></sup> 52 . PRAPA’THAKA TV. delightest in our eucharistic hymns, as a man delights in the praises of his friend.</p>
+<p>5. By Vis'wémitra. Our many faultless songs are daily sung to extol Indra, the supporter of mankind, the wealthy, the causer of increase, who is worshipped by myriads, is immortal, and worthy to be extolled by all.</p>
+<p>6. By Krishta. Your heaven-directed minds, alf ascending in union, and desirous (of his favour), praise Indra, and depend on him, the wealthy son of Aditi, for protection, as a wife does on her husband..</p>
+<p>7. By Avgina. Doye satisfy with delight that Indra who assumed the shape of a ram, who is invoked by myriads and praised in songs, the ocean of wealth, to whom the two worlds go in suppliant guise, the almighty, the beloved. Extol ye him, the possessor of wisdom, that ye may obtain happiness.</p>
+<p>8. By Satya. Worship the ram* who inhabits heaven, whom many unite by praising him in hundreds of songs? and forward the sacrificial. viands, as men do grain to their horses, along with faultless hymns to that Indra, who comes in his sacrifice-going chariot, in order to afford. us protection.</p>
+<p>9. By Bharadwija. The mighty earth which receives the water for the sustenance of all beings, the two worlds, the distillers of water and of excellent form, dissolve through the operation of Varuna into the form of watery torrents, and yet continue free from all decay. to. By MMédhdtithi. O Indra, thou diffusest water through the two worlds as the morn diffuses light. The excellent goddess mother produced thee to be the lord of the ‘heavenly hosts and the illustrious ruler over men.</p>
+<p>11. By Kutsa. Worship ye in songs of praise the joyful Indra, who propels the dark pregnant clouds with rapid<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">48</a></sup></p>
+<p>DAS’ATI X. : 53 motion ; for, anxious for water, we call on the sender of rain, who holds the thunderbolt in his right hand, and is the lord of the Maruts, in order that we may enjoy his friendship.</p>
+<p>[End of the verses in the Anashtup Metre.)</p>
+<p>TENTH DASA’TI.</p>
+<p>1. By Nérada. Indra goes to the place where are pressed moon-plants; for he is of a noble disposition, and knows what kind of a sacrifice is there offered up by me the extoller of the gods.</p>
+<p>2. By Gos’ukti and As'was'ukti. Sing ye songs with your voices to Indra, who is worshipped by myriads and praised by myriads. Come ye, and sit as suppliants before the mighty one.</p>
+<p>3. O holder of the thunderbolt, we speak in honour of thee, the possessor of all joy, the sender of rain, the subduer of hosts, and the fashianer of worlds.</p>
+<p>4. By Parvata. Because,»Q India, accompanied by Vishnu, by Trita, A’pta, and the Maruts, thou drinkest to satisfaction of the moon-plant juice, we worship thee. "5. By Vis’wamanas. O sacrificing priests, pour out the - juice that inspires delight* more than alcohol, (and serve it up) along with the sacrificial viands ; for it is intended for the hero who ever prospers, those who celebrate his praise.</p>
+<p>6. By Vis'wamanas. Do ye pour out the pleasant moon-plant juice ; for the god sends us wealth in abundance, impelled by his own benevolent disposition.</p>
+<p>7. By Vis'wamanas. O my friends, let us praise Indra, the hero who is worthy of all praise, who singly subdues all the hosts of his enemies. 8. By Mrimédha. Sing loud songs of praise to the mighty and wise Indra, the creator of food, the possessor of knowledge, who thirsts for your praises.<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">49</a></sup> 34 ‘PRAPA’THAKA V.</p>
+<p>g. He who alone gives wealthin abundance to the man who performs sacrifice, is the invincible Igrd, Indra.</p>
+<p>10. By Vis'wamanas. O my friends, we pray . to Indra, the holder of the thunderbolt, for food. 1 praise him who acts most humanely towards you, and subdues our foes.</p>
+<p>PRAPA’THAKA V.</p>
+<p>FIRST DAS’ATI.</p>
+<p>1. By Pragdtha. O Indra, in this assemblage of the gods, I praise that accomparable strength of thine by which thou slewest the cloud-shaped demon.</p>
+<p>2. By Bharadwaja. It is the spirit of that same pressed moon-plant which, when they, hadst quaffed, thou slewest (the giant) S’ambara, that I now offer thee. Drink of it, therefore, O Indra.</p>
+<p>3: By MNrimédha. O ever-victorious and most meritorious, come to us; for, like a mountain, thou presentest thy huge front on every side, and art lord of the heavens.</p>
+<p>4. O most powerful Indra, we desire that joyous sensation, which, arising from plenteous potations of the moon-plant juice, delights the mind, and under the influence of which thou slewest the cannibal Atrina. 5. By Jrimiri. O descendant of Aditi, worthy to receive oblations, cause that our lives may be lengthened so that we may enjoy long life: favour our descendants, and increase our property.. - 6. By Vis’wamanas. O thou, in whose hand is the thunderbolt, assure us of the dispersion of the band of death-bringing demons, in+the same manner as the rising Sun daily</p>
+<p>DASATI M. 54 ‘assures us that all the animated tribe3 will disperse themselves abroad.</p>
+<p>7. By /rimiri. O Son of Aditi, thou drivest away disease and every hurtful and malicious foe: do thou separate us from every thing that is sinful.</p>
+<p>8. By Vas'ishtha. O Indra, drink the moon-plant juice; and let that delight thee, O possessor of the golden-coloured horses, which I, the director of the sacrifice, have ordered to be bruised with stones, by the arms of the officiating priests, joined together like yoked horses.</p>
+<p>SECOND DAS’ATI.</p>
+<p>1. By Saudhari. O Indra, thou art united in family and associated in war with him who is without enmity and free from sin, and with such thou choosest the closest alliance.</p>
+<p>2. By Saubhari. O my friends, I praise that Indra, _ whose coming has long been greatly desired by you and by us, that he may grant us protection.</p>
+<p>3. By Saubhari. Come to our sacrifice, permit no calamity to befall us, stand not at a distance, O Maruts, who march in opposition to our foes, who shine forth with equal lustre, and who destroy the powerful hosts of our adversaries,</p>
+<p>4. By Saubhari. Lord of horses, lord of cows, and ‘lord of earth, come to this splendid sacrifice. Lord of the moon-plant, drink thou of the moon-plant juice.</p>
+<p>5. By Prayéga. O our lord, united to thee we can speak with him who breathes out threatenings against us, and stand in the battle against the cow-stealing tribe.</p>
+<p>6. By Saubhari. As are the rays of light, so are ye, O Maruts, all of equal splendour, united as brothers in the . Closest family bond, and inhabitants of all quarters of the world, Support, in a body, the performers of sacrifice. a — RES 56 PRAPA’THAKA V.</p>
+<p>7. By Nrimédhka. O Indra, full of merit, and observe? of all things, bring us strength, bring us wealth, and heroes who will crush our foes in battle.</p>
+<p>8. By Nrimédha. Q Indra, worthy of all praise, wé pray to thee for all desirable things, and prepare. for thee this sacrifice with the zeal the merchant embarks on thé waters.</p>
+<p>g. By Saudhari. OQ Indra, while in thy presence, we utter praises to thee, collected, as birds in their roost, to drink sweet inebriating, eloquence-inspiring* juice, mixed with the produce of the cows.</p>
+<p>10, By Saubhari. O holder of the thunderbolt, like to whom none previously existed, we who desire the favour of the gods, and are like those who forward carts of grain, invoke thee, possessed of variegated splendour. neent Bacal edyittiedch GRRE: GRSide .._ milineinaes</p>
+<p>THIRD DAS’ATI.</p>
+<p>1. By Gotama. The delightsome brilliant rays of light, which accompany the rain«dispelling lord, drink the delicious, sweet, all-pervading (juice) offered in this sacrifice, and satisfy all the world under their dominion.</p>
+<p>2. By Mada, The Brahman is preparing, according to the instituted form, the increase-causing juice contained in the delight-inspiring moon-plant; therefore, O possessor of . great bodily strength, grasper of the thunderbolt, send down the moving heavens, and disperse the rain-bearing clouds over all thy dominions.</p>
+<p>3. By Gotama. We call on that Indra, who grows great by the sweet moon-plant juice; and who, through his might, slays Vyitra and all our foes, that he may come to our protection in our great wars, and preserve us in every lesser conflict.<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">50</a></sup></p>
+<p>DAS’ATI Iii. - 37</p>
+<p>4. By Gotama. O Indra, gasper of ‘the thunderbolt, the bruisers of the moon-plant celebrate thy unequalled strength, by which, united with wisdom, thou didst slay the crafty MrigAsur, thus ¢onferring a blessing on thy dominions.</p>
+<p>5. By Gautamd. Come, O Indra, with speed, and subdue and trample (our foes) under-foot, sinée thy Vajra is irresistible. To thee belong wealth and power; therefore slay the cloud-shaped demon, and supply us with water, blessing thy dominions.</p>
+<p>6. By Gautama. When, O Indra, those who come to worship invoke thee, and delight thee with sacrificial viands, and ceremonies used for thé obtaining victory over our enemies, then do thou yoke thy banquet-¢ going horses, and having slain some one and seized his wealth, bestow it on us.</p>
+<p>7. By Gautama. The beloved (manes of our ancestors), which before were trembling through hunger, have now eaten and are satisfied. They are the subject of our praise, they shine by unborrowed light, are most wise, and ceélebrated by all minds capable of eulogizing their actions. O India, yoke thy golden-coloured horses. 8. By Gautama. O Indra, possessor of wealth, come and listen to our songs; be not like those who speedily depart. Whenever thou art ready ta enrich us the moon-plant offerers, and art desirous of sacrifices, yoke thy two golden-coloured horses.</p>
+<p>9. By Gautama. The Moon, surrounded by rays of light, and encircled by the waters, holds its constant course in the heavens. O golden-wheeled lightnings, men do not always gaze on you; admiring your speed. O heaven and earth, hear the praises I offer.</p>
+<p>10. By Ausasya. O twin sons of As’ wini, the Rishi who ‘celebrates your praise adorns with eucharistic hymns your beloved, rain- -causing, wealth-conveying chariot; therefore do ye, tendered joyous by our liquors, listen to my invitation.</p>
+<p>‘ FOURTH DAS’ATI.</p>
+<p>t. By Vatsa. O Agni, we light thee up into a flatie by our praises, till thy sacred wood illuminates the heavens. Bring thy glorious, inexhaustible store of provisions for our. praise-chanting priests.</p>
+<p>a. By Vatsa. We invoke thee, O Agni,* the inviter of the gods, who sittest on the cut Kus’a grass, and art possessed hi a of pure radiance. I invite thee to the spread out seat of Kus’a grass, to partake of our inebriating liquors in this sacrifice.</p>
+<p>3. By Vatsa. May the tesplendent daughter of the Sun arouse us to obtain wealth, as she aroused the king Satyas’rava, of noble lineage, who delighted in horses.</p>
+<p>4.+ Betow on us a good and auspicious intellect, along with wisdom and food, that we may secure thy friendship; and do thou delight in our spirituous liquors, as cows do in rich pasturage.</p>
+<p>3. We reverently approach thee for food to support our strength, and to obtain good fortune, O thou mighty one, of beautiful aspect, possessor of the golden-coloured: horses, and who holdest the steel Vajra in both thy hands.</p>
+<p>6. He who causes the well-filled golden-coloured horses’ grain-dish to glisten, is the man who will’stand in the first place before thy tain-causing, cow conferring chariot. O _ Indra, now yoke thy horses.</p>
+<p>7- Daily, in the evening, do we reverently adore that Agni, who, with the alacrity that cows and fleet horses in the evening come to their homes, confers upon us wealth. Bring here food for those who celebrate thy praises.<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">51</a></sup></p>
+<p>DAS’ATI V2 59</p>
+<p>8. Aryamé, Mitra, and Varuna,* gods ofethe same race, do not embrace vile death- bringing sin, and they utterly disperse our foes.</p>
+<p>FIFTH DAS’ATI.</p>
+<p>1. The sweet juice of the Soma goes to Indra, Mitra, Pusha, and Bhaga. Wherefore, Indra, and all ye gods, drinkers of the pressed-moon juice, go to the auspicious sacrifice.</p>
+<p>2. Thou comest with alacrity for the reception of our sacred viands ; thou slayest our malicious foes, and when we flee, thou comest to save us.</p>
+<p>3- O mighty Soma,t father of the gods, all diffusive as the sea, do thou come to this holy place.</p>
+<p>4. O Soma, our purifier, fleet as a horse, come and bestow on us auspicious wealth.</p>
+<p>5- The divine Soma, graceful and wise, was produced in the presence of the sacrificial liquids to cause joy and confer renown.,</p>
+<p>6. We ply thee with the pressed moon-plant juice for the furtherance of the renowned Brahmanical sacrifice; for, O hero famed for alacrity, thou art the provider of all kinds of food.;</p>
+<p>7. Dost thou not know the heroic Maruts, visible in their own place of abode, the children of Rudra with splendid horses ? 8. O Agni, to-day we seek to please thee, the auspicious, the heart-delighting, with praises and offerings in the sacrificial hall, as men by food try to please their horses.<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">52</a></sup> 60 ° PRAPA’THAKA V.</p>
+<p>g- (O Soma), the priestly chanters approach thee for foods, with the alacrity that the swift horses of the all-preserving: god mount the heavens.</p>
+<p>to. O: mighty Soma, our purifier, come quickly to the. famous sweet libation ;, for thou art the lord of the singers of the sacred hymns.</p>
+<p>SIXTH DAS’ATTt.</p>
+<p>i Oconstant bestower of gifts, bring to,us riches of all, kinds ; for this we pray to. thee, O. possessor of all might.</p>
+<p>2, I, the sacrifice-superintending priest, praise the well-known illustrious Indra.</p>
+<p>3. The priests worship Indra with hymns. of praise, ex« tolling him, that he may confer on them gifts and slay their foes.</p>
+<p>4. O praised by myriads, the carpenter* made the chariot for thy horses, and the artist god made for thee the glittering thunderbolt.</p>
+<p>5. Indra, when his. worship. i is neglected, neither provides. a happy place of abode, nor riches, nor so. much. as _ permits. us to touch for distribution any part of his much-desired treasures.</p>
+<p>6. The pure, all-sustaining, divine rays of lightt remain, ever without fault..</p>
+<p>q. Come, O Indra, with all thy bands, like the herd of cows collected in the cow-house.</p>
+<p>8. O Indra, we who dwell in the hall, where the sweet juice is placed, satisfy thee with it, and meditate on thy wealth.</p>
+<p>g. The priests, ‘with their auspicious. incantations,,. worship Arka ;ft and Indra, renowned and, ever young, receives their praise.<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">53</a></sup></p>
+<p>DAS’ATI VHF. ” 6r</p>
+<p>To. Sing a song of praise to the sage Indra, most renowned for slaughtering our foes, and in whose worship. you are now engaged.</p>
+<p>SEVENTH DAS’ATI.</p>
+<p>1. The consumer, the sacrifice-presenting Agni, knows. all things, is indeed the very chariot of wisdom.</p>
+<p>2. By Gaupéiyana. O Agni, thou art to us the chief of the gods, our saviour, the conferrer of bliss, the subject of our highest praises.</p>
+<p>3. Agni, like the Sun with his variegated colours, possesses the jewels of all the earth’s mighty ones.</p>
+<p>4. Thou wast, from the beginning, the recipient of ‘the praise of all, and thou art still, doubtless, the same to the inhabitants of this world. _</p>
+<p>5. The goddess of the morn, of distinguished birth,, acts towards the much-celebrated night as towards a sister.</p>
+<p>6. In whatever place we provide the materials for sacrifice, there Indra and all the gods present themselves.</p>
+<p>q. As many by-paths meet in the highway, so let all: riches meet in thee. *8. We, the possessors of heroic sons, destined to live a hundred winters,* obtain the food placed here by the gods,, and are filled with joy.</p>
+<p>g- The Goddess of Water, and Mitra, and Varuna, are making the grain to swell; therefore, O Indra, send us plenty of solid food. to, Indra appears glorious throughout all the world.</p>
+<p>EIGHTH DAS’ATI.</p>
+<p>1, The mighty (Indra), possessed of vast strength, amid the threefold songs of praise drank to his heart’s content<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">54</a></sup> 62 " PRAPA’THAKA V. from the vessel containing the liquor mixed with barley, and was well satisfied with the pressed moon-plant juice prepared _ by the priests. When he, mighty hero, had thus been rendered cheerful and fitted for the performance of mighty acts, he slew the huge giant. Then the faithful divine Soma, and the faithful divine Indra, mutually embraced each other.</p>
+<p>2. Indra, who watches over the thousands of human beings, the intelligence of the wise, the all-glorious, the performer of many religious acts, the mighty hero, who knows the dwelling of the Morn, sends forth the purifying, life-giving, clear, earth-born waters.</p>
+<p>3. Come, O Indra, from a distance to us, let the preserver of holy men encircle our sacrifice, and let the lord of saints act as the king who resides in many palaces. We, who are engaged in the moon-plant sacrifice, call on the mighty hero to receive our viands, as sons call on a father to receive the food offered to the manes..</p>
+<p>4. invoke Indra, the pgssessor of wealth, the ever faithful supporter of holy men, against whom no one can bring any, accusation. Do thou labour with him who is the most liberal bestower of riches, and who is worshipped with songs of praise. May the grasper of the thunderbolt smooth all our paths for the attainment of wealth.</p>
+<p>5. O Agni, whom I now place in thy sacred southern recess, hear the sacred consecratory verses. O Indra and Vayu, I invoke you two to grant me divine strength, I invoke you that you may confer on me new and excellent gifts, since you are the principal agents in the world, who reside everywhere, and fill the vault of heaven: for assuredly all our sacrifices ascend into the presence of the gods, as do the different’ Maruts.</p>
+<p>6. Our intellects, strengthened by holy songs, approach the mighty Vishnu and the Marudgana ; and with such a mind, I, Marut, come for supernatural might, to enable me to offer sacrifice, to confer on me happiness, and render my offerings</p>
+<p>DAS’aTE IX. 63 propitious, and for power to carry on the sacrifice I purpose to perform. ..</p>
+<p>7, The purifying (Agni), encircled by his white radiance, along with his attendant priests, escapes from all sin ; and like the Sun, when, with his attendant rays, all pute, and red, and brilliant, he shines out from behind the rainy cloud, thou, with thy seven hynining priests, encirclest all created forms.</p>
+<p>8. I worship the god Savita, parent of heaven and earth, who superintends the sacrifices of the wise, who makes sacred rites to prosper, who bestows gifts, is altogether lovely by the possession of intelligence, and whose radiance from on high, through the words of the wise, shines around the place of the sacrifice, whilst the golden-handed performer of merit-conferring deeds proceeds to the heaven of mercy.</p>
+<p>g: I meditate on Agni, the inviter of the gods to the sacrifice, the giver of wealth, the son of strength, the possessor of wealth, possessed of wisdom equal to a Brahman, who goes aloft, is a god manifested in the form of the propitious sacri fice, the light of the other gods, mercy itself, shining on alk sides by means of the brilliant flame-causing liquid, and the oblation of clarified butter.</p>
+<p>to. That extraordinary feat was thine, O Indra, that manpreserving deed in former times celebrated in heaven. Thou, with thy divine power, art the slayer of the Asuras, thou art the performer of every pious act. Supply us, along with strength, with all things suitable for mortals. O performer of many sacrifices, supply us with food in abundance.</p>
+<p>[Eud of the verses in praise of Indra.]</p>
+<p>NINTH DAS’ATI. [What follow ave the verses used for consecration of the liquid.]</p>
+<p>1. The holy ground daily receives the sacrificial viands for thee, (O Agni, receives) that strengthening, adorable, most excellent food.</p>
+<p>2. O Soma, do‘ thou consecrate, for the drinking of Indra, the pressed moon-plant juice, by the flavouring, inebriating, dripping process of distillation.*</p>
+<p>3. O sprinkler of water, consecrate the inebriating juice for the Marudgana, who sustain all things by their might.</p>
+<p>4. Conseérate for thyself that inebriating liquor, which a OS satisfies the gods, and destroys the eulogists of sin.</p>
+<p>5. The maker of thé sacrifice sends up this threefold ‘supplication ; then, with the eagerness cows low for their calves, Indra comes with the hoatse-sounding thunders.</p>
+<p>6. Consecrate for Indra and the Marudgana the strongly inébriating moon-plant juice, and I will seat myself by the wombt of the shining divinity.</p>
+<p>7. Heéseats himself near the resplendent moon-plants sedulously purified with water, with the agility that the raountain-hawk seats himself on his perch.</p>
+<p>8. @ Indra, consecraté the spirituous liquot prepared by our active exertions, for the drinking of the gods, and the Marudgana, and Vayu.</p>
+<p>g. The mountain-produced, pressed mioon-plant is distilling its juice in the holy place. Thou; O Soma, art the émbroiler of all things in thy drunken frolics.t</p>
+<p>10. The greatly beloved, the heavenly, the ledtned, the wise director of the sacrifice, placed by the rites of consecration in heaven and earth, throughout the whole period of his existence, comes to us by méans of the pressed moon:<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">55</a></sup><sup id="fnref:p78-2"><a class="footnote-ref" href="#fn:p78-2">56</a></sup><sup id="fnref:p78-3"><a class="footnote-ref" href="#fn:p78-3">57</a></sup></p>
+<p>‘DAS'ATI X. 65</p>
+<p>TENTH DAS’ATI.</p>
+<p>i. The moon-plants distilled by me to procure for us food, and the pressed plants of the rich institutors of these sacrificial rites, have gone up to sacrificial banquet.</p>
+<p>2. O Brahmans, the copious supplies of the moon-plant furnish us abundance of liquid, as the buffaloes bring to us ‘abundance of wealth.</p>
+<p>3. O sender of rain, consecrate the pressed moon-plants, make us renowned in the world, and utterly slay ali that hate us.</p>
+<p>4. O sender of rain, O holy one, thou art closely united to the Sun. We invoke thee, thou most bright eye of heaven.</p>
+<p>5. The consecrated, animating, dearly loved, poet-inspiring moon-plant is preparing with the celerity that the charioteer gets ready his horses.</p>
+<p>6. The resplendent moon-plant sacrifice, and easily digested viands, the procurers of cows, horses, and heroes, are being prepared.</p>
+<p>7. Consecrate the sacrifice, and let the divine lif-preserving, inebriating liquor go onward to Indra, and let it by ‘our solemn rites, ascend to Indra. 8. The pure, light-produced Vais’wanara (Agni) is worshipped by many various rites, and is expanded on all sides like the heavens.</p>
+<p>g. .The pressed moon-plants are getting ready for the inebriating draught, with many songs; and the sweet liquor distils itself in a continued dripping.</p>
+<p>10. The wise (Soma), borne up by the waves of the sea, marches along, and sustains the much-loved preparer of the sacrifice. 68. ¢ PRAPA’THAKA. VI.</p>
+<p>tr O mighty inebriating Soma, by this. solemn: rite: thou art highly exalted, and bedewest (the attendant: priests)..</p>
+<p>12. This all-surveying, holy, ever-moving (fire), deposited. (in its receptacle with consecratory rites), carries with it aloft. the powerful (moon-plant) liquid.</p>
+<p>13. O moon-plant, thou art distilled for our benefit,, that thou mayest satisfy the mighty god. It is the juice so greatly desired by the gods that sustains us, when it is produced (in abundance, so as to come) like a wave: of the sea.</p>
+<p>14. ‘Fhe moon-plant, with its killing spirit, slays the lovers of war for the good of the holy man,. and: goes to the: place of preparation visited by Indra.</p>
+<p>THIRD DAS’ATI.</p>
+<p>x. O Soma, the purifier, who, brooding over the waters), sprinklest them with ‘thy distillations; holder of alli precious things, golden fountain-god, sit down in the sacri-. ficial Yoni.</p>
+<p>2. Sprinkle (water, ye priests), all around on. the pressed; moon-plants, which moon-plants furnish the most excellent. oblation, and which, produced for the benefit of man, has been: expressed by the sacrificial stones.<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">58</a></sup><sup id="fnref:p80-2"><a class="footnote-ref" href="#fn:p80-2">59</a></sup></p>
+<p>DAS’ATI Itt. . 6p s. The moon-plant praised in songs by the eucharistic, dripping noise of the vessels placed on the goats’ skins, comes. with the speed of ahorse in green drippings,—comes in in~ ebriating drippings.</p>
+<p>6. O Soma, I and my friends praise thee. ‘O. moon-plant,, daily do I and my friends praise thee. The Rakshasds are all about ; save us, leave others, and come within our en~ closure.* z. .O open-handed-prepared moon-plant, thou expandest ‘thy voice through the ocean of juice. O purified (Soma), thou dispersest abundance of the much-desired yellow treasure.</p>
+<p>8. The wise wen, the lovers of the inebriating juice, the distillers of the intoxicating moon-plant liquid, purify the inebriating spirits in the abode of man over the sacred receiving-vessel.t g. O Soma, our purifier, enclosed in the vessels which rest on the two goats’ skins, thou art possessed of intelli-~ gence. Do thou prepare for us&gt;a sacrifice worthy of the -Rishi Angiras.</p>
+<p>to: The pressed, inebriating moon-plant juice is being purified and strained, and, while it drips by a thousand streams, men consecrate it on the goats’ skins.</p>
+<p>11. Receiver of provisions, inebriating Soma, do thou,. who at the first didst reduce the world to form for the benefit of the gods, purify us all with the liquid element.</p>
+<p>12. The purifying, inebriating moon-plants, beloved by _ tee the Marudgana, by Indra, and by his horses, are flowing: down in a continued dripping, surpassing every thing in holiness. -.<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">60</a></sup><sup id="fnref:p81-2"><a class="footnote-ref" href="#fn:p81-2">61</a></sup> 70 + PRAPA’THAKA VI.</p>
+<p>FOURTH DAS’ATI.</p>
+<p>1. O dripping, purifying divinity, sit down speedily among. our guests, strain the strengthening liquid. The purifiers lead thee, the supplier of nourishment, with cords to the place where the sacred grass is spread, as men lead a horse.</p>
+<p>2. The orator-divinity (Soma) narrates the illustrious actions of thee as well as S’ukra himself, and he, the performer of mighty acts, the brother of the pure, the purifier, the assumer of the form of a boar, marches to us on foot, singing eucharistic songs.</p>
+<p>3. Agni, the sacrifice-attracting divinity, produced the three Védds, the rite of sacrifice, and the Brahmanical incantations; and as the cows approach the lord of the herd, so do the inquisitive, loving intelligences approach the god Soma.</p>
+<p>4. The god who passionately desires the sacrifice, the purifier, the golden one, and who, along with the gods, prepares the liquor and the pressed juice, the singer of eucharistic hymns, the inviter of the gods, comes to his state of purity with the eagerness the officiating priest goes to the house where there is an animal sacrifice.</p>
+<p>5. Soma* is being purified; he is the father of intelligences, the father of heaven, the father of fire, the father of. the Sun, the father of Indra, the father even of Vishnu. 6. The moon-plant is being sprinkled with waters copious. as.from the sea in the place where are the three daily sacrifices, the procurers of rain, the stay of bread, the support of multitudes,—where are the lovely voices of the chanters, and the much-desired gifts.</p>
+<p>7. The great, over-flowing, indestructible sea of moon-. Plant juice proceeded forth in the beginning, creating and<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">62</a></sup></p>
+<p>DAS’ATI V. vk ptoducing all beings. It is the lord of the world, produced on the mountain-tops, and dripping near the sacred increase-causing goats’ skins.</p>
+<p>Lbtte.</p>
+<p>8. The purifying green-coloured moon-plant juice, uttering its own praise, rests upon the womb of its water-containing receptacle, and, drawn out by men, is prepared for our solemnities, and then brings forth native intelligence,‘as_ well as sustains bodily vigour.;</p>
+<p>g. O Indra, that sweet-flavoured moon-plant of thine, the drencher of him who drenches (the earth), is being dis-</p>
+<p>Saat: tilled into the holy receptacle: it—the giver of thousands as well as the giver of hundreds, the giver of manifold gifts, that is stationed on the eternal, food-providing, sacrificial grass.</p>
+<p>io. O sweet, truth-inspiring liquid, O over-shadowing Soma, be purified, thou who art produced on the mountains, and prepared over the goats’ skins; do thou, most sweet, inebriating liquor, of which Indra” drinks, descend into the sacred receptacle.</p>
+<p>FIFTH DAS’ATI.</p>
+<p>1. O Agni, as the brave general, the director of the chariots of war, when he arrives distributes the riches con-~ ferred by heaven, so that his army exults with joy; in like manner does the god Soma bring for his friends robes that delight the beholders.</p>
+<p>2. When, O holy Soma, creating thy sweet liquid streams, thou approachest the goat’s akin, then, O, purifying spirit, thou, by a new production, sanctifiest the place of the waters, and satisfiest the Sun with provisions by thee supplied. 3. Do ye celebrate: the gods in distinguished lays. O Soma, comet here to obtain a large store of wealth. Let the god Soma, who tastes sweet to holy men, sit down at the sacred receptacle of the liquid placed on the goats’ skins. 4a - PRAPA’THARA Vi.</p>
+<p>4. The loving father of heaven and earth comes like a chariot, bringing provisions, and goes to Indra, making sharp the weapons of war, and holding all riches in his hands.</p>
+<p>5. When the enlightener of the mind, the word of the Ancient One, the establisher of heaven and earth, first of all produced the illustrious venerable lord Soma, he led him to the sacred receptacle of inebriating waters.</p>
+<p>6. When the firmly-grasping ten sisters* of our heroes are engaged in squeezing out the purified liquid, the green watery juice drips out on all sides from the holders of the bow, as the daughter of the Sunt spreads herself abroad on all sides in the sacred vessel, or as fleet horses (surround a city).</p>
+<p>7. As among kings, or among learned men in the assembly of the sages, or among rustics, emulation is produced; so in this sacrifice, where the covered up liquid is being purified, whenever (a similar spifit prevails), I, like the Brdéhman armed with the sacrificial staff, sing verses to procure the in« crease of our cattle. ”</p>
+<p>8. The nourishing moon-plant juice is being purified, the herds of cows slay the Rakshasds, and oppose the enemy. Let Soma, united with us, please Indra with his inebriating juice, and procure for us abundance of wealth, showing himself glorious amid all opposition.</p>
+<p>9. Be sanctified, O Soma, by this purifying operation. Thou passest bravely through the water on horseback ; thy speed is equal to that of the wind, and, like the Rishi Purumédha, thou savest men when they fall into sin.</p>
+<p>Io. The adorable Soma made that Mighty Essence when the womb of ocean covered up all the gods: he, the purifier, placed in Indra all his might, and the same Soma produced ve the solar radiance. ;.</p>
+<p>5; the fingers, t ie, water,</p>
+<p>BASATI Vi. » 73 ii. With the speéd of a swift chariot-horse, the priest, With a fixed mind and gne mental effort, prepares the sacrifice; the ten sisters purify thé attractive juice, which was produced on the mountain-top, and prepared on the goats’ skins in our houses.</p>
+<p>12. Like as thé waves of water follow one another, so do the guests who go to the moon-plant banquet, and come up to and €nter within the venerable radiant enclosure:</p>
+<p>SIXTH DAS’ATH.</p>
+<p>i. Preparé by beating with stones this victory-conferring viand, with the alacrity men béat a long-tongued dog.</p>
+<p>2. This wealth and prosperity conferring, purifying Soria, the lord of all, the soul of the world, in the person of the Sun; enlightens the heaven and tfie earth.</p>
+<p>- 3 The pressed, most pledsant, inebridting, holy tioonplants are being strained : let the spisitiious liquor proceeding ffom them enter the gods.</p>
+<p>3. The brilliant, pressed tioon-plaiits, the riches of the earth, friendly arid void of any hurtful quality, which dre of a pleasant taste, and prepare the road to heaven, are now being got ready. ot ' §. Distil for us the substantial viarid, desired by hundieds, and satisfying thousands ; itself valuable; and possessed of a brilliant splendour. ‘ “6. The Brahmans, void of malice, sing praises before _ the beloved, much-desitéd presence of Indra; with the affec- _ tion cow-ntothers lick their calves in the day they ate produced.»</p>
+<p>7. As the cow exerts all her might in the much-loved -détion of cleaning hier calf, so does the purified, carefully mixéd moon-plant juice make its entrance into the presence of the sages; for the promotion of happiness and accurate judgmeit.</p>
+<p>8. The priests are purifying on the goats’ skins the much-desired, green-coloured Soma, which goes along with the intoxicating liquot, on every side, to all the gods.</p>
+<p>g. This man desites food, that he may prepare a sacrifice; and the priests celebrate the divine praise, with a voice as loud’ as that of a dog driven away hungry from a sacrifice.</p>
+<p>SEVENTH DAS’ATI.</p>
+<p>1. In the presence of the beloved names (of the sacrificial adjuncts), this mighty (moon-plant juice), being placed with consecratory rites, is being purified, and rises superior to all the rest. This mighty one, the surveyor of all things, mounts the swift-going chariot of the mighty Sun.</p>
+<p>2. Let the sounding, well-pressed moon-plant juice, which steals the affections of the mighty gods, come to us: let it be to us an invigorating, delight-inspiring, foe-destroying lord, and accept our services.</p>
+<p>3. The pleasant juice sounds in the sacred vessel. It is " like the thunderbolt of Indra, the most brilliant among brilliants. At our sacrifices the graceful, butter-yielding milch-cows let down their milk.*</p>
+<p>4. The moon-plant enters into union with Indra. The friend then does not slay him who is praised by his friend, no more than a man slays a young woman. Now the moon-plant is distilling itself through the strainer into the sacred vessel. ‘ 5. The supporter of the heavens, about to become a liquid, the sttengthener of the gods, the intoxicator, the green fugacious herb, is not prepared in vain by holy men; it pro cures food and water.<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">63</a></sup></p>
+<p>DAS’ ATI VII. 75</p>
+<p>6. The distiller of intellect, the brilliant* moon-plant, the preserver of day, the *drawer-out of the rays of the morn, sounds in the vessel of liquid juice, and enters the breast of Indra along with the wise men.</p>
+<p>7. The seven milch-cows* yielded the milk of uncontaminated, mixed moon-plant juice to the three daily sacrifices, in this sacred place, and (Soma) made the four shining worlds and their appendages, which we exalt by the performance of sacrifices which tend to enlarge the understanding. -</p>
+<p>8. O Soma, let the pressed, strained, disease-destroying; moon-plant juice be kept for Indra; let not the Rd4kshasds partake of thy enchanting juice. Let the encircling moon-plants, arranged on the two skins, be present with us.</p>
+<p>g. The pressed, bloodless, green moon-plant, the distiller (of sweet juice), like a king in glittering array, utters his voice before the fiery coruscations; and the purifier comes like a hawk to the goats’ skins, to squat himself by the liquid containing vessel Yoni..</p>
+<p>10. . The inebriating moon-plants, placed on the sacred grass, and uttering their proper sound, are now giving out their juice before the gods, as the milch-cow does to her calf; and the radiance proceeding from the moon-plant »pholds the intellect, which has been distilled from it.,</p>
+<p>_ (Agni), the preserver of gold, shines, darts his flames, surrounds the sacrifice, kindles it, and licks up with his sweet tongue the swelling mighty ocean, the first of all:drams in the Soma juice.</p>
+<p>12,,.0. lord of food, thou ‘encirclest the holy, rich (sacrifice): the cool-bodied, diseaseless lord diffuses himself around the sacrifices, that come from all quarters; and the leafless, far-carried plants distil their essence into the ‘sacred vessel. we bots A af See _* These are metres, rays, horses, flames of fire, mothers, worlds, beHs, preparations of Soma, seas, lakes, or vital airs. .. ‘ 76 PRAPA’THAKA VI.</p>
+<p>bd EIGHTH DAS’ATI.</p>
+<p>r. These green, pressed, heaven-cénducting, deposited, prepared moon-plants come into the presence of Indra, the giver of rain.</p>
+<p>-O wakeful Soma, go strain the moon-plant for Indra ;; bring the sparkling, heaven-conducting, invigorating (liquor).</p>
+<p>3. Oumy friends, sit you down, and sing to obtain the favour of the purifier. Adorn him with your sacrifice, as a - (mother does her) child.</p>
+<p>4. O my friends, do ye celebrate the purifier for his inebriating quality; feed him with the rich delicious offerings, as a (mother does her) child.</p>
+<p>5. -As the calf twines itself around the life of the cow, so, - dost thou around the flame of the sacrifice ; and all the plea. sant things of which men have experience are inferior to the two-coloured Soma.*</p>
+<p>6. O- sweet-flavoured Soma, purify by thy might the moon-plants for the bantuet of the gods with streams-of guid: sit down before our sacred vessel.</p>
+<p>7; Soma, the purifier, sanctifies by his juice the goats skins ; and the performer of the consecratory rites utters, his voice where our eucharistic hymns are sung.</p>
+<p>8. Praise is pronounced for the sanctifier, Soma, the “possessor of intelligence; since our wages fill us with wisdom to desire the performance of his worship. —</p>
+<p>9. O pressed: moon-plant, possessor of herds of cows, surrounded with horses, all-powerful, the giver of gifts, assume thy pure. whité colour for our Benefit, i in the. ‘Presence cnet een eM atte io of the produce of the cow.</p>
+<p>10. Do ye praise, on our account, with all the extent of your voice, your own possessor of riches. We cover thy white flame with the produce of the cow.</p>
+<p>and the latter its colour when withering.</p>
+<p>DAS’ATI IX. 7?</p>
+<p>11. The taker away (of the sin) of the plucker up ‘of the Soma-Plant) is béing purified on the goats’ skins. Quickly distil wealth for the heroic descendants of the celebrators of thy praise.</p>
+<p>12. The purifying Soma is being distilled at the sweet dripping vessel; praise him in the seven metres with the words of the Aishis.</p>
+<p>NINTH DAS’ATI..</p>
+<p>1. O Soma, purify for Indra the most sweet and richly prepared spirituous liquor, the mighty, light-diffusing liquor.</p>
+<p>2. © lord of food, increase our provisions and our mighty renown, QO god, tix the mid-day bowl, beloved by the gods..</p>
+<p>3. Praise and sprinkle on all sides, as you would do toa horse, the sacrificial moon-plant juice, which procures salvation, runs through the world, is diffused through water, and purified by mixture, with other liquids.</p>
+<p>4 The Soma, who distils spirits, who has a thousand drippings, the sprinkler, the sealer of heaven, is the possessor of all kinds of wealth.</p>
+<p>5. I praise that Soma, who is the bringer of treasures, the bringer of riches, the bringer of food, and of brave heroes.</p>
+<p>6. O divine (Soma), the bestower of holy future births, thou art most heavenly, and art praised for the procuring of immortality.</p>
+<p>7. This most inebriating, pressed moon-plant dripping juice is being purified by the waters, and is performing its. frolics like the waves of the sea.</p>
+<p>8. . The bulls and cows that have strength to split eveh a rock, are gathering around the cow-house. O Savita, upholder of all things, give us for our portion the possession of cows and horses.</p>
+<p>[End of the consecratory verses.]</p>
+<p><em>Scan pages 15–89 of the <a href="https://www.indianculture.gov.in/rare-books/title=Translation_of_the_Samhita'_of_Sa'ma_Veda/nid=3072516">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p15-1">
+<p>Agni is the god of fires t Hotd, the original word, means ‘ inviter or caller to the sacrifice,’ } Or knowledge,, [Skt.] Or desirer of sacrifice. [Skt.] Ov goer to sacrifices. Y Ov wealth, ** Or, literally, rid us of every foe, &amp;c,&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>The text has here the plural for the singular, which in this place }, have followed.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>Flames. } Or who by praises invites the gods,&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>Or do thou perform. + i.e. the winds.</p>
+<p>} This andthe three preceding verses will be found in the specified places of the Rig Veda. .Vdvavantam, here rendered war, is there interpreted long-tailed ; because, says the commentator, he drives away our foes, as a long-tailed horse drives away the flies.</p>
+<p>[Skt.] Or the firmament. Or receive instruction,&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>The original is Varhi, and is the same-as the famous Dharbha or _Kus’a grass used at sacrifices, being spread on the floor instead of a mat, “for the attendant Brahmanas to sit on.,</p>
+<p>[Skt.] Or parent of wisdom. ‘ the host at [Skt.]&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>‘The Rig Veda. ee + The Yajur Veda. { Twelve hundred are reckoned in the Bhdshya the portion of ong’ Brahman. . [Skt.] These words area paraphrase of jandndm,&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>proceeds to the celestial mansions. Saeed&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>Or whose glory resides within, as digester and purifter. t Either in educing the grain by his heat or causing the rain to fall by means of lightning.&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Water nourishes wood, and from wood fire is churned out; hence the relationship according to the Bhashya,&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>Or void of sin.&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>Ov who blazes over the sacrifice, &#36; The original word is Rudra. in this sacrifice.*&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>Or let the offering by which thou prosperest be here present, served to be slain by the gods.*&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>The flesh-eaters may, according to my Brahmanical assistant, either be interpreted as meaning notorious sinners, such as Ravana, who are reserved for the special vengeance of the gods; or holy BiAhmans, who are not to be called away from the world by inferior ministers, but by the gods themselves. If the former be the sense, flesh-eaters means cannibals ; if the latter, partakers of the sacrificial viands,&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Or the sacred fire. } Duryam ; the Bhdshya on which is yajfiam; grihadwéri bhavam. Sacrifices at which multitudes attend are performed out of doors, ina temporary shed or pavilion erected for the purpose.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>As supplying them with rain, for their nourishment. It In the original it is, the Manu, presents him with offerings.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>The force used in churning the wood Araxi. T Or great fame, { t.e., Fhe seven gods, seven offerings, or seven kinds of sacrifice. [Skt.] Mother of the ; ods.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Or accepter of sactrifice.. ' art, the rainer down of blessings.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>The Bhdshya adds, “ yathd Vrishabhah retasah varshit4, tadvad -varshita udakasya Sa bhavatu.”’&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Ov changes the face of the ground,&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>The Sun, as the parent of natural productions,&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>Or even BrahmA, the Creator, serves thee, _X The original means nose. [Skt.] The Bhashya adds, “ and return tous in moonlight,” £ We have here vak, corresponding to the Latin vos in the nominative plural. [Skt.] Or all-sustaining. [Skt.] Hundved alludes to the legend of the sacrifice of one hundred horses, by which the kingdom of heaven is obtained ; Oc it Meany many, [Skt.] Or intoxicating, maddening ; in the original, mddanam.&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Or green-coloured, equal to the heavens in greatness. ee pai&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>The moon-plant, or its juice, personified. T Or in every offering. £ Or for every benefit.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>Ov food. { Literally, as before, performer of a hundred sacrifices.”&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>By Kanwa. The man whom Varuna distinguishes for his knowledge, and Mitra and Aryama protect, can never be slain by any one.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-2">
+<p>This Rishi is said to have given up his life, that the bones of his head might be used to destroy the Asura KAlas’unja,&#160;<a class="footnote-backref" href="#fnref:p38-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>Otherwise called thé J yotishtotna,&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>7 e., ever causing strength, food, prosperity, gold, tong life,&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>When the English took Poonah, ten lakhs of rupees belonging to the Péshwa were found built into the side of a well. [Skt.] The original means sour curds mixed with barley-flour, ‘</p>
+<p>= Appa, the original word, means a cake made of wheat: or rice&gt;} flour, with butter, and sugar or molasses.&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>Oy. desirous of food. _t Alluding to a custom, still prevalent, of, sprinkling daily in the morning the road to the well with cow-dung. water, } Or slayer of Vritra. The whole legend of Vritrdsura seems but, an, allegorical description, of the forked lightning. passing {ram.ongclond to, another and the other concomitants of a thunderstorm,,&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>There is here an evident allusion to the Vaman Avatar and the Slory of Vishzu’s deceiving Bali, [Skt.]&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>Literally, ‘the eye of heaven,”&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>Or a wife.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>The same of Vas’ishtha in the Text shows plainly, rst, that the Rishis ace the real authors of the Védds; and, 2ndly, that this Text. could not have been written long before the time of Rama Chandra, with whose preceptor, Vis’wAmitra, the author was contemporary. much-praised, warrior-grasped .(Wajra).&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>The word Vajra is usually rendered “thunderbolt,” It is a kind of club with a round head filled with spikes. Stich a club thé Rdkshas, ata sacrifice, hold’ to ward off improper visitants. { have not been bite to ascettain any thing fiirther of the legend alluded to in the Text.</p>
+<p>T This seems td lead us explain Indta’s horses to be the rainbow.</p>
+<p>&lt; Or fame, ’;&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>Instead of supplying the word stag, we may supply Jiu, Bott are mentioned In the Bhashya,&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>fe among Rakshasds, Yakshas, and Gandharyds,&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>Oy gods, departed spirits, and men; ov the three qualities of truth, acquisitiveness, and maliynity. } Ov the three fires ; ov the three gods; ov the three daily sacrifices. "all that hate us, and wish to engage im battle against us.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>The otiginat word, Harf, means green or golden-coloured. The clouds may be supposed to be Indra’s horses, and to them the latter epithet is the more suitable,&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>Alluding to the singing of birds at the dawn,&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>The thirty Mubiirtas of which a day and night consist. [Skt.] Or wrath, he attentive reader, who can bear the grossness or simplicity of the allusion, will be able to reconcile the translation to the Text,&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>Or cloud-striker ; ov slayer of Vritra,&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>of battle, for the benefit of the inhabitants of the terrestrial and celestial regions.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-2">
+<p>Truth and falsehood means the present mixed state of things. fT The Yamuna. f The winds. A Meaning that the age of miracles and Herculean labours is past,. and God is-now known by his providence,&#160;<a class="footnote-backref" href="#fnref:p58-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>{he Brahmanical emblem of Vishzu, Here the rainbow is meant.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>Literally, the root. {+ Or as dancers raise their dancing-pole. t Or the sky. [Skt.] The story of S’ukra’s drunkenness is given at length in the Matsya Purdna. Completely to destroy and prevent the resuscitation of Kacha,&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>To explain this and the next Rick, the Bhashya gives the following legend. _‘' Apta Rishi had three sons: in returning late froma sacrifice one of them either fell, or was driven by his brothers, into a dry well, There, -without any materials, he goes through in imagination all the forms of a sacrifice, invoking especially Vvihaspati, who invokes the gods, and induces them to accept his offering and deliver him.”&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>z.e., Indra; see the preceding Rich; and consider how ' far this may be connected with the horned Egyptian god, and the first sign in the Ecliptic.&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>Or more intoxicating.» —&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>Those who have heard sung the praises of the tice of the grape, or of thé barley- bree, will not mistake the meaning of this epithet,&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>1 [ have been compelled to translate here an accusative by a vocative, on account of the occurrence of the pronoun thee. { The name of the Rishi is only once mentioned after'this in the Bhashya ; whether for the reason mentioned in the Preface, or from Some omission in the work, or in my copy, I cannot determine.&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>These are forms of the Sun, as also Pusha and Bhaga, mentioned next Rich. { The moon-plant personified, and considered as the original essence, and all-pervading spirit. -&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>i.e, Vis’ wakat ma. ot The word Go, here. translated “cays of light,’” may also mean cows, voices, or waters, f The Sun,&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>In the ancient Scandinavian poems time is also reckoned by winters. We see also that in the time of the Aishis, one hundred years was the utmost extent of human life, by the-confession of the Véda itself.&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>plant sacrifice.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-2">
+<p>The distillation here mentioned is merely-a dripping of juice. No teat is applied.—See Preface.&#160;<a class="footnote-backref" href="#fnref:p78-2" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-3">
+<p>The vessel in which the liquor ferments, and the alcoholic part is Produced. £ Or when in thy cups, the sustainer of all things,&#160;<a class="footnote-backref" href="#fnref:p78-3" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>O Soma, praised by the resounding sacrificial stones, thou art placed on the two goats’ skins, like men sitting on a seat of two bulls’ hides, and the horse Hari* enters and takes. his seat among the vessels of prepared liquid.</p>
+<p>4- O Soma, come to the feast of the gods, in which the sparkling juice overflows as the sea with the waters; for at thy distilled spirit-receiving vessel thou art inebriating yet _ composing.&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-2">
+<p>[Skt.] Indra’s horse,&#160;<a class="footnote-backref" href="#fnref:p80-2" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>The original.is Parichi; z,e., the guardian palds-wood staff which is laid outside the’ sacred enclosure, and which nothing unclean must&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-2">
+<p>In the original Samudra, called usually the Droza Kalas’a.&#160;<a class="footnote-backref" href="#fnref:p81-2" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>‘Soma, or the mvon-plant, is here personified and described as the. Stpreme Spirit.&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-1">
+<p>Ov the lovely, gift-conferring, water-giving rays of light distil showers of rain. tad dd as understood, ‘and by its noise praising us; therefore Indra will not slay us.’&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-translator-s-preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: THE TRANSLATOR&#39;S PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+THE TRANSLATOR'S PREFACE
+</div>
+</div>
+</a>
+<a href="part-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. PART II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. PART II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
