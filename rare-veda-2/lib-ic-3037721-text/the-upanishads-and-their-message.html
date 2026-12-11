@@ -1,0 +1,649 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-3037721-text/the-upanishads-and-their-message.html">
+<link rel="prev" href="reviews.html">
+<link rel="next" href="notes-and-comments.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>16. THE UPANISHADS AND THEIR MESSAGE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#161-the-upanishads-and-their-message" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+16. THE UPANISHADS AND THEIR MESSAGE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Vedanta Kesari (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-kesari.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE VEDANTA KESARI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gospel-of-sri-ramakrishna.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. GOSPEL OF SRI RAMAKRISHNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ethical-aspect-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE ETHICAL ASPECT OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-grace-of-god-and-the-theory-of-karma.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE GRACE OF GOD AND THE THEORY OF KARMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="misconceptions-about-indian-theism.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MISCONCEPTIONS ABOUT INDIAN THEISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="katha-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. KATHA-UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="varnasrama-dharma.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VARNASRAMA DHARMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="misconceptions-as-to-indian-theism.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. MISCONCEPTIONS AS TO INDIAN THEISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-abode-of-siva.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. TO THE ABODE OF SIVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="work-in-its-relation-to-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. WORK IN ITS RELATION TO LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prasna-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. PRASNA-UPANISHAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mayavada.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. MAYAVADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fine-art-of-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE FINE ART OF LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vernaculars-as-media-of-instruction.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. VERNACULARS AS MEDIA OF INSTRUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="swami-vivekananda.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SWAMI VIVEKANANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ramakrishna-mission-home-of-service.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE RAMAKRISHNA MISSION HOME OF SERVICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reviews.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEWS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+16. THE UPANISHADS AND THEIR MESSAGE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-upanishads-and-their-message.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+16. THE UPANISHADS AND THEIR MESSAGE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161-the-upanishads-and-their-message" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 THE UPANISHADS AND THEIR MESSAGE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedanta-in-los-angeles.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. VEDANTA IN LOS ANGELES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-question.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. FIRST QUESTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-present-crisis-in-hindu-society.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE PRESENT CRISIS IN HINDU SOCIETY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-of-swami-vivekananda.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. LETTER OF SWAMI VIVEKANANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellany.html" class="md-nav__link">
+<span class="md-ellipsis">
+MISCELLANY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-question.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. SECOND QUESTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-study-in-the-mantra-shastra.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. A STUDY IN THE MANTRA SHASTRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-aspects-of-swami-vivekananda-s-thinking.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. SOME ASPECTS OF SWAMI VIVEKANANDA'S THINKING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-divine-sign-of-socrates.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE DIVINE SIGN OF SOCRATES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pancharatra-and-vaishnava-daily-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. PANCHARATRA AND VAISHNAVA DAILY LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-birth-day-celebration-of-the-swami-vivekananda.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. THE BIRTH-DAY CELEBRATION OF THE SWAMI VIVEKANANDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-question.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. THIRD QUESTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pancharatra-and-vaishnayva-daily-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. THE PANCHARATRA AND VAISHNAYVA DAILY LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-kant-proved-a-fundamental.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. HOW KANT PROVED A FUNDAMENTAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="swami-vivekanandathe-super-hindu.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. SWAMI VIVEKANANDA—THE SUPER-HINDU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahabharata-or-the-true-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. MAHABHARATA OR THE TRUE HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-birthday-celebration-of-bhagavan-sri-ramakrishna.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. THE BIRTHDAY CELEBRATION OF BHAGAVAN SRI RAMAKRISHNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-news.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL NEWS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161-the-upanishads-and-their-message" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 THE UPANISHADS AND THEIR MESSAGE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-16-the-upanishads-and-their-message">Chapter 16: THE UPANISHADS AND THEIR MESSAGE<a class="headerlink" href="#chapter-16-the-upanishads-and-their-message" title="Permanent link">&para;</a></h1>
+<h2 id="161-the-upanishads-and-their-message">16.1 THE UPANISHADS AND THEIR MESSAGE<a class="headerlink" href="#161-the-upanishads-and-their-message" title="Permanent link">&para;</a></h2>
+<p>which are beautifully set forth in the Koran ; the Prophet was an Artist and his exposition of these two ideas is well worth a study by the modern man. Another great Literary Scripture is Dante’s Divine Comedy ; another still is the Collection of Dramas associated with the name of Shakespear's ; yet another great name in World Literature is Gethe. Upanishads constitute another such collection and have, I claim, an imperishable place in World Literature. Not without reason have the Upanishads fascinated men in different countries and at different times. Dara, the Moghul prince, had then translated them into Persian ; Latin and German translations followed ; Schopenhauer was fond of them ; the German philsophical world was influenced by them.</p>
+<p>The German Idealism was influenced by « perversion of the Upanishadic doctrine of the will, for whereas the Upanishads ask us to develop our will and the power of thought only to use them in the service of the universe, the new thinkers of Germany sighed for the clamour of the will to power, the will to dominate.</p>
+<p>What is the meaning of the word Upanishads? The word may be interpreted in more than one way. Radically the word means sitting down near, taking us thus to the far-off times when education demanded no elaborate external machinery, no costly buildings, when the big classes of to-day were unknown and the pupils sat near the teacher, sat round him, in fellowship with the Guru, sat down on the ground, in nature’s lap, receiving lectures not in closed doors but in the open air, and growing in the grace of higher life by daily communion with nature's Wonder and Beauty. The word Upanishad means also ‘destroying all prejudice and ignorance’ conveying thus an idea that he who seeks knowledge must rise above prejudices and secure a catholic outlook on life ; so it was that the Hindus in ancient Aryavarta sat at the feet of the Greeks to learn astronomy and moved out to different parts of the world to enrich themselves with the knowledge and experiences of the non-Aryan.</p>
+<p>The total number of the Upanishads has been estimated to be 1180 ; of these only 108 have survived the shock of centuries and have been translated into more than one language. A common misconception has it that the Upanishads are infected with asceticism, and other-worldism, that they have only a speculative, theoretic interest. Now it is undoubtedly true that there are in the Upanishads many things of speculative interest, again there are matters bearing upon the Psychology of the sub-conscious, the books have also passages which to me at present are unintelligible, enigmatic. But the Books interpreted as a whole are charged through and through with a message whichis fundamentally practical, and which is, I believe, of vital value to the modern man. Those who talk of the other worldism and unpractical character of the Upanishads forget that the Rishis, who composed them were house-holders, men possessed of practical wisdom, practical idealists, who had entered the stream of life and who taught the pupils not as arm-chair academicians but as seers of the Secret of Life.</p>
+<p>The teaching embodied in these books was given to students who were in due course to become house- holders themselves ; and the great ones who gave the teachings were men who were familiar with the development, conception of Society and Civilization more than once. The world is, in the Books, represented as a growing Tree; here is an anticipation of what we call to-day the organic conception of Society. The Upanishads have Message for the Modern Mind: it is a message of obedience to the laws of life ; and according to my reading of the mind of Rishis, there are Four Fundamental Laws of Life.</p>
+<p>India’s children must learn to live a life of obedience to these laws, if India is to fulfil the obligation imposed on her by the God of Nation to save the movement of Modern Civilization.</p>
+<p>One of these laws ts the law of veracity. Our public life is poor, because it is a life of compromise and conformity ; our civilization is full of conventional lies. We forget we live in a glass-house and the world has a knack of finding us out in the long run. Be loyal to your impulses, conviction and aspirations; worship the Truth, that is God, in the teeth of the farther world’s opposition and though you be poor and obscure, your work will abide and your words will not pass away. Remember your deepest self is God ; why then be afraid of the World?</p>
+<p>Another Law is the Law of Dharma. To do one’s Dharma is to be Brahman-like, God-like. What is Brahman? ‘The answer given over and over again in the Upanishad is : Brahman (God) is Auanda (the Spirit of Joy). God is Joy, Love Joy, and your Dharma, your duty, is to communicate Joy to those you meet within the sphere of Influence. Look around you, into your houses and streets and shops, your schools and colleges and temples, your activities, organizations and associations: do you see the play of Joy? Look into the intellectual faces of the students, do they feel the Joy of knowledge? If not, give them teachers of the true old type—men of great scholarship and sympathy and idealism, teachers who will not be mere officials, but who will press their pupils to their hearts and know that in blessing their students, they themselves are blessed. Look into your offices : do you see Joy in the faces of the poor clerks? Look into your streets and see the poor labourers, houseless, comfortless, sometimes breadless; are they happy 2 Look into your homes invaded by cruel social customs; into your temples once the centres of spiritual life ; do you see Joy dwelling therein ? Examine the condition of the peasants, the poor people, India’s masses : do they appear as sons of Eternal Joy ?</p>
+<p>The third great Law is the Law of Race Solidarity, When the pupil in ancient India finished his course of studies he came to his Teacher, the Guru, for blessings and advice and the Guru in his parting message said to the student about to enter the World :—' See that the thread of your Race is not broken.” Patriotpoets they were the singers of the Upanishads ; they had a profound perception of this Law of Race Solidarity. See that the thread of your Race is not broken, this, too, this message of the Upanishads to the childern of India. Study statistics: is it true that the Hindu Race is dying ? Is it true the birth-rate is declining? Is it true death-rate is increasing year after year? Then pause and consider whether it is not worth while to pay heed to the Uld Teaching concerning Race-Solidarity.</p>
+<p>Emphasis is laid on Body Building in these books, it is wrong to say the Upanishads ignore or despise the material basis of life: the body, the shulasharira, is in these books regarded asamystic Temple of the Highest ; soit was that every student had to take the vow of Brahmacharya ; Modern India witnesses the sorry spectacle of baby-fathers, and boy-widowers; early marriages sap the strength of our students and they move about with broken, tired, weak bodies. How can the thread of our Race be thus continued? Another thing on which emphasis is laid in these books is Nature communion. ‘“ Hearken to the Soul of Nature,” said the great Zoraster : so sang also the Poet. Prophets of the Upanishads. They had Faith in Nature more than in Machinery; they believed in the value of silence-periods. Our bodies and minds are in the midst of disturbing influences ; when shall we realise that there is strength in silence, that in the silence-periods come the voices of Nature that speak not in crowded cities and the mighty stirrings of the Spirit? Such periods of quiet communion with the Wonder of Nature will train our will towards Life and prepare us for real service of the Nation. Great thoughts, great ideas, great resolves are born not in the stormy days of Life's fever but in period of close fellowship with the simple and profound Secret of Nature,</p>
+<p>The fourth great Law of Life discerned by the Upanishads is the Law of Seif-Renunciation. “ Rejoice inthe Lord through self-renunciation”—such is the declaration of the Books, The world, according to these Singers of the Upanishads, is an act of God's sacrifice, the universe is God's self-offering of Joy, and over and over again is the teaching given concerning the Joy of giving, the Joy of sacrifice, There is the great message of the Upanishads to you, to me, to every one who means to play his part in the struggles and strivings of the modern world. India is called in old books the Bharatvarsha; and do you know the meaning of the word Bharat? Bharat means that which supports ; and India has supported you and the ancient race you represent, supported the Hindu and the Mussalman, the Parsi and the Christian as century has followed century : the Mother has supported the great Civilization of the World in the Past: the great human Civilization, the Egyptian, the Asian, the Greek, the ancient Italian, the Chinese, the Hindu, have been inspired by India , and in these days of the World’s clash and conflict, India will yet support Human Civilization, but on the one essential condition that you and I and all who love to call themselves the children of the ancient land, endeavour to live the lite of self-renunciation, There is a touching little story of a pupil who, after a good deal of study and experience in the art of singing, comes tothe music master and sings in his presence and waits for the master’s verdict, “ You sing well” says the master, ‘‘ you sing well but you will never sing divinely until you have offered your all on the altar of Love.” So spoke the Master to his pupil, so whisper I to you to-night. You come and tell me. {ut we have no great talents ; we have not the World’s treasure with us, we are poor, unknown : what can we give? And TI appeal to you and say why call yourselves poor? Are you not sons of the Eternal ? princes are ye all ; why then regard yourselves as weak? The World's treasure—earth's silver and ygold—possessions and titles and pomp and shows and power and dominion—not these the need of the nation, the need of the World. You have what God wants—your aspiration, your thoughts of sympathy, your love and service: offer these offer your little, at the altar of love ; remember the spirit is in quest of Broken, suffering meu. Let your hearts break for Iudia-- break in music, the speechless music of service. Reject the cunning conventions of sectarian life: and let your only Dharma, your one Religion be: the Service of India, birth after birth, the service of the Mother coeval with the Earth's civilization, the service of India without which must perish the Hope of the World, O give your little all for Love : realize your unity with the World’s neglected one, lift up the divinity of the poor, Then the Eternal Beloved will come and look into your eyes with strange eyes and you will see the World changed, transformed, transmuted into something rich and fair than the Eternal Wonder Worker who longs to enter Toil and Pain if only thus to lift the world of man to the World of Shining Ones, the Eternal Wonder-Worker will come and reset the strings of your heart; and you will see the secret whispered by leaves and flowers and stars and gazing at His Beauty within the veil you will sound new notes of a new song such as will stir the very stone of India and every river that runs will long to bless and beautify Ind‘s’s ancient earth. Then from northern stars and southern stars will come the mighty gods themselves to lead India again to new conquests of culture and civilization The World will gather again the glad harvest of the Indian mind. India’s age-long passion, India’s sacrifice of centuries will be accepted; this ancient land where still the patriot-seer may see something of the glory which in the ancient past did rest upon he: hills and her vales and dales her mounts and mighty rivers, hcr sanctuaries and holy hermitagesthis Ancient Land will then be builded for a Great Future, and in the service of the Nations on when weighs most murderously a culture essentially secular, and a civilization essentially commercial in the service of the Nations of the World, India will fulfil her highest destiny and have her highest Joy. VERNACULARS AS MEDIA OF INSTRUCTION IN</p>
+<p>INDIAN SCHOOLS AND COLLEGES.</p>
+<p>Dr, P. F. Mehta, M.D., Bar-at-Law.</p>
+<p>(Continued from page 148).</p>
+<p>The reason for the non-success of a large number of the eXaminces from year to yeat is invariably attributed to their want of sufficient knowledge of the English language. And as a remedy, many of the examiners suggest that special attention should be paid to the teaching of English and its early acquisition. They recommend that proper foundation of English should be laid in the secondiry schools when the tongue is flexible and the mind impressionatle, and for this purpose, those whose mother-tongue is English should be employed as teachers even in the lowest classes,</p>
+<p>Others recommend an extended course of study in the secondary schools. Dr. Mackichan at the last convocation speech delivered sy him as Vice-Chancellor of the Bombay University suggested that tie secondary school course should be extended by one year and that during that period, particular attention should be paid to the study of English by those who wish to enter any of the Colleges for higher study. These are his words :—</p>
+<p>“Before he enters the University the student must be familie with English as a medium of study and expression. His last year in the course of study which I have been advocating would be a “English” year, ant if te is supposed to be capable of answering questions on the English language in English, he ought to have sufficient familiarity with the language to be able to answer in it questions on other subjects also,”</p>
+<p>And he brushed aside the view of those who are in favour of imparting instruction through the Indian vernaculars in the following terms</p>
+<p>“The views to which I have given expression are not intended tolend any countenance to those over-zealous vernacularists who are beginning to demand that in the University Matriculation examination, answers should be allowed to be wrttten in the student’s vernacular in all subjects except English. ‘Those enthusiasts have s:arcely realised how much confusion they are proposing § to introcuce into the examinations of the Un'versity, nor how seriously the arrying out of this proposal would imperil the future success of every student. In the University there is and can be only one nedium, viz, the English language.”</p>
+<p>Let Dr. Mackichan answer how many Englishmen would be able to answer question papers in Hindustani or for the matter of that French even, at the Matriculution examination of the London University, if those languages were taught to English boys as English is taught to Indian boys in the secondary schools of this country.</p>
+<p>- The various ideas suggested in the interest of the student community would be good, if the only object of education was to acquire proficiency in English and in English alone. In any other case, the remedy is worse than the disease itself. There is only one true renedy for almost all the ills from which the student community is sufering, and that is instruction through the medium of the vernacuars. Until that is done, no amount of teaching in Indian schools and coleges will ever be efficient. An unnatural system of instruction as is prevalent in Indivis unheard of anywhere else. The object of edication can never be the acquirement of knowledge of a foreign torgue. It should be to learn how to think, how to observe, how to use one’s hands and feet and how to become a man. And as English cannot suffice for all these purposes, it should be given no more than its proper place in the curriculum of studies fixed for Indian yoaths, Change the system and the whole thing will change for the be:ter automatically. Itis not possible for a boy who speaks and hears a different language at home, to beable to get a proper grasp ofthis subjects through a language which is not his own, and what English he hears in his class from his teachers and class-mates is far from correct or idiomatic.</p>
+<p>The stigma that Macaulay put on Sanskrit and her daughterlenguages still continues in official circles. The Indian vernaculars vere tabooed from higher studies in those days because books on scientific and other subjects were not then available therein. Since then many a treatise in Sanskrit on Physics, Chemistry, Botany, Zoology, Mathematics, Astronomy, Medicine, &amp;c., have been unearthed from aublic Bhandars and private libraries. All these could have been ranslated intu the different vernaculars of India, and these with translations from European authors would have done for the various courses of study now taught in English. It would have been better for the Indians to have followed the Indian nomenclature and Indian classification in many of the subjects taught in the Indian schools and colleges. For instance in Botany the classification of plants by ancient Indians has been based mostly on their properties instead of natural orders according to Linnaeus, the great English Botanist. The Indian system has perhaps as many advantages as the English system. The same is the case with other sciences. The various Indian specialists ought to carry on researches in their respective subjects, and bring out the best points of the Indian system. Although since Macaulay’s time, many Indians have acquired proficiency in almost all modern sciences and although there is a fair amount of literature on many of them in the vernaculars, its proscription from schools and colleges continues as ever No language—much less the cultured languages of India is incapable of being used for higher studies. And yet there is a very large number of English-educated Indians who hold that University studies cannot be carried on in Indian Universities through the Indian vernaculars. Even the Hindu University organisers have not been able to cast away the shibboleth. They too have adopted English as medium of instruction as the Western Universities of India have done. Why could not the Hindu University have adopted the same system as prevails everywhere in the world, even in such backward countries like Spain, Portugal, Russia, Turkey, &amp;c.? In Russia at one time the language of higher scientific studies was German and the language of diplomatic and aristocratic circles was French. All that has now been done away with. It wasin 1880 that the first start towards imparting higher scientific education in Russian was made by one Russian professor. His example was immediately taken up by the other professors and now the medium of instruction in Russian schools and colleges where Russian is spoken is Russian. The ground had already been prepared by one of her great chemists— Professor Mendeleaf. His services to his mother-tongue are thus<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">1</a></sup><sup id="fnref:p150-2"><a class="footnote-ref" href="#fn:p150-2">2</a></sup> researches in Bengalee instead of in English, we would not have to wait long before we had suitable text-books on science in the Indian vernaculars.</p>
+<p>The same is the case with the Universities of Tokio, Osaka, &amp;c., of Japan. There too the lectures even on the most abstruse scientific subjects are delivered in Japanese. Then why could not the Indians be taught higher subjects through their own vernaculars which were far more developed than Japanese before the Meiji era? No substantial reason has been yet placed before the public for the present course. And yet the pity of itis that almost every Indian including the organisers of the Hindu University seems to assume that it cannot be otherwise.</p>
+<p>If any subject is to be taught properly to the people of this country, if useful knowledge is to be the goal, the vehicle of teaching must be the vernacular and not any foreign language, however rich that may be in vocabulary. The too much use of a foreign language as is the case at present, cuts off the English-knowing men from their ancient traditions and makes aliens of them in their own country and amongst their own people. Through a foreign language, a new world of ideas is presented to them without any reference whatever to the ancient ideas of their own land. The modern educational institutions aim at making them Europeans but they cannot be said to have succeeded in doing so. Onthe contrary they produce a class of hybrids who have the virtues of neither but the vices of both. The result is that many of the latter are not welcomed by either Indian or European society, It must be said to the credit of the Indians, however, that no other people on the face of the earth could stand such a trial as they and come so successful out of it. If Indians were not specially gifted with the faculty of learning languages, it would have been utterly impossible for them to have produced men who could fight the English on their own ground. The various successes in the Indian civil, medical,engineering and other Government services, at the Universities, the Bar and the other professions, mean that they are inferior to none in brain power and given equal opportunities they would hold their own in every field of activity against their competitors. Many atime Indian youths have stood first in the competitive civil service examinations, leaving their English conpeers far behind them, in spite of a number of drawbacks. In other examinations, it is the same, though always working at a disadvantage. Even in the matter of acquiring proficiency in the English language, a number of Indians are not far behind these whose mother-tongue that language is. Complimenting the Indian National Congress Delegates that were introduced to him in London, on the way they had put forward before him the case of India and on the command that they had over the English langrage, the late Mr. W. E. Gladstone then Prime Minister of England and one of the greatest masters of the English language said to them as follows :—</p>
+<p>“I have often said no body speaks such good English and with such admirable intonation as the people from the East Indies, 1t is singular, how, the farther you go from England. the better the English language is spoken. In France by the French people it is spoken worst of all. In Germany things are a little better. In Poland there is great improvement and so also in Russia, But it is only in India and by Indians that it is really well spoken by those who are not English, with intonation and clearness."</p>
+<p>Undesirable as English is as medium of instruction in the Indian Colleges and Universities, looking at the question from the point of view of Indians, it is even ruinous in the secondary schools. As soon as a boy enters the fourth standard, he has to learn almost all his subjects through English. Many of them find themselves at sea in getting through them and give up their study in disgust. Only intelligent and painstaking boys stick toit. But they too find that they would not be able to get along if they did not devote most of their time to the study of English, and particularly to the cramming of arbitrary spelling, and pronunciation, the meaning of words and even phrases, the intricate idioms, and grammar, &amp;c, &amp;c. What an undue importance is attached to grammar by teachers and examiners}. Every examination paper in English is full of grammar. In English, there is hardly a rule of grammar that has no exceptions. Really speaking, exceptions are more numerous than the rules and all these have to be crammed up. Too little attention is paid to teaching that part of the language w!ich may be really useful and too much to making plurals of singulars that are formed otherwise than by adding the usual suffix 'S’, to parsing, to analysis, to forming indirect from direct sentences and vice versa, to applying prepositions after verbs, correcting incorrect sentences, learning idioms, &amp;c.,—things which English boys know by intuition as it were. Every examination paper is full of questions of the above kind and therefore the boys are obliged to waste a lot of time after learning those things. However deficient one may be in the general knowledge of the language, he may get through his examination, if he has sufficiently crammed up the grammar. But it is not in English paper alone that he has to write out his answers in that language, From the time that he enters the fourth standard (Bombay side) he has to answer all question papers such as history, geography, mathematics, science, way to health, second language (curiously the examinee’s own mother-tongue is according to the education code his second language) in English, No people have ever been called upon to perform such a difficult feat and yet no people have stood the test so well as the Indians have during the last fifty years. They are the only people who do all their thinking in one language—their vernacular, and express themselves in another language, viz. English Even a genius like Sir Rabindra Nath Tagore, when questioned whether he can compose an original poem in English, said that he could not. He said that he had to think out his poetry in Bengalee and then proceed to translate it in the English language. While complimenting, though somewhat nervously, the Indian examinees on their splendid performance in expressing themselves so well in English at their respective examinations, the Bombay Gazelle wrote in 1880 as follows :—</p>
+<p>“ The fact that the examinee has to write out all his answers to history, logic, political economy, mathematics in a foreign tongue, shows that the task imposed, upon him can be no light one, Nowadays. it requires some courage to pay a compliment, however moderate, to the acquirements of college taught natives, but taking into account the disadvantages under which he labours, it is rather a matter of surprise than otherwise thatthe native has made the progress he has done during the past twenty years. How many educated Englishmen are there who could answer a political economy paper in French ?’</p>
+<p>The small number of boys that continue their higher education, have to devote almost all their time and attention to English as if their very life depended upon it. Some of them, when they grow up and settle down in life, persevere in acquiring a sound knowledge of it, as if their own salvation and that of their nation depended upon that one acquirement. Many of them absolutely boycott their vernacular literature. When they do any extra reading, they read only English books and English papers. There being a pretty fair demand for English papers and Magazines, many talented Indian journalists took to publishing papers and Magazines in English. At the present time, there is not an important place in India where you cannot get decent English papers and Magazines published by our own fellow-countrymen. Let us once for all understand that to the extent that we patronise these, we impoverisl our own language and literature, without in the least enriching the English language by our pains and exertions in that line.</p>
+<p>While urging a deep study of the vernaculars, I may say that, situated as we are, we cannot ignore the English language altogether. We have to learn that too. But it would be quite enough for all our practical purposes if we know just as much English as some of the French, the Italians, or the Japanese who go in for it, care to know it. We may try to know it even better than they. Once we give up the idea that our lives are not to be wasted in acquiring mastery of English, we shall have achieved a great point.</p>
+<p>In conclusion, I cannot do better than quote the language of Mr. Hamerton at the close of letter VIII, part III, which is equally applicable to us as to those Europeans to whom it is addressed. He says :—<sup id="fnref:p153-1"><a class="footnote-ref" href="#fn:p153-1">3</a></sup></p>
+<p>We are exactly in that childish condition, and we are torturing ourselves exactly in the manner mentioned above. We who tried hard in our day to acquire mastery of the English language, by persistent and earnest study of it. We who burnt midnight oil, night after night for years together in that pursuit, have got very little of it in return for spoiling our eyes and ruining our physique. The majority of English-knowing Indians have to ‘wear spectacles and are aged at forty, if they are lucky enough to outlive that period. In order to learn that language well, we suffered physically, we suffered mentally and we suffered spiritually. We liked to attain the millenium by sacrificing, at the altar of English education, our health, our intellect, our culture, our religion and our morals, and yet after about halfa century of hard and persistent trial, we are as far away from it as ever. By diving deep in a foreign culture, we are losing our own and are becoming more or less like foreigners in our own country. We generally live in an isolated colony of our own. By our neglect of the national culture individually, we have been dwarfed in physique, in intellect and in morals, and our nation has fallen from the proud position that she occupied as the world’s teacher not long ago. We could h.ve foreseen the result i we had been wise in our day. We failedin the attempt to raise ourselves and our country by the aid of the English language and arc now disappointed. Let us make up our mind to turn a_new leaf anc be wiser after the event. There is still a great future before India, i only her sons will cling to what is best in her own culture, and br not led away by the false glamour of that of the West.</p>
+<p>NOTES AND COMMENTS.</p>
+<p>In our last issue we reproduccd the beautiful article ot Mr. Bipin Chandra Pal on the Swami Vivekananda and commented thereon that we differ from Mr. Pal on some points. In determining the exact position that the Swamiji held in relation to the past and the</p>
+<p><em>Scan pages 144–154 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Vedanta_Kesari,_Vol._III,_May_1916,_No._1/nid=3037721">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p150-1">
+<p>described by Professor P. C. Ray :---&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-2">
+<p>Another great service which Prof. Mendeleaf rendered to his country and for which he may justly claim a place in the grateful memory of his countrymen, is his patriotic attemptto enrich his mother-tongue with scientific literature. Before the sixties of the last century, German was the scientific language of Russia, while French was the diplomatic medium. Mendeleaf discontinued the use of the former language and began to the dismay and despair of his brother chemists in the more Western part of Europe, to contribute his original articles in Russian to the then newly founded chemica! society. I well remember how one of my class friends at Edinburgh, now occupying a distinguished position in the chemical world was compelled to learn Russian with enormous labour, so that he might not be deprived of the treasures locked up in the irregular orthography and still more irregular syntax of that Slav language. -</p>
+<p>When shall we have a Mendeleaf? If a scientist like Professor Bose were to make up his mind to communicate his thoughts and&#160;<a class="footnote-backref" href="#fnref:p150-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-1">
+<p>It may be of use tous to know several languages imperfectly, if only we confess the hopelessness of absolute attainment. That which is truly, and deeply, and seriously an injury to our intellectual life, is the foolishness of the too common vanity which first deludes itself with childish expectations and then tortures itself with late regre. for failure which might have been casily foreseen,”&#160;<a class="footnote-backref" href="#fnref:p153-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="reviews.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: REVIEWS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+REVIEWS
+</div>
+</div>
+</a>
+<a href="notes-and-comments.html" class="md-footer__link md-footer__link--next" aria-label="Next: NOTES AND COMMENTS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+NOTES AND COMMENTS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

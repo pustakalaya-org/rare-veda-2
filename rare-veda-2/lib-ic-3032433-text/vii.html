@@ -1,0 +1,736 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-3032433-text/vii.html">
+<link rel="prev" href="vi.html">
+<link rel="next" href="viii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. VII - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-vii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. VII
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vedic India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-the-ionic-revolt-and-persian-war.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE STORY OF THE IONIC REVOLT AND PERSIAN WAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="life-of-herodotus.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIFE OF HERODOTUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-the-persian-war-as-told-by-herodotus.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE STORY OF THE PERSIAN WAR AS TOLD BY HERODOTUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. VI
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. VII
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="vii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. VII
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-vii" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 VII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-proper-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PROPER NAMES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-vii" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 VII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-vii">Chapter 6: VII<a class="headerlink" href="#chapter-6-vii" title="Permanent link">&para;</a></h1>
+<h2 id="61-vii">6.1 VII<a class="headerlink" href="#61-vii" title="Permanent link">&para;</a></h2>
+<p>COIN OF acRAGAS (Agrigentum).</p>
+<p>Vil. Mardonius’ Campaign in Greece and the Battle of</p>
+<p>Platea, B.C. 479. Tue Greeks, unable to capture Andros, sailed away to Carystus, and laid the lands of the Carystians waste, and then returned to Salamis. Here they proceeded at once to make choice of the best of the spoil as offerings to the gods. Among these were three Phoenician triremes, one of which was dedicated at the Isthmus, where it continued to my day ; another at Sunium; and the third at Salamis itself, which was devoted to Aias (Ajax). This done, they made a division of the booty, and sent the offerings away to Delphi. A statue! was made twelve cubits high, holding in its hand the beak of a ship; it stands in the same place as the statue of Alexander the Macedonian. . After the firstfruits had been sent to Delphi, the united Greeks made inquiry of the god, if he had received his full share of the spoil and was satisfied. The god made answer, that all the Greeks had paid his full due, except the AXginetans; on them he had still a claim for the prize of valour gained at Salamis.?</p>
+<p>exhibited their gratitude for thevictory<sup id="fnref:p193-1"><a class="footnote-ref" href="#fn:p193-1">1</a></sup> thor ty aanfoyy ‘HOINOW LV MON ‘VNIOd JO AINA AHL JO LNINIGad NUFILSVA AHL AO Lva When the A®ginetans heard this, they dedicated the three golden stars which stand on the top of a bronze mast in the corner near Croesus’ bowl.2</p>
+<p>When the spoils had been divided, the Greeks sailed to the Isthmus, where a prize of valour was to be awarded to the man who of all the Greeks had shown the most merit during the war. When all the generals were come, they met at Poseidon’s altar, where they were to give their votes for the first and for the second in merit. Then each man gave the first vote to himself, since each considered that he deserved it the most; but the second votes were given chiefly to Themistocles. In this way, while the others received but one vote apiece, Themistocles had a large majority for the second prize. Envy, however, hindered the Greeks from coming to a decision, and they all sailed away home without making any award. Nevertheless, Themistocles was regarded everywhere as by far the wisest of the Greeks; the whole country rang with his fame. As those who fought at Salamis had withheld his honour from him, though he was really entitled to the prize, he went without delay to Lacedemon, in the hope that he would be honoured there. The Lacedemonians received him handsomely, and paid him great respect. The prize of valour indeed, a crown of olive, they gave to Eurybiades; but Themistocles was given a crown of olive too, as the prize of wisdom and dexterity. He was presented also with the most beautiful chariot in Sparta; and after receiving abundant praises, was upon his departure escorted as far as the borders of Tégéa by the 300 picked Spartans who are called the Knights. Never was it known, either before or since, that the Spartans escorted a man out of their city.</p>
+<p>On the return of Themistocles to Athens, Timodémus of Aphidnz, who was. one of his enemies, but otherwise a man of no repute, became so maddened with envy that he openly abused. him. Reproaching Themistocles with his journey to Sparta, he said, “It was not his own merit that won him honour from Sparta, but the fame of Athens, &gt; The silver bowl of Croesus is were lost before the date of Pauintended, which stood ‘‘in the corner sanias (about A.D, 160), having been of the ante-chapel.” All the more converted into money at the time of precious treasures of the Delphians the Sacred War (B.C. 357-347). his country.” When Timodemus repeated this phrase un-</p>
+<p>“The truth is this, my friend. I had never gained this honour from the Spartans, had I been of Belbina,! nor thou, hadst thou been of Athens.”</p>
+<p>When the remains of Xerxes’ fleet had made its escape from Salamis to the coast of Asia, and conveyed the king with his army across the strait from the Chersonese to Abydos, it passed the winter at Cymé. On the first approach of spring there was an early muster of the ships at Samos, where some of them indeed had remained throughout the winter. Most of the men who served on board were Persians, or else Medes; and the command of the fleet had been taken by Mardontés and Artayntés, while there was a third commander, Ithamitrés, Artayntes’ nephew, whom his uncle had appointed to the post. Further west than Samos, however, they did not venture to sail, for they remembered their great defeat, and that there was no one now to compel them to approach nearer to Greece. They therefore remained at Samos, and kept watch over Ionia, to hinder it from breaking into revolt. The whole number of their ships, including those sent by the Ionians, was 300. It did not enter into their thoughts that the Greeks would sail against Ionia; on the contrary, they supposed that the defence of their own country would content them, more especially as they had not pursued the Persian fleet when it fled from Salamis, but had so readily given up the chase. They despaired, however, altogether of gaining any success by sea themselves, though by land they thought Mardonius sure of victory. So they remained at Samos, and discussed all kinds of plans to harass the enemy; at the same time they waited eagerly to hear how matters. would go with Mardonius.</p>
+<p>The approach of spring, and the knowledge that Mardonius. was in Thessaly, roused the Greeks from inaction. Their land force indeed was not yet come together ; but the fleet of 1z0 ships proceeded to Aégina, under the command of King Leotychidés. This Leotychides, who was both general and<sup id="fnref:p197-1"><a class="footnote-ref" href="#fn:p197-1">2</a></sup> admiral, belonged to the younger branch of the royal house. All his ancestors, except the two! next to himself, had been kings of Sparta. The Athenian vessels were commanded by Xanthippus. When the whole fleet was collected at fégina, envoys from Ionia arrived at the Greek station ; they had but just come from Sparta, where they had been entreating the Lacedemonians to give freedom to their native land. One of these was Herodotus, the son of Basileides.? Originally they were seven in number; and the whole seven had conspired to slay Strattis, tyrant of Chios; one, however, of those engaged in the plot betrayed the enterprise; the conspiracy being in this way discovered, Herodotus and the remaining five quitted Chios, and went straight to Sparta, whence they had now proceeded to Atgina, their object being to request the Greeks to cross to Ionia. It was not without difficulty that they were induced to advance even so far as Delos. All beyond that seemed to the Greeks full of danger; the places were quite unknown to them, and to their fancy swarmed with Persian troops; as for Samos, it appeared to them as far off as the Pillars of Heracles. Thus it came to pass that, at the very same time, the barbarians were hindered by their fears from venturing any further west than Samos, and the prayers of the Chians failed to induce the Greeks to advance any further east than Delos. Terror guarded the mid region.</p>
+<p>Mardonius after this sent an envoy to Athens—Alexander, son of Amyntas, and king of Macedon, the seventh in descent from the first king Perdiccas. He selected him. for two reasons. King Alexander was connected with the Persians by family ties; for Gygza, the daughter of Amyntas and sister of Alexander, was married to Biibarés, a Persian, and by him had a son, Amyntas of Asia; he was named after his mother’s father, and enjoyed the revenues of Alabanda, a large city of Phrygia, which had been assigned him by the king. Alexander was also, as Mar-<sup id="fnref:p198-1"><a class="footnote-ref" href="#fn:p198-1">3</a></sup><sup id="fnref:p198-2"><a class="footnote-ref" href="#fn:p198-2">4</a></sup> donius well knew, connected with Athens, both by services he had rendered, and by formal compact of friendship. Mardonius therefore thought that, by sending him, he would be most likely to gain the Athenians over to the Persian side. He had heard that they were a numerous and a warlike people, and he knew that the disasters which had befallen the Persians by sea were mainly their work; he therefore expected that, if he could form alliance with them, he would easily get the mastery of the sea (as indeed he would have done, beyond a doubt), while by land he believed that he was already greatly superior; so he expected by this alliance to make sure of overcoming the Greeks. Perhaps too the oracles leant this way, and advised him to make Athens his friend ; and it may have been in obedience to them that he sent the embassy.</p>
+<p>When Alexander reached Athens he spoke as follows :—</p>
+<p>“Men of Athens, these are the words of Mardonius: ‘The king has sent a message to me, saying, “All the faults which the Athenians have committed against me I freely forgive. Now, Mardonius, thus shalt thou act towards them. Restore them their territory ; let them choose for themselves whatever land they like besides, and let them dwell there a free people. Build up all their temples which I burned, if on these terms they will consent to enter into a league with me.” Such are the orders which I have received, and which I must needs obey, unless there be a hindrance on your part. And now I say to you,— why are ye so mad as to levy war against the king, whom ye cannot possibly overcome, or even resist for ever? Ye have seen the multitude and the bravery of the host of Xerxes : ye know also how large a power remains in your land with me ; suppose then ye should get the better of us, and defeat this army—a thing of which ye will not, if ye be wise, entertain the slightest hope—a still greater force will be there. Do not, in your wish to match yourselves against the king, consent to lose your country and live in constant danger of your lives. Rather agree to peace; this ye can now do without tarnishing your honour, since the king invites you. Continue free, and make alliance with us, without fraud or deceit.’ “These are the words, Athenians! which Mardonius has bidden me speak. For my own part, I will say nothing of the affection I feel for you, for this is not the first time you will have come to know it. But I will add my entreaties alsu, and Deseech you to listen to Mardonius ; for I see clearly that you cannot go on for ever fighting Xerxes, otherwise I should not now have come here to bear such a Message. But the king’s power surpasses man’s, and his arm reaches far. If then ye do w-+ hasten to conclude 4 peace, when such fair terms are offe I tremble to think of what wan wil have to endure—y in the ef batt!</p>
+<p>who will therefore have ius!</p>
+<p>of all % have ally!</p>
+<p>Now when news reached the Lacedemonians that Alexander was gone to Athens to bring about a league between the Athenians and the barbarians, and when they remembered the prophecies which declared that the Dorian race should one day be driven from the Peloponnese by the Medes and the Athenians, ! they were exceedingly afraid that the Athenians might ally with Persia. They therefore lost no time in sending envoys to Athens: and as it happened these envoys were given their audience at the same time as Alexander: for the Athenians had waited and made delays, because ‘they felt sure that the Lacedzemonians would hear that an ambassador was come to them from the Persians, and as soon as they heard it would in all haste send envoys. They contrived matters therefore on purpose, that the Lacedemonians might hear them say their say.</p>
+<p>As soon as Alexander had finished speaking, the envoys from Sparta replied :—</p>
+<p>“We are sent here by Sparta to entreat you not to doa new thing in Greece, nor agree to the terms now offered by the barbarian. Such conduct on the part of any Greeks were alike unjust and dishonourable; but in you it would be worse than in others, for many reasons. It was you that<sup id="fnref:p200-1"><a class="footnote-ref" href="#fn:p200-1">5</a></sup> first awoke this war among us—our wishes were in no way considered ; the struggle began by your seeking to extend your empire!—now the fate of Greece is involved. Besides, it were surely an intolerable thing that the Athenians, who have always been known as a people to whom many owed their freedom, should now become the means of bringing all other Greeks into slavery. We feel for the heavy calamities which press on you—the loss of your harvest these two years, and the ruin in which your homes have lain so long. We offer you, therefore, on the part of the Lacedzemonians and the allies, maintenance for your women and for the unwarlike portion of your households, as long as the war endures. Be not seduced by Alexander the Macedonian, who softens down the rough words of Mardonius. He does what is natural for him—a tyrant himself, he helps a tyrant’s cause.? But ye, Athenians, should do differently, at least if ye be truly wise ; for ye should know that with barbarians there is neither honesty nor truth.”</p>
+<p>Thus spoke the envoys. Then the Athenians returned this answer to Alexander :—</p>
+<p>““We know, as well as thou, that the power of the Mede is many times greater than our own; we did not need to have that cast in our teeth. Nevertheless, we cling so to freedom that we shall offer what resistance we may. Do not try to persuade us into making terms with the barbarian \~—say what thou wilt, thou wilt never make us consent. Return at once, and tell Mardonius that our answer is this: ‘As long as the sun keeps his present course, we will never ally with Xerxes. Nay, we shall oppose him unceasingly, trusting in the aid of those gods and heroes<sup id="fnref:p201-1"><a class="footnote-ref" href="#fn:p201-1">6</a></sup> whom he has lightly esteemed, whose houses and whose images he has burnt with fire’ Do not come again to us with words like these; nor try to persuade us to do unholy acts, while it is thy wish to help us. Thou art the guest and friend of our nation—we would wish thee unharmed by us.”</p>
+<p>To the Spartan envoys they said :—</p>
+<p>“It was natural, no doubt, that the Lacedsemonians should be afraid we might make terms with the barbarian nevertheless it was a base fear in men who knew so well our temper and our spirit. Not all the gold that the earth contains—not the fairest and most fertile of lands —would bribe us to take part with the Medes and to help them to enslave our country. Could we otherwise have consented to do so, there are many powerful motives which would now make it impossible. ‘The first and chief of these is the burning and destruction of our temples and the images of our gods, which forces us to make no terms with their destroyer, but rather to pursue him with our resentment to the utmost. Again, there is our brotherhood with Greeks: the language we share, the altars and sacrifices of which we all partake, the civilisation which belongs to all alike—did the. Athenians betray these, of a truth it would not be well. Know then now, if ye have not known before, that while one Athenian remains alive, we will never ally with Xerxes. We thank you for your fore-thought on our behalf, and for your wish to give our families support, now that ruin has fallen on us—your kindness is unfailing; but for ourselves, we will endure as we may, and not be burdensome to you. Such then is our resolve. Take care with all speed to send out your troops: for if our suspicions are right, the barbarian will not wait long before he invade our territory, but will advance as soon as he learns our answer, that we will do nothing of what he requires. Now. is the time for us, before he enters Attica, to march to Beeotia ourselves, and give him battle.”</p>
+<p>When the Athenians had thus spoken, the envoys from Sparta returned to their home.</p>
+<p>When Alexander made known to Mardonius the Athenians’ answer, he forthwith broke up from Thessaly, and led his army with all speed against Athens; forcing those through whose land he passed to supply additional troops. The chief men of Thessaly, far from repenting the part which they had hitherto taken in the war, urged the Persians to the attack more earnestly than ever. Thorax of Larissa in particular, who had helped to escort Xerxes on his flight to Asia, now openly encouraged Mardonius in his march upon Greece. When the army reached Boeotia, the Thebans sought to induce Mardonius to halt: ‘“ He would not find anywhere a more convenient place in which to pitch his camp; they advised him to go no further, but fix himself there, and thence take measures to subdue all Greece without a blow. If the Greeks, who had held together hitherto, continued still united, it would be difficult for the whole world to overcome them by force of arms. But if thou wilt do as we advise,” they went on to say, “thou mayest easily obtain the direction of all their counsels. Send presents to the men of most weight in the states, and thou wilt sow division among them. After that it will be an easy task, with the help of thy friends, to subdue thy foes.” Such was the advice of the Thebans: but Mardonius did not follow it. A strong desire to take Athens once more possessed him, in part arising from his inborn stubbornness, in part from a wish to inform the king at Sardis, by fire-signals along the islands, that he was master of the place. However, on his arrival in Attica he did not find the Athenians in their country—they had again withdrawn, some to their ships, but the greater part to Salamis—and he took only a deserted town. It was ten months after the taking of the city by the king that Mardonius came against it for the second time.</p>
+<p>Mardonius, now in Athens, sent an envoy to Salamis, one Murychidés, a Greek from the Hellespont, to offer the Athenians once more the same terms which had been proposed to them by Alexander. The reason for his sending a second time, though he knew beforehand their unfriendly feeling towards him, was that he hoped, when they saw the whole land of Attica conquered and in his power, their stubbornness would begin to give way. Now, when Murychides came before the council, and delivered his message, one of the councillors, named Lycidas, gave it as his opinion “that the best course would be to admit the proposals brought by Murychides, and lay them before the assembly of the people.” ‘This he stated to be his opinion, perhaps because he had been bribed by Mardonius, or it may be because that course really appeared to him the most expedient. However, the Atheniansboth those in the council, and those who were outside, when they heard of the advice—were full of indignation, and at once surrounded Lycidas, and stoned him to death. Murychides they sent away unharmed. There was considerable commotion in the island about Lycidas, and the Athenian women learned what had happened. Then each talked to her neighbour and they brought one another to take part in the deed ; they all flocked of their own accord to the house of Lycidas, and stoned to death his wife and children.</p>
+<p>Now this was the reason why the Athenians sought refuge in Salamis. As long as they still hoped that a Peloponnesian army would come to give them aid, they waited still in Attica ; but when it appeared that the allies were slack and slow to move, while the invader was reported to be pressing forward, and to have already entered Beeotia, they proceeded to remove their goods and chattels from the mainland, and again crossed the strait to Salamis. At the same time they sent ambassadors to Lacedzemon, to reproach the Lacedzmonians for having allowed the barbarian to advance into Attica, instead of joining them and going to meet him in Beotia. They were to remind them also of the offers by which the Persian had sought to win Athens to his side, and to warn them that, if no aid came from Sparta, the Athenians must find means to save themselves. The truth was, the Lacedzemonians were keeping holiday at that time; for it was the feast of the Hyacinthia,! and they thought nothing of so much importance as the service of the god. They were also engaged in building their wall across the Isthmus, on which battlements were now being placed.</p>
+<p>When the Athenian envoys, accompanied by others from Mégira and Platea,? reached Lacedemon, they came before the Ephors, and spoke :—</p>
+<p>“‘The Athenians have sent us to say, the king of the Medes offers to give us back our country, and wishes to conclude an alliance with us on fair and equal terms, without fraud or deceit. He is willing to bestow on us<sup id="fnref:p204-1"><a class="footnote-ref" href="#fn:p204-1">7</a></sup><sup id="fnref:p204-2"><a class="footnote-ref" href="#fn:p204-2">8</a></sup><sup id="fnref:p204-3"><a class="footnote-ref" href="#fn:p204-3">9</a></sup> another country besides our own, and bids us choose any land we like. But because we reverenced Hellenic Zeus, and thought it a cowardly act to betray Greece, instead of assenting, we refused; although we have been wronged and deserted by the other Greeks, and are fully aware that it is more to our advantage to make peace with the Persian than to prolong the war. Still we shall not of our own will consent to terms of peace. Thus in all our dealings with the Greeks, we avoid what is base and counterfeit: while you, who but now were so full of fear that we should make terms with the enemy, have learnt our temper, and made sure that we shall not prove traitors to our country. You have brought, moreover, your wall across the Isthmus towards completion, and therefore you cease altogether to care for us. You agreed with us to go out and meet the Persian in Boeotia; when the time came, you were false to your word, and looked on while the barbarian host advanced into Attica. At this time, therefore, the Athenians are angry with you; and justly, for you have not done what was right. They bid you make haste to send your army out, that we may even yet meet Mardonius in Attica. Now that Boeotia is lost to us, the best place for the fight within our country will be the plain of Thria.” When the Ephors had heard this speech, they delayed their answer till the morrow ; and when the morrow came, till to-morrow once again. This they did for ten days, putting off the ambassadors from one day to the next. Meanwhile the Peloponnesians were labouring with great zeal at the wall, and the work approached completion. I can give no other reason for the Lacedzemonians showing themselves so anxious, when Alexander came, that the Athenians should not join the Medes, and now being careless, except that at. that time the wall across the Isthmus was not complete, and they worked at it in great fear of the Persians, whereas now the obstacle was there, and they imagined that they had no further need of Athens. At last the envoys received their answer, and the troops marched out from Sparta, thus: the last audience had been fixed, when, the very day before it was to be given, a Tegean, named Chiléiis, aman who had more influence at Sparta than any other foreigner, learned from the Ephors exactly what the Athenians had said, and addressed these words to them: “‘Ephors, the facts are these. If the Athenians are not our friends, but league with the barbarians, however strong our wall across the Isthmus be, there will be doors enough, wide open too, by which the Persian may gain entrance to the Peloponnese.. Grant their request, then, before they make any fresh resolve, which may bring Greece to ruin.” Such was the advice of Chileus: and the Ephors took it into consideration, and determined at once, without a word to the envoys from the three cities, to despatch to the Isthmus 5,000 Spartans; accordingly they sent them the same night, appointing to each Spartan a retinue of seven helots, and giving the command to Pausanias, son of Cleombrétus. The power belonged of right at this time to Pleistarchus, son of Leonidas ;+ but as he was still a child,. Pausanias, his cousin, was regent for him. For Pausanias’ father, Cleombrotus,? son of Anaxandridas and brother of Leonidas, had died a short time after bringing back from the Isthmus the troops who had been building the wall. A strange event had caused him to bring his army home: while he was offering sacrifice to know if he should march against the Persians, the sun was darkened in the sky. Pausanias took with him Euryanax, the son of D6riéts, a member of his own family.</p>
+<p>The army accordingly had marched out from Sparta with Pausanias; while the envoys, when day came, appeared before the Ephors, knowing nothing of the march of the troops, and intending to leave Sparta at once themselves, and return to theirhomes. They therefore addressed the Ephors: “ Lacedzemonians, as you do not stir from home, but keep the Hyacinthian festival, and amuse yourselves, deserting the cause of your confederates, the Athenians, whom your behaviour wrongs, and who have no other allies, will make such terms with the Persians as they can. Now when terms are once made, and we are the king’s allies, we shall march with the barbarians wherever they choose to lead. Then at length you will see the result.” When the<sup id="fnref:p206-1"><a class="footnote-ref" href="#fn:p206-1">10</a></sup><sup id="fnref:p206-2"><a class="footnote-ref" href="#fn:p206-2">11</a></sup> envoys had spoken, the Ephors declared on oath: “Our troops must be at Orestelum! now, on their march against the strangers”—this word is a Spartan expression for “ barbarians.” At this the envoys, ignorant of what had happened, questioned them as to their meaning ; and when, by much questioning, they had discovered the truth, they were greatly astonished, and set off, at their best speed, to overtake the Spartan army. At the same time a body of 5,000 Lacedeemonian Periceci,? all picked men fully armed, set forth in haste from Sparta, in the company of the envoys. Meanwhile the Argives had promised Mardonius to stop the Spartans from crossing their borders, and as soon as they learnt that Pausanias with his army had started from Sparta, they took the swiftest courier they could find, and sent him to Attica. The message which he delivered, on his arrival at Athens, was this: ‘‘ Mardonius, the Argives have sent me to tell thee that the Lacedeemonian youth have gone forth from their city, and that the Argives are too weak to hinder them. Take good heed to thyself at this time.” Without a word more he returned. When Mardonius learnt that the Spartans were on their march, he no longer cared to remain in Attica. Hitherto he had kept quiet, wishing to see what the Athenians would do, and had not ravaged their territory, or done it any harm; for he still hoped that the Athenians would come to terms. When, however, he found that his persuasions were useless, as their whole policy was clear, he determined to withdraw<sup id="fnref:p207-1"><a class="footnote-ref" href="#fn:p207-1">12</a></sup><sup id="fnref:p207-2"><a class="footnote-ref" href="#fn:p207-2">13</a></sup> from Attica before Pausanias and his army reached the Isthmus ; first, however, he resolved to burn Athens, and to throw down and level with the ground whatever remained standing of the walls, temples, and other buildings. His reason for retreating was that Attica was not a country where horse could act with advantage ; besides, if he were defeated in a battle, there was no way of escape open to him, except through defiles, where a handful of troops might stop his army. So he determined to withdraw to Thebes, and give the Greeks battle in the neighbourhood of a friendly city, on ground well suited for cavalry. After he had quitted Attica, and was already upon his march, news reached him that a body of 1,000 Lacedzemonians, distinct from the army of Pausanias, and sent on in advance, had arrived in the Mégarid.! When he heard it, Mardonius wished, if possible, to destroy this detachment first, and considered how best he might do so. With a sudden change of march he made for Megara, while the horse, pushing on in advance, entered and ravaged the Megarid. ‘This was the furthest point in Europe to the west and the setting sun, to which this Persian army made its way.</p>
+<p>After this, Mardonius received another message,—that the forces of the Greeks were collected at the Isthmus ; this made him draw back, and leave Attica by way of Décéléia. The Boeotarchs ? had sent for some of their neighbours, from the Asdpus; these served as guides to the army, and led them to Tanagra, where Mardonius rested a night; the next day he turned his steps to Scdlus, in the territory of the Thebans. Although the Thebans had joined the Medes, Mardonius cut down all the trees in these parts; not from any enmity towards Thebes, but on account of his own urgent needs; he wanted a rampart to protect his army from attack, and he desired to have a place of refuge for his troops, should the battle go contrary to his wishes. His army at this time lay on the Asopus, and stretched from Erythree to the territory of the Plateeans. The wall was not made to extend so far, but formeda square of about ten furlongs. —</p>
+<p>While the barbarians were so employed, Attaéginus, a Theban, gave a banquet at Thebes, and invited Mardonius with fifty of the noblest Persians; and all the guests who were invited came. What follows, I was told by Thersander of Orchéménus, a man of the first rank in that city. He was himself among those invited to the feast, and besides the Persians fifty Thebans were asked ;1 the two nations were not arranged separately, but a Persian and a Theban were set side by side on each couch. After the feast was ended, and the drinking had begun, the Persian who shared Thersander’s couch addressed him in Greek, and asked from what city he came. He answered, that he came from Orchomenus; and then the other said :— “Since thou hast eaten at the same table with me, and poured libation from the same cup, I would gladly leave with thee a record of my belief—especially that thou mayest have timely warning thyself, and be able to provide for thy safety. Seest thou these Persians feasting here, and the army which we left encamped yonder by the riverside? Yet a little while, and of all this number thou wilt see but few alive!” As he spoke the Persian wept bitterly; and Thersander, astonished at his words, replied: “Surely thou shouldst say all this to Mardonius, and the Persians who are next him in honour”; but the other rejoined: ‘Friend, it is not possible for man to avert what God has decreed shall happen. No one believes warnings, however true. Many of us Persians know our danger, but are constrained by necessity to follow our leader. Verily it is the worst of human sorrows, to have knowledge in full and yet no power to act.” All this I heard myself from Thersander of Orchomenus ; who told me further, that he mentioned what had happened to others, before the battle was fought at Plateea. When Mardonius held his camp in Beeotia, all the Greeks of those parts who were friendly to the Medes sent troops to join his army, and these troops accompanied him in his attack upon Athens. The Phocians alone took no part in the invasion: for though they had espoused the Median cause warmly, it was against their will, and only because they were compelled. However, a few days after the arrival of the Persian army at Thebes, 1,000 of their heavy-armed soldiers came up, under the command of Harmicfdés, one of their distinguished citizens. No sooner had these troops reached Thebes, than some horsemen came to them from Mardonius, with orders that they should take up a position upon the plain, away from the rest of the army. The Phocians did so, and the entire Persian cavalry at once drew near; in consequence a rumour spread through the whole of the Greek force encamped with the Medes, that Mardonius was about to shoot down the Phocians. The same conviction spread through the Phocian troops themselves ; and Harmocydes, their commander, addressed them with words of encouragement: “Phocians, it is plain that these men have resolved to take our lives; they have done so, I suppose, because of the accusations of the Thessalians, Now is the time for each man to show his bravery. It is better to die fighting and defending our lives, than tamely to allow them to kill us like cowards. Let them learn that they are barbarians, and that the men whose death they have plotted are Greeks!”;</p>
+<p>Harmocydes had just spoken, when the Persian horse enclosed the Phocians, and charged, as if to cut them down, with bows bent and arrows ready to be let fly ; nay, here and there some did discharge their weapons. But the Phocians stood firm, keeping together, and closing their ranks as much as possible: on this the horse suddenly wheeled round, and rode away. I cannot say with certainty whether they came, at the request of the Thessalians, to destroy the Phocians, but seeing them prepared to stand on their defence, and fearing to suffer damage at their hands, beat a retreat on that account, under orders -from Mardonius;. or whether his only purpose was to try the temper of the Phocians, and test their courage. However this may have been, when the horsemen retired Mardonius sent a herald to the Phocians, saying: “ Fear not, Phocians ; ye have shown yourselves valiant men, not at all like the report that I had heard. Now be active in the coming war. You will not readily outdo the king or myself in services.”</p>
+<p>When the Lacedzmonians reached the Isthmus, they pitched their camp there; and the other Peloponnesians who had favoured the good cause, hearing, or else seeing, that they were upon the march, thought it wrong to remain behind when the Spartans were going to the war. So the Peloponnesians went out in one body from the Isthmus, with the victims favourable, and marched to Eleusis ; here again they offered sacrifices, and, finding the omens still encouraging, advanced further. At Eleusis they were joined by the Athenians, who had come across from Salamis, and now accompanied the main army. On reaching Erythre in Beeotia, they learnt that the barbarians were encamped upon the Asopus; therefore, after considering how to act, they disposed their own forces opposite the enemy upon the slopes of Mount Cithzeron.</p>
+<p>When Mardonius saw that the Greeks would not come down into the plain, he sent all his cavalry, under Masistius (or Makistius,) as the Greeks call him), to attack them where they were. Now Masistius was a man of much note among the Persians, and rode a Niszean charger with a golden bit, which was in other ways magnificently caparisoned. So the cavalry advanced against the Greeks, and made attacks upon them in divisions, doing them great damage at each charge, and insulted them, calling them women. The Megarians, as it happened, were drawn up in the position most open to attack, where the ground offered the best approach to the cavalry. Finding themselves hard pressed by the assaults upon their ranks, they sent a herald to the Greek commanders, who came and said to them: “The message of the Megarians is this—‘We cannot, friends, continue to resist the Persian horse in that post which we have occupied’ from the first, if we are left without succour. Hitherto, although hard pressed, we have held out firmly and courageously. Now, however, if you do not send others to take our place, we warn you that we shall quit our post.’” When Pausanias heard these words of the herald, he inquired among his troops if there were any who would volunteer to take the post, and relieve the Megarians. None of the rest were willing to go, but the Athenians offered themselves ; and a body of picked men, 300 in number, commanded by Olympiodérus, undertook the service. Selecting to accompany them the whole body of archers, these men relieved the Megarians, and occupied a post in front of all the Greeks at Erythre. After the struggle had continued for a while, ‘it ended thus. . As the barbarians continued charging in<sup id="fnref:p211-1"><a class="footnote-ref" href="#fn:p211-1">14</a></sup><sup id="fnref:p211-2"><a class="footnote-ref" href="#fn:p211-2">15</a></sup> others, received an arrow in his flank, the pain of which caused him to rear and throw his rider. Immediately the Athenians rushed upon him as he lay, caught his horse, and when Masistius made resistance, slew him. At first, they could not do so; they were prevented by his armour. He wore a breastplate formed of golden scales,! with a scarlet tunic covering it. Thus the blows, all falling upon his breastplate, took no effect, till one of the soldiers saw the reason, drove his weapon into his eye, and slew him. All this took place without any of the other horsemen seeing it; they had neither observed their leader fall from his horse, nor seen him slain; for he fell as they wheeled round and prepared for another charge, and they were ignorant of what had happened. When, however, they halted, and found that there was no one to marshal their line, Masistius was missed; instantly his soldiers, understanding what must have befallen him, with loud cheers charged the enemy in one mass, hoping to recover the dead body. When the Athenians saw that, instead of coming up in divisions, the whole mass of the horse was about to charge at once, they called to the other troops to make haste to their aid. While the rest of the infantry was moving to their assistance, the fight grew fierce about the dead body of Masistius. The three hundred, as long as they fought by themselves, had greatly the worst of the encounter, and were forced to retire and yield the body to the enemy; but when the other troops approached, the Persian horse could no longer hold their ground, but fled without carrying off the body, with a further loss of several of their number. They therefore retired about two furlongs, and consulted with each other what: was best to be done. As they had no commander now, it seemed to them wise to return to Mardonius. When the horse reached the camp, Mardonius and all the Persian army made lamentation for Masistius. They shaved the hair from their own heads, and cut the manes from their war-horses? and their beasts, while they uttered their grief in cries so loud that all Bceotia resounded with the clamour, because they had lost the man who next to Mardonius was held in the greatest esteem, both by the<sup id="fnref:p212-1"><a class="footnote-ref" href="#fn:p212-1">16</a></sup> king and by the Persians generally. Thus the barbarians, after their own fashion, paid honours to the dead Masistius. The Greeks were greatly emboldened by what had happened, seeing that they had not only stood their ground against the attacks of the horse, but had compelled them to retreat. They therefore placed the dead body of Masistius on a cart and paraded it along the ranks. Now the body was a sight which well deserved to be gazed at, both for its stature and for its beauty; and it was to stop the soldiers from leaving their ranks to look at it, that they resolved to carry it round.</p>
+<p>After this the Greeks determined to quit the high ground and go nearer Plateea, as the land there seemed far more suitable for an encampment than the country about Erythra, particularly because it was better supplied with water. To this place, therefore, and more especially to a spring-head called Gargaphia, they considered that it would be best to remove, and then once more encamp in their order. So they took their arms, and marched along the slopes of Citheron, past Hysize, to the territory of the Plateeans; and here they drew themselves up, state by state, close by the fountain Gargaphia, and the sacred precinct of the hero Andrécratés, partly along some hillocks of no great height, and partly upon the level ground.? Here, in the marshalling of the states, a fierce battle of words arose between the Athenians and the Tegeans, both of whom claimed to have one of the wings assigned to them. On each side were brought forward the deeds which they had done, whether in earlier or in later times ; and first the Tegeans urged their claim :—; “This post has been always considered to belong to us by right, and not to any of the other allies, in all the joint expeditions of the Peloponnesians, both anciently and in later times. Ever since the Heraclide made their attempt, after the death of Eurysth@ts, to return by force of arms into the Peloponnese, this custom has been observed. It was then that the right became ours, and,in this way we gained it. When, in company with the Acheeans and Tonians, who then dwelt in the Peloponnese, we marched out to the Isthmus, and pitched our camp to face the invaders, then, as the story is told, Hyllus made this<sup id="fnref:p213-1"><a class="footnote-ref" href="#fn:p213-1">17</a></sup></p>
+<p>sit sit iS zl oii ~ tml tT. bs</p>
+<p>Lininm &amp; sop? CN 44 i) Ce INNS SA SC</p>
+<p>FANARS<sup id="fnref:p214-1"><a class="footnote-ref" href="#fn:p214-1">18</a></sup><sup id="fnref:p214-2"><a class="footnote-ref" href="#fn:p214-2">19</a></sup> proclamation : ‘ There is no need to endanger two armies in a battle ; let one man be chosen from the Peloponnesian ranks, whom they deem the bravest, and let him engage with me in single combat, on terms agreed upon.’ This pleased the Peloponnesians, and oaths were sworn: ‘If Hyllus conquer the Peloponnesian champion, the Heraclidee shall return to their inheritance ; if he be conquered, the Heraclide shall withdraw, lead back their army, and engage for the next hundred years to make no endeavours to force their return.’ Hereupon Echémus, our commander and our king, offered himself, and was chosen before all as champion, engaged in single combat with Hyllus, and slew him upon the spot. For this exploit we were rewarded by the Peloponnesians of that day with many privileges, which we have ever since enjoyed; among the rest, we obtained the right of holding the leading post in one wing, whenever a joint expedition goes beyond our borders. With you then, Lacedzmonians, we do not compete ; choose which wing you please; we yield and grant you the preference: but we maintain that the command of the other wing belongs of right to us, now no less than formerly. Moreover set aside this exploit, and still our title to the chief post is better than that of: the Athenians: witness the many glorious fights in which we have been engaged against yourselves, Spartans! as well as those which we have maintained with others. We have therefore more right to this place than they ; for they have performed no exploits to be compared with ours whether we look to earlier or to later times.” Thus spoke the Tegeans; and the Athenians made reply: ‘“‘We know that our forces were gathered here, not to make speeches, but to fight. Yet, as the Tegeans have been pleased to bring into debate the exploits of our two nations, alike in earlier and in later times, we have no choice but to set before you the grounds on which we claim it as our heritage, deserved by our unchanging bravery, to be preferred above Arcadians. In the first place those very Heraclidx, whose leader they boast to have slain at the Isthmus, and whom the other Greeks would not receive, when they asked a refuge from the bondage threatened by the people of Mycéne, were sheltered by us; and we brought down the insolence of Eurystheus, and helped to gain the victory over those who were at that time lords of the Peloponnese. Again, when the Argives led their troops with Pdlynicés against Thebes, and were slain and refused burial, it is our boast that we went out against the Cadmeians, recovered the bodies, and buried them at Eleusis. Another noble deed of ours was that against the Amazons, when they came from the Thermddon, and poured their hosts into Attica ;1 in the Trojan war, too, we were not behind any Greeks. But what need to speak of these ancient deeds? A nation brave in those days might have grown cowardly since, and a nation of cowards then might now be valiant. Enough of our ancient glories. Had we performed no other exploit than that at Marathon (8.c. 490)—though in truth we have performed exploits as many and as noble as any of the Greeks—yet had we performed no other, we should deserve this privilege, and many another too. There we stood alone,* and singly fought the Persians; nay, and venturing so much, we overcame the enemy, and conquered on that day six-and-forty nations! Does not this one achievement make good our title to this post? Nevertheless, Lacedzemonians, as to fight for place at such a time is wrong, we are ready to do as you command, and to take our station at whatever part of the line, and face whatever nation, you think most expedient. Wherever you place us, we will endeavour to prove our bravery. Only declare your will, and we shall at once obey you.”</p>
+<p>Such was the Athenian reply; at once all the Lacedzemonian troops shouted loudly, that the Athenians better deserved to have the left wing than the Arcadians. In this way were the Tegeans overcome; and the post was assigned to the Athenians.</p>
+<p>When this matter had been arranged, the Greek army, in part composed of those who came at the first, in part of such as had flocked in from day to day, drew up thus:3<sup id="fnref:p216-1"><a class="footnote-ref" href="#fn:p216-1">20</a></sup><sup id="fnref:p216-2"><a class="footnote-ref" href="#fn:p216-2">21</a></sup><sup id="fnref:p216-3"><a class="footnote-ref" href="#fn:p216-3">22</a></sup> 35,000 helots, who were only lightly armed—seven helots to each Spartan. The place next to themselves the Spartans allotted to the Tegeans, on account of their courage and their claims. They were all fully armed, and numbered 1,500 men. Next in order came the Corinthians, 5,000 strong; and with them Pausanias had placed, at their request, the band of 300 which had come from Potidza in Palléné. The Arcadians of Orchdménus, in number 600, came next; then the Sicy6nians, 3,000: then the Epidaurians, 800; the Troezenians, 1,000; the Lépréats, 200; the Mycenzans and Tirynthians, 400; the Phliasians, 1,000; the Hermionians, 300; the Eretrians and Styreans, 600; the Chalcidians, 400; and the Ambraciots, 500. After these came the Leucadians and Anactorians, who numbered 800; the Paléans of Céphallénia, 200; the éginetans, 500; the Megarians, 3,000 ; and the Platzans, 600. Last of all, but first at their extremity of the line, were the Athenians, who, to the number of 8,000, held the left wing, under the command of Aristidés. All these, except the helots—seven of whom attended each Spartan —were heavy-armed; and they amounted to 38,700 men. This was the number of hoplites which was brought together against the barbarian. The light-armed troops consisted of the 35,000 ranged with the Spartans, seven in attendance upon each, all well equipped for war ; and of 34,500 others, belonging to the Lacedzemonians and the rest of the Greeks, at the rate (nearly) of one light- to one heavy-armed.! Thus the entire number of the light-armed was 69,500. The Greek army, therefore, which mustered at Plateea, counting light-armed as well as heavy-armed, was but 1,800 men short of 110,000; and this amount was exactly made up by the Thespians present in the camp; for 1,800 Thespians, being the whole number left,? were also with the army; but these men were without arms.?</p>
+<p>When the mourning for Masistius was at an end, and the barbarians under Mardonius learnt that the Greeks were in the Platzan territory, they too moved towards the river Asopus. On their arrival Mardonius marshalled them thus against the Greeks: against the Lacedeemonians he posted his Persians; and as the Persians were far more numerous, he drew them up with their ranks deeper than. usual, and also extended their front so that part faced the Tegeans; and here he took care to choose the best troops to face the Lacedeemonians, whilst against the Tegeans he arrayed the less trustworthy. This was done at the suggestion of the Thebans. Next to the Persians he placed the Medes, facing the Corinthians, Potidzeans, Orchomenians, and Sicyonians; then the Bactrians, facing the Epidaurians, Troezenians, Lepreats, Tirynthians, Mycenzans, and Phliasians; after them the Indians, facing the Hermionians, Eretrians, Styreans, and Chalcidians; then the Sacz, facing the Ambraciots, Anactorians, Leucadians, Paleans, and A®ginetans; last of all, facing the Athenians, the Plateeans, and the Megarians, he placed the troops of the Bceotians, Locrians, Malians, and Thessalians, and also the thousand Phocians. The<sup id="fnref:p218-1"><a class="footnote-ref" href="#fn:p218-1">23</a></sup><sup id="fnref:p218-2"><a class="footnote-ref" href="#fn:p218-2">24</a></sup><sup id="fnref:p218-3"><a class="footnote-ref" href="#fn:p218-3">25</a></sup> whole of the Phocians had not joined the Medes; on the contrary, there were some who had gathered themselves into bands about Parnassus, and made expeditions from thence, whereby they distressed Mardonius and the Greeks who sided with him, and did good service to the Greek cause. Mardonius also arrayed against the Athenians the Macedonians and the tribes dwelling about Thessaly. The number of the barbarians, as I have already mentioned, was 300,000; that of the Greeks who had made alliance with Mardonius is known to none; for they were never counted: I should guess that they mustered neat 50,000 strong. The troops thus marshalled were all foot-soldiers. As for the horse, it was drawn up by itself. When the marshalling of Mardonius’ troops was ended, the two armies proceeded on the next day to offer sacrifice. The Greek sacrifice was offered by Tisdménus, the soothsayer: he was an Elean, but had been admitted among their own citizens by the Lacedemonians. He and his brother were the only men whom the Spartans ever admitted to citizenship! Tisamenus now found the victims favourable, if the Greeks stood on the defensive, but not if they began the battle or crossed the river Asopus. With Mardonius also, who was very eager to begin the battle, the victims were not favourable for so doing; but he found they promised well whilst he stood on his defence. He too had made use of the Greek rites; for Hégésistratus, an Elean, was his soothsayer. He had been hired at no inconsiderable price; and offered sacrifice with a right good will, in part from his hatred of the Lacedzemonians, in part for money’s sake. So when the victims did not allow either the Persians or their Greek allies to begin the battlethese Greeks had their own soothsayer, Hippdmachus, a Leucadian—and when soldiers continued to pour into the opposite camp, and the numbers on the Greek side to increase continually, Timagénidas, a Theban, advised Mardonius to keep a watch on the passes of Cithzeron, telling him how supplies of men kept flocking in day by day,<sup id="fnref:p219-1"><a class="footnote-ref" href="#fn:p219-1">26</a></sup> and assuring him that he might cut off large numbers. This advice was given eight days after the two armies first encamped opposite one another. Mardonius, seeing it was good advice, sent his cavalry, as soon as evening came, to that pass of Mount Citheron which opens out upon Plateea, a pass called by the Beeotians the “ Three Heads,” but called the “Oak Heads” (Dryoscéphile) by the Athenians. Nor did he send in vain. They came upon a body of 500 beasts just entering the plain, bringing provisions to the Greek camp from the Peloponnese, with a number of men driving them. Seeing this prey in their power, the Persians set upon them and slaughtered them, sparing none, neither man nor beast; till at last, when they had had enough of slaying, they secured such as were left, and bore them off to the camp to Mardonius.</p>
+<p>After this they waited again for two days more, neither army wishing to begin the fight. The barbarians, indeed, advanced as far as the Asopus, and tried to tempt the Greeks to cross ; but neither side passed the stream. Still the cavalry of Mardonius harassed and annoyed the Greeks incessantly ; for the Thebans, who were zealous for the - Medes, pressed the war forward with all eagerness, and often led the charge till the lines met, while the Medes and Persians took their place, and displayed, many of them, great valour. For ten days nothing more than this was done; but on the eleventh day from the time when the two hosts first faced each other, near Platea—the number of the Greeks was now much greater than it was at first, and Mardonius was impatient of delay—there was a conference held between Mardonius and Artabazus, a man esteemed by Xerxes more than almost any Persian. At this consultation Artabazus thought it would be best for them to break up from their quarters as soon as possible, and withdraw the whole army to the fortified town of Thebes, where they had abundant stores of corn for themselves and of fodder for the beasts. There they had only to sit quiet, and the war might be brought to an end. Coined gold was plentiful in the camp, and uncoined too ; they had silver, moreover, in great abundance, and drinking-cups. Let them take of these unsparingly, and distribute them among the Greeks, especially among the chief men in the cities ; it would not be long before the Greeks gave up their liberty, without risking another battle. Thus the opinion of Artabazus agreed with that of the Thebans; for he, too, had more foresight than some. Mardonius, on the other hand, expressed himself with more fierceness and obstinacy, and was utterly disinclined to yield. “Their army was vastly superior to that of the Greeks; and they had best engage at once, and not wait till greater numbers were gathered against them. As for Hegesistratus and his victims, they should let them pass unheeded, not seeking to force them to be favourable, but, according to the old Persian custom, hastening to join battle.” When Mardonius had thus said his say, no one ventured to oppose him ; accordingly his scheme prevailed, for it was to him, and not to Artabazus, that the king had given the command. Mardonius now sent for the captains of the squadrons, and the generals of the Greeks in his service, and questioned them: “Did they know of any prophecy which said that the Persians were to be destroyed in Greece?” All were silent; some because they did not know the prophecies, but others, who knew them well, because they did not think it safe to speak. So Mardonius, when none answered, said: “Since ye know of no such oracle, or do not dare to speak of it, I, who know it well, will tell it you myself. There is an oracle which says that the Persians shall come to Greece, sack the temple of Delphi, and when they have so done, perish one and all. Now, as we are aware of the prediction, we will neither go against the temple nor make any attempt to sack it: we therefore shall not perish. Rejoice then thus far, all ye who are well-wishers to the Persians, and doubt not we shall get the better of the Greeks.” When he had so spoken, he further ordered them to prepare and to put all in readiness for a battle upon the morrow. As for the oracle of which Mardonius spoke, and which he referred to the Persians, it did not, I am well assured, mean them, but the Illyrians and the Enchéléan host. There are, however, some verses of Bacis which spoke of this battle :-— 6<sup id="fnref:p221-1"><a class="footnote-ref" href="#fn:p221-1">27</a></sup> These verses, and some others like them which Museus</p>
+<p>After Mardonius had put his question about the prophecies, and spoken these words of encouragement, night drew on apace, and on both sides the watches were set. As soon as there was silence throughout the camp—the night was now well advanced, and the men seemed to be in their deepest sleep—Alexander, son of Amyntas, king and general of the Macedonians, rode up on horseback to the Athenian outposts, and desired to speak with the generals. Hereupon, while the greater part continued on guard, some of the watch ran to the generals and told them, “There had come a horseman from the Median camp, who would not say a word, except that he wished to speak with the generals, and mentioned. them by name.”</p>
+<p>On hearing this, they hastened to the outpost, where they found Alexander, who addressed them thus :—</p>
+<p>“Athenians, what I am going to say I trust to your honour; I charge you keep it secret from all but Pausanias, if you would not bring me to destruction. Had I not greatly at heart the welfare of Greece, I should not have come to tell you: but I am a Greek by descent myself, and I would not willingly see Greece exchange freedom for slavery. Know then that Mardonius and his army cannot obtain favourable omens; had it not been for this, they would have fought you long ago. They. have determined now to let the victims pass unheeded, and as soon as day dawns, to engage in battle. Mardonius, I imagine, is afraid that, if he delays, your numbers will increase. Make ready, then, to receive him. Should he, however, still postpone the combat, remain where you are: for his provisions will not last many days. If ye succeed in this war, forget not to work for my freedom; consider the risk I have run, out of zeal for the cause of Greece, to acquaint you with what Mardonius intends, and to save you from being surprised by the barbarians. I am Alexander of Macedon.”</p>
+<p>As soon as te had said this, Alexander rode back to the camp, and returned to the station assigned him. Meanwhile the Athenian generals hastened to the right wing, and told Pausanias all that they had learnt from ‘Alexander. Hereupon Pausanias was much alarmed, and addressed the generals in these words :— were well that you Athenians should stand opposed to the Persians, and we Spartans to the Beeotians and the other Greeks ; for ye know the Medes and their style of fight, since ye have already fought with them at Marathon, but we are quite ignorant and without any experience of their warfare. While there is not a Spartan here who has fought against a Mede, of the Beeotians and Thessalians we have had experience. Take then your arms, and march over to our post upon the right, while we supply your place upon the left.” To this the Athenians replied: “Long ago, when we saw that the Persians were drawn up to face you, we wished to suggest to you the same plan which you have been the first to propose. We feared, however, that perhaps our words might not please you. But, as you have now spoken of these things yourselves, we gladly give our consent, and are ready to do as you have said.” As both sides agreed, at dawn the Spartans and Athenians changed places. But the movement was seen by the Beeotians, who reported it to Mardonius ; on hearing what had been done, he at once made a change in the disposition of his forces, and brought the Persians to face the Lacedzemonians. Then finding that his design was discovered, Pausanias led back his Spartans to the right wing; and Mardonius, seeing this, replaced his Persians on the left. When the troops again occupied their former posts, Mardonius sent a herald to the Spartans, who spoke as follows :— “ Lacedeemonians, in these parts men say that you are the bravest of mankind, and admire you, because you never turn your backs in flight nor quit your ranks, but always stand firm, and either die at your posts or kill your foes. But in all this there is not one word of truth; for we have now seen you, before battle was joined or our two hosts had come to blows, flying and leaving your posts; you wished the Athenians to make the first trial of our arms, and take your own station against oureslaves. These surely are not the deeds of brave men. Much do we find ourselves deceived in you; for we believed the. report that reached our ears, and expected that you would send a herald with a challenge, proposing to fight by yourselves against our division of native Persians. We were ready to have agreed to this; but ye have made us no such offer—nay! ye seem rather to shrink from meeting us. However, as no challenge comes from you to us, lo! we send you a challenge. Why should not you on the part of the Greeks, as you are thought to be the bravest, and we on the part of the barbarians, fight a battle with equal numbers on both sides? Then, if the others think well to fight, let them engage afterwards; but if not, if they are content that we should fight on behalf of all, let us do so; and whichever side wins the battle, let them win it for their whole army.” When the herald had spoken, he waited a while, but, as no one made answer, he went back, and told Mardonius what had happened. Mardonius was full of joy at this, and so elated by his phantom victory, that he gave orders to his horse to charge the Greeks. Then the horsemen drew near, and with their javelins and their arrows—for though horsemen they used the bow—did great damage to the Greek troops, who could not bring them to close combat. The fountain of Gargaphia, whence the whole Greek army drew its water, they choked and spoiled. The Lacedemonians were the only troops who had their station near this fountain; the other Greeks were more or less distant from it, according to their place in the line ; they were not far, however, from the Asopus. Still, as the Persian horse with their missiles did not allow them to approach, and they could not get their water from the river, these Greeks, no less than the Lacedeemonians, resorted at this time to the fountain. When the fountain was choked, the Greek commanders, now that the army had no longer a watering-place, and the cavalry greatly harassed them, held a meeting on these and other matters at the headquarters of Pausanias. For besides these difficulties, which were great enough, other circumstances added to their distress. All the provisions they had brought with them were gone; and the attendants, who had been sent to fetch supplies from the Peloponnesep were prevented from returning to camp by the Persian horse, which had now closed the passage. The captains, therefore, held a council, and it was agreed that, if the Persians did not give battle that day, the Greeks should move to the Island—a tract of ground which lies in front of Plateea, ten furlongs from the Asopus and Gargaphia, where the army was encamped. This tract was a sort of island on the mainland: for there is a river which, dividing near its source, runs down from Mount Cithzeron into the plain below in two streams, flowing in channels about three furlongs apart, which after a while unite}. The name of this river is Oérdé, and the dwellers in those parts call it Asopus’ daughter. This was the place to which the Greeks resolved to move; they chose it, because they would find abundance of water there, and because the horse could not harass them, as when drawn up in their front. They thought it best to begin their march at the second watch of the night, lest the Persians should see them as they left their station, and should follow and harass them with cavalry. It was agreed that, after they had reached the place, which Oeroe surrounds, as it flows down from Cithseron, they should despatch the same night half their army towards that mountain-range, to relieve those whom they had sent to procure provisions, who were now blocked up. With these resolves, they continued that whole day to suffer terribly from the attacks of the enemy’s horse. At length, towards dusk, the attacks of the horse ceased; when night had closed in and the hour arrived for the army to commence its retreat, the greater number struck their tents and began the march. They did not try, however, to make for the appointed place; but in their anxiety to escape from the Persian horse, they had no sooner begun to move than they fled straight to Platea, where they took up a position at the temple of Héra, which lies outside the city, about twenty furlongs from Gargaphia; and here they pitched their camp in front of the building. As soon as Pausanias saw these troops in motion, he issued orders to the Lacedsemonians to strike their tents and follow those who had been the<sup id="fnref:p225-1"><a class="footnote-ref" href="#fn:p225-1">28</a></sup> appointed place. All but one of the captains were ready to obey his orders: Amompharétus, who was leader of the Pitanate company,’ refused to move—“ He for one would not fly from the strangers, or of his own will bring disgrace upon Sparta.” It had happened that he was absent from the former conference; so what was now taking place astonished him. Pausanias and Euryanax thought it a monstrous thing that Amompharetus would not listen ; but considered that it would be yet more monstrous, if, when he had made up his mind, they were to leave the Pitanates to their fate; for if they abandoned them to keep their agreement with the other Greeks, Amompharetus and his men might be destroyed. On this account they kept the Lacedemonian force in its place, and used every endeavour to persuade Amompharetus that he was wrong to act as he was doing.</p>
+<p>The Spartans were thus engaged in these efforts to turn Amompharetus—the only man unwilling to retreat either in their own army or in that of the Tegeans. Meanwhile the Athenians, who knew that it was part of the Spartan character to say one thing and do another, remained quiet until the army began to retreat; then they despatched a horseman to see whether the Spartans really meant to march, or whether after all they had no intention of moving. He was also to ask Pausanias what he wished the Athenians to do. On his arrival the herald found the Lacedzemonians drawn up in their old position, and their leading men quarrelling with one another. Pausanias and Euryanax had been urging Amompharetus not to endanger the lives of his men by staying behind while the others drew off, but without success ; until at last the dispute had grown hot between them just when the Athenian herald came. At this point Amompharetus,’ who was still disputing, took up a large stone with both his hands, and placed it at the feet of Pausanias, saying, ‘With this pebble I vote not to run from the strangers.”? Pausanias called him a<sup id="fnref:p226-1"><a class="footnote-ref" href="#fn:p226-1">29</a></sup><sup id="fnref:p226-2"><a class="footnote-ref" href="#fn:p226-2">30</a></sup> fool and a madman, and turned to the Athenian herald, who had made the enquiries with which he was charged, and bade him tell his countrymen how he was occupied, and ask them to come nearer, and retreat or not according to the movements of the Spartans. So the herald went back to the Athenians; and the Spartans continued to dispute till dawn. Then Pausanias, who as yet had not moved, gave the signal for retreat, expecting, and as the event proved, rightly, that when Amompharetus saw the rest of the Lacedzemonians in motion, he would be unwilling to be left behind. No sooner was the signal given, than all the army except the Pitanates began their march, and retreated along the line of the hills; the Tegeans accompanying them. The Athenians too set off in good order, but by a different way from the, Lacedzmonians. For while the latter clung to the hilly ground and the skirts of Mount Citheron, because afraid of the enemy’s horse, the former betook themselves to the low country and marched through the plain. Amompharetus at first did not believe that Pausanias would dare to leave him behind; he therefore remained firm in his resolve to keep his men at their post ; when, however, Pausanias and his troops were now some way off, Amompharetus thought himself forsaken in good earnest, and ordered his men to take their arms, and led them at a walk towards the main army. Now the army was waiting for them about ten furlongs off, and had halted upon the river Mdldeis+ at a place called Argidpius, where there is a temple of Eleusinian Demeter. They had stopped here, that if Amompharetus and his men should refuse to quit the spot where they were drawn up, and should not stir, they might be able to move back and lend them assistance. Amompharetus, however, and his companions rejoined the main bodies ; and at the same time the whole mass of the barbarian cavalry arrived and began to press them hard. The horsemen had followed their usual practice and ridden up to the Greek camp, when they discovered that the place where the Greeks had been posted hitherto was deserted. e Upon this they pushed forward, and, as soon as they overtook the enemy, pressed heavily on them. When Mardonius heard that the Greeks had retired<sup id="fnref:p227-1"><a class="footnote-ref" href="#fn:p227-1">31</a></sup> under cover of the night, and saw the place empty, he summoned Thorax of Larissa, and his brothers, Eur¥pylus and Thrdsideius, and said :— “Sons of Aleuas! what will ye say now, when ye see the place empty? Why, you who dwell in their neighbourhood told me the Lacedzemonians never fled from battle, but were brave beyond the rest of mankind. Lately you saw them change their place in the line yourselves; and here, as all may see, they have run away during the night. Verily, when their turn came to fight with those who are in very truth the bravest warriors in the world, they showed plainly enough that they are worthless men of no account, who have distinguished themselves among Greeks—men themselves of nought. However, I can readily excuse you ; you knew nothing of the Persians, and praised these men from your acquaintance with them; but I marvel the more at Artabazus, that he should have been afraid of the Lacedemonians, and have given us therefore advice so dastardly,—bidding us break up our camp, and remove to Thebes, and allow ourselves to be besieged there by the Greeks,—advice of which I shall take care to inform the king. But of this hereafter. Now we must not allow them to escape us, but must pursue till we overtake them; then we must exact vengeance for all the wrongs which have been suffered at their hands by the Persians.” Then he crossed the Asopus, and led the Persians at a run directly on the track of the Greeks, whom he believed to be in flight. He could not see the Athenians; for, as they had taken the way of the plain, they were hidden from his sight by the hills; he therefore led his troops against the Lacedzemonians and the Tegeans only. When the commanders of the other divisions of the barbarians saw the Persians pursuing the Greeks so hastily, they all seized their standards, and hurried on at their best speed in great disorder and disarray. On they went with loud shouts in a wild crowd, thinking to swallow up the runaways. Meanwhile Pausanias had sent a horseman to the Athenians, when the cavalry first fell upon him, with this message :— “Men of Athens! now that the great struggle has come, which is to decide the freedom or the slavery of Greece, we Lacedsmonians and you Athenians are deserted by the other allies, who have fled during the night. We are resolved what to do—we must endeavour, as best we may, to defend ourselves and to help one another. Now, had the horse fallen upon you first, we with the Tegeans (who remained faithful to the Greek cause) would have been bound to render you assistance against them. As, however, the entire body has advanced upon us, it is your place to come to our aid, sore pressed as we are. Should you be so beset that you cannot come, send us your archers, and you will earn our gratitude. We acknowledge that throughout this war there has been no zeal to be compared to yours—we therefore doubt not that you will do us this service.” As soon as the Athenians received this message, they were anxious to go to the aid of the Spartans, and to help them to the utmost; but as they were on the march, the Greeks on the king’s side, whose place in the line had been opposite theirs, fell upon them, and so harassed them by their attacks that it was not possible to give the aid they desired. Accordingly, the Lacedzemonians and the Tegeans—whom nothing could induce to quit their side—were left alone to resist the Persians. Including the light-armed, the number of the former was 50,000; while that of the Tegeans was 3,000. As they were about to engage Mardonius and the troops under him, they made ready to offer sacrifice. The victims, however, were unfavourable; and during the delay, many fell on the Spartan side, and a still greater number were wounded. For the Persians had made a rampart of their wicker shields, and shot from behind them such showers of arrows, that the Spartans were in great danger. The victims continued unpropitious ; till at last Pausanias raised his eyes to the Platean temple of Héra, and called the goddess to his aid, and besought her not to disappoint the hopes of the Greeks. As he offered his prayer, the Tegeans advanced before the rest, and rushed on against the enemy; and the Lacedzemonians, who had obtained favourable omens the moment that Pausanias prayed, at length after long<sup id="fnref:p229-1"><a class="footnote-ref" href="#fn:p229-1">32</a></sup> delay advanced to the attack; while the Persians, on their side, stopped shooting, and prepared to meet them. At first the combat was by the wicker shields. Afterwards, when these were swept down, a fierce contest took place by the side of the temple of Demeter, which lasted long, and ended in a hand-to-hand struggle. The barbarians many times seized the Greek spears and broke them; for in boldness and warlike spirit the Persians were not inferior to the Greeks ; but they were without bucklers,! untrained, and far below the enemy in skill. Sometimes singly, sometimes in bodies of ten, now fewer now more, they dashed forward upon the Spartan ranks, and perished.</p>
+<p>The fight went most against the Greeks where Mardonius, on a white horse, surrounded by the bravest Persians, the thousand picked men, fought in person. As long as Mardonius was alive, these resisted all attacks, and, while defending themselves, struck down no small number of Spartans ; but after Mardonius fell, and the troops with him, which were the main strength of the army, perished, the remainder yielded to the Lacedemonians, and took to flight. Their light clothing and want of bucklers did them the greatest harm: for they had to fight against men heavily armed, without defence themselves. Then was the warning of the oracle fulfilled,? and the vengeance due to the Spartans for the slaughter of Leonidas was paid them by Mardonius*—then too did Pausanias win a victory exceeding in glory all to which our knowledge extends. Mardonius was slain by Aeimnéstus, a man famous in Sparta. As soon as the Persians were put to flight by the Lacedemonians, they ran hastily away in disorder, and took refuge in their own camp, within the wooden defence which they had raised in the Theban territory. It is a marvel to me how it happened that, although the battle was fought close to the grove of Demeter, yet not a single Persian appears to have died on the sacred soil, nor even to have set foot upon it, while round about the precinct, in the unconsecrated ground, great numbers perished. I imagine—if it is lawful, in matters which con-.</p>
+<p>+ The wicker shields of the<sup id="fnref:p230-1"><a class="footnote-ref" href="#fn:p230-1">33</a></sup><sup id="fnref:p230-2"><a class="footnote-ref" href="#fn:p230-2">34</a></sup> cern the gods, to imagine at all—that the goddess herself kept them out, because they had burnt her dwelling at Eleusis.</p>
+<p>Artabazus had disapproved from the first of the king’s leaving Mardonius behind him, and had made great endeavours, but in vain, to dissuade Mardonius from risking a battle; when he found that the latter was bent on acting against his wish, he did as follows :—He had a force under his orders which was far from small, amounting to near 40,000 men. Being well aware how the battle was likely to go, as soon as the two armies began to fight he led his soldiers forward in an orderly array, bidding them all march at the same pace, and follow at the same speed as himself. When he had issued these commands, he pretended to lead them to the battle. But in his advance he saw that the Persians were already in flight, and instead of keeping the same order he wheeled his troops suddenly round, and beat a retreat; nor did he even seek shelter within the palisade or behind the walls of Thebes, but hurried on into Phocis, wishing to make his way to the Hellespont with all speed. As for the Greeks upon the king’s side, while most of them played the coward purposely, the Bceotians had a long struggle with the Athenians. Those of the Thebans who were attached to the Medes especially displayed no little zeal; far from playing the coward, they fought with such fury that 300 of the best and bravest among them were slain by the Athenians. At last they too were routed, and fled—not, however, in the same direction as the Persians and the crowd of allies, who took no part in the battle, but ran off without striking a blow—but to the city of Thebes. To me it shows very clearly how completely the rest of the barbarians were dependent upon the Persian troops, that here they all fled at once, without coming to blows with the enemy, merely because they saw the Persians running away. So it came to pass that the whole army took to flight, except only the horse, both Persian and Beeotian. These did good service to the flying foot-soldiers by advancing close to the enemy, and separating Greeks who were drawn up round the temple of Hera, and so were absent from the battle, that the fight was begun, and that Pausanias was gaining the victory. Hearing this, they rushed forward without any order, the Corinthians taking the upper road across the skirts of Citheeron and the hills, which led straight to the temple of Demeter; while the Megarians and Phlidsians followed the level route through the plain. These last had almost reached the enemy, when the Theban horse espied them, and, observing their disarray, despatched against them the squadron of Asopédérus. He charged them with such effect that he left 600 of their number dead upon the plain, and, pursuing the rest, compelled them to seek shelter in Cithzeron. So these men perished without honour. The Persians, and the multitude with them, who fled to the wooden fortress, were able to ascend into the towers before the Lacedzemonians came. Thus placed, they proceeded to strengthen the defences as best they could; and when the Lacedzmonians arrived, a sharp fight took place at the rampart. As long as the Athenians were away, the barbarians kept their assailants off, and had much the best of the combat, since the Lacedeemonians were unskilled in the attack on walled places; but on the arrival of the Athenians, a more violent assault was made, and the wall was for a long time attacked with fury. In the end the valour and perseverance of the Athenians prevailedthey gained the top of the wall, and, breaking through it, enabled the Greeks to pour in. The first to enter here were the Tegeans, and it was they who plundered the tent of Mardonius ; among other booty they found the manger from which his horses ate, all of solid brass, and well worth seeing. This manger was given by the Tegeans to the temple of Athéné Aléa, while the remainder of their booty was brought to be divided among the Greeks. As soon as the wall was broken down, the barbarians no longer kept together in any array, nor was there one among them who thought of making further resistance—in good truth, they were all half dead with fright, huddled as so many thousands were into so narrow and confined a space. With such readiness did they submit to be slaughtered by the Greeks, that of the 300,000 men who composed the army—omitting the 40,000 by whom Artabazus was accompanied in his flight—no more than 3,000 outlived the battle.'_ Of the Lacedzemonians 16; of the Athenians, 52.” On the side of the barbarians, the greatest courage was shown, among the foot-soldiers, by the Persians; among the horse, by the Sace; while Mardonius himself, as a man, bore off the palm. Among the Greeks, the Athenians and the Tegeans fought well; but the prowess shown by the Lacedemonians was beyond either.* Of this I have but one proof to offer—since all the three nations overthrew the force opposed to them—that the Lacedzemonians fought and conquered the best troops. The bravest man by far on that day was, in my judgment, Aristsdémus—the same who alone escaped from the slaughter of the 300 at Thermopyle, and who on that account had to face reproaches and disgrace.;* next to him were Posidonius, Philéc¥én, and Amompharétus the Spartan. The Spartans, however, who took part in the fight, when the question of “ who had distinguished himself most” came to be talked over among them, decided “that Aristodemus, who, on account of the blame which attached to him, had manifestly courted death, and had therefore left his place in the line and behaved like a madman, had done in truth very notable deeds; but Posidonius, who, with no such desire to lose his life, had quitted himself no less gallantly, was so far a braver man than he.” Perhaps it was envy that made them say so. Of those whom I have named as slain in this battle, all, save Aristodemus, received public honours: Aristodemus alone had no honours, because he courted death for the reason mentioned. As for Callicratés,—the most beautiful man, not among the Spartans only, but in the whole Greek camp,—he was not killed<sup id="fnref:p233-1"><a class="footnote-ref" href="#fn:p233-1">35</a></sup><sup id="fnref:p233-2"><a class="footnote-ref" href="#fn:p233-2">36</a></sup><sup id="fnref:p233-3"><a class="footnote-ref" href="#fn:p233-3">37</a></sup><sup id="fnref:p233-4"><a class="footnote-ref" href="#fn:p233-4">38</a></sup> in the battle; for while Pausanias was still consulting the victims, as he sat in his proper place in the line, an arrow struck him on the side. While his comrades advanced to the fight, he was borne out of the ranks, very loth to die, as he showed by the words which he addressed to Arimnéstus, a Platean: “I grieve, not because I have to die for my country, but because I have not lifted my arm against the enemy, nor done any worthy deed, much as I have desired it.” The Athenian who is said to have distinguished himself the most was Séphinés, of whom two stories are told: according to one, he wore an iron anchor, fastened to the belt of his breastplate by a brazen chain; this, when he came near the enemy, he threw out, that when they made their charge it might be impossible for him to be driven from his post: as soon as the enemy fled, he took up his anchor and joined the pursuit. The other story relates that Sophanes, instead of having an iron anchor fastened to his breastplate, bore the device of an anchor on his shield, which he never allowed to rest, but made it run round continually.</p>
+<p>As soon as the Greeks at Plateea had overthrown the barbarian, a woman came over from the enemy. She was one of the wives of Pharandatés, a Persian; when she heard that tHe Persians were slain, and that the Greeks were winning, she adorned herself and her maids with many golden ornaments, and with the best of her apparel, and alighting from her litter, came to the Lacedexmonians before the slaughter was over. When she saw that all the orders were given by Pausanias, whose name and country she had often heard, she knew who he must be: therefore she clasped his knees, and said :-—</p>
+<p>“King of Sparta!! save thy suppliant from the slavery that awaits the captive. Already I am beholden to thee for one service—the slaughter of these men, wretches who had no regard for gods. I am by birth a Coan, the daughter of Hégétdridas. The Persians seized me by force in Cos, and kept me against my will.”</p>
+<p>“Lady,” answered Pausanias, “fear nothing: as a suppliant thou art safe—and still more, if thou hast spoken truth, and Hegetoridas of Cos is thy father—for he is bound to me by closer ties of friendship than any man in those regions.” Then Pausanias placed the woman in the charge<sup id="fnref:p234-1"><a class="footnote-ref" href="#fn:p234-1">39</a></sup> of some of the Ephors who were present,! and afterwards sent her to Augina, where she wished to go.</p>
+<p>Soon after this the Mantinéans arrived on the field, and found that all was over, and that it was too late to take part in the battle. Greatly distressed, they declared themselves to deserve a fine, as loiterers ; and when they learnt that a portion of the Medes had fled under Artabazus, they were anxious to go after them as far as Thessaly. The Lacedemonians, however, would not permit the pursuit ; so they returned to their own Jand, and sent the commanders of their army into banishment. Soon after the Mantineans, the Eléans arrived, and showed the same sorrow ; they too returned home, and banished their commanders. There was an Adginetan fighting at Platea whose name was Lamp6n, a man of the first rank among his countrymen. He went about this same time to Pausanias, and pressed on him a deed of utter wickedness. “Son of Cleombrétus,”? he said very earnestly, “what thou hast already done is exceedingly great and glorious. By the favour of God thou hast saved Greece, and gained renown beyond all the Greeks of whom we have knowledge. Finish thy work now, that thine own fame may be increased, and that henceforth barbarians may fear to commit outrages on Greeks. When Leonidas was slain at Thermopyle, Xerxes and Mardonius commanded that he should be beheaded and crucified. Do the like at this time by Mardonius, and thou wilt have glory in Sparta, and throughout the whole of Greece. When he is hanging on a cross, thou hast avenged Leonidas, thy father’s brother.” Lampon spoke thus, thinking to please Pausanias ; but Pausanias answered ‘“‘My A®ginetan friend, for thy foresight and thy friendliness I am much obliged to thee: but thy advice is not good. First hast thou exalted me to the skies, by thy praise of my country and my deeds ; then thou hast cast me down to the ground, by bidding me maltreat the dead, and saying that thus I shall raise myself in men’s esteem. Such doings befit barbarians, not Greeks ; even in barbarians we detest them. \: This presence of Ephors in the<sup id="fnref:p235-1"><a class="footnote-ref" href="#fn:p235-1">40</a></sup><sup id="fnref:p235-2"><a class="footnote-ref" href="#fn:p235-2">41</a></sup> fEginetans, nor those who think as they think—enough for me to gain the approval of my countrymen, by righteous deeds and righteous words. Leonidas, whom thou wouldst have me avenge, is abundantly avenged already. Surely the countless lives here taken are enough to avenge, not him alone, but all who fell at Thermopyle. Come not again before me with such words, nor with such counsel; and thank my forbearance that thou art not punished.” Then Lampon went his way.</p>
+<p>After this Pausanias caused proclamation to be made, that no one should lay hands on the loot, but that the helots should bring it all to one place. So the helots went through the camp, and found many tents richly adorned with furniture of gold and silver, couches overlaid with the same, and golden bowls, goblets, and other drinkingvessels. On the carriages were bags containing gold and silver kettles ; from the bodies of the slain they took bracelets and chains, and scymitars of gold—of embroidered apparel no one made account. The helots at this time stole many things of much value, which they sold to the 4éginetans ; they brought in no small quantity as well, chiefly such things as it was not possible to hide. This was the beginning of the great wealth of the A‘ginetans, who bought the gold of the helots as if it had been brass.! When all the loot had been brought together, a tenth of the whole was set apart for the Delphian god; of this was made the golden tripod which stands on the bronze serpent with three heads, quite close to the altar.? Portions were also set apart for the gods of Olympia and of the Isthmus: from which were made, in the one case, a bronze the Sacred War (Pausan. x. xiii. §<sup id="fnref:p236-1"><a class="footnote-ref" href="#fn:p236-1">42</a></sup><sup id="fnref:p236-2"><a class="footnote-ref" href="#fn:p236-2">43</a></sup> Zeus ten cubits high;! and in the other, a bronze Poseidon of seven cubits.? After this, the rest of the spoil was divided among the soldiers, each of whom received less or more according to his deserts; a distribution too was made of the Persian women, of the gold and silver, the beasts of burden, and all the other valuables. For Pausanias there were set apart ten specimens of each kind of thing—women, horses, talents, camels, or whatever else there was in the spoil.</p>
+<p>Here is another story of the time. When Xerxes fled from Greece, he left his war-tent with Mardonius: when Pausanias, therefore, saw the tent with its adornments of gold and silver, and its hangings of many colours, he gave commandment to the bakers and the cooks to make him a banquet ready, such as they did for Mardonius. Then they made ready as they were bidden; and Pausanias, seeing the couches of gold and silver decked out with their rich coverings, and the tables of gold and silver, and the feast prepared with all magnificence, was astonished at the good things set before him, and laughingly gave orders to his own men to provide a Spartan supper. When the suppers were served, and a vast difference was seen between the two, Pausanias laughed, and sent his servants to call the Greek generals. On their coming, he pointed to the two boards, and said :—</p>
+<p>“T sent for you, Greeks, to show you the folly of this Median commander, who when enjoying such fare as this must needs come here to rob us of our penury.” The day after the battle, the body of Mardonius disappeared ; but who stole it I cannot say with certainty. I have heard of a number of persons, and those too of many nations, who are said to have given him burial; and I know that many have received large sums for this from Artontés, son of Mardonius; but I cannot discover with any certainty which of them it was who took the body<sup id="fnref:p237-1"><a class="footnote-ref" href="#fn:p237-1">44</a></sup><sup id="fnref:p237-2"><a class="footnote-ref" href="#fn:p237-2">45</a></sup> away and buried it. The Greeks, after sharing the booty upon the field of Platza, proceeded to bury their own dead, each state apart. The Lacedeemonians made three graves: in one they buried their youths, among whom were Posidonius, Amompharetus, Philocyon, and Callicrates ; in another, the rest of the Spartans ; and in the third, the helots! The Tegeans buried all their dead in a single grave; as also did the Athenians theirs, and the Megarians and Phliasians those who were slain by the horse: as for the other tombs which are to be seen at Platea, they were raised, as I understand, by the Greeks whose troops took no part in the battle ; as they were ashamed of themselves, they erected empty barrows upon the field, to obtain credit with those who should come after. Among others, the Atginetans have a grave there, which goes by their name; this, as I learn, was made ten years later.</p>
+<p>After the Greeks had buried their dead at Platzea, they at once held a council, where it was resolved to make war on Thebes, and to require that those who had joined the Medes should be delivered into their hands. Two men who had been the ringleaders were especially named—Timagénidas and Attaginus. If the Thebans should refuse to give up the men, it was determined to lay siege to their city, and never stir from it till it should surrender. After this resolve, the. army marched upon Thebes, eleven days after the battle of Platea ; when they had demanded the men and been refused, they began the siege, laying the country waste all round, and making assaults upon the wall. When twenty days were gone, and the violence of the Greeks did not lessen, Timagenidas thus advised his countrymen :—</p>
+<p>“Men of Thebes, since the Greeks have determined that they will never desist from the siege till either they take Thebes or we are delivered to them, Bceotia must not suffer any longer on our behalf. If it is money that they covet really, and their demand of us is but a pretext, let money from the treasury of the state be given them: for the state, asd not we alone, embraced the cause of<sup id="fnref:p238-1"><a class="footnote-ref" href="#fn:p238-1">46</a></sup> the Medes. If, however, they really want our persons, and on that account press this siege, we are ready to be delivered to them and to stand our trial.”</p>
+<p>The Thebans thought this offer very right and seasonable; therefore they despatched a herald without delay to Pausanias, and told him they were willing to deliver up the men. As soon as an agreement had been concluded upon these terms, Attaginus made his escape from the city; his sons, however, were surrendered in his place; but Pausanias refused to hold them guilty, since children (he said) could have had no part in such an offence. The rest of those whom the Thebans gave up had expected to obtain a trial, and in that case they trusted to escape by bribery; but Pausanias was afraid of this, and dismissed at once the whole army of allies, and took the men with him to Corinth, when he slew them all. Artabazus, who fled from Platea, was soon far on his journey. When he reached Thessaly, the inhabitants received him hospitably, and made inquiries of the rest of the army, since they were still altogether ignorant of what had taken place at Platea. On this, as he knew well that, if he told the truth, he would run great risk of death for himself and his whole army—if the facts were once announced, all who learnt them would be sure to fall upon him—Artabazus now answered the Thessalians thus :—</p>
+<p>“T am hastening, as ye see, Thessalians, into Thrace; and I am anxious to use all possible despatch, as I am sent with this force on special business from the main army. Mardonius and his host are close behind me, and may be looked for shortly. When he comes, receive him as ye have received me, and show him every kindness. Be sure ye will never regret it, if ye do.”</p>
+<p>With these words he took his departure, and marched his troops at their best speed through Thessaly and Macedon straight on Thrace, following the inland route, which was the shortest, and using all possible despatch. He succeeded in reaching Byzantium (Constantinople) himself; but a great part of his army perished on the road—many being cut to pieces by the Thracians, and others dying from hunger and excess of toil. From Byzantium Artabazus set sail, and crossed the strait, returning into Asia.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0194.jpg" alt="Page 194 of the scan: a picture, a plate or a page with little text." loading="lazy" width="263" height="637">
+<figcaption><strong>Scan page 194.</strong> Page 194 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0195.jpg" alt="Page 195 of the scan: a picture, a plate or a page with little text." loading="lazy" width="348" height="685">
+<figcaption><strong>Scan page 195.</strong> Page 195 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 193–239 of the <a href="https://www.indianculture.gov.in/rare-books/title=Vedic_India:_As_Embodied_Principally_in_the_Rig.../nid=3032433">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p193-1">
+<p>Probably the statue mentioned by Pausanias (x. xiv. &#36;3) as still of Salamis chiefly ‘‘ upon their own remaining at Delphi in his day, soil.” The temple from which the which, he says, was erected by the marbles now at Munich were taken Greeks to commemorate the battles was probably ‘‘ erected in commemoof Artemisium and Salamis. It was ration of the victory.” Its ornaments a statue of Apollo, and stood, exhibited “the triumph of the Hellenic apparently, inside the temple. over the Asiatic race.” See the Illus-: ? It is thought that the A’ginetans tration,&#160;<a class="footnote-backref" href="#fnref:p193-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p197-1">
+<p>A small island, south of Sunium, the Athenian citizenship, was enthe southernmost point of Attica. rolled in the deme of Aphidne. Timodemus must have been a Hence the point of the repartee. native of Belbina, who, on receiving \: Apparently for ‘‘two” we ought rhetorical exaggeration. The passage from Europe to Asia, through to read ‘‘seven.”’ Leotychides was the islands, must have been thoronly a distant cousin of Demaratus, oughly familiar to the Greeks of this his predecessor, he being eighth in period. Even the Spartans were acdescent from King Theopompus, customed to make it. The fact that while Demaratus was seventh (see for fifteen years the western waters of the A7gean had been little visited,&#160;<a class="footnote-backref" href="#fnref:p197-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-1">
+<p>Probably a relation of the his-</p>
+<p>could not produce the state of ignortorian.</p>
+<p>ance which Herodotus describes.&#160;<a class="footnote-backref" href="#fnref:p198-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-2">
+<p>Perhaps the grossest instance of&#160;<a class="footnote-backref" href="#fnref:p198-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-1">
+<p>Grote remarks that these pro- Dorians from Peloponnesus, by phecies must have been recently united Persians and Athenians, have coined, since ‘at no other point of been even dreamt of.” Prophecies time could the expulsion of all the were easily forged, &gt; Herodotus here is guilty of an the Persian war what might have anachronism in throwing back to been said with some truth of the the time of the Ionian insurrection Athenians of his own day. the notion of an Athenian hegemony.&#160;<a class="footnote-backref" href="#fnref:p200-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-1">
+<p>Alexander was not a “tyrant” This would be carelessness, not in any proper acceptation of the ignorance, on his part ; for he was word. He had not acquired his well aware at what time the power unconstitutionally, neither Athenian empire really commenced. did he exercise it cruelly. He was A similar incorrectness appears in the a “king” as truly as Xerxes or next sentence. It could not possibly Leonidas; and so other Greek have been said in the year B.C. 479, writers name the various monarchs of his house ; but the Lacedzemonians that ‘‘many men owed their freedom” to the Athenians. Up to are made, with dramatic propriety, this time they had never taken any to use, in theireagerness to disparage, part in liberating any nation. But a term not strictly applicable. Herodotus transfers to the time of&#160;<a class="footnote-backref" href="#fnref:p201-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-1">
+<p>interested with Athens in having the&#160;<a class="footnote-backref" href="#fnref:p204-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-2">
+<p>The feast of the Hyacinthia was</p>
+<p>advance of Mardonius checked. Meheld annually at Amyclze, on the</p>
+<p>gara was especially concerned, for longest day of the Spartan month</p>
+<p>Platea had been plundered and Hécatombeus, corresponding to our</p>
+<p>burnt, whereas Megara had hitherto June and July.</p>
+<p>escaped ravage.&#160;<a class="footnote-backref" href="#fnref:p204-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-3">
+<p>Megara and Plateea, as extra- Peloponnesian states, were equally&#160;<a class="footnote-backref" href="#fnref:p204-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-1">
+<p>\: Pleistarchus could not have been therefore could not well have been born before B.c. 487. Pausanias, more than seven or eight at this time. His mother Gorgo, who was only though often called king, was never eight years old in B.C. 500 (see p. 9), more than regent. He held the office is not likely to have married till she until his death, which was probably in B.C. 467 (cf. p. ix). was twenty ; for the Spartan law forbade early marriages. Pleistarchus&#160;<a class="footnote-backref" href="#fnref:p206-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-2">
+<p>See p. 145.&#160;<a class="footnote-backref" href="#fnref:p206-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p207-1">
+<p>Oresteium was a small town in</p>
+<p>occasion amounted, according to the district of Arcadia called Mzen-</p>
+<p>our author, to 50,000 men. Of alia, It did not lie on the direct</p>
+<p>these, 5,000 were actual Spartans, route from Sparta to the Isthmus,</p>
+<p>an unexampled number. As the but a little to the left, on the road</p>
+<p>entire body of adult citizens cerfrom Lycéstra to Tégéa. The</p>
+<p>tainly did not exceed, and prodirect road to the Isthmus passed</p>
+<p>bably fell short of 8,000, the levy through Tegea. It is not easy to</p>
+<p>may be regarded as an instance of understand why the divergence was</p>
+<p>the proportion. of two-thirds of the made on this occasion, unless it were</p>
+<p>whole effective strength which we to receive the contingent of the</p>
+<p>know to have been required of the Lépréatis.</p>
+<p>subject-allies in some cases (Thucyd.&#160;<a class="footnote-backref" href="#fnref:p207-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p207-2">
+<p>These were the free inhabitants</p>
+<p>ii, 10). To these were added 5,000 of the country districts, the descend-</p>
+<p>Lacedzemonians, each with a single ants in the main of the submitted</p>
+<p>attendant helot, and 35,000 helots in Acheeans, as distinguished from the</p>
+<p>attendance upon the 5,000 Spartans. helots, or serfs, and the Spartans,</p>
+<p>Sparta never made an effort at all the only citizens, The entire force</p>
+<p>comparable to this, either before or which Sparta furnished on this</p>
+<p>afterwards, The country of which Megara was the chief city. Officers al the Boeotian federation. By Thebans we must understand here Beeotians, since Thersander was one of the fifty.&#160;<a class="footnote-backref" href="#fnref:p207-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p211-1">
+<p>‘divisions, the horse of Masistius, which was in front of the&#160;<a class="footnote-backref" href="#fnref:p211-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p211-2">
+<p>The Greeks modified his name great). They intended to express “to make it significative of his great that he was the tallest of the Per- ‘height (Makistos = mekistos = very sians.&#160;<a class="footnote-backref" href="#fnref:p211-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p212-1">
+<p>Pausanias tells us thatthe breast- Pdlfas at Athens, together with a plate of Masistius was preserved to scymitar said to be that of Mardonius, his day in the temple of Athéng 7 Cf. Eur, dlc. 42g..&#160;<a class="footnote-backref" href="#fnref:p212-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-1">
+<p>The plan of the ground on the opposite page will throw light on the various changes of position, 7&#160;<a class="footnote-backref" href="#fnref:p213-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-1">
+<p>oS ry;</p>
+<p>me om eae Ean</p>
+<p>s] ee&#160;<a class="footnote-backref" href="#fnref:p214-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-2">
+<p>° BS</p>
+<p>Battle of</p>
+<p>PLATAEA ‘Persians... : I. First position of the Greeks.</p>
+<p>_fAthenians.... soeee ILa ILb Il.c Second position and develop. Greeks [Skt.] Lacedaemonians......... ments during the 10 days of waiting</p>
+<p>Various Greek Allies... III. Position at moment of Battle. after Grundy Watker &amp; Boutall sc,</p>
+<p>English Miles _ Stadia</p>
+<p>, * 2 ° 10 20</p>
+<p>tooo Yards 1000 Metres&#160;<a class="footnote-backref" href="#fnref:p214-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-1">
+<p>The mythic contest between the</p>
+<p>of Theseus, the Amazons invaded Greeks and the Amazons was said to</p>
+<p>Attica, passing round the Black Sea, have begun with Heracles, who in-</p>
+<p>and crossing the Cimmerian Bosvaded their country on the Ther-</p>
+<p>phorus upon the ice, according to modon, being required by Eurystheus</p>
+<p>Hellanicus. They continued in to bring him the baldrick of</p>
+<p>Attica four months, and fought Hippélyta. According to some,</p>
+<p>battles with various success, but at Theseus took part in this expedition;</p>
+<p>last were defeated by Theseus, but the generality of writers made&#160;<a class="footnote-backref" href="#fnref:p216-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-2">
+<p>See p. 30, &amp;tc. his expedition distinct from that of&#160;<a class="footnote-backref" href="#fnref:p216-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-3">
+<p>The list of states which Pausanias Heracles, To revenge the attack</p>
+<p>found inscribed on the base of the statue of Zeus, erected at Olympia having borne any part in defeating by the Greeks after the close of the the barbarian gave a claim for inwar, is not very materially different scription. The offerings dedicated from the spoils of Plateea were re-from this. There are indeed some variations, but they are of little imgarded, not as commemorative of portance, and admit of easy explanathat victory only, but of the whole tion. Pausanias omits the Eretrians, war; and consequently all those the Leucadians, and the Paléans of who had shared in the victories, C&amp;éphalléné : he adds the Eléans, whether by land or by sea, had Ceans, Mélians, Ténians, Naxians, honourable: mention upon those and Cythnians, The islanders conmemorials. The only exception tained in the list of Pausanias had was in case of very trivial contintheir names inscribed on the statue, gents, The single penteconters of not as having sent contingents to the Siphnians and Seriphians, and Plateea, but as having taken part even the single triremes of the in the war by fighting at Salamis. Crotonians (p. 136) and Lemnians Pausanias is mistaken when he (p. 148), were perhaps not thought speaks of the inscribed states as to entitle them to commemoration. having all shared im the battle. He If so, the Tenians would probably may be corrected from Herodotus have been omitted but for the time- (viii. 82) and Thucydides (i. 132), liness of their desertion of the Perfrom which passages it appears that sians (p. 148),&#160;<a class="footnote-backref" href="#fnref:p216-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-1">
+<p>The numbers of this calculation</p>
+<p>the advance of Xerxes (p. 137) the are unusually accurate, the sum</p>
+<p>Thespians may not have liked to entotal of the hoplites being perfectly</p>
+<p>cumber themselves with the weight of</p>
+<p>arms. And the other Greeks had none correct. There is, however, an excess of 800 light-armed, which</p>
+<p>to lend them, as each state sent its seems to have ariseh from a mis-</p>
+<p>full force to the war. The Thespians calculation. If we subtract the’5,0o00</p>
+<p>were inscribed on the Delphic tripod, Spartans from the 38,700 hoplites,</p>
+<p>though, according to Pausanias,</p>
+<p>their name did not appear at Olymthe remainder is 33,700, not 34,500.&#160;<a class="footnote-backref" href="#fnref:p218-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-2">
+<p>After the destruction of the 700</p>
+<p>pia. This does not prove, however,</p>
+<p>that they fought at Platea. It may at Thermopylae. See pp. 109-117.&#160;<a class="footnote-backref" href="#fnref:p218-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-3">
+<p>It seems not improbable that in</p>
+<p>have been owing to their conduct at</p>
+<p>Thermopyle, their hurried flight from Thespize on&#160;<a class="footnote-backref" href="#fnref:p218-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-1">
+<p>Herodotus must be supposed to</p>
+<p>this limitation it may be doubted mean the only foreigners ; otherwise</p>
+<p>whether admissions to citizenship his statement will be very incorrect.</p>
+<p>were really so rare. Herodotus Helots, it is well known, were often</p>
+<p>himself declares that the Minyze admitted to citizenship, becoming</p>
+<p>were received as citizens; and Tyrthereby Neddamidéis, or new citi-</p>
+<p>teeus is said by Plutarch to have zens (Thucyd, vii. 58). Even with</p>
+<p>enjoyed the same privilege.&#160;<a class="footnote-backref" href="#fnref:p219-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p221-1">
+<p>By Thermodon’s stream, and the grass-clad banks of Asopus, See where gather the Greeks, and hark to the foreigners’ war-shout. There in death shall lie, ere fate or Lachésis doomed him, Many a bow-bearing Mede, when the day of calamity cometh.”.&#160;<a class="footnote-backref" href="#fnref:p221-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p225-1">
+<p>first to go, supposing that they were on their march to the . There is no ‘‘island,’ properly are not more than 300 yards apart, so called, in front of Platea. There but gradually encrease the distance is, however, in the position and at to more than half a mile, after which about the distance indicated, a tract they again approach each other, and of ground nearly, though not quite, unite to form the small river which surrounded by water, which seems flows into the Corinthian Gulf at to be the place that bore the name. Lzvadhéstra. (See the Plan, p. 183.) Two small streams descend fromthe This river is, beyond a doubt, the flanks of Cithzeron, which at first ancient O&amp;r&amp;é,&#160;<a class="footnote-backref" href="#fnref:p225-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-1">
+<p>Thucydides declares the belief a certain distinctness in itself, it is in a ‘‘Pitanate comsany” to have likely to have furnished to the army been a vulgar error among the Greeks a battalion of its own, which Herogenerally. He absolutely denies the dotus, who had been at Pitana, would intend to mark out for honour, existence, at any time, of such a body (i. 20). It is possible that no He might call this ‘‘the Pitanate company” without meaning that it portion of the Spartan army may have borne this name, but as Pitana actually bore the title.&#160;<a class="footnote-backref" href="#fnref:p226-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-2">
+<p>See p. 176, was a suburb of Sparta possessing&#160;<a class="footnote-backref" href="#fnref:p226-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-1">
+<p>The Moloeis must be one of the the Oeroe, but it is not possible to small streams which join to form determine which of them.&#160;<a class="footnote-backref" href="#fnref:p227-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-1">
+<p>The wicker shield used by the at [Skt.] seems to have been Persians, both at this time and in adopted from the Assyrians, on the age of Xenophon (Azad. 1, viii, whose monumentsit not unfrequently [Skt.] 9), which is not, however, seen appears. no ‘defence but the breastplate, or Persians were useless for close coat of scale armour, to the spears combat, and they seem to have been of their adversaries. Perhaps some destroyed in the first attack of the ‘were even without this protection.&#160;<a class="footnote-backref" href="#fnref:p229-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-1">
+<p>See pp. 163, 190. Greeks. The Persians were then&#160;<a class="footnote-backref" href="#fnref:p230-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-2">
+<p>See p. 163. exposed without bucklers, and with the Greeks from their own fugitives. The victors, however, pressed on, pursuing and slaying the remnant of the king’s army. Meantime, while the flight continued, tidings reached the&#160;<a class="footnote-backref" href="#fnref:p230-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-1">
+<p>\: It cannot be doubted that there</p>
+<p>of those who made their escape from was an enormous carnage, though</p>
+<p>the camp and joined the retreating this statement may exceed the truth.</p>
+<p>forces of Artabazus. Does Herodotus Eschylus (Perse, 814) mentions the</p>
+<p>mean to say that the Greeks spared ‘theaps of dead ” which would carry</p>
+<p>only 3,000? down the evidence of the fight to&#160;<a class="footnote-backref" href="#fnref:p233-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-2">
+<p>Plutarch gonfirms this statethe third generation. Didddrus (xi.</p>
+<p>ment, but adds that the whole num- 32) declares that no quarter was</p>
+<p>ber of Greeks slain was 1,360. given, and lays the number of the&#160;<a class="footnote-backref" href="#fnref:p233-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-3">
+<p>Aischylus, although himself an slain at 100,000. Plutarch (Viz.</p>
+<p>Athenian, assigns the whole credit of Aristid, chap. 19) follows Herodotus.</p>
+<p>the victory at Plataea to the ‘‘ Dorian There would, however, be no means</p>
+<p>spear” (Perse, 812, 813). of estimating accurately the number&#160;<a class="footnote-backref" href="#fnref:p233-3" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-4">
+<p>See p. 119.&#160;<a class="footnote-backref" href="#fnref:p233-4" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-1">
+<p>Note that she calls him king, though he was only regent. See pp. ix, 175,&#160;<a class="footnote-backref" href="#fnref:p234-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-1">
+<p>on foreign expeditions. Now this camp is very remarkable. Hitherto</p>
+<p>last privilege begins to suffer invasion. the kings, notwithstanding the grad-</p>
+<p>Ephors, however, do not yet, for a ual encroachment of the Ephors</p>
+<p>considerable period, reguJarlyaccomupon their authority, had at least</p>
+<p>pany the king when he goes abroad. been uncontrolled in the camp and&#160;<a class="footnote-backref" href="#fnref:p235-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-2">
+<p>See p. ix.&#160;<a class="footnote-backref" href="#fnref:p235-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-1">
+<p>This ignorance of the helots has been well compared to that of the</p>
+<p>5); the bronze stand, which re- Swiss after the battle of Granson,</p>
+<p>mained at Delphi to the time of when, according to Philippe de</p>
+<p>Pausanias, was carried to Constanti- Comines, they ‘‘ne connurent les</p>
+<p>nople by the Emperor Constantine, biens quils eurent en leurs mains</p>
+<p>and placed in the Hippodrome,</p>
+<p>where it continues to the present day. . .. ily en eut quiwendirent grande quantité de plats et d’escuelles</p>
+<p>During the occupation of Constan-</p>
+<p>tinople by the Western Powers in d’argent, pour deux grands blancs piéce, cuzdans que ce fust estaing”</p>
+<p>1880, not only were excavations</p>
+<p>made, and the serpent laid bare to (Adémoires, v. 2).&#160;<a class="footnote-backref" href="#fnref:p236-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-2">
+<p>The fate of the tripod is curious.</p>
+<p>its base, but by the application of</p>
+<p>chemical solvents the inscription was The golden portion of it was</p>
+<p>almost entirely recovered (see p. 148). plundered by the Phocians in&#160;<a class="footnote-backref" href="#fnref:p236-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-1">
+<p>Pausanias saw this statue, with&#160;<a class="footnote-backref" href="#fnref:p237-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-2">
+<p>Pausanias mentions three statues its inscription still perfect, at the</p>
+<p>of Poseidon at the Isthmus, two in distance of nearly seven centuries.</p>
+<p>the pronaos or ante-chapel of the It stood in the space between the</p>
+<p>great temple, and one in the chapel great temple and the council-house,</p>
+<p>of Palemon within the sacred</p>
+<p>precinct (11. i. [Skt.] 6, iii, [Skt.] But he and looked towards the east (Pausan. v. xxiii. [Skt.] 1}, The inscription, like</p>
+<p>does not identify any of them ‘with that on the tripod, simply gave the</p>
+<p>this Colossus. names of the nations.&#160;<a class="footnote-backref" href="#fnref:p237-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-1">
+<p>In the time of Pausanias only common sepulchre of the other three graves were shown. One was Greeks, The former two bore called the tomb of the Lacedz- inscriptions ascribed to Simdnidés monians, another of the Athenians, (Pausan. Ix. ii. [Skt.] 4). and the third was said to be the&#160;<a class="footnote-backref" href="#fnref:p238-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="vi.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. VI">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. VI
+</div>
+</div>
+</a>
+<a href="viii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. VIII">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. VIII
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

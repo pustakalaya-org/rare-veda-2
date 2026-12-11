@@ -1,0 +1,812 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-ic-3022869-text/introduction.html">
+<link rel="prev" href="apastamba-s-vagna-paribhasha-sutras.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Introduction - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Introduction
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Grihya-Sutras (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-grihya-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Grihya-Sutras
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-grihya-sutras-of-gobhila.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction to the Grihya-Sutras of Gobhila
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="grihya-sutra-of-gobhila.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Grihya-Sutra of Gobhila
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="grihya-sutra-of-hiranyakesin.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Grihya-Sutra of Hiranyakesin
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="grihya-sutra-of-apastamba.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Grihya-Sutra of Apastamba
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="synoptical-survey-of-the-grihya-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+Synoptical Survey of the Grihya-Sutras
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="apastamba-s-vagna-paribhasha-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+Apastamba's Vagna-Paribhasha-Sutras
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Introduction
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+Transliteration of Oriental Alphabets
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">Introduction<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>AS Professor Oldenberg was unable to find any other texts connected with the Grzhya-stitras, I have tried to bring this volume to its proper size by adding a translation of Apastamba’s Vag#a-Paribhasha-sitras. These Sitras give some general information about the performance of sacrifices, and may prove useful to the students both of the Srauta and the Grzhya sacrifices. Paribhasha is defined as a general rule or definition applicable throughout a whole system, and more binding than any particular rule. How well this sense of paribh4sha was understood in India, we may see from a passage in the Sisupdlavadha XVI, 80:</p>
+<p>ParitaZ pramitaksharapi sarvawe vishayam praptavati gata pratishzz4m na khalu pratihanyate kutaséit paribhasheva gartyasi yadag7a. ‘Whose (the king’s) command, though brief, having reached the whole kingdom round about and obtained authority, is never defeated, being of the highest weight, like a Paribhasha,’ These Paribhashas are a very characteristic invention of ancient Indian authors, particularly during the Sitra period. We find them as early as the Anukramavis, and even at that early time they had been elaborated with many purely technical contrivances. Thus we are told in the Index to the Rig-veda that, as a general rule, if no deity is mentioned in the index of the hymns, Indra must be supposed to be the deity addressed; when no metre is mentioned, the metre must be understood to be the Trishtubh; at the beginning of each Mazdala the hymns must be taken to be addressed to Agni, till we come to hymns distinctly addressed to Indra. Now it is clear that in this case these Paribhashas or general instructions must have been laid down before the whole work was carried out. The same applies to other Paribhdshds, such as those of the metrical Sitras, but I feel more doubtful as to the Paribhashas in the grammatical Stitras of Pawini. To judge from the Paribhashendusekhara, it would seem that the Paribhashd-stitras to Pazini’s grammar also had been settled before a single Siitra of Pazini was composed, and yet it seems almost incredible that this gigantic web of Sdtras should have been woven on so complicated a warp. This question ought to be settled once for all, as it would throw considerable light on the workmanship of P4vini’s Sdtras, and there is no one better qualified to settle it for us than the learned editor of the Paribhdshendusekhara. It is different with our Paribhashas. There is no necessity to suppose that they were worked out first, before the Sitras were composed. They look more like useful generalisations than like indispensable preliminary instructions. They give us a general idea of the sacrifice, and inculcate rules that ought to be observed throughout. But I doubt whether they are as essential for enabling the priest to carry out the instructions of the Sitras in performing a sacrifice as the grammatical paribhdshds are in carrying out the grammatical rules of Pazini.</p>
+<p>The Apastamba-stitras for which our ParibhAshds are intended are said to have comprised thirty Prasnas (see Burnell, Catalogue, p. 19, and p. xxix in Professor Oldenberg’s Introduction). Burnell mentions that sometimes two Prasnas, treating of the Paitryzmedhika rites, were counted as the thirty-first and thirty-second of the whole work. Of these thirty Prasnas fifteen have been edited with Rudradatta’s commentary by Professor Garbe in the Bibliotheca Indica, 1882-1885. Rudradatta’s commentary does not seem to have extended beyond the fifteenth Prasna ; some authorities, however, suppose that Haradatta, to whom commentaries on the later Prasnas are ascribed, was only another name for Rudradatta. According to Kaundappa’s Prayogaratnamalé (see Burnell, Classified Index, I, p. 17a), the Paribhasha-siitras formed part of the twenty-fourth Prasna (Aaturvimse tatak prasne nydyapravarahautrakam). Here Nydya in the sense of method, way, plan, seems to stand for Paribhasha. Another name is SAmanya-sitra (see Burnell, Classified Index, p. 15 b, where it is mentioned as § 4 of Prasna XXIV). Kaundappakarya himself, who is said to have been minister of Virabhipati, the son of the famous king Bukka of Vigayanagara, begins his work with a paribhasha-parikkheda. I published a German translation of these Sitras with notes many years ago, in the Zeitschrift der Deutschen Morgenlandischen Gesellschaft, 1855. I here give the same translation, but I have shortened the notes and compared the translation once more with the MSS. The principal MSS. used are MS. I. O. L. 1676 b, 259, and 1127. MS. 1676 b, now 308, is described in Professor Eggeling’s Catalogue of the Sanskrit MSS. in the Library of the India Office, vol. i, p.58b. It is written in Devanagari, contains thirty leaves, and is called at the end iti Stikapardina bhashye uddhritas4ram paribhashapadalam. MS. 259, now 309, contains twenty-seven leaves in Devanagart, and is called at the end iti Kapardisvami-bhashye paribhashapa/alam. MS. 1127, now 307, in Devanagari, is dated Samvat 1691, Saka 1556, and contains on 220 leaves portions of Talavréndanivasin’s manual, the Apastambasitra-prayoga-vritti, and on pp. 75 a-116a Kapardisvamin’s commentary on Apastamba’s Paribhashapazalam. Burnell mentions another copy of this work in his Classified Index, I, p.17b, and he states (Catalogue, p. 24) that, according to tradition, the author was a native of Southern India, called Avzdappi//ai, and that taélavrinda or talavrénta is a translation of the Tamil panai-kkazu, a very common name for villages among palmyra trees (panai = palmyra, kA¢u = forest).</p>
+<p>While preparing my new translation for the Press, I received a printed edition of the text and commentary published by Sri Satyavratas’masramibhas/akarya in his valuable Journal, the Usha, beginning in the eighth fasciculus. He gives also a Bengdli translation, and some commentaries in the same language, which have proved useful in certain difficult passages.</p>
+<p>APASTAMBA’S</p>
+<p>VAGWVA-PARIBHASHA-SUTRAS.</p>
+<p>GENERAL RULES OF THE SACRIFICE.</p>
+<p>Strra I. We shall explain the sacrifice. Yaga, sacrifice, is an act by which we surrender something for the sake of the gods. Such an act must rest on a sacred authority (Agama), and serve for man’s salvation (sreyosrtha). The nature of the gift is of less importance. It may be purodasa, cake; faru, pulse; samnayya, mixed milk ; pasu, an animal ; soma, the juice of the Soma-plant, &amp;c.; nay, the smallest offerings of butter, flour, and milk may serve for the purpose of a sacrifice. Yaga, yaga, yagana, and ish¢i are considered as synonymes.</p>
+<p>Strra IT. The sacrifice is for the three colours or castes (varza), for Brahmazas and Raganyas, also for the Vaisya. Though the sacrifice is meant for the three castes, here called varza, i.e. colour, the third caste, that of the Vaisya or citizen, is mentioned by itself, while the two castes, the Brahmazas and Raganyas (the Kshatriyas or nobles), are mentioned together. This is done because there are certain sacrifices (bahuyagamdna), performed by Brahmazas and Raganyas together, in which Vaisyas take no part. In the S4ankhayana-stitras, I, 1, 3, also the Vaisya is mentioned by himself. In Kdatyayana’s Sitras, however, no such distinction is made, and we read, I, 6, Brahmaza-raganya-vaisyanaz srutex. Women, if properly married, are allowed to participate in sacrifices, but no one is allowed to be accompanied by a Sidra woman, even though she be his wife. Properly a Brahmaza should marry a wife of his own caste only. A Kshatriya may matry a woman of his own or of the Brahmaza caste. A Vaisya’s proper wife should be taken from his own caste. See, however, Manu ITI, 12 seq. The four castes, with the Stidra as the fourth, are mentioned once in the Rig-veda, X, 90, 12. The opposition between Aryas and Sidras occurs in the Atharva-veda, XIX, 62, &amp;c., and in most of the Brahmazas. In the Satapatha Brahmava we read of the four castes, Brahmaza, Raganya, Vaisya, and Sidra, and we are told that none of them vomits the Soma. Katydyana excludes from the sacrifice the angahtna, cripple, shawda, eunuch, and all asrotriyas, persons ignorant of the Veda, which would bar, of course, the whole class of the Sftidras, but they are also specially excluded. Concessions, however, had to be made at an early time, for instance, in the case of the Rathakdara, who is admitted to the Agnyddhana, &amp;c. This name means chariot-maker, but Apadeva, in his Mimamsa-nydya-prakasa, remarks that, though rathakara means a chariot-maker etymologically, it should be taken here as the name of a clan, namely that of the Saudhanvanas (MS. Mill 46, p. 13»). Deva, in his commentary on the Katyayana-stitras, makes the same remark. See also Weber, Ind. Stud. X, 12 seq. These Saudhanvanas, often identified with the Azbhus, are evidently the followers of Brzbu, mentioned RV. VI, 45, 31; 33, and wrongly called Brzdhu in Manu X, 107; see M. M,, Hist. of A. S. L., p. 494. In the Sanikhdyana- Srauta-siitras, XVI, 11, 11 (ed. Hillebrandt), he is rightly called Byzbu. In later times Rathakdra is the name of a caste, and its members are supposed to be the offspring of a marriage between a Mahishya and a Karani. A Mahishya is the son of a Kshatriya and a Vaisy4, a Karazi the daughter of a Vaisya and a Stdra. Sudhanvan also is used in Manu, X, 23, as the name of a caste, namely the offspring of fallen (vratya) Vaisyas. Another exception is made in favour of a Nishadasthapati, a Nishada chieftain. If it meant a chieftain of Nishadas, it might be meant for a Kshatriya who happens to be a chieftain of Nishadas. Here it is meant for a chieftain who is himself a Nishada, a native settler. He is admitted to the Gavedhuka sacrifice. Again, although, as a rule, the sacrificer must have finished his study of the Veda and be married, a sacrifice is mentioned which a Brahma&amp;drin, a student, may perform. The case thus provided for is, yo brahmaari striyam upeyat, sa gardabham pasum 4Alabheta. As these sacrificers are not upanita, and therefore without the sacred fires, their sacrifices have to be performed with ordinary fires, and the sacrificial offerings, the purodasas, are not cooked in kap4las, jars, but on the earth, while the avaddnas (cuttings), heart, tongue, &amp;c., are sacrificed in water, and not in fire. The Nishada chieftain has to learn the necessary Vedic verses by heart, without having passed through a regular course of Vedic study. The same applies to women, who have to recite certain verses during the sacrifice.</p>
+<p>That certain women are admitted to the sacrifice, is distinctly stated by Katydyana, I, 1, 7, stri Zaviseshat.</p>
+<p>Sétra III.</p>
+<p>The sacrifice is prescribed by the three Vedas.</p>
+<p>In order to know the whole of the sacrifice, one Veda is not sufficient, still less one sAkha (recension) only. The sacrifice is conceived as a whole, and its members (afigas) are described in different parts of the three Vedas.</p>
+<p>Strra IV.</p>
+<p>By the Rzy-veda, the Yagur-veda, the Samaveda (is the sacrifice prescribed).</p>
+<p>Sotra V. The Darsa-pirzamasau, the new and full-moon sacrifices, are prescribed by the /tzg-veda and the Yagur-veda.</p>
+<p>Sttra VI. The Agnihotra is prescribed by the Yagur-veda.</p>
+<p>Sttra VII. The Agnishéoma is prescribed by all. By saying all, the Atharva-veda is supposed to be included, at least according to one commentator. The Agnishfoma requires sixteen priests, the Pasu sacrifices six, the Katurmasyas five, the Darsa-ptrzamasas four.</p>
+<p>Sétrra VIII.</p>
+<p>With the Azg-veda and Sama-veda the performance takes place with a loud voice (ué£aif).</p>
+<p>Even lines of the Yagur-veda, if they are contained in the Rig-veda and Sama-veda, would have to be pronounced with a loud voice. Certain mantras, however, are excepted, viz. the gapa, abhimantrava, and anumantrazamantras.</p>
+<p>Sétra IX.</p>
+<p>With the Yagur-veda the performance takes place by murmuring (up4msu).</p>
+<p>This murmuring, upamsu, is described as a mere opus operatum, the words being repeated without voice and without thought. One may see the movements of the vocal organs in murmuring, but one should not hear them at a distance. If verses from the Rig-veda or Sama-veda occur in the Yagur-veda, they also have to be murmured. See Katy. I, 3, 10.</p>
+<p>Strra X. With the exception of addresses, replies, choosing of priests (pravara), dialogues, and commands. As all these are meant to be understood by others, they have therefore to be pronounced in a loud voice. The address (Asruta) is om sravaya; the reply (praty4sruta) is astu sraushaz!; the choosing of priests (pravara) is agnir devo hota; a dialogue (samvada) is brahman prokshishy4mi, om proksha; a command (sampresha) is prokshazir 4sadaya.</p>
+<p>Strra XI.</p>
+<p>In the SAmidheni hymns the recitation is to be between (the high and the low tone). The SAmidhents are the hymns used for lighting the fire. One commentator explains antara, between, as between high tone (krushZa) and the murmuring (up4msu). Another distinguishes three high tones, the krushfa (also called tara or krau#ka), the madhyama, and the mandra, and assigns the madhyama to the Samidhent hymns. The mandra notes come from the chest, the madhyama notes from the throat, the uttama notes from the head.</p>
+<p>Sttra XII.</p>
+<p>Before the Agyabhagas (such as the Agya-portions at the Darsa-pfirzam4sa), and at the morning Savana (oblation of Soma), the recitation is to be with the soft (mandra) voice.<sup id="fnref:p358-1"><a class="footnote-ref" href="#fn:p358-1">1</a></sup> The pronunciation is loud, uézaiz, but soft, mandra. Satyavrata restricts this rule to the passages mentioned in Sitra X. He also treats the second part of Saitras XII, XIII, and XIV as separate Stitras.</p>
+<p>Strra XIII. Before the Svish¢akrzt (at the Darsa-ptirzamasa) sacrifice, and at the midday Savana, the recitation is to be with the middle voice.</p>
+<p>Sérra XIV.</p>
+<p>In the remainder and at the third Savana with the sharp (krushZa) voice. The remainder refers to the Darsa-pfirzamAsa sacrifice, the three Savanas to the Soma sacrifice. Satyavrata takes all these rules as referring to the cases mentioned in Sttra X.</p>
+<p>Sttra XV.</p>
+<p>The movement of the voice is the same.</p>
+<p>In the three cases mentioned before, the voice moves quickly, when the words are to be pronounced high; slowly, when low; and measuredly, when neither loud nor low.</p>
+<p>Sttra XVI.</p>
+<p>The Hotrz-priest performs with the Azg-veda.</p>
+<p>Sttra XVII.</p>
+<p>The Udgatrz-priest with the SAma-veda.<sup id="fnref:p359-1"><a class="footnote-ref" href="#fn:p359-1">2</a></sup></p>
+<p>Sttra XVIII. The Adhvaryu-priest with the Yagur-veda.</p>
+<p>Sttra XIX. The Brahma-priest with all. ‘With all’ means with the three Vedas, because the Brahma-priest, or superintendent of the whole sacrifice, must be acquainted with the three Vedas. Others would include the Atharva-veda.</p>
+<p>Strra XX. When it is expressly said, or when it is rendered impossible, another priest also may act. Vipratishedha is explained by asambhava and asakti.</p>
+<p>Sérra XXI.</p>
+<p>The priestly office (Artvigya) belongs to the Braéhmazas. Sacrifices may be performed for Kshatriyas, Vaisyas, and, in certain cases, even for others, but never by any but Brahmavzas. The reason given for this is curious,— because Brahmawas only are able to eat the remains of a sacrifice. See Satap. Br. II, 3, 1, 39; Katyayana IV, 14, 11; also I, 2, 8, com.</p>
+<p>Sérra XXII.</p>
+<p>For all sacrifices the fires are laid once. The sacrificial fires have to be arranged for the first time by a peculiar ceremony, called the Agnyadhana. They are generally three (Treta), the Garhapatya, the father; the Dakshiza, the son; and the Ahavantya, the grandson. The first laying of the Garhapatya fire-altar takes place in spring for a Braéhmavza, in summer for a Raganya, in winter for a Vaisya.</p>
+<p>Sttra XXIII.</p>
+<p>If it is said, guhoti, ‘he sacrifices, it should be known that sarpir 4gya, melted butter, is meant. Sarpis is here taken as an adjective, running; yad asarpat tat sarpir abhavat. Agya is explained as navanitavikdéradravyagatiyavazanak sabdad, i.aa word signifying any kind of substance made of fresh butter. In the Aitareya-Brahmaza I, 3, we read agyam vai devanam surabhi, ghritam manushyaz4m, ayutam pitr¢zdm, navanitam garbhazdm, ‘Agya is sweet or fragrant to the gods, ghrzta to men, ayuta to the manes, navanita to children” Here the commentator explains that Agyais butter, when melted (vilinaz sarpis), ghrzta, when hardened. Ayuta, sometimes called astu, is butter, when slightly melted, nishpakva, when thoroughly melted. According to Katydyana I, 8, 37, Aagya is of different kinds. It may be simple ghvzta, which, as a rule, should be made of the milk of cows. But in the absence of agya, the milk of buffaloes (mahisha), or oil (taila), or sesam-oil gartila), or linseed oil (atasisneha), &amp;c., may be taken.</p>
+<p>Strra XXIV.</p>
+<p>If it is said, guhoti, it should be known that the Adhvaryu is meant as performer.</p>
+<p>Though there is a man who offers the sacrifice, yet the actual homa, the throwing of butter &amp;c. into the fire, has to be performed by the Adhvaryu priest.</p>
+<p>Sttra XXV. Likewise, the spoon (guht) as the vessel. Guha, the spoon, is so called because it is used for pouring out (guhoti, homa).</p>
+<p>Sttra XXVI. If the guht has been elsewhere employed, let it be done with a ladle (sruva). The guha is a sru&amp;, a spoon, the sruva, a ladle.</p>
+<p>Strra XXVIII. The offering is made in the Ahavantya fire.</p>
+<p>Strra XXVIII. The sacrificial vessels are kept from the first laying of the fires (Adh4Ana) for the whole life. All sacrificial vessels and instruments are to be kept, and most of them are burnt with the sacrificer at his death.</p>
+<p>Strra X XIX,</p>
+<p>At every sacrifice these vessels are to be purified.</p>
+<p>Sttra XXX.</p>
+<p>The rule for the sacrifice are the Mantras and Brahmazas.</p>
+<p>Strra XXXI.</p>
+<p>The name Veda belongs both to the Mantras and Brahmazas.</p>
+<p>Sttra XXXII.</p>
+<p>The Brahmavzas are the precepts for the sacrifice.</p>
+<p>Strra XXXITI.</p>
+<p>The rest of the Brdhmavza, that which does not contain precepts, consists of explanations, i.e. reproof, praise, stories, and traditions. It is difficult to find words corresponding to technical terms in Sanskrit. Arthavada, which Ihave translated by explanation, means not only the telling of the meaning, but likewise the telling of the object; parakriti, story, means literally the action of another; purakalpa, traditions, means the former state. The difference between the two is stated to be that parakrzti refers to the act of one person, purakalpa to that of several. This subject is fully treated in the Pirva-mimamsa. Satyavrata begins a new Satra with ‘ reproof’ (ninda).</p>
+<p>Sotra XXXIV.</p>
+<p>All the rest are Mantras.</p>
+<p>Sttra XXXV.</p>
+<p>But passages which are not handed down, are not to be classed as Mantras, as, for instance, the pravara, the words used in choosing priests, divine or human; dha, substitution of one word for another; and ndmadheya-grahama, the mentioning of the names of particular sacrificers.</p>
+<p>The reason why such passages are not to be treated as Mantras is that they should not be subject to some of the preceding rules, as, for instance, the murmuring, enjoined in Sfitra IX. Those passages naturally vary in each sacrifice. With regard to the names a distinction is made between the garhyam nama, the domestic name of a person, such as Yag#asarman, and thé astrological name, such as Rauhivza, derived from the star Rohizt.</p>
+<p>Sttra XXXVI.</p>
+<p>Likewise the sound of a carriage and the sound of a drum. These sounds, though serving for the sacrifice, are not to be considered as liable to the rules given for the recitation of Mantras.</p>
+<p>Sttra XXXVII.</p>
+<p>The prohibition of reciting Mantras in the Sva4dhy4ya does not apply to the sacrifice, because there is then a different object. Svadhyadya, i.e. self-reading, is the name given to the study of the Veda, both in first learning and in afterwards repeating it. This study is under several restrictions, but these restrictions cease when the Veda is used for sacrificial purposes.</p>
+<p>Sttra XXXVITI.</p>
+<p>Sacrificial acts are accompanied by one Mantra. If it is said that the priest cuts the plants with fourteen verses, that means that there are fourteen plants to be cut and that one verse is used for each plant.</p>
+<p>Sorra XXXIX.</p>
+<p>This applies also to sacrificial acts which have a number and are to be carried out by separate (repeated) acts. If a rule is given, such as triz prokshati, he sprinkles thrice, the mantra which accompanies the act, is recited once only. Again in the case of acts that require repetitions, such as rubbing, pounding, &amp;c., the hymns are recited once only,</p>
+<p>Strra XL.</p>
+<p>The same applies to rubbing, sleeping, crossing a river, down-pours of rain, the conjuring of unlucky omens, unless they happened some time ago. If several members of the body are to be rubbed, the verses required for the purpose are recited once only. A prayer is enjoined if one wakes during the night. If one wakes more than once that prayer is not to be repeated. In crossing a river the necessary verse is not to be repeated at every wave, nor during a down-pour, at every drop of rain. If some unlucky sight has to be conjured, the conjuring verse is spoken once and not repeated, unless some time has elapsed and a new unlucky sight presents itself.</p>
+<p>Sorra XLI.</p>
+<p>In case of a journey, however, one hymn is used till the object (of the journey) has been accomplished.</p>
+<p>Tread prayadze tu-a-arthanirvrztted. Another reading is arthanivrzttiz.</p>
+<p>Sttra XLII.</p>
+<p>It is the same also with regard to acts which do not produce an immediate effect.</p>
+<p>The commentators distinguish between acts which produce a visible effect, such as pounding or sprinkling, and acts which do not, such as addressing, approaching, looking. The latter are called asamnipatin. Thus when the stones used for the preparation of Soma are addressed, the hymn which is used for addressing them, is not repeated for each single stone, the same as in Sfitra XL. Siitras XLI and XLII are sometimes joined.</p>
+<p>Strra XLII.</p>
+<p>Repetition takes place in the case of the Havishkrzt, Adhrigu, Puronuvakya,and Manota hymns, (because they have to be used) at different times. Havishkrit-adhrigu-puronuvaky4-manotam is to be taken as a Dvandva compound. The Havishkrzt hymn is an invocation when the havis is made. The Adhrigu hymn is ‘Daivy4% samitarak,’ &amp;c. The Puronuvakya hymn is that which precedes the Yagy4, immediately after the Sampraisha. The Manota hymn is ‘Tvam by agne prathamo manotd, &amp;c. These hymns are to be repeated, if the act which they accompany has to be repeated after a certain interval.</p>
+<p>Sttra XLIV.</p>
+<p>When it is expressly stated, one sacrificial act may be accompanied by many hymns. Thus we read, ‘He takes the Abhri, the hoe, with four Mantras,</p>
+<p>Sttra XLV.</p>
+<p>One ought to let the beginnings of a sacrificial act coincide with the end of the Mantras. The mantra which indicates the nature and purpose of a sacrificial act should come first, and as soon as it has been finished the act should follow. See Katy. I, 3, 5.</p>
+<p>Sttra XLVI.</p>
+<p>In the case of the Aghara, sprinkling of clarified butter, and of dhar4, pouring out of Soma, the beginning of the mantra and the act takes place at the same time.</p>
+<p>Sttra XLVII.</p>
+<p>Mantras are indicated by their first words. These first words are often called Pratikas, and rules are given in Asvalayana’s Srauta-stitras I, 1, 17-19, as to the number of words that should form such a pratika, if it is meant for one verse, for three verses, or for a whole hymn. According to Asvalayana, if one foot is quoted, it is meant for a verse ; if an imperfect foot of an initial verse is quoted, it is meant for a whole hymn; if more than a foot is quoted, it is meant for three verses.</p>
+<p>Sttra XLVIII.</p>
+<p>One should know that with the beginning of a following mantra, the former mantra is finished.</p>
+<p>Sttra XLIX.</p>
+<p>In the case of Hotré and Yagam4Ana-mantras, an aggregation takes place.</p>
+<p>Hotras are mantras recited by the Hotrz-priest, Yagamanas are mantras recited by the sacrificer himself, They are hymns which accompany, but do not enjoin any sacrificial act.</p>
+<p>Strra L. In the case of the Yagyds and Anuvakyas this (the aggregation) is optional. The Yagya is explained by prayakkhati yagyaya, the Anuvaky4 by 4hvayaty anuvakyayad. Sometimes more than one are mentioned, but in that case the priest is free to do as he likes. According to the same principle, when we read that one should sacrifice with rice or with barley, that means that rice should be used after the rice-harvest, barley after the barley-harvest, and not that rice and barley should be used at the same time.</p>
+<p>Strra LI.</p>
+<p>It is the same with numbers. If we read that, as in the case of fees to be given to priests, two, seven, eleven, twelve, twenty-one, sixty, or a hundred, this means that either one or the other, not that all should be given at the same time.</p>
+<p>S6rra LIT.</p>
+<p>But accumulation is meant in the buying (of Soma), in the redemption, and in initiation. When it is said that Soma is bought for a goat, gold, &amp;c., that it is re-bought from the priests by means of a fee, or that at the time of the Diksha, the purification and initiation of a sacrificer, clothes, gold, grain, &amp;c., should be given, these are cases not of aut-aut but of et-et.</p>
+<p>The Soma-plant, which is supposed to be bought from northern barbarians, is botanically described in an Ayur-vedic extract, quoted in the Dhirtasvami-bhashya7ika (MS. E.I.H. 531, p. 3°), as syamalamla Za nishpatra kshirizi tvazi mawesala, sleshmalA vamant valli somakhya £4agabhoganam. ‘ The creeper called Soma is dark, sour, without leaves, milky, fleshy on the surface, producing phlegm and vomiting, food for goats.’ This passage, quoted from some Ayur-vedic text, is still the only one which gives an approximative description of the Soma-plant. Dr. Hooker says that the predicates ‘sour and milky’ point to Sarcostemma, but the question is not decided yet. For further information see George Watt, The Soma Plant, an extract from the third volume of the Dictionary of Economic Products of India, and Hillebrandt, Vedische Mythologie, pp. 14 seq.</p>
+<p>Sttra LI I I,</p>
+<p>If one has performed an offering to Rudra, to the Rakshasas, to Nirv7ti, or to the Pitrzs, if one has cut or broken or thrown away anything, or rubbed oneself, &amp;c., one should touch water. The touching of water is for the sake of purification. Nirasana is left out insome MSS. The 4a, inserted after abhimarsanani, is explained, as usual, as including other acts also, corresponding to our etc.</p>
+<p>Stra LIV.</p>
+<p>All priestly performances take place on the northern side of the Vihara.</p>
+<p>Uttarata-upakaraz has to be taken as a compound. Vihara is explained as vihriyantesgnayahk patrai ka yasmin dese, i.e. the sacrificial ground. Upafara is explained as adhvaryvadinam saméarah, and this samara, according to Katyayana I, 3, 42, is the path between the Katvala and Utkara, the Utkara being on the west, the pramitds on the east of the Vihara. Katydyana I, 8, 26, expresses the same rule by uttarata-upakdro yag#ak, the vihara being the place where the yag#a takes place.</p>
+<p>Strra LV. The priest should never turn away from the fire, i,€, should never turn his back on the altar.</p>
+<p>Sotra LVI. Nor from the Vihara.</p>
+<p>Strra LVII. Sacrificial utensils should be turned inside, the performers being outside. The meaning is that the priest should carry such things as spoons, vessels, &amp;c., holding them towards the altar. The sacrificer and his wife should likewise be on the inside of the priest, and the priests should take precedence sideways according to their rank.</p>
+<p>Strra LVITI.</p>
+<p>After a sacrificial object has been hallowed by a Mantra, the priest should not toss it about.</p>
+<p>Sttra LIX.</p>
+<p>Sacrificial acts intended for the gods, should be performed by the priest towards the east or towards the north, after he has placed the Brahmanic cord over the left and under the right arm (yag#opavitin), and turning towards the right.</p>
+<p>Sttra LX.</p>
+<p>Sacrificial acts intended for the Fathers should be performed by the priest towards the south, after he has placed the Brahmanic cord over the right and under the left arm (pra#inavitin), and turning towards the left.</p>
+<p>Strra LXI.</p>
+<p>Ropes which have to be joined, should be joined by the priest from left to right, after having tied them from right to left.</p>
+<p>Sétra LXII.</p>
+<p>Ropes which are not joined (single ropes), should be tied by the priest from left to right. The exact process here intended is not quite clear. The ropes seem to have been made of vegetable fibres. See Katy. I, 3, 15-17.</p>
+<p>Strra LXITI.</p>
+<p>Let a man sacrifice with the Amav4sya4 sacrifice at the time of the Am4vasya, new moon.</p>
+<p>Am4-vasy4 is the dwelling together, i.e. the conjunction, of sun and moon, an astronomical expression which was adopted in the common language of the people at a very early time. It does not occur, however, in the Rig-veda. In our Sfitra amavdsya is used in the sense both of new moon and new-moon sacrifice.</p>
+<p>Sttrra LXIV.</p>
+<p>And let a man sacrifice with the Paurwamasy4 sacrifice at the time of the PaurzamAsi, full moon, thus it is said.</p>
+<p>Here the full moon is called paurzamAst, the sacrifice paurzamasya. Satyavrata joins the two Siitras in one, and leaves out yageteti, which may have belonged to the commentary.</p>
+<p>Sttra LXV. Let a man observe that full-moon day as a day of abstinence on which the moon comes out full before. The full moon (paurzam Asi) is really the very moment on which the moon is full and therefore begins to decrease. That moment on which sun and moon are, as the Hindus said, at the greatest distance from each other, is called the parva-sandhi, the juncture of the two phases of the moon. Thus the name of paurzamast belongs to the last day of the one and to the first day (pratipad) of the other phase, and both days might be called paurwzaméasi. If therefore the moon is full on the afternoon, the evening, or the twilight of one day, that day should be observed as a fast-day, and the next day should be the day of sacrifice. The meaning of purastdd, which I have translated by before, is doubtful. One commentator says it has no object, and should be dropped, purastad ity etat padam asmin sitra idanim anvayam na labhate prayoganabhavat. Purastad, before, may, however, mean before the second day, on which the real sacrifice takes place, and the commentator mentions purastat-paurzamas? as a name of the Zaturdasi-yuktd, i.e. the full moon beginning on the fourteenth day. The same kind of full moon is also called Anumati, Pirva-paurzamast, and Sandhyaé-paurzamAsi, while that which takes place on the pratipad, the first day of the lunar phase, is called Raka, Uttard-paurvamasi, Astamitodita, and Svah- ‘pdrita.</p>
+<p>Corresponding to these two kinds of Paurzamasi there are also two kinds of AmAvasy4. That which falls on the fourteenth day is called Pirva-am4vasy4, or Sinivali, the én «al véa; that which falls on the pratipad, the first day of the new phase, is called Kuh, Uttara-amavasya, Svoyukté. See also Ait.-Brahm. IT, 4; Nir. XI, 31-32.</p>
+<p>Strra LXVI. Or the day when one says, To-morrow it will be full. In that case the day before should be observed as a day “of abstinence. The real full moon would then fake place in the fore-noon, pirvahze, of the next day. Abstinence, upavasa, consists in abstaining from meat and from maithuna, in shaving beard and head, cutting the nails, and, what seems a curious provision, in speaking the truth. See Katy.-Srauta-stitras II, 1, 8-12.</p>
+<p>Strra LXVII.</p>
+<p>The Vagasaneyins mention a third, the K harvika full moon.</p>
+<p>Kharva means small. If one divides the night into twelve parts, and if in a portion of the twelfth part the greatest distance of sun and moon takes place, then the full moon is called kharvika, also kshiza. Or, if on the _ sixteenth day, the full moon takes place before noon, that also is called kharvika paurzamasti. In that case abstinence or fasting takes place on the sixteenth day (tasyam shodaseshany upavasa%). Both paurvzamasis are also called sadyaskala.</p>
+<p>Sttra LXVIII.</p>
+<p>Let a man observe that new-moon day (amévAsy4) as a day of abstinence, on which the moon is not seen,</p>
+<p>This Sfitra has to be connected with Stitra LXV. The abstinence takes place on the day, if the actual new moon, the nearest approach of sun and moon, falls on the afternoon, at night, or at twilight. And this new moon, the junction of the fifteenth day and the pratipad, is called Kuha. We should read amavasy4m.</p>
+<p>Sttra LXIX.</p>
+<p>Or the day when one says, To-morrow they will not see it. In that case, when the real new moon takes place in the fore-noon, abstinence is observed on the day before, andthe new moon is called Sintvali. Satyavrata reads svo yukta iti va instead of svo na drash/ara itiva. Drashzaraf should be explained as ikshitdraZ, ‘ they will not see it. There is much difference of opinion on this subject among different Sakhds, Stitrakdras, and their commentators; see Taitt. Sah. III, 4, 9; Weber, Ind. Stud., V, p. 228.</p>
+<p>Strra LXX.,</p>
+<p>The principal acts (pradh4na), prescribed in one (typical) performance, follow the same special rules (vidhana). This Siitra is variously explained: Satyavrata’s commentary, which I have followed in the translation, explains pradhandani as 4gneyAdini, i.e. the chief parts of such a sacrifice as the Darsa-pirvzamdsa; vidhanani as angdni. Kapardisvamin’s commentary also explains vidhandni as the angAni of a pradhanam; pradhanamas pirzamdsa, &amp;c. It would therefore mean that such ceremonies as the A4gneya (ashéa-kapala), agnishomiya (ekadasa-kapdla), and up4msu, which form the pradhdanas of the Darsaptrzamaésa, retain throughout the same vidhdnas or angas as prescribed in one Prakaraza, viz. the Darsaptirzamasa. The Afigas or members are all the things used for sacrificial purposes, milk, butter, grains, animals, &amp;c.</p>
+<p>Sotra LXXI.</p>
+<p>The special rules are limited by (the purpose of) the (typical) performance (prakaraza). Here the rules (vidhis) are again the Angas, which belong to a sacrifice, as the members belong to the body.</p>
+<p>Sttra LXXII.</p>
+<p>If no special instruction is given (in the Sruti), the acts are general.</p>
+<p>Sttra LXXIII.</p>
+<p>If a special instruction is given, they are restricted. Nirdesa is explained as visesha-sruti, and the meaning is supposed to be that unless such a special rule is given, the Angas of all the Pradhana acts remain the same, as, for instance, the Paryagnikarawa, the Prayagas, &amp;c. Special instructions are when it is said: payasa maitravaruzam srinati, sruveza purodasam anakti, he cooks the Maitravaruza with milk, he anoints the Purodasa with the spoon, &amp;c.</p>
+<p>Sttra LXXIV.</p>
+<p>The Ash?#a-kapala for Agni, the Ekadasakapala for Agni-Shomau, and the Updmsuyaga (the muttered offering of butter), form the principal acts at the PaurzamAsi, the full moon. The Ash¢a-kapala is the cake baked in eight cups, the Ekadasa-kapdla that baked in eleven cups, and respectively destined for Agni and Soma. What is meant are the sacrificial acts for which these cakes are used.</p>
+<p>Sttra LX XV.</p>
+<p>The other Homas are Anga. The other acts, such as the prayagas and anuyégas, are auxiliary, and have no promise of reward by themselves.</p>
+<p>Strra LX XVI.</p>
+<p>The Ash/a-kapala for Agni, the Ekadasakapadla or Dvaddasa-kapala for Indra-Agni, form the principal acts at the Amav4syA, the new moon, in the case of one who does not sacrifice with Soma.</p>
+<p>Sttra LX XVII.</p>
+<p>In the case of one who sacrifices with Soma, the second principal act is the Samnayya (both at the full-moon and new-moon sacrifices). The SAamnayya is a mixture of dadhi and payas, sour and sweet milk, and is intended for Indra or Mahendra’. It takes the place of the second Purodasa at the new-moon sacrifice.</p>
+<p>Strra LX XVIII.</p>
+<p>In the case of a Brahmaza, who does not sacrifice with Soma, the Agnishomtya cake is omitted.</p>
+<p>This rule does not seem to be accepted by all schools. It is not found in Katydyana, and Hirazyakesin observes: Nasomayagino brahmawasydgnishomtya’ purodaso vidyata ity ekeshdm. See Hillebrandt, lc. p. iii</p>
+<p>Strra LX XIX.</p>
+<p>Without distinction of caste, the Aindragna offering is omitted for one who offers the Samnayya.</p>
+<p>Even though he be not a Somay4gin, says the commentary.<sup id="fnref:p376-1"><a class="footnote-ref" href="#fn:p376-1">3</a></sup> This whole matter is summed up in Kapardin’s commentary: Amavasyayam asomayagina aindragna-sam-~ nayyayor vikalpa#. Paurzamasyasz tv asomayagino brahmazasyagnishomiyayagabhavad. Tadrahitapi paurzamast purusharthaw sadhayati. Tatra dvayor eva hi yagayok paurvzamasisabdavaéyatvam asti, pratyekaz ndmayogat. Tasmad agnishomiyaydgarahitav evetarau purusharthas sddhayataz.</p>
+<p>Sttra LXXX,</p>
+<p>The Pitri-yagéa, the sacrifice to the fathers, is not Anga (auxiliary) because its own time is prescribed. The text should be pitr7yag#az svakalavidhanad anangak syat. This sacrifice for the Manes, called also the Pixdapitrzyag#a, falls under the new-moon sacrifice, but is to be considered as a pradhana, a primary sacrifice, not as an anga, a member of the Darsa.</p>
+<p>Sotra LXXXI.</p>
+<p>Also, because it is enumerated like the Darsapirzamasa sacrifice.</p>
+<p>This refers to such passages from the Brahmavzas as: There are four great sacrifices, the Agnihotram, the Darsapirzamadsau, the Katurmasyani, and the Pindapitrzyagiah.</p>
+<p>Strra LX XXII.</p>
+<p>Also, because, when the AmavAsyA sacrifice is barred, the Pitvzyag#a is seen to take place.</p>
+<p>Sttra LX XXIII.</p>
+<p>A principal act (pradhana) is accompanied by auxiliary acts (anga). This Sfitra forms sometimes part of the preceding Stitra, and would then refer to the Pitrzyag#a only.</p>
+<p>Sttra LX XXIV. A principal act is what has its own name, and is prescribed with special reference to place, time, and performer. This Stitra is sometimes divided into two; the first, dese kale kartariti nirdisyate, the second, asvasabdam yat. The following are given as illustrations. If it is said that ‘he should sacrifice with the Vaisvadeva on a slope inclined to the East,’ we have the locality. If it is said that ‘he should sacrifice with the Vagapeya in autumn, we have the time. If it is said that ‘the sacrificer himself should offer the Agnihotra on a parvan (change of the moon), we have the performer. In each of these cases, therefore, the prescribed sacrificial act is a pradhdna sdngam, a principal act with auxiliary members.</p>
+<p>Sétra LXXXV.</p>
+<p>The Darvi-homa (libation from a ladle) stands by itself.</p>
+<p>Aptrva is explained by the commentator, not in its usual sense of miraculous, but as not being subject to the former regulations.</p>
+<p>Sttra LXXXVI.</p>
+<p>They are ordered by the word guhoti, he pours out.</p>
+<p>Sttra LXXXVII.</p>
+<p>They are offered with the word Svaha.</p>
+<p>According to Katyadyana I, 2, 6-7, the guhotis are offered sitting, the yagatis standing. See Stitra XCII. The guhoti acts consist in pouring melted butter into the fire of the Ahavaniya altar, which is so called because ‘ahtyantessminn Ahutaya# kshipyanta iti,</p>
+<p>Sttra LX XXVIII.</p>
+<p>Taking (the butter) once.</p>
+<p>Strra LXXXIX.</p>
+<p>Or, if there are several Ahutis, taking (the butter) for each Ahuti.</p>
+<p>Sttra XC.</p>
+<p>Or, doing as he likes in dividing (the butter).</p>
+<p>These three Sitras belong together. They teach that one slice (avad4na) of butter should be taken, melted, and poured on the Ahavaniya fire; of, if there are more than one Ahuti, then one slice should be taken for each. This, however, is made optional again by the last Sitra.</p>
+<p>Sttra XCI.</p>
+<p>There is no fuel (in the Darvi-homa), except at the Agnihotra.</p>
+<p>In the case of the Agnihotra it is distinctly stated, dve samidhav adadhyat, let him lay down two sticks.</p>
+<p>Sétra XCII.</p>
+<p>One pours out (guhoti) the Darvi-homas, sitting west of the Ahavaniya fire, and bending the right knee, or not bending it.</p>
+<p>Stérra XCITI.</p>
+<p>If it is distinctly stated, it is done in a different way. The vidhi, contained in Satra XCII, is therefore called autsargika, general, and liable to exceptions, as when it is said, that he turns to the east.</p>
+<p>Strra XCIV. _ One pours out (guhoti) all Ahutis, west of the Ahavantya fire, passing (the altar) southward, and then turning to the north.</p>
+<p>Sttra XCV.</p>
+<p>The Asruta and PratyAsruta, the Yagya and Anuvakya, the Upastaravza and Abhigh4raza, with the slicings, the Katurgrzhita also, and the Vasha¢k4ra constitute the Darvi-homas. The Asruta is 4 sravaya; the PratyA4sruta, astu Sraushat; Anuvakyd and Yagy4 are verses, the first inviting the deity, the second accompanying the sacrifice. Whenever vegetable, animal, or sdmnayya offerings have to be sliced, upastarava, spreading, and abhigharama, sprinkling with fat, take place. With Agya offerings there is Katurgrzhita (taking four times), and the Vashafkara.</p>
+<p>Sttra XCVI.</p>
+<p>With Ahutis one should let the act (the pouring out) take place after the Vasha¢kara has been made, or while it is being made. The Vashazk4ra consists in the word VashaZ, to be uttered by the Hotrz-priest. The five sacrificial interjections are, svaha, srausha#, vaushaz, vashaZ, and svadha.</p>
+<p>Strra XCVII.</p>
+<p>With the Grahas the act should be made to coincide with the Upayama. Grahas are offerings of Soma, and likewise the vessels (Zamasa) in which the Soma is offered. The Soma is offered with the words upay4ma-grzhitossi, and while these words are being uttered, the fluid should be poured out (dharam sravayet).</p>
+<p>Strra XCVIII.</p>
+<p>With the IshZak4s, the act should be made to coincide with the words taya deva tena.</p>
+<p>When the different ishzakds or bricks are placed together for building an altar, &amp;c., the act itself begins with the first and ends with the last words of the accompanying verse.</p>
+<p>Sttra XCIX.</p>
+<p>When there is a number of Purodasas, one should slice off one after another, saying for each portion vy4vartadhvam (separate) !</p>
+<p>Purodasa is a cake made of meal (pakvak pishzapindah), different from aru, which is more of a pulse consisting of grains of rice or barley, and clarified butter (ghv7tatazdulobhayaétmakam). This purodasa cake has to be divided for presentation to different deities. If there are more than two deities, the plural vyavartadhvam, separate, has to be used.</p>
+<p>Strra C.</p>
+<p>When the two last are sliced off, he should say for each portion, vyavartetham, separate ye two!</p>
+<p>Each slice, avadana, is said to be about a thumb’s breadth. In the case of sdmnayya, the mixture of sour and sweet milk, a kind of coagulated sour milk, each portion is to be of the same breadth, but, as it is fluid, it is taken out with a ladle (sruva) of a corresponding size; see Katyayana I, 9, 7.</p>
+<p>Sttra Cl. For these two last portions he makes the indication of the deity. With the earlier portions, there is a rule which of two gods should have the first or the second portion. With the last couple, however, the priest may himself assign whichever portion he likes to one or the other god. The commentary says, svayam eva idam asyditi sankalpayet.</p>
+<p>Sttra CIT, When there is a number of Xarus and Purodasas, one separates what belongs to the Karus and what belongs to the Purodasas, before the strewing. Prag adhivapanat, before the strewing, is explained by prag adhivapanarthakrishvaginadanat, before one takes the black skin which is used for the strewing.</p>
+<p>Sttra CII.</p>
+<p>One then marks the two (the materials for the Karus and the Purodasas) according to the deities (for whom they are intended).</p>
+<p>Strra CIV.</p>
+<p>Let the word idam be the rule. This means that the offering (havis) intended for each deity should be pointed out by the words idam, this, Agned, is for Agni, &amp;c. Thus we read with regard to the offerings intended for certain gods and goddesses: idam Dhatur, idam Anumatyé, Rakay44 SinivalyadZ, KuhvaZ.</p>
+<p>Strra CV. All this applies also to Karus and Purodasas which are separated. The commentary explains vyatishikta by anyonyam vyavahita, though it is difficult to see how it can have that meaning. It is said that in the Vaisvadeva the Karus and Puroddsas are vyatishikta, but that they also have to be divided before the adhivapana, and to be marked for each deity. Thus we read: Idam Agned, Savituh, Pishzo, Marutam, DyAvapvithivyod, &amp;c.</p>
+<p>Sttra CVI.</p>
+<p>At the time when the Kapalas are put on the fire, one puts on the Zaru with the first kapaéla verse. Karu is here used for the vessel for boiling the Zaru, the #arusthali. The first of these verses is dhvdshdir asi. Kapdalas are the jars in which the rice is cooked.</p>
+<p>Stétra CVII.</p>
+<p>The verse is adapted and changed to dhruvos=si.</p>
+<p>Samnama means the same as tha, i.e. the modification of a verse so as to adapt it to the object for which it is used. In our case, faru, being a masculine, dhvzshiéi, a feminine, is replaced by dhruva, a masculine.</p>
+<p>Sétra CVIII.</p>
+<p>At the time when the meal is to be cleansed, one cleanses the grains.</p>
+<p>This takes place after the Zaru-pot has been put on. The tazdulas are the unhusked grains, pish¢a is the ground flour. In Sanskrit a distinction is made between sasya, the corn in the field, dhanya, corn with the husk, tazdula, grains without husks, anna, roasted grains.</p>
+<p>Strra CIX.</p>
+<p>At the time of cooking (adhisrapaza) one throws the grains in with the cooking verse. This verse is gharmossi.</p>
+<p>Strra CX.</p>
+<p>Without taking the Zaru (out of the sth4li) one puts it down.</p>
+<p>Sttra CXI.</p>
+<p>At the Darsa-ptirzam4sa sacrifices there are fifteen SAmidhentis.</p>
+<p>Saémidhenis are particular verses recited while the fire is being kindled. The first and last verses are repeated thrice, so as to make fifteen in all.</p>
+<p>Sttra CXII.</p>
+<p>At the Ish¢i and Pasubandha sacrifices there are seventeen SAmidhenis, when they are so handed down.</p>
+<p>Sttra CXITI.</p>
+<p>When it is said that wishful ish¢is are performed in a murmur, this means that the names of the chief deities are pronounced in a murmur (likewise the yagya and anuvakyé).</p>
+<p>Strra CXIV.</p>
+<p>The Darsa-ptirzamAsa sacrifice is the Prakrzti or norm for all ishZis. The Siitras, in describing the performance of certain sacrificesy treat some of them in full detail. These are called prakrzti. Prakriyantessmin dharma iti prakarazam prakritiz. They form the type of other sacrifices, which are therefore looked upon as mere modifications, vikrzti, and in describing them those points only are fully described in which they differ from their prakrzti. A sacrifice which is a vikrzti, may again become the prakrzti of another sacrifice. This system is no doubt compendious, but it is not free from difficulty, and, in some cases, from uncertainty. It shows how much system there is in the Indian sacrifices, and how fully and minutely that system must have been elaborated, before it assumed that form in which we find it in the Brahmazas and Siitras. It must not be supposed that the sacrifices which serve as prakriti, are therefore historically the most ancient.</p>
+<p>Sttra CXV.</p>
+<p>It is also the norm for the Agnishomiya Pasu, the animal sacrifice for Agni-Shomau.</p>
+<p>Strra CXVI.</p>
+<p>And this is the norm for the Savaniya.</p>
+<p>Strra CXVII.</p>
+<p>And the Savaniya is the norm for the Aikadasinas.</p>
+<p>Sttra CXVIII.</p>
+<p>And the Aikadasinas are the norm for the Pasugazas.</p>
+<p>The rules for the Pasugazas are therefore to be taken over from the Aikadasinas, the Savaniya, the Agnishomiya-pasu, and the Darsa-pirzamAsa, so far as they have been modified in each particular case, and are finally determined by the rules of each Pasugavzza, as, for instance, the Aditya-pasu.</p>
+<p>Sttra CXIX,</p>
+<p>The Vaisvadeva is the norm for the Varuzapraghdasa, SAkamedha, and Sira. The Vaisvadeva, beginning, like the Darsa-ptrzamasa, with an Agneya ash zakapala, takes certain rules from the Darsa-pdrzamAsa, and transfers these, together with its own, as, for instance, the nine praydgas, to the Varuma-praghasa, &amp;c.</p>
+<p>Sttra CXX.,</p>
+<p>The Vaisvadevika Ekakapdla is the norm for all Ekakapalas. The Ekakapdla is a puroddsa cake, baked in one kapdala. It is fully described in the Vaisvadeva, and then becomes the norm of all Ekakapdlas. An ekakapala cake is not divided.</p>
+<p>Strra CX XI. . The Vaisvadevi Amiksha is the norm for the Amikshas (a preparation of milk).</p>
+<p>Strra CXXII.</p>
+<p>Here the Vik4ra, the modification, is perceived from similarity.</p>
+<p>If it has once been laid down that the Darsa-ptirzamasa is the prakrvzti or norm for all ishZis, then similarity determines the modification in all details, such as the offerings and the gods to whom offerings are made. Thus Karu, being a vegetable offering, would rank as a vikara of puroddsa, which occurs in the Darsa-pirzamasa sacrifice, and is likewise vegetable. Honey and water would be looked upon as most like the Agya in the Darsa-pirzamasa. Amiksha, a preparation of milk, would come nearest to the Samnayya, which is a mixture of sour and sweet milk.</p>
+<p>Sttra CXXITII.</p>
+<p>Offerings for one deity are vikdras of the Agneya. In the Darsa-pirzamasa, which is the prakrzti of the ishzis, the purodasa for Agni is meant for one deity. Hence all offerings to one deity in the vikrztis follow the general rules of the Agneya purod4sa, as described in the Darsa-ptrzamAsa, for instance, the aru for Strya, the Dvadasa-kapala for Savitrz.</p>
+<p>Strra CX XIV,</p>
+<p>Offerings for two deities are vikdras of the Agnishomlya.</p>
+<p>They must, however, be vegetable offerings, because the purodasa for Agni-Shomau is a vegetable offering. Asan instance, the Agnavaishvzava Ekadasakapala is quoted. Agnishomiya has a short a, but the first a in Agnavaishnava is long.</p>
+<p>Strra CX XV.</p>
+<p>Offerings for many deities are vik4ras also of the Aindragna.</p>
+<p>The Za in bahudevatas &amp;a is explained by the commentary as intended to include the AgnAvaishwava also. Any offering intended for more than one deity may be considered as intended for many deities.</p>
+<p>Sttra CXXVI.</p>
+<p>They are optionally vikaras of the Aindragna. Sometimes these two Sitras are combined into one. The commentator, however, sees in the va of aindragnavikara va a deeper meaning. Agni-Shomau, he says, consists of four, Indragni of three syllables. Therefore if the name of more than one deity consists of four syllables, it should be treated as a vikara of the Agnishomftya, if of less than four syllables, as a vikara of the Aindragna.</p>
+<p>Sttra CXXVITI,</p>
+<p>An exception must be made in the case of the gods of the prakrzti, as, for instance, the Aindra purodasa, the Saumya aru. The exception applies to cases where the offering in a vikrzti sacrifice is meant for the same principal deities as those of the prakrzti offering. For instance, in the Darsa-pirzamasa Agni and Soma are the deities of the Agnishomiya, Indra and Agni of the Aindragna. If then in one of the secondary or vikrzti sacrifices there occurs an Aindra purodasa, or a Saumya aru, then the Aindra purodasa is treated as a vikara of the Aindragna, the Saumya #aru as a vikara of the Agnishomiya. The Somendra aru also, as its principal deity is Soma, would follow the Agnishomiya, the Indrasomiya purodasa, as its principal deity is Indra, would follow the Aindragna.</p>
+<p>Strra CXXVILII.</p>
+<p>If there is sameness both in the offering and in the deity, then the offering prevails.</p>
+<p>If a aru for Pragapati occurs in a vikrdti sacrifice, it would follow that, being offered to Pragapati, it should be offered with murmuring, but, as it is a vegetable offering, it follows the norm of the purodasa, though the purodasa is intended for Agni.</p>
+<p>Sotra CXXIX.</p>
+<p>If there is contradiction with regard to the substance and the preparation of an offering, the substance prevails. A purodasa may be made of vrihi, rice, or of nivara, wild growing rice. The wild rice has to be pounded, but not the good rice. The preparation, however, has to yield in a vikriti, the important point being the substance.</p>
+<p>Sttra CXXX.</p>
+<p>If there is contradiction with regard to the substance, the object prevails.</p>
+<p>An example makes the meaning of this Sitra quite clear. Generally the ydpa or sacrificial post for fastening sacrificial animals is made of Khadira wood. But if a post made of wood is not strong enough to hold the animal, then an iron post is to be used, the object being the fastening of the animal, while the material is of less consequence.</p>
+<p>Sotra CXXXI.</p>
+<p>In a Prakyzti sacrifice there is no Uha, modification of the mantras.</p>
+<p>Certain mantras of the Veda have to be slightly altered, when their application varies. In the normal sacrifices, however, no such alteration takes place.</p>
+<p>Sttrra CX XXII.</p>
+<p>In a Vikrzti sacrifice modification takes place, according to the sense, but not in an arthavada.</p>
+<p>Some mantras remain the same in the Vikriti as in the Prakrzti. Others have to be modified so as to be adapted to anything new that has to be. If, for instance, there is a Purodasa for Agni in the Prakr/#ti, and in its place a Purodasa for Stirya in the Vikrzti, then we must place Stirya instead of Agni in the dedicatory mantra.</p>
+<p>Sttra CX XXIII. When we hear words referring to something else, that is arthavada. Arthavada is generally explained as anything occurring in the Brahmawas which is not vidhi or command. Here, however, it refers to Mantras or passages recited at the sacrifice. We saw how such passages, if they: referred to some part of the sacrifice, had to be modified under certain circumstances according to the sense. Here we are told that passages which do not refer to anything special in the sacrifice, are arthavada and remain unmodified. All this is expressed by the words paravakyasravazat. Vakya stands for padani, words, such as are used in the nivapamantra, &amp;c. Some of these words are called samavetarthani, because they tell of something connected with the performance of the sacrifice, as, for instance, Agnaye gushtam nirvapami, I offer what is acceptable to Agni; others are asamavetarth4ni, as, for instance, Devasya tvaé Savitu# prasave. When such passages which are not connected with some sacrificial act occur (sravamat), they naturally remain unaltered.</p>
+<p>Strra CX XXIV.</p>
+<p>If what is prescribed is absent, a substitute is to be taken according to similarity. Here we have no longer modification, but substitution (pratinidhi). In cases where anything special that has been prescribed is wanting, a substitute must be chosen, as similar as possible, and producing a similar effect. According to Mazdana’s Trikazda, the degrees of similarity ate to be determined in the following order: Karyai rfipais tatha parvaiZ kshtraiZ pushpaiX phalair api, Gandhai rasaiz sadrig grahyam pirvalabhe param param, ‘What is similar by effect, by shape, by leaves, by milk, by flowers, and by fruit, By smell, or by taste is to be taken one after the other, if the former cannot be found.’</p>
+<p>Strra CXXXV.</p>
+<p>If there is nothing very like, something a little like may be substituted, only it must not be prohibited.</p>
+<p>If in a aru of mudgas, kidney-beans, phaseolus mungo, these kidney-beans should fail, a substitute may be taken, but that substitute must not be mashas, phaseolus radiatus, because these mashas are expressly forbidden; for it is said, Ayag#iya vai mashaZ, ‘ Mashas are not fit for sacrifice.’</p>
+<p>Sttra CXXXVI.</p>
+<p>The substitute should take the nature of that for which it is substituted.</p>
+<p>Taddharma, having the same qualities. If, for instance, nivara has been substituted for vrihi, it should be treated as if it were vrthi. The name vrihi should remain, and should not be replaced by nivara, just as Soma, if replaced by ptitika, is still called Soma. Thus,when in the course of a sacrifice vrihi has once been replaced by nivara, and vrihi can be procured afterwards, yet nivara is then to be retained to the end. If, however, the substituted nivara also come to an end, and afterwards both nivara and vrthi are forthcoming, then vrithi has the preference. If neither be forthcoming, then some substitute is to be taken that approaches nearest to the substitute, the nivaria, not to the original vrihi. Further, if a choice has been allowed between vrthi, rice, and yava, barley, and vrihi has been chosen, and afterwards, as substitute for vrihi, nivara, then, if nivara come to an end, and in the absence of vrihi, when a new supply of both nivara and yava has been obtained, the yava is to be avoided, and the original substitute for vrihi, the nivara, must be retained. In most of these cases, however, a certain penance also (prayaskitta) is required.</p>
+<p>Sttra CXXXVILI.</p>
+<p>If something is wanting in the measure, let him finish with the rest. If it is said that a puroddsa should be as large as a horse’s hoof, and there is not quite so much left, yet whatever is left should be used to finish the offering.</p>
+<p>Sttra CXXXVIII.</p>
+<p>Substitution does not apply to the master, the altar-fire, the deity, the word, the act, and a prohibition.</p>
+<p>The master is meant for the sacrificer himself and his wife. Their place cannot, of course, be taken by anybody else. The altar-fire is supposed to have a supernatural power, and cannot be replaced by any other fire. Nothing can take the place of the invoked deities, nor of the words used in the mantras addressed to them, nor can the sacrifice itself be replaced by any other act. Lastly, when it is said that mashas, varakas, kodravas are not fit for sacrifice, or that a man ought not to sacrifice with what should not be eaten by Aryas, nothing else can be substituted for what is thus prohibited.</p>
+<p>Sétra CXXXIX.</p>
+<p>The Prakrzti stops from three causes, from a corollary, from a prohibition, and from loss of purpose.</p>
+<p>[30] Aa A corollary (pratyamnd4na) occurs, when it is said, ‘instead of Kusa grass, let him make a barhis of reeds,’ A prohibition (pratishedha) occurs, when it is said, ‘he does not choose an Arsheya.’ Loss of purpose (arthalopa) occurs, when peshava, pounding, would refer to Zaru, a pulse, that cannot be pounded, while grains can be.</p>
+<p>Sttra CXL.</p>
+<p>The Agnishzoma is the Prakrzti of the Ekaha sacrifices, The Ekaha are sacrifices accomplished in one day.</p>
+<p>Sotra CXLI.</p>
+<p>The Dvadasaha is the Prakrzti of the Ahargazas,</p>
+<p>The Dvadasdaha lasts twelve days and is a Soma sacrifice. Itis either an Ahina ora Sattra. An Ahargaza is a series of daily and nightly sacrifices. Those which last from two nights to eleven nights are called Ahina. Those which last from thirteen to one hundred nights or more are called Sattras.</p>
+<p>Sttra CXLII.</p>
+<p>The Gavamayana is the Prakrzti of the Samvatsarikas,</p>
+<p>The Gavamayana lasts three years, and it is the type of all Samvatsarika sacrifices, whether they last one, two, three or more years. They all belong to the class of Sattras.</p>
+<p>Strra CXLITI.</p>
+<p>Of the Nik4yi sacrifices the first serves as Prakrzti. Among the Nik4yi sacrifices, lit. those which consist of a number, all having the same name, but different rewards, the first is the prakrzti of the subsequent ones. The commentator calls them sAdyaskra &amp;c., and mentions as the first the Agnishzoma. See Sfitra CXLVI, and Weber, Ind. Stud. XIII, p. 218.</p>
+<p>Sttra CXLIV.</p>
+<p>At the Agnishfoma there is the Uttara-vedi. The commentator explains this by saying that at the Soma sacrifices, i.e. at the Agnishtoma, Ukthya, Shodasin, and Atirdtra, the fire is carried from the Ahavaniya to the Uttara-vedi, which is also called the Soma altar.</p>
+<p>Strra CXLV.</p>
+<p>The fire is valid for the successive sacrifices. This fire refers to the fire on the Uttara-vedi, mentioned in the preceding Siitra, and the object of the Stitra seems to be to include the act of lighting the fire on the Uttara-vedi in the Prakriti, though properly speaking it does not form part of the Agnishtoma. But I cannot quite understand the argument of the commentator.</p>
+<p>Sttra CXLVI.</p>
+<p>This does not apply to the Sadyaskras, the Vagapeya, the Shodasin, and the Sarasvata Sattra.</p>
+<p>With regard to the Shodasin and its vikara, the Vagapeya, the laying of the fire is not mentioned. In the case of the Sadyaskras, it becomes impossible, because they have to be quickly finished. In the case of the SArasvata Sattra, there is the same difficulty on account of not remaining in the same place (anavasthapan nagnis Aiyate).</p>
+<p>Aa2</p>
+<p>Sttra CXLVII. A sacrificer wishes the object of his sacrifice at the beginning of the sacrifice. Some MSS. read kamayeta, ‘he should wish,’ but the commentator explains that such a command (vidhi) is unnecessary, because it is natural to form a wish (svataz siddhatvat).</p>
+<p>Sttra CXLVIII.</p>
+<p>At the beginning of a special part of the sacrifice, one should wish the object of that part of the sacrifice. The commentary, though objecting, and objecting rightly, to kamayeta, ‘he should wish, in the preceding Sitra, accepts kamayeta as determining the present Sitra, saying kamayetety anuvartate. One should read yag#angakamam, not yag#akamam, for the commentary explains it by yag#zangaphalasankalpad. Whether it was really intended that there should be a special wish for each part or subsidiary act of a sacrifice (yag#anga), is another question, but the commentator evidently thought so.</p>
+<p>Katyayana, who treats the same subject (1, 2,-10 seq.), states that there should be this desire for a reward for certain sacrifices which are offered for a certain purpose, as, for instance, the Dvadasaha, but that there are no such motives for other sacrifices, and parts of sacrifices. He mentions, first of all, a niyama, a precept for the sacrifice, such as ‘Speak the truth” Then a nimitta, a special cause, as when some accident has taken place that must be remedied, for instance, when the house has been burnt down, &amp;c. Thirdly, the Agnihotra, the morning and evening Homa; fourthly, the Darsa-pirzamasau; fifthly, the Dakshayaza,a vikreti of the Darsa-pirzamAsau, the Agrayana; sixthly, the Nirddha-pasu, the animal sacrifice. All these have to be performed as a sacred duty, and without any view to special rewards. Thus we read in Vasishdfa Avasyam brahmazoxgnin adadhita, darsaptirvamAsdgrayazeshdikaturmasyapasusomais ka yageta, ‘A Brahmaza should without fail place his fires, and offer the Darsapirvzamasa, the Agrayameshfi, the Katurmasyas, the Pasu, and the Soma sacrifices.’ Harita says: Pakayag#an yagen nityam haviryagzams ka nityasak, Somams ka vidhipirvexa ya ikkhed dharmam avyayam, ‘Let a man offer the Pakayag#as always, always also the Haviryag#as, and the Soma sacrifices, according to rule, if he wishes for eternal merit’ The object of these sacrifices is aparimitanizsreyasaripamoksha, eternal happiness, and hence they have to be performed during life at certain seasons, without any special occasion (nimitta), and without any special object (kama). According to most authorities, however, they have to be performed during thirty years only. After that the Agnihotra only has to be kept up. The proper seasons for these sacrifices are given by Manu, IV, 25-27: ‘A Brahmaza shall always offer the Agnihotra at the beginning or at the end of the day and of the night, and the Darsa and Paurzamasa (ishdis) at the end of each half-month; ‘When the old grain has been consumed the (Agrayama) Ish¢i with new grain; at the end of the (three) seasons the (Katurmasya) sacrifices ; at the solstices an animal (sacrifice); at the end of the year Soma offerings; ‘A Brdhmana, who keeps sacred fires, shall, if he desires to live long, not eat new grain or meat, without having offered the (Agrayava) Ish#i with new grain and an animal (sacrifice) 1.’</p>
+<p>These Pakayag#as, Haviryag#as or ishzis, and Soma sacrifices are enumerated by Gautama’, as follows<sup id="fnref:p396-1"><a class="footnote-ref" href="#fn:p396-1">4</a></sup><sup id="fnref:p396-2"><a class="footnote-ref" href="#fn:p396-2">5</a></sup></p>
+<p>Seven Seven Seven Pakasamsthas : Haviryagf#asamsthas: Somasamsthas:</p>
+<p>(1) Agnish/omaA, (1) Ash/aka,</p>
+<p>(1) Agnyddheyam,</p>
+<p>(2) Agnihotram,</p>
+<p>(2) Atyagnish/omad, (2) Parvavam,</p>
+<p>(3) Darsapfirvamasau,</p>
+<p>(3) Ukthyad, (3) Sraddham,</p>
+<p>(4) Katurmasyani’,</p>
+<p>(4) Shodast *, (4) Sravaat, (5) Agrahayart,</p>
+<p>(8) Agrayazeshah,</p>
+<p>(5) Vagapeyaf,</p>
+<p>(6) Nir&amp;dZapasubandha£, (6) Atiratraz, (6) Kaitri, (7) Asvayugt.</p>
+<p>(7) Sautramaai.</p>
+<p>(7) Aptoryamaé. In a commentary on Dhartasvamin’s Apastambastitrabhashya (MS. E. I. H. 137) another list is given:</p>
+<p>Pakayagfas : Haviryagffas : Somayagias (1) Aupasanahomaz, Agnihotram, Agnishfoma, (2) Vaisvadevam, Darsapirzamdsau, § Atyagnishfoma/, (3) Parvazam, Agrayanam, Ukthya, (4) Ashéaka, Katurmasyani, Shodast, (5) Masisraddham, Nirfidsapasubandhah, Vagapeyah, (6) SarpabaliZ, Sautramazi, Atiratra, (7) Tsanabaliaz. Pindapitrzyagiiah. Aptorydma. This list is nearly the same as one given by Satyavrata Samasrami in the Usha.</p>
+<p>He gives, however, another list, which is:</p>
+<p>Seven Seven Seven</p>
+<p>Pakasamsthas : Havihsamsthas : Somasamsthas (1) Sayamhomah, Agnyadheyam, Agnish/omah, (2) Pratarhomad, Agnihotram, Atyagnishfomah, (3) Sthalipaka, Darsa., Ukthya, (4) Navayagfah, Paurzamasau, Shodast, (5) Vaisvadevam, Agrayana, Vagapeyah, (6) Pitrzyagiah, KaturmAasyani, Atiratrah, (7) Ashfaka. Pasubandhad. Aptoryamad.</p>
+<p>According to the substances offered, sacrifices are some-<sup id="fnref:p397-1"><a class="footnote-ref" href="#fn:p397-1">6</a></sup> times divided into vegetable and animal sacrifices. The vegetable substances are, tazdula, pishzani, phalikaranaZ, purod4sa#, odanak, yavagi#, prithukas, lagaz, dhanaz, and aktava#. The animal substances are, paya%, dadhi, agyam, 4miksha, vaginam, vapa, tvakak, mamsam, lohitam, and pasurasaZ.</p>
+<p>Strra CXLIX.</p>
+<p>If there are fewer Mantras and more (sacrificial) acts, then after dividing them into equal parts, let him perform the former with the former, the latter with the latter.</p>
+<p>It happens, for instance, in certain ishzis that a pair of Vagyé and Anuvakya mantras is given, but six acts. In that case one half of the mantras is used for one half of the acts, and the other half of the mantras for the other half of the acts.</p>
+<p>Strra CL.</p>
+<p>If there are fewer acts and more Mantras, let him perform and act with one mantra, those which remain are optional, as the materials for the sacrificial post.</p>
+<p>Kapardisvamin seems to have divided this Sitra into three, the second being avasish#4 vikalpartha/, the third yatha yipadravydmiti. But it is better to take it as one, as it is in MS. 1676.</p>
+<p>If there are, for instance, fourteen vapanas, while there are many more mantras, let him select fourteen mantras and use them for each vapana, while the rest will be useful for another performance. A similar case occurs when different kinds of wood are recommended for making the sacrificial post, or when rice or barley are recommended for an offering. Here a choice has to be made. The iti at the end is explained as showing that there are other instances of the same kind.</p>
+<p>Sotrra CLI. From the end there takes place omission or addition. This refers again to the same subject, namely what has to be done if there are either more or less mantras than there are acts which they are to accompany. In that case it is here allowed to use as many mantras as there are acts, and to drop the rest of the mantras. Or, if there are less mantras than there are acts, then, after the mantras have been equally divided, the last verse is to be multiplied. For instance, in the Dvikap4la sacrifice for the two Asvins, the placing of the two kapalas is accompanied by two mantras. The rest of the mantras enjoined in the prakrztiis left out. But if there are, for instance, twelve or more ishfak4s, bricks, to be placed, while there are only ten mantras, then the mantras are equally divided, and the fifth and tenth to be repeated, as many times as is necessary to equal the number of the ishzak4s.</p>
+<p>Sttrra CLII.</p>
+<p>As the Prakrzti has been told before, anything that has not been told before, should be at the end.</p>
+<p>This seems to mean that anything new, peculiar to a Vikyrzti, and not mentioned in the Prakrzti, should come in at the end, that is, after those portions of the sacrifice which are enjoined in the Prakrzti.</p>
+<p>Sttra CLITI.</p>
+<p>The rule should stand on account of the fitness of the Kumbhi, a large pot, the Sfla, the spit for boiling the heart, and the two Vapdsrapamtis, the spits for roasting the vapa.</p>
+<p>Kumbhi is explained by srozyAdipakasamartha brzhati sthali; Sila by hridayapAkartha yashiiZ, and Vapdsrapani by vapAsrapawarthe yash¢i dve. The exact object of the Stitra is not quite clear. Prabhutva is explained by samarthatva, that is, fitness, This would mean, that on account of their fitness, or because they can be used for the object for which they are intended, or, so long as they can be used, the rule applying to them should remain. The commentary explains tantram by tantrata or ekata. It may mean that the same pots and spits should be used, so long as they fulfil their purpose. The next Sitra would then form a natural limitation.</p>
+<p>Strra CLIV.</p>
+<p>But if there is a different kind of animal, there is difference (in pots and spits), owing to the diversity of cooking.</p>
+<p>If different animals are to be cooked, then there must be different pots for each (pratipasum), because each requires a different kind of cooking. The commentary adds that, as the reason for using different pots is given, that reason applies also to young and old animals of the same kind (gati), i.e. the young and small animal would require a different pot and a different kind of cooking.</p>
+<p>Strra CLV.</p>
+<p>At the Vanaspati sacrifice, which is a modification (vikara) of the Svish¢akrzt, the addresses (nigama) of the deities should take place in the Yagya, because they are included in the Prakrzti.</p>
+<p>These nigamas of the deities are not mentioned in the rules of the Vanaspati sacrifice, but they are mentioned in the rules for the Svish¢akvrit sacrifice of the Darsapirzamasa, which is the Prakrzti, and should therefore be taken over. Here again, because a reason is given, it is understood that the same reason would apply to other portions of Svishzakrzt also, such as the Dvir abhigharaza, which is to be retained in the Vanaspati sacrifice.</p>
+<p>Sétra CLVI.</p>
+<p>The AnvarambhaztyA or initiatory ceremony does not take place in a Vikrzti, because the Vikrztis would fall within the time of the Prakrzti, and the Anvarambhawiya&amp; has but one object, namely (the initiation of) the Darsa-pirzamasa sacrifice.</p>
+<p>The Anvarambhaztya ceremony has to be performed by those who begin the Darsa-ptirzamasa sacrifice. It has thus one object only, and is never enjoined for any other cause. It is not therefore transferred to any Vikriti, such as the Saurya ceremony, &amp;c. The Darsa-pdarzamasa sacrifice having to be performed during the whole of life, or during thirty years, the Vikritis would necessarily fall within the same space of time. The initiatory ceremony has reference to the Darsa-pfirzamiasa sacrifice only, and thus serves as an introduction to all the Vikrztis, without having to be repeated for each.</p>
+<p>Sétra CLVII.</p>
+<p>Or (according to others) the Anvarambhaziya should take place (in the Vikzztis also), because the time (of the Darsa-ptirzam4sa) does not form an essential part.</p>
+<p>This Stitra is not quite clear. It shows clearly enough that, according to some authorities, the Anvarambhaziya or initiatory ceremony of the Darsa-pfirzamiasa sacrifice should take place in the Vikrztis also; but why? Because the time has not the character of a sesha, which is said to be a synonym of anga, an essential part of a sacrifice. When it is said that the Darsa-ptirzamdsa should be performed during life, this is not meant as determining the time of the sacrifice. It only means that so long as there is life a man should perform these sacrifices, and that their non-performance would constitute a sin. The former argument, therefore, that the time of the Vikrzti sacrifices would fall within the time of the Prakriti sacrifice is not tenable.</p>
+<p>Sttra CLVIII.</p>
+<p>And again, because there is difference in the undertaking. Arambha, the beginning, is explained as the determination to perform a certain sacrifice (darsapirzamAsAbhyd4m yakshya iti niskayapuraksarak satkalpak). The object of the undertaking in the case of the Darsa-ptirzamasa sacrifice, as the Prakriti, is simply svarga, in the Vikrztis it may be any kind of desire. Therefore the Anvarambhaziya ceremony of the Darsa-pirzamasas should be transferred to its Vikritis. This seems to have been the opinion of the same authorities who are referred to in Sfitra CLVII. The final outcome of the whole controversy, however, is clearly that our Afarya is in favour of omitting the Anvarambhantya in the Vikrztis. Anayo# pakshayor anvarambhaniyabhavapakshasyaiva balavattvam 4#4ry4bhilashitam iti manyadamahe. The Anvarambhaziya is not to be considered as an ordinary Anga, but as a special act to fit the sacrificer to perform the Darsa-pirzamasa and to perform it through the whole of his life.</p>
+<p>Sttra CLIX.</p>
+<p>For every object (new sacrifice) let him bring forward the fire (let him perform the Agniprazayana, the fetching of the Ahavantya from the Garhapatya fire). When the sacrifice is finished the fire becomes again ordinary fire, as when the (divine) fire has returned (to the firesticks). The fire for a sacrifice is supposed to be set apart or consecrated (sAstriya), but it is so for a special sacrifice only, and when that sacrifice is ended, it is supposed to become like ordinary fire again. Arthais prayogana, the sacrifice for which the fire is intended (agnisAdhyavihitakarmanushzanam; tasya tasya vihitasya karmavo-nush7/anartham garhapatyddibhya Ahavaniyadyagnim prazayet). The commentator remarks that there are two Agnis, the one who is visible, the other who is the god. Now while the divine Agni leaves the coals and ascends or is absorbed again in the two firesticks (aravi), the other remains like ordinary kitchen fire. See on Samarohava, Weber, Ind. Stud. IX, p. 311; Asvalayana-Srauta-stitra III, 10, 4-5.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0353.jpg" alt="Page 353 of the scan: a picture, a plate or a page with little text." loading="lazy" width="523" height="876">
+<figcaption><strong>Scan page 353.</strong> Page 353 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 350–403 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Grihya-Sutras:_Rules_of_Vedic_Domestic_Cere.../nid=3022869">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p358-1">
+<p>See Hillebrandt, Das Altind. Neu- und Vollmondsopfer, p. 94.&#160;<a class="footnote-backref" href="#fnref:p358-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p359-1">
+<p>See on this, Rig-veda Pratisikhya 13,17; Asval. I, g, 27; Sankh. I, 14; Hillebrandt, 1. c. p. 103.&#160;<a class="footnote-backref" href="#fnref:p359-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p376-1">
+<p>Vaidya in his Dictionary explains it, however, as any substance mixed with clarified butter and offered as a burnt offering, which can hardly be right.</p>
+<p>[30] Zz&#160;<a class="footnote-backref" href="#fnref:p376-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p396-1">
+<p>See Manu, transl. by Biihler, &#36;. B. E., XXV, who quotes to the same purpose Gaut. VIII, 19-20; Vas. XI, 46; Vi. LIX, 2-9; Baudh. II, 4, 23; Yag#.1, 97, 124-125.&#160;<a class="footnote-backref" href="#fnref:p396-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p396-2">
+<p>Katyayana, p. 34. ? Vaisvadevam parva, Varumapraghdsah, sdkamedhaz.&#160;<a class="footnote-backref" href="#fnref:p396-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-1">
+<p>Agnish/oma, Ukthya, Atiratra, sometimes Shodasin, are the original Soma sacrifices; Atyagnishfoma, Vagapeya, and Aptoryama are later. See Weber, Ind. Stud. X, pp. 352, 391.&#160;<a class="footnote-backref" href="#fnref:p397-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="apastamba-s-vagna-paribhasha-sutras.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Apastamba&#39;s Vagna-Paribhasha-Sutras">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Apastamba's Vagna-Paribhasha-Sutras
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: Index">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Index
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
