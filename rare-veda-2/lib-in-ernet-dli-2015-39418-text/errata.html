@@ -1,0 +1,554 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-39418-text/errata.html">
+<link rel="prev" href="index-2.html">
+<link rel="next" href="../lib-in-ernet-dli-2015-4186-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>ERRATA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#errata_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Vicissitudes Of Aryan Civilization In India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-antecedents-of-the-ancient-indian-aryas.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I. ANTECEDENTS OF THE ANCIENT INDIAN ARYAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-invasion-of-india-and-the-occupation-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II. THE INVASION OF INDIA AND THE OCCUPATION OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-prosperity-of-the-aryasbrahmavadins.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III. PROSPERITY OF THE ARYAS—BRAHMAVADINS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-the-augustan-age-of-the-history-of-the-indian.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV. THE AUGUSTAN AGE OF THE HISTORY OF THE INDIAN ARYAS OR THE ACHARYA-PERIOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V. BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-modern-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI. MODERN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendices.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+ERRATA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="errata.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#errata_1" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#errata_1" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="errata">ERRATA<a class="headerlink" href="#errata" title="Permanent link">&para;</a></h1>
+<h2 id="errata_1">ERRATA<a class="headerlink" href="#errata_1" title="Permanent link">&para;</a></h2>
+<p>ERRATA<sup id="fnref:p640-1"><a class="footnote-ref" href="#fn:p640-1">1</a></sup><sup id="fnref:p640-2"><a class="footnote-ref" href="#fn:p640-2">2</a></sup> THE OPINIONS OF THE PRESS AND OF</p>
+<p>SCHOLARS ON THE SADDARSHANA<sup id="fnref:p642-1"><a class="footnote-ref" href="#fn:p642-1">3</a></sup><sup id="fnref:p642-2"><a class="footnote-ref" href="#fn:p642-2">4</a></sup></p>
+<p>OxrorD, April 27¢h, 187, T have great pleasure in bearing testimony to the merits of Mr.———'s monthily publication called “ Saddarshana-Chintanika,” the first two numbers of which have reached me here. Mr. is an able Sanskrit scholar and has a profound acquaintance with the six schools of Indian Philosophy. His magazine will be eminently useful and his labours deserve the suppdrt and encouragement of all scholars and of all who are interested in the welfare of India and in the promotion of a better knowledge of Indian habits of thought.</p>
+<p>MONIER WILLIAMS, ma, MBAs,</p>
+<p>Hon. D.C. L, of the University of Oxford,</p>
+<p>Hon. Doctor in Law of the University of Calcutta, Boden Professor of Sanskrit in the University of Oxford.</p>
+<p>has handed to me two copies of No. 1 of the Saddarshana-Chintanik&amp;. I shall be glad to take six copies of this monthly publication.</p>
+<p>J. MUIR, D.c.L., LL.D., PH.D.</p>
+<p>THE ACADEMY.</p>
+<p>80th June 1877.<sup id="fnref:p643-1"><a class="footnote-ref" href="#fn:p643-1">5</a></sup></p>
+<p>(GERMANY,)</p>
+<p>LILERATURZEITUNG.</p>
+<p>OF quite another stamp from the invroduction is the precisely detailed explanation of theindividaal Sitra, which gives the impression of careful working though o. native commentaries, which nevertheless occupies ani independent position and which as the means of understanding the Satras, is of high importance to us. It must be the result of long and solid preparatory labours. We can. therefore, wish the best success to this meritorious undertaking.</p>
+<p>JENA, }</p>
+<p>A. WEBER. 4th August 1877.</p>
+<p>(UNITED STATES, NORTH AMERICA.)</p>
+<p>Princeton, July 31st, 1877.</p>
+<p>At a recent Convocation of the Regents of the University of the State of New York, held at the Capital of the State, Albamy, I was invited to address them onthe subject of Education in India, and I found an allusion to your personal career and present position, with some quotations from your published writings, well received and useful, in illustrating my points. Accept my best wishes for your highest success in all your literary, philanthropic and reforming efforts. Your mental grasp is vigorous.</p>
+<p>R. G. WILDER.</p>
+<p>Ya.e CoL.zcz, New Haven,</p>
+<p>January 18, 1878. I have received several of the successive numbers of your valuable publication, and beg to return my sincere. thanks for them. It is a highly laudable undertaking on your part, and does much credit both to the spirit and the character of native Indian scholarship. So far as I can see, the systems of Hindu philosophy are likely to be better understood and made comprehensible te European scholars by those who, like yoursclf, have added a European training to an Indian one than by those who have to pursue the contrary course. I wish you all possible success, and shall gladly avail myself of any opportunity to aid you to obtain it.</p>
+<p>IT am, with high respect,</p>
+<p>Yours truly,</p>
+<p>W. D. WHITNEY.</p>
+<p>.. (INDIA). An extract froma letter of Dr. Rajendra Lal Mitra—an eminent Philologer and writer on important sulyects connected with the history of India.</p>
+<p>“T read your Saddarshana-Chintaniké with great interest. The light you throw on the subject by your valuable and learned notes is immense, and does you high honor. The subject is necessarily dry and cannot appeal to the public at large ; but the glory of our past rests on the intellectual heritage which our ancestors have left us, and no true Hindu can neglect the Darshanas without forgetting his nationality. Take away our ancient literature and we fall to the same level with the aboriginal races who have no past to speak of,’ , Judging from the introduction and the way in which you have dealt with the three preliminary Sitras of the Mimansa, IT am led to expect that your work will be very useful to all students of Indian Philosophy. Please put me down as a subscriber for five copies.</p>
+<p>NANABHAT HARIDAS.</p>
+<p>THE HINDU PATRIOT. Wehave reproduced thereview from the Hindu Patriot as it succinctly but exhaustively gives the history of the labours of European and</p>
+<p>Native scholars in the field of Indian Philosophy</p>
+<p>STUDIES IN INDIAN PHILOSOPHY.</p>
+<p>; — 4th June 1877.</p>
+<p>Warp, in his account of the Hindus, was the first to bring to the notice of English scholars the first principles of Hindu Philosophy ; but his account was exceedingly brief, and, having been compiled from elementary works, did not, many way, meet the requirements of European philosophical writers ; it was not, therefore, until Colsbrocke wrote his remarkable essays on Hindu Philosophy, in the Transactions of the Royal Asiatic Society of Great Britain, that European<sup id="fnref:p646-1"><a class="footnote-ref" href="#fn:p646-1">6</a></sup> in controverting the dogmas of the Hindu sages, and to establish the pre-eminence of Christian Philosophy. Such a course could ever satisfy the wants of unprejudiced scholars: It is well-known that of the six leading systems of Indian Philosophy, each has a series of aphorisms or Memoria teepnica, which, with their commentaries, form the basis of each, school, and.as long as those are not brought to the notice of European scholars, so long it is hopeless to expect that fair “justice can be done to the intellect of the Hindus as a philesophical nation. Te meet this requirement Dr. Ballantyne took in hand those original texts; but, with the profound learning and zeal of German scholars, he was wanting in their perseverance, and, instead of devoting all hie energies to one or two particular schools, took up all the six at once, but could not finish any. Of the Yoga system he published two chapters; of the Veddnta one or two sections; of the Mimdnsd about as much ; und of the Nydya a single chapter. And of these he translated oaly the aphorisms with a very unsatisfactory and meagre abstract of the commentaries; and the aphorisms without their commentaries, proved all but useless. Of the Sdnkhya he translated the whole of the text ; but the commentary was deficient. It is therefore, with much interest we notice that an attempt is being made at Bombay to supply faithful translations into English of all the six texts. The work isto be published under the title of Saddarshana Chintanikd and five fasciculi have been already brought out containing the Sanskrit text with Marathi and English translations of the Mémdned doctrine, together with a commentary in English, If persevered in and the serial be completed, it will be a valuable accession to the library of the oriental scholar. The Mimdnad is by far the most important in connection with the religion of the Hindus. Its object is to reconcile the rituals of Hindu worship and the legends of Purdas with philosophy, and the success with which the reconcilement has been effected by Jaimini is worthy of the highest praise. To quote an instance from the writings of the Mimansist :—European writers have, for along time, and very justly, condemned the Hindu: Sh&amp;etras for having attributed. to ‘Brehma the odious. charge-of disgusting incest. The Minidniists show that the mhele of it is @ mere, myth, Brahma is bat ancther name for Projipati or the Sun, and the Dawn which precedes sv artise, is poetically and very aptly described as a fair maiden, bern of the-Sun. Therefore, as the Sun follows the Dawn, it isin poetry deacribed as chasing the maiden, and since the Dawn merges in the Sun. as soon: as.the latter has risen above the-horizon, theallegory is complete: Other myths-have been treated in the: same way, and itis no ordinary praise-to.say thatthe Indian gymnosophists, some 2,000 years ago, adopted a line of philosophical argument which would not be uaworthy of the greatest Germanscholars of the present day. The publication of a. work of this description, in a language readily accessible to.therising generation of the: Hindus, as well as to-scholars in Europe, is an.attempt which deserves every encouragement and we heartily wish its editor success in his undertaking,</p>
+<p>Tue Native Opryion.</p>
+<p>5th August 1877.</p>
+<p>THE national mind has a great deal yet to doin the way of assimilating the intellectual food so- bountifully. supplied by. the old Sanskrit lore-and modern. science before it can grow into the manly stature: required for original thought ahd independent investigation. Piarva-Mimansa, te, Jaimini- Sitras and the Commentaries. is not a. favourite study with the Native Pandits though they admire it very much. The author has accordingly made agood choice in taking it up first because of all.Schools of Philosophy the Mtménséiis the least studied, although. it is-distinguished. above all as being the most self-sustained set of doctrines, while Nydya and Yoga and the other schools use-the principles. of the Piirva- Miménaé. as ancillary helps in discussing their owm special. subjects. We feel convinced that the publication is calculated. to be of immense practical value in raising the tone of national thought, and enriching and refining the language. It should be in the hands of every educated Hindu who aspires to accomplish the study of old Hindu authors. We hope the work will be patronized by all those who can afford to do so.<sup id="fnref:p649-1"><a class="footnote-ref" href="#fn:p649-1">7</a></sup></p>
+<p>WAT: ANT Seeaaaaee AEG aa aieg rat aig: mreiarerd React PUMA CcaT aedecfirareanit ! TITAS TTT Wal ad 7 Ce agg aya. ce aadtd 7 wed, aeAy waaay AadardaaaaNaeMG UTSTT eae BT TA HAT HAT Care gaat ameaa aera” Ta qariared = asreyetaraa earat aera: afer aera Rasaare Fe ar Saramateasraaray easiaat alas seat aradt ¢ fa mereeearata atartar: 1 PR Reta TAT WETS Te: HATTA H@ CETTE, say aly THAT TACT areas qaEAfratartaa asad toe PRY aaifearareaaamt aaa T Aaa TAAATTATA ae PAT UTA SATA UAT tI WIT Rae ater wr agET ae ge att. ) 9 casternrat ateareal.</p>
+<p>aearagraniveaaiae Fe TATATH AT ward gezt sie sifireafifiectraa ceartcaity, arm. wae: aaaagta qeataraaae ay Parataqaaac: qanaqmaraatralreaTanaeR maT aerate, aate J MA TAAL TAA TT TTT aa wade ceqahrary ampere @ aaa Pearctanead caaarRST SMTA aA RCRA TAT wafretara at</p>
+<p>Taig qeagearificraer jaar TeTaed asRadtacacaed ser aeaetaramara qinthizgmitewacenraahonsateet gage Aeerarsar fc. fra sera ca qoieernitetaieaa sacar ture mE seater Reenieania agcataearedars wis wiaqTeas frartatite Perattar eqrqaaaaaaaacaiete. Gara THT aranteraraftaran® MAU T TRUBTACTATqirare a qarad Raralaad arattasinTa W</p>
+<p>HIT LQG AKITHMSAUSITT</p>
+<p>1g THATCH AHTCHAT YTTRITATAL.</p>
+<p>MAAUTTT TST TAT HST afiarere amendtaament: ¥- a aa TaeRT TTT neces &amp; faad aAeaTHT- Perarentfit: mariah aad FT eErsaraiiest dae aaeaeaiaeahica staat 7 Seabees Rate. aaa a Araiaara &amp; aitaar: Hared Aner: aTar za wae weeiiaienasdagitated Far dated for qifar adatenteorerd Par qagiteahaarara SMH AMA Aaa WRIT T SHAT ait weedeat dead salad. fa feat</p>
+<p>AAMSTUSAAMMTIET KATIE II</p>
+<p>RATATAT TMTRT RAS,</p>
+<p>Hatarnafetniitard aaeraaanist Tea. aT eearmrenier 1. HaeaTt sTRAAL aGATY agaie ftagratacie gear eearearitr ararit gdq aaarar E- TIBIA Leda Baearas ul arava NTT, Aacerae (e are, MyaRa saratieeat wientedt Teqarat seta: deralaficrcaarmiacsintmiarat ae srematinitedtat oF sear aguratertdrrafarancag- Gea Ter fqrecaitedeundaye f srererorerraneret:} adag ais: TERIOR TUT a RsrserTTTer tae fF dah temegugerTmaTe aifrecndeg- AHH AAT SATAN HATTA AT ST fewer t atemaaaradat anes Tama wa. fg wrancaiae yarecagaaaharaaaaorearay. oT ‘Peqeenersedareta Fez a aaa eI sy BHT aaTATHeeRTTT TATA Asa wITaT TATATT. ery vedaqeat cade akageas a qe qaqaa sand ta KAMARA FUT aeatqdaTTEaaa aa at aikageda areas ana Tatar. naeaa THT sar amt Ponfeaerary RATT mEaa Maraaaaaafag qaadia sions ar fa dtaivenrcoreyqaat aenaacrecarat ae RUABATTTIAAAATATETT WAT: SATIS TA [2 eqrarea tafaa: Far Predator atte aa wee ie HoaRa ast wasaisey weawraa F mrerraleer caaecaenaiae Te axaeaet aewat daiaqe wy. fagada aaltaitaanadtiaeas 7 aaa errr. cretcengtearitar tater ada nanaaaracdiite- RET T ‘qdaataeai TATA SURI: WHAT Tare anaieqadarqatraad mat emake: a AIUVETATATAAM ATTA [| wendat Teds salen ya Ae ane Bayltrees(a a fe waar arafears ada gfe Fala:</p>
+<p>dora sat qtea cat RE wg wHAT Pree 4</p>
+<p>Te AAs wa: Vt Fst at ea: Tar TAU aa cata wetter array araafaaiaat I</p>
+<p>HAT Re TAA TR TTT ATT TAHARI</p>
+<p>Try aeat aH eT atari mereapat atarg gitearea: te aft awanet ate: || aatlaqaiarerreraat MITA TT Wes qaaas qeaelaaahaaraat TeaaTTATTAT aeeTwaa aH CAAT gad Tay AaqEtad Freda</p>
+<p>MMITAAL TAIT.</p>
+<p>fto to eaaarararrararae a Ge aI gee Ffa aret ard wer aH aaHs say Ha Hea VafIs F one awawgan Mind ae. at Faia Matera aera TTT: RMA THIS TSTTSARA AS eA Wea waTs as ah ret arqy Aaiaweara sara meq Rea Rea ede sare aga set, waTTTT Raiaaht wet af Seria aines Ga Gea a era Mae Tear aT ser Fa ake, Tear meat areata Toa Hae Rest ae arava PET BRITT AS HART ane, aaharen yy a Weald ramiare ames, WI SHAT ale BIC TNs TTA dtoararcer ia aa par, ar anét, 3 aTeaa -adeaiet Ef aewa aT ROS ae! ay RATT sftacitere we ta. afaaai aaPaiaret muta areet aire ata auét. qad Reta, fy pity. f</p>
+<p>Raa qi, : faatarmiedt a, ae yqst at teoorat,| aaa alee, secdarratrar ai sep Rot A a nH qeoaia aret a aes a fasatdies faa media gant’ aftranaey GHA FHS ATT AST FCT Aare 7 apa TEs, LAT Haat aaa sae dea sina rer, ata at (Tea AUST aaeaT FATA Toor cela ANT THAT TMNT BO THT HTT Te, eT AT qTeaT at MT oars TAIT AST,</p>
+<p>THTATES Sez,</p>
+<p>Ho aharn, Taartia,</p>
+<p>CTTATAI, ie RK ATT eve, ar geanivay ert asta cama: Raise Teast, ayer St art at, arertt qian ad, arteret weal, « ares way, Stat SPT erat sar are TACT A car at Far ane aie lear ame. sacar se a. wit aus + gaat aTsiat + areret anata Ras ae, TAM, AAiAe 7 ARTETA areftoara ara ant ata Fen aaa aie are. - mega arat weedeat Race mfr qe = fra 7 etna aq Pratt Firat t atutart tt ata eda wa ata aigala Sat aTAS WTR. TMT CaT- ‘ere areler CTT TT, arasay Dertdter erenreararat ret ‘TST eT latent rai alae or aia ceca yates ret are, aidsta aaaata Re 7 wer aT HE aH AET-3 srH qeiaaa amis waratat eat art waa. &amp; a aravtera &amp; aTaeT ga Tate aeaTaTAPt soma Paatrar wifene areta aecaas ear aalt stat. aT HS TTR sea aia dara ar€t, sat ara wraT- TaICR Ya Fa sorTaaie areca Prosar Fare Baca art areft faq setar ETT LAB andl aie qin etart Atay.”</p>
+<p>arate,</p>
+<p>Ho YAH (os, a arsiaerett eS sear ah Sea ane a fearn- Sart dear wer ares, ae WT as, Tes iar ane,</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0640.jpg" alt="Page 640 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="887">
+<figcaption><strong>Scan page 640.</strong> Page 640 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0641.jpg" alt="Page 641 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="887">
+<figcaption><strong>Scan page 641.</strong> Page 641 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0656.jpg" alt="Page 656 of the scan: a picture, a plate or a page with little text." loading="lazy" width="531" height="887">
+<figcaption><strong>Scan page 656.</strong> Page 656 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 640–656 of the <a href="https://archive.org/details/in.ernet.dli.2015.39418">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p640-1">
+<p>Incorrect.</p>
+<p>Correct.</p>
+<p>Page.</p>
+<p>Line. The social Social Popular poetry Its popular poetry Chivalrous Its chivalrous A thrashing floor Thrashing floor The mount Nysa Mount Nysa Of the Caucasus Of Caucasus The Jaxartes Jaxartes&#160;<a class="footnote-backref" href="#fnref:p640-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p640-2">
+<p>Conservatives Conservative The Caucasus Caucasus A comparison The comparison Dead bodies</p>
+<p>104 The dead bodies</p>
+<p>(foot-note) 2</p>
+<p>105 Passages</p>
+<p>105 Passage</p>
+<p>107 Adventure Adventures</p>
+<p>107 Stratagem Strategem</p>
+<p>116 The climate Climate Flaw</p>
+<p>149 Flow</p>
+<p>150 And Such as</p>
+<p>168 Abilites Abilities An analysis The analysis</p>
+<p>18i Plate Plates</p>
+<p>190 Feudalism The feudal system</p>
+<p>253 Upakrusta Upakrista</p>
+<p>311 The Vaishesika Vaishesika</p>
+<p>313 Vistara Vistara</p>
+<p>216 The Drama. Drama</p>
+<p>324 The memory Memory</p>
+<p>334 With ignorance Of ignorance</p>
+<p>344 Semitics Shemitics Had passed away</p>
+<p>356 Passed away</p>
+<p>376 Adventure Adventures</p>
+<p>410 A romance An romance</p>
+<p>413 Magnificent Magnificient</p>
+<p>415 Minds Mind;</p>
+<p>415 Many miles Some miles</p>
+<p>510 Of the god Of god - [Skt.] OR [Skt.] IN INDIAN PHILOSOPHY.* ooi (ENGLAND). CuatTEau MOLLENs, Moraes, SWITZERLAND, 21st June 1877. Tam delighted with your work, and I hope and trust you will be able to continue it. * * * * But to the scholar the Pirva-Mimansi is of great interest, and I have always thought that we wanted a native Indian scholar to translate and properly interpret it. It is so full of allusions to Yajnika matters, which are familiar to your Shrotriyas, but of which we in Europe have a very vague and indistinct conception. You have on the other side a great difficulty to contend with, viz., to find English terms exactly corresponding to Sanskrit philosophical terms. An exact correspondence of Sanskrit and English technical terms is almost impossible, but sometimes a nearer approach might have been possible. * * * * To ine those Mimdnsaka-discussions ave extremely attractive, and for accuracy of reasoning they have no equal anywhere,&#160;<a class="footnote-backref" href="#fnref:p640-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p642-1">
+<p>* * [Skt.] Yonr journal will be most gratefully received by Sanskrit scholars in Europe, and I beg you to put down my name as one of your subscribers.</p>
+<p>F. MAX MULLER, M.A., &amp;e.&#160;<a class="footnote-backref" href="#fnref:p642-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p642-2">
+<p>The copfes can be had from the Office of the Journal at Poona, House No, 641, Sadashiva Petha,&#160;<a class="footnote-backref" href="#fnref:p642-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p643-1">
+<p>Tr is encouraging to note the evidence which this undertaking affords of the increased interest taken by native scholars in their standard works; and the text and commentary, if completed, cannot fail to be of abiding value to scholars. On this ground, we wish the editor success in his rather bold adventure.”</p>
+<p>THE WESTMINSTER REVIEW,</p>
+<p>New Sznizs.</p>
+<p>No, [Skt.] July 1877, “The work, when completed, promises to be a valuable collection of materials for a knowledge of Indian: Philosophy.”&#160;<a class="footnote-backref" href="#fnref:p643-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p646-1">
+<p>scholars got a really scientific and Incid sketch of what the Hindus had done in the domains of Philosophy. As the works of a ripe scholar and distinguished orientalist those essays were above all praise. They were, however, wanting in one important respect. They gave the substance of Hindu Philosophical ideas in the language of the essayist, but not in their ipsiesvma verba, and in a subject like philosophy, where a great deal depends upon the words used, they could not be utilized for any critical purpose. Raja Ram Mohun Roy's essays on the Vedanta doctrine, supplemented asthey were by translations of some of the Upanisads, were better ; but they too, were fragmentary. Windischmann’s Ved&amp;nta-Sira served only to rouse, but not to satisfy, the curiosity of continental savants, and the first really valuable exposition of Indian Philosophy in English was Colebrooke’s translation of the Sénkhya Kériké with Wilson’s translation of its commentary and his own original commentary on it, This showed how vast and deep had been the researches of the Indian sages in the field of Metaphysics. Even this, however, was deficient in one respect. It wasan epitome, and not the original text on the subject. Sometime after, Dr. Muir offered a handsome prize for an essay on the leading systems of Hindu Philosophy, and three competitors appeared on the field. Two of these, Dr. Ballantyne and the Rev. Mr. Mullens carried away the prize, and the third was the Rev. Dr. K. M. Banerjea. A great deal of information was brought together in the works of these competitors, and would have proved useful, had the essays not been marred by too strong a spirit of polemical controversy and sectarian zeal. The object which the writers set before them was, not to give 4 faithful account of Hindu Philosophy, but to display their own powers of ratiocination&#160;<a class="footnote-backref" href="#fnref:p646-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p649-1">
+<p>EpvucationaL Recorp.</p>
+<p>August 1877.</p>
+<p>Mr.——’s. “ Saddarshana-Chintaniké” has reached its seventh issue, and appears to be winning golden opinions from those best able to pronounce on its merits,</p>
+<p>THe EVANGELICAL REVIEW-</p>
+<p>April 1877.</p>
+<p>We think that the work’ will well supply what many feel the need of—an apparatus for the intelligent study of Hindu philosophy, Ifthe promise of these earlier portions is well maintained, it will prove to be a very important addition to the literature of the subject which it professes to expound.</p>
+<p>THE Poona OBSERVER.</p>
+<p>24th March 1877.</p>
+<p>Looking at the Magazine from a purely literary point of view, it evinces very considerable ability. The introductory chapter is particularly interesting and exceedingly well-written ; while the plan pursued in analyzing the philosophical systems brought under examination is at once clear and methodical. The succeeding chapters afford an interesting view of Asiatic Psychology, and of the modes of thought and expression peculiar to eastern nations; and we have no doubt that, on that account alone, the work will receive a cordial welcome in the libraries of Oriental scholars and savants, -&#160;<a class="footnote-backref" href="#fnref:p649-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="index-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INDEX">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+</a>
+<a href="../lib-in-ernet-dli-2015-4186-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

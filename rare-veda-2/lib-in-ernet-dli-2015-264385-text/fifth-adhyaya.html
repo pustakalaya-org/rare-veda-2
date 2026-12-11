@@ -1,0 +1,821 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-veda-2/rare-veda-2/lib-in-ernet-dli-2015-264385-text/fifth-adhyaya.html">
+<link rel="prev" href="fourth-adhya-ya.html">
+<link rel="next" href="sixth-adhya-ya.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c44d4b905d"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. FIFTH ADHYAYA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-fifth-adhyaya" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. FIFTH ADHYAYA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rg - Veda Samhita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rg-veda-samhita.html" class="md-nav__link">
+<span class="md-ellipsis">
+RG-VEDA SAMHITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-ashtaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST ASHTAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-adhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND ADHYAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-adhya-ya.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD ADHYA'YA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-adhya-ya.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH ADHYA'YA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. FIFTH ADHYAYA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="fifth-adhyaya.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. FIFTH ADHYAYA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-fifth-adhyaya" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 FIFTH ADHYAYA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="sixth-adhya-ya.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SIXTH ADHYA'YA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-fifth-adhyaya" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 FIFTH ADHYAYA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-fifth-adhyaya">Chapter 5: FIFTH ADHYAYA<a class="headerlink" href="#chapter-5-fifth-adhyaya" title="Permanent link">&para;</a></h1>
+<h2 id="51-fifth-adhyaya">5.1 FIFTH ADHYAYA<a class="headerlink" href="#51-fifth-adhyaya" title="Permanent link">&para;</a></h2>
+<p>ANUVA'KA XI.—/(Continued,)</p>
+<p>SUKTA V. (LXIL)</p>
+<p>Tue Rishi is Nodhas; the Deity, Indra; the metre, Trishtubh. WE meditate, like Angiras, an excelent hymn (to be addressed) to that powerful and praise-deserving Indra, who is to be worshipped by his sacrificers (with hymns) capable of bringing him to the ceremony: let us repeat a prayer to the celebrated leader of all. . 2. Do you, priests, offer to the vast and mest powerful Indra, a great hymn, fit te be chanted aloud ;* for through him our forefathers, the Angirasas, adoring him, and knowing the footmarks, recovered (the stolen) cattle.</p>
+<p>3. When the search was set on foot by Indra and the Angirasas, Saramé secured food for her young ;* then Vrihagpati® killed the devourer and rescued the kine, and the Celestials, with the cattle, proclaimed their joy aloud.</p>
+<p>4. Powerful Indra, who art to be gratified with a laudatory and well-accented hymn by the seven<sup id="fnref:p160-1"><a class="footnote-ref" href="#fn:p160-1">1</a></sup><sup id="fnref:p160-2"><a class="footnote-ref" href="#fn:p160-2">2</a></sup><sup id="fnref:p160-3"><a class="footnote-ref" href="#fn:p160-3">3</a></sup> priests, whether engaged for nine months, or for ten; and,? desirous of (safe) protection, thou hast terrified by thy voice the divisible fructifying cloud.’</p>
+<p>5. Destroyer of foes, praised by the Angirasas, thou hast scattered the darkness with the dawn, and with the rays of the sun: thou hast made straight the elevations of the earth; thou hast strengthened the foundations of the ethereal region.</p>
+<p>§. The deeds of that graceful Indra are most admirable: his exploits are most glorious, in that he has replenished the four rivers’ of sweet water, spread ovér the surface of the earth.</p>
+<p>3. He who is not to be attained by violence.* but<sup id="fnref:p161-1"><a class="footnote-ref" href="#fn:p161-1">4</a></sup><sup id="fnref:p161-2"><a class="footnote-ref" href="#fn:p161-2">5</a></sup><sup id="fnref:p161-3"><a class="footnote-ref" href="#fn:p161-3">6</a></sup><sup id="fnref:p161-4"><a class="footnote-ref" href="#fn:p161-4">7</a></sup> {is easily propitiated) by those who praise him with sacred hymns, parted twofold the eternal and united {spheres of heaven and earth); the graceful Indra cherished the heaven and earth, like the sun in the august and most excellent sicy.</p>
+<p>8. (Night and dawn,) of various complexion, repeatedly born, but ever youthful, have traversed in their revolutions alternately, from a remote period, earth and heaven; night with her dark, dawn with her luminous, limbs.</p>
+<p>g. The son of strength, assiduous in good works, diligent in pious acts, retains his ancient friendship (for his votary). Thou, (Indra,) providest within the yet immature cows, whether black or red, the mature and glossy milk.</p>
+<p>io. From a remote time the contiguous, unshifting, and unwearied fingers practise with (all) their energies many thousand acts of devstion (towards Indra) ;+ and like the wives (of the gods), t the protecting § sisters’ worship him who is without shame.</p>
+<p>11. Beautiful Indra, who art to be praised with holy hymns, the pious who are desirous of holy rites, those who are anxious for riches, and those who are wise, repair to thee with veneration: powerful Indra,<sup id="fnref:p162-1"><a class="footnote-ref" href="#fn:p162-1">8</a></sup><sup id="fnref:p162-2"><a class="footnote-ref" href="#fn:p162-2">9</a></sup> their minds adhere to thee, as affectionate wives to a loving husband.</p>
+<p>12. Beautiful Indra, the riches that have long since been held in thy hands have suffered neither loss nor diminution. Thou, Indra, art ilustriocus, addicted to. good works, and resolute: enrich us, thou who art diligent in action, by thy acts.</p>
+<p>13. Mighty Indra, Nodhas, the son of Gotama, has composed for us this new hymn, (addressed) to thee, who hast been for ever, who harnessest thy coursers (to thy car), and art the sure guide (of all). May he who has acquired wealth by pious acts, come hither quickly in the morning.</p>
+<p>SUKTA VI. (LXHL)</p>
+<p>Riski, the Deity, and metre as before. INDRA, thou art the mighty one, who, becoming manifest in (the hour of) alarm, didst sustain by thy energies heaven and earth; then, through fear of thee, all creatures, and the mountains, and all other ‘vast and _ solid things, trembled, like the (tremulous) rays of the sun.</p>
+<p>2. ‘When, Indra, thou harnessest thy variouslymoving horses, thy praiser places thy thunderbolt in “x The term explained by the Scholiast, dalaik, by forces, or strength, isin the Text, s'’usknath, ‘ the driers up,’ that is, it is said, of enemies. Of the circumstance alluded to, we have no other explanation. than that Indra became manifest, and sustained earth and heaven when: they were filled with fear of an Asxva. Perhaps ¥elira ia intended; Fa bat the passage is. Ghacures— Wise, thy hands, wherewith, accomplisher of undesired acts,* thou assailest thine enemies, and, glorified by many, destroyest their numerous cities.</p>
+<p>3. Thou, Indra, the best of ‘all beings, the assailer and humiliator (of thy foes), the chief of the Ribhus,* the friend of man, the subduer of enemies, didst aid the young and illustrious Kutsa,’ and slewest Sushna,* in the deadly and close-fought fight.</p>
+<p>4. Thou verily didst animate him to (acquire) such (renown) as that which, sender of rain‘and wielder of the thunderbolt, thou (didst acquire) when thou slewest Vritra, and when, munificent Hero, who easily conquerest (thy foes), thou didst put to flight the Dasyus* in . battle.</p>
+<p>5. Do thou, Indra, who art unwilling to harm any resolute (mortal),* set open all the quarters {of the horizon) to the horses of us who praise thee, (when we are exposed) to the aversion (of our enemies) ; and,<sup id="fnref:p164-1"><a class="footnote-ref" href="#fn:p164-1">10</a></sup><sup id="fnref:p164-2"><a class="footnote-ref" href="#fn:p164-2">11</a></sup><sup id="fnref:p164-3"><a class="footnote-ref" href="#fn:p164-3">12</a></sup><sup id="fnref:p164-4"><a class="footnote-ref" href="#fn:p164-4">13</a></sup> wielder of the thunderbolt, demolish our foes, as,. with a club.</p>
+<p>6. Men invoke thee, such as thou art, in the thick. thronged and wealth-bestowing conflict. May this thy succour, p»werful Indra, ever be granted in war, worthy to be enjoved (by warriors) in battle.</p>
+<p>7. Indra, wielder of the thunderbolt, warring on behalf of Purukutsa,+ thou ‘didst overturn the: seven, cities ; thou didst cut off for Sudds the wealth of Atbhas, \~ as if (it had been a tufts of sacred grass, and didst give it to him, O king, ever satiating thee (with oblations).</p>
+<p>8. Increase, divine Indra, for us throughout. the earth, abundant food, ithat it may be as plentiful) as water, by which, Hero, thou bestowest upon us (existence), as thou causest water to flow on every side.</p>
+<p>g. Praises have been offered to thee, Indra, by -the sons of Gotama: (they have been) uttered with reverence (to thee), borne thither) by thy steeds: grant us various sorts of food. May he who has acquired wealth by pious acts, come hither quickly in the morning.</p>
+<p>SUKTA VIL. (LXIV,) Tre Riski is the same; the Deities aré the Marucs couecutaiy7otine:</p>
+<p>metre is ¥agati, except in the last verse, in which it is . 7: vishtubhes:«-. Orrer, Nodhas, earnest praise to the company ot tae’ Maruts; the senders of rain and ripeners of frais<sup id="fnref:p165-1"><a class="footnote-ref" href="#fn:p165-1">14</a></sup> deserving of adoration. Composed, “and with ‘foldedhands, I utter the praises conceived in my mind, which are efficacious in sacred rites, (and flow readily) as the waters.</p>
+<p>z. They were born handsome and vigorus from the sky, the sons of Rudra,? the conquerors of their foes, pure from sin, and purifying ‘alli, radiant as suns, _ powerful as evil spirits,’ diffusers of rain-drops, and of fearful forms.</p>
+<p>3. Youthful Rudras, and undecaying, destructive ‘of those who do not worship (the gods); of unobstructed progress, and immovable as mountains, they are desirous of granting (the wishes of the worshipper), and by their strength agitate all substances, whether of heaven or of earth.</p>
+<p>4. They decorate their persons with various ornaments; they have placed, for elegance, brilliant (garlands’ on their breasts; lances are borne upon their shoulders, and with them and their own strength have they been born, leaders, from the sky.</p>
+<p>5. Enriching their worshipper, agitating the clouds, devourers of foes, they create the winds and lightnings by their power: the circumambient, and agitating Maruts milk heavenly udders, and sprinkle the earth with the water.<sup id="fnref:p166-1"><a class="footnote-ref" href="#fn:p166-1">15</a></sup><sup id="fnref:p166-2"><a class="footnote-ref" href="#fn:p166-2">16</a></sup></p>
+<p>6. The munificent Maruds scatter the nutritious waters, as priests, at sacrifices, the clarified butter; as grooms lead forth a horse, they bring forth, for its rain, the fleet-moving cloud, and milk it, thundering, and unexhausted.</p>
+<p>7. Vast, possessed of knowledge, bright-shining, like mountains in stability, and quick in motion, you, like elephants, break down the forests when you put vigour into your ruddy (mares).</p>
+<p>8. The most wise Maruts roar like lions; the all- Knowing are graceful as the spotted deer, destroying (their foes), delighting (their worshippers) ; ot deadly strength in their anger, they come with their antelopes,* and their arms, (to defend the sacrificer) against interruption.</p>
+<p>9. Marats, who are distinguished in troops, whe are benevolent to men, who are heroes, and whose strength is deadly in your anger, you make heaven and earth resound (at your coming); your (glory) sits in the seat-furnished chariots, conspicuous as (a beautiful) form, or as the lovely lightning. - to. The Maruts, who are all-knowing, co-dwellers with wealth, combined with ‘strength, loud-sounding, cepellers of foes, of infinite prowess, whose weapon (of offence) is Indra, and who are leaders (of men), - hold in their hands the shaft.</p>
+<p>1. Augarenters of rain, they drive with golden wheels the clouds: asunder, as elephants* {in a herd<sup id="fnref:p167-1"><a class="footnote-ref" href="#fn:p167-1">17</a></sup><sup id="fnref:p167-2"><a class="footnote-ref" href="#fn:p167-2">18</a></sup> dreak down the trees in their way): they are honoured with sacrifices, visitants of the hall of offering, spontaneous assailers of (their foes), subverters of what are stable, immovable themselves, and wearers of shining weapons.</p>
+<p>12. We Invoke with praise the foe-destroying, all-purifying, water-shedding, all-surveying band of Maruts, the offspring of Rudra: (priests) to obtain prosperity, have recourse to the dust-raising and powerful band of Maruts, receiving libations from sacred vessels, and showering down (benefits).</p>
+<p>13. The man whom, AMaruts, you defend with your protection, quickly surpasses all men in strength; with his horses, he acquires food ; and with his men, riches: he performs the required worship, and he prospers.</p>
+<p>14. Maruts, grant to your wealthy (worshippers, a son),*” eminent for good works, invincible in battle, lustrious, the annihilator (of his adversaries), the seizer of wealth, the deserver of praise, and all-discerning; may we cherish such a son and such a grandson for a hundred winters.</p>
+<p>15. Grant us, Maruts, durable riches, attended by posterity, and mortifying to our enemies: (riches) reckoned by hundreds and thousands, and ever increasing ; may they who have acquired wealth by pious acts, come hither guickly in the morning.<sup id="fnref:p168-1"><a class="footnote-ref" href="#fn:p168-1">19</a></sup><sup id="fnref:p168-2"><a class="footnote-ref" href="#fn:p168-2">20</a></sup></p>
+<p>ANUVA’RA Xi.</p>
+<p>SUKTA I. (LXV.) Tue Deity is Agni; the Rishi, Pards’ara, son of S'akti, the son of Vas’ishtha : the metre is Dwitada-Virdt.1 THe intelligent Divinities, all equally pleased, fol. lowed thee, Agni, by thy footmarks, when hiding in the hollow (of the waters),? like a thief (who has stolen) an animal; thee, receiving oblations and carrying them to the Deities: all the Celestials, worthy of adoration, sit down near thee.</p>
+<p>2. The Deities followed the traces of the fugitive; the search was made everywhere, and earth became like the celestial region; the waters swelled (to conceal him), who was much enlarged by laudation, and was manifested as it were in the womb in the waters, the source of sacrificial food.*</p>
+<p>3. Agni is beautiful as nourishment, vast a3 the earth, the giver of food as a mountain, and delightful as xy Each stanza is divided into half, and each tvo Padus are considered as forming a compisté stanza; hence this hymn and the five following are said to be Das'arelit, or to have ten stanzas each, whilst in fact they have only five —TVisex.<sup id="fnref:p169-1"><a class="footnote-ref" href="#fn:p169-1">21</a></sup><sup id="fnref:p169-2"><a class="footnote-ref" href="#fn:p169-2">22</a></sup> water; he is like a horse urged to a charge in battle, and like flowing waters ;+ who can arrest him ?</p>
+<p>4. He is the friend of the waters, lke a brother to his sisters; he consumes the forest as a king slays his enemies; when excited by the wind, he traverses the woods and shears the hairs of the earth.®</p>
+<p>5. He breathes amidst the waters like a sitting swan; awakened at the d.wn, he restores by his opera. tions consciousness to men; he is a creator, like sea; born from the waters, (where he lurked) like an animal with coiled-up limbs, he became enlarged, a and his light<sup id="fnref:p170-1"><a class="footnote-ref" href="#fn:p170-1">23</a></sup></p>
+<p>SURTA EE (LXVIL.)</p>
+<p>Deity, Rishi, and metre the same. Acni,—who is of variegated form like wealth, who is the surveyor of all like the Sun, who is the protector of life like the vital air (Préna), who is the doer of good like a son, who upholds the universe like a horse, who is the giver of gratification like a cow, who is pure and radiant,—consumes the forests.</p>
+<p>2. Like a beautiful mansion,? he protects property; he (nourishes people) like barley; he is the conqueror of (hostile) men; he is like a Rishz, the praiser (of the Deities), eminent amongst (devout) persons, delighted like a steed :* may he bestow upon us food.</p>
+<p>3. Agni, of unattainable effulgence, is like a vigilant sacrificer;} he is (an ornament to all in the sacrificial chamber), like a woman in a dwelling ;* when he shines with wonderful lustre, he is like the white (sun), or like agolden chariot amongst men, resplendent ‘in battle.</p>
+<p>4, He terrifies (his adversaries) hke an army sent (against an enemy), or like the bright-pointed shaft of an archer. Agni, as Yama, is all that is born; as Yama,<sup id="fnref:p171-1"><a class="footnote-ref" href="#fn:p171-1">24</a></sup><sup id="fnref:p171-2"><a class="footnote-ref" href="#fn:p171-2">25</a></sup><sup id="fnref:p171-3"><a class="footnote-ref" href="#fn:p171-3">26</a></sup> all that will be born :? he is the lover ot maidens,® the husband of wives.’</p>
+<p>5. Let us approach that blazing Agni with animal and vegetable offerings,*« as cows hasten to their pens. He has tossed about his flames, like running streams of water; the rays commingle (with tke radiance) visible in the sky.</p>
+<p>SUKTA IIL. (LXVIL)</p>
+<p>Deity, Riski and metre the same. BORN in the woods; the friend of man, Agni pros tects his worshipper, as a king favours a man shom t Yamo ha jéto, yamo janitwam, is the phraseology of the Text, and is somewhat obscure; according to the Scholiast, Yame here has its etymological purport only; he who gives the desired object to the worshippers,-yachchhati daddti-kidmdn stotribhyak, in which sense it is a synonym of Agni,-yam Agnir uchyaté; orit may be applied to him as one of the twins (yama), from the simultaneous birth of Indra and Agni, according to Yiska. fdéa is said to imply ail existing beings; jaxifwa, those that will exist: both are identical with Agni as Yama, from the dependence of all existence, past, present, or fature, - upon worship with Fire. Wilson.<sup id="fnref:p172-1"><a class="footnote-ref" href="#fn:p172-1">27</a></sup><sup id="fnref:p172-2"><a class="footnote-ref" href="#fn:p172-2">28</a></sup><sup id="fnref:p172-3"><a class="footnote-ref" href="#fn:p172-3">29</a></sup> af decrepitude, able asa defen.uer, adorable asa por. former of (good) works, may he, the invoker of the Deities, the bearer of oblations,+ be the performer of excellent works.</p>
+<p>2. Holding in his hand all (sacrificial) wealth, and hiding in the hollows (of the waters), he filled the Deities with alarm; the leaders (the Deities}, the upholders of acts, then knew Agni when they recited the prayers conceived in the heart.</p>
+<p>3. Like the unborn (Sun) he sustains the earth and the firmament, and props up the heaven with true prayers.® Q Agni, the source of sustenance unto all, da thou protect the pasture that is grateful unto animals and repair to the cave which is unfit for grazing."</p>
+<p>4. He who knows Agni hidden in the cave; he who nppreaches him who is the “maintainer of sacrifice,* those wha, after performing a sacrifice, laud him, to them he, forsooth, promises affluence.<sup id="fnref:p173-1"><a class="footnote-ref" href="#fn:p173-1">30</a></sup><sup id="fnref:p173-2"><a class="footnote-ref" href="#fn:p173-2">31</a></sup></p>
+<p>5. The wise, (first) adoring Agni, as they do a dwelling,* perform sacrifices—{Agni) who implants their (peculiar) virtues in herbs, and places flowers and fruits in mother-like herbs, and who is the giver of knowledge and sustenance.</p>
+<p>SUKTA IV. (LXVILE)</p>
+<p>The Rishi, the Deity and the metre the same. THE bearer (of the oblaticns}, (Agni), mixing them (with other ingredients), ascends to heaven, and clothes all things, moveable and immoveable,? and the nights themsevies, (with light), radiant amongst the Celestials, and in himself alone comprehending the virtues of all these (substances).*</p>
+<p>2. O Divine Agni, when thou art born living* from the dry wood, (by attrition), then all {thy worshippers) perform the sacred ceremony, and obtain verily true divinity by lauding thee, who art immortal, with hymns that reach thee..</p>
+<p>3. Ltudatory hymns are addressed to him when he comes (to the sacrifice); sacrifice’-is performed<sup id="fnref:p174-1"><a class="footnote-ref" href="#fn:p174-1">32</a></sup><sup id="fnref:p174-2"><a class="footnote-ref" href="#fn:p174-2">33</a></sup><sup id="fnref:p174-3"><a class="footnote-ref" href="#fn:p174-3">34</a></sup><sup id="fnref:p174-4"><a class="footnote-ref" href="#fn:p174-4">35</a></sup> when he comes; he is the source of sustenance unto all; all (worshippers) perform all rites* (for him). Do thou, Agni, knowing (his works), grant riches to him .who presents to thee oblations, or who wishes (to be able to present them).</p>
+<p>4. Thou hast abided with the descendants of Manu? as the invoker (of the Deities); thou art indeed the lord of their wealth; they desire (of thee) procreative energy in their bodies,’ and, shorn of stupefaction, they live for ever with their excellent sons.*</p>
+<p>5. Hastening to obey the commands of Agni, like sons (obedient to the orders) of a father, they celebrate his worship : abounding in food, Agni sets open before them treasures that are at the doors of the sacrifice, and he who delights in the sacrificial chamber has studded the sky with constellations.</p>
+<p>SUKTA V. (LXIX.)</p>
+<p>The Rishi, the Deity and the metre the same. Wuits (Agni), like (the Sun), the lover of the dawn, is the illuminator of all, and fills united (heaven and<sup id="fnref:p175-1"><a class="footnote-ref" href="#fn:p175-1">36</a></sup><sup id="fnref:p175-2"><a class="footnote-ref" href="#fn:p175-2">37</a></sup><sup id="fnref:p175-3"><a class="footnote-ref" href="#fn:p175-3">38</a></sup><sup id="fnref:p175-4"><a class="footnote-ref" href="#fn:p175-4">39</a></sup> earth with light), like the lustre of the radiant (sun). Thou, as soon as manifested, hast pervaded all the . world with devout acts, being (both) the father and son _ of the Celestials.*</p>
+<p>2. The wise, the humble and discriminating Agni,. is the giver of flavour to food, as the udder of cows ’ (gives sweetness to the milki; invited (to tiic ceremony), he sits in the sacrificial chamber, diffusing happiness, like-a benevolent man, amongst mankind. 7</p>
+<p>3. He diffuses happiness in a dwelling, like a son (newly) born; he overcomes enemies in battle, like an animated charger; when I, along with other men, invoke. Divinities living in one place, thou, Agni, assumest all (their) celestial natures.*</p>
+<p>4. (The Rakshasds)* never interrupt the rites performed for thee, since thou conferrest on the sacrificers happiness (as a reward) ; for should (such spirits) disturb thy sacrifice, then, assisted by leaders, (Maruts), -equally « (competent) like thyself,* thou puttest the intruders to flight.<sup id="fnref:p176-1"><a class="footnote-ref" href="#fn:p176-1">40</a></sup><sup id="fnref:p176-2"><a class="footnote-ref" href="#fn:p176-2">41</a></sup><sup id="fnref:p176-3"><a class="footnote-ref" href="#fn:p176-3">42</a></sup><sup id="fnref:p176-4"><a class="footnote-ref" href="#fn:p176-4">43</a></sup><sup id="fnref:p176-5"><a class="footnote-ref" href="#fn:p176-5">44</a></sup></p>
+<p>5. May Agni, who is possessed of manifold light, like the lover of the dawn,? the granter of habitations, and of cognizable form, know (the desires of) this, (his worshipper); (his rays), spontaneously bearing the oblation, open the doors (of the sacrificial chamber), and _ all spread through the visible heaven.</p>
+<p>SUKTA VI. (LXX.)</p>
+<p>Rishi, etc., as before. WE solicit abundant (food). Agni, who is to be approached by meditation, and shines with pure light, pervades all holy rites, knowing well the acts that are addressed to the Deities, and (those which regulate) the birth of the human race.</p>
+<p>2. (They offer oblations) on the mountain, or in the mansion, to that Agni, who is within the waters, within woods,* and within all movable and immovable things, immortal, and performing pious acts, like a benevolent (prince) among his people.</p>
+<p>3. Agni. the lord of night,’ grants riches to ‘the 1 The word in the Text is dra, whicn means “lover.” Sayama<sup id="fnref:p177-1"><a class="footnote-ref" href="#fn:p177-1">45</a></sup><sup id="fnref:p177-2"><a class="footnote-ref" href="#fn:p177-2">46</a></sup> worshipper) who adores him with sacred hymns. Agni, who art omniscient, and knowest the origin of Gods and men, protect all these (beings dwelling) upon earth.</p>
+<p>4. Agni, whom many variously-tinted (mornings) and nights increase, whom, invested with truth, all movable and immovable things augment, has been propitiated, and is kindly seated at the huly rite, as theinvoker (of the Gods), and rendering all (pious} acts (productive. of reward.</p>
+<p>5. Agni, confer excellence upon our valued cattle, and may all men bring us acceptable tribute; offering in many places sacrifices to thee, men receive riches from thee, as (sons) from an aged father.</p>
+<p>6. (May Agni), who is like one who succeeds (in his undertakings), and acquires (what he wishes for), who is like a warrior casting a dart, and resembles a fearful adversary, who is brilliant in combats, (be to us @ friend),</p>
+<p>SUKTA VII. (LAXE.)</p>
+<p>The Deity and Rishi are the same, but the metre is Zrishiubh. THE contiguous fingers, loving the affectionate Agni, as wives love their own husbands, please him (with offered oblations), and honour him, who is entitled fo honour, (with gesticulations), as the rays of light (are assiduous in the service) of the dawn, which is (at first) dark, (then) glimmering, and (finally) radiant.</p>
+<p>z. Our forefathers, the Angirasas, by their praises fof Agni), terrified the strong and daring devourer, ‘{Pahi), by the sound; they made for us a path to the vast heaven, and obtained accessible day, the ensign of day,’ (A’ditya), and the cows (that had been stolen).</p>
+<p>3. They secured him, (Agni, in the sacrificial chamber), they made his worship the source of wealth; whence opulent votaries preserve his fires and practise his rites. Free from all (other) desire, assiduous in his adoration, and sustaining gods and men by their offerings, they come into his presence.?</p>
+<p>4. When the diffusive vital air excites Agni, he becomes bright and manifest® in every mansion, and the institutor of the rite, imitating Bhrigu, prevails on him to perform the function of messenger, as a prince<sup id="fnref:p179-1"><a class="footnote-ref" href="#fn:p179-1">47</a></sup><sup id="fnref:p179-2"><a class="footnote-ref" href="#fn:p179-2">48</a></sup><sup id="fnref:p179-3"><a class="footnote-ref" href="#fn:p179-3">49</a></sup><sup id="fnref:p179-4"><a class="footnote-ref" href="#fn:p179-4">50</a></sup><sup id="fnref:p179-5"><a class="footnote-ref" href="#fn:p179-5">51</a></sup> who has become a friend sends an ambassador to his more powerful. (conqueror).?</p>
+<p>5. When (the worshipper) offers an oblation to his great and illustrious protector, the grasping (Rdkshas), recognizing thee, Agni, retires, but Agni, the archer, sends after him a blazing arrow from his dreadful bow, and the God bestows light upon his own daughter, ithe dawn).</p>
+<p>6. When (the worshipper) kindles thee in his own’ dwelling, and presents an oblation to thee, daily desiring it, do thou, Agni, augmented in two ways, (as midd. ling and as best), increase his means of sustenance: may he whom thou sendest with his car to battle, return with wealth.</p>
+<p>7. All (sacrificial) viands concentrate in Agni, as the seven great rivers flow into the ocean: our food is not partaken of by our kinsmen,’ therefore do thou, who knowest (all things), make our desires known to the Gods.</p>
+<p>&amp; May that (digestive) faculty (of Agni} which regards food, be imparted to the devout and illustrious protector of priests, as the source of virile vigour ;* and may Agni be born as (his) robust, irreproachable, youthful, and intelligent son, and instigate him {to acts of worship).<sup id="fnref:p180-1"><a class="footnote-ref" href="#fn:p180-1">52</a></sup><sup id="fnref:p180-2"><a class="footnote-ref" href="#fn:p180-2">53</a></sup><sup id="fnref:p180-3"><a class="footnote-ref" href="#fn:p180-3">54</a></sup> with the speed of thought, is at once lord of all treasures the two kings, Mitraand Varuna, with bounteous hands, are the guardians of the precious ambrosia of our cattle.</p>
+<p>10. Disselve not, Agni, our ancestral friendship, for thou art cognizant of the past as well as of the present; in like manner as light (speeds over) the sky, so decay impairs (my body); think of me before that source of destruction (prevails;.+</p>
+<p>SUKTA VHL (LXXIL)</p>
+<p>RisA?, etc., as before. 1. AGNi, holding in his hands many good things for men, appropriates the prayers addressed to the eternal creator.’ Agniis the lord of riches, quickly bestowing (on those who plaise him) all golden (gifts).</p>
+<p>2. All the immortals, and the unbewildered (Maruts!, wishing: for him was (dear) to us as a son, and was everywhere around, discovered him not. oppressed with fatigue, wandering on foot, and cognizant of his acts, they stopped at the last beautiful (hiding-)place of Agni.</p>
+<p>3. Inasmuch, Agni, as the pure (Maruts) worshipped thee, (equally) pure, with clarified butter for three.<sup id="fnref:p181-1"><a class="footnote-ref" href="#fn:p181-1">55</a></sup><sup id="fnref:p181-2"><a class="footnote-ref" href="#fn:p181-2">56</a></sup> years, therefore they acquired names worthy (to be repeated) at sacrifices, and, being regenerated, obtained celestial bodies.*</p>
+<p>4. Those who are to be worshipped, (the Gods), inquiring between the expansive heaven and earth for Agni}, recited (hymns) dedicated to Rudra:? the troop. of mortal’ (Marutsi, with (Indra), the sharer of half the oblation,* knowing where Agni was hiding, found him in his excellent retreat.</p>
+<p>5. The Gods, discovering thee, sat down, and with their wives paid reverential adoration to thee upon. their knees.6 Secure on beholding their friend, of<sup id="fnref:p182-1"><a class="footnote-ref" href="#fn:p182-1">57</a></sup><sup id="fnref:p182-2"><a class="footnote-ref" href="#fn:p182-2">58</a></sup><sup id="fnref:p182-3"><a class="footnote-ref" href="#fn:p182-3">59</a></sup><sup id="fnref:p182-4"><a class="footnote-ref" href="#fn:p182-4">60</a></sup><sup id="fnref:p182-5"><a class="footnote-ref" href="#fn:p182-5">61</a></sup> 36a Rig- Vida Sarnrdita. being protected, thv friends, the Gods, abandoned the “rest of their bodies in sacrifice.* "- 6. (Devout meni, competent to offer sacrifices, have ‘known the thrice seven mystic rites comprised in thee.,’ ‘and with them, worshipped thee: do thou, therefore; with like affection, protect their cattle, and all that ‘(belongs to them), movable or stationary. “ q.- Agni, who art cognizant of all things to be known, ever provide for the subsistence of men, griefalleviating (foodj; so shalt thou be the diligent bearer of oblations, and messenger of the Gods, knowing the paths between (earth and heaven), by which they travel. - 8 The seven pure rivers that flow from heaven {are directed, Agni, by thee: by thee the priests), skilled in sacrifices, knew the doors of the (cave where) the treasure, (their cattle), were concealed; for thee Sarama discovered the abundant milk of the kine with which man, the progeny of Manu still is nourished.’<sup id="fnref:p183-1"><a class="footnote-ref" href="#fn:p183-1">62</a></sup><sup id="fnref:p183-2"><a class="footnote-ref" href="#fn:p183-2">63</a></sup><sup id="fnref:p183-3"><a class="footnote-ref" href="#fn:p183-3">64</a></sup><sup id="fnref:p183-4"><a class="footnote-ref" href="#fn:p183-4">65</a></sup></p>
+<p>g. Thou hast been fed, (Agni, with oblations), ever since the A’dityas, devising 2 road to immortality, instituted ali (the sacred rites) thatsecured them from falling,* and mother earth, Aciti, strove with her magnitude te uphold (the world}, along with her mighty sons.</p>
+<p>ro. (The offerers of oblations) have placed in this (Agni) the graceful honours of the ceremony, and the two portions of clarified butter that are the two eyes*<sup id="fnref:p184-1"><a class="footnote-ref" href="#fn:p184-1">66</a></sup> (of the sacrifice) ; then the immortals come from heaven, and thy bright flames, Agni, spread in all directions like rushing rivers, and the Gods. perceive it (acd rejoice).</p>
+<p>SUKTA IX. (LXXIIL)</p>
+<p>Tue Rishi, Deity, and metre are the same. AGNI, like a patrimonial wealth, is the giver’ of food; he is a director, like the instructions of one learned in scripture ; he rests in the sacrificial chamber like a welcome guest, dnd like an officiating priest, he brings prosperity on the house of the worshipper.</p>
+<p>2. He who is like the divine Sun, who knows the truth (of things), preserves by his actions (his votaries), in all encounters ; like nature,* he is unchangeable, and, like soul,’ is the source of happiness : he is ever to be cherished.</p>
+<p>3. He who, like the divine (Sun), is the supporter of ‘the universe, abides on earth like a prince, (surrounded by) faithful friends ; in his presence, men sit down like ‘sons In the dwelling of a’parent, and (in purity he resembles) an irreproachable and beloved wife..</p>
+<p>4. Such as thou art, Agni, men preserve thee constantly kindled in their dwellings, in secure places, and offer upon thee abundant sacrificial) food: do thou, in</p>
+<p>Baad<sup id="fnref:p185-1"><a class="footnote-ref" href="#fn:p185-1">67</a></sup> whom is all existence, be the bearer of riches (for our advantage).</p>
+<p>5. May thy opulent worshippers, Agni, obtain (abundant) food ; may the learned (who praise thee) and offer thee {oblations), acquire long life ; may we gain in battles booty from our foes, presenting their portion to the Gods for (the acquisition of) renown.</p>
+<p>6. The cows, lov.sg (Agni, who has come to the hall of sacrifice), sharing his splendour, have brought with full udders (their milk) {to be drunk. The rivers, soliciting his good will, have flowed from a distance in the vicinity of the mountain.;</p>
+<p>q. (The Gods), who are entitled to worship, soliciting thy good will; have intrusted to thee, resplendent Agni, the (sacrificial) food, and, (for the due observance « of sacred rites), they have made the night and morning of different colours, or black and purple.</p>
+<p>8. May we, mortals, whom thou hast directed (to the performance of sacrifices) for the sake of riches, become opulent: filling heaven and earth, and the firmament (with thy radiance}, thou protectest the whole world like a (sheltering) shade.* g. Defended, Agni, by thee, may we destroy the horses (of our enemies) by (our) horses, their men by (our) men, their.sons by (our) sons, and may our sons, learned, and inheritors of ancestral wealth, live for a hundred winters.</p>
+<p>10. May these our praises, sapient Agni, be grateful to thee, both in mind and heart ; may we be competent to detain thy well-supporting wealth, offering upon thee<sup id="fnref:p186-1"><a class="footnote-ref" href="#fn:p186-1">68</a></sup></p>
+<p>ANUVA’KA XIII.</p>
+<p>SUKTA I. (LXXIV.) ‘Te Deity is Agni; the Rishi, Gotama, son of Rahigana ; the metre,</p>
+<p>Gdysiri.</p>
+<p>HASTENING to the sacrifice, let us repeat a prayer to Agri, who hears us from afar.</p>
+<p>a. Who, existing of old, has preserved wealth for the sacrificer, when malevolent men are assembled together.</p>
+<p>3 Let men praise Agni as soon as generated, ine ‘slayer of Vritra,+ and the winner of baoty in many a, ‘battle. oe</p>
+<p>‘4. (The sacrificer), in whose house thou art the messenger of the Gods, whose offering thou conveyest for their food, and whose sacrifice thou renderestacceptable—</p>
+<p>5- Him, Ahgiras, son of strength, men call fortunate. in-his sacrifice, his Deity, his. oblations.</p>
+<p>6. Bring hither, radiant Agni, the Gods, ta, {receive} our praise and our oblations for their food.</p>
+<p>3. Whenever thou goest, Agni, anamission of the Gods, the neighing of the horses of. thy tawift-} miowingchariot, hawever. audible, i is nat. heard:</p>
+<p>&amp; He who was formerly, subject., tora .superitr, having. been protected, . Agniy sby, thee,,, Row: stands. i thy presence as an afferer bashfulness, and, ‘supplied with; .;</p>
+<p>g. Verily, divine. Agni, ‘thou. wait desiratig: of bestowing ‘upon. the. offerer. (of. oblations) to the Gada ample (wealth), brilliant, and giving. vigour.<sup id="fnref:p187-1"><a class="footnote-ref" href="#fn:p187-1">69</a></sup></p>
+<p>SUKTA IL. (LAXV.)</p>
+<p>Rishi, Deity and metre as before. ATTEND to our most earnest address, propitiatory of the Gods, accepting our oblations in thy mouth.</p>
+<p>z. And then, most ‘wise Agni, chief of the Angirasas, may we address (to thee) an acceptable and gratifying prayer.</p>
+<p>3. Who, Agni, amongst men is thy kinsman ? who is worthy to offer thee sacrifice? who, indeed, art thou, and where dost thou abide? -</p>
+<p>4. Worship for us, Mitra and Varuna ; worship for us, all the Gods ; (celebrate) a great sacrifice ; be present In thine own dwelling.</p>
+<p>SUKTA HL. (LXXVEL}</p>
+<p>Rishi and Deity as before ; the metre is Trishtud+. WHAT approximation of the mind, Agni, to thee, eam be accomplished for our good; what can a hundred encomiums (effect) ; who, by sacrifices, has obtained thy might; with what intent may we offer thee. {oblations)?2 - a 2, Come, Agni, hither; invoker (of the Gods), sit down ;° be our preceder ; for thou art irrésistible :° may the all-expansive heaven and earth defend thee, that thou mayest worship the Gods to their great satisfaction.</p>
+<p>3. Utterly consume all the Rdkshasds, Agni, and He the protector of our sacrifices against interruption.<sup id="fnref:p188-1"><a class="footnote-ref" href="#fn:p188-1">70</a></sup><sup id="fnref:p188-2"><a class="footnote-ref" href="#fn:p188-2">71</a></sup> Bring hither the guardian of the Soma-Juice, (Indra),*- ‘with his steeds, that we may show hospitality to the giver of good.</p>
+<p>4. I invoke (thee), who art the conveyer (of oblations), with thy flames, with a hymn _ productive of progeny (to the worshipper) ; sit down here with the Gods, and do thou, who art deserving of worship, discharge the office of Mofri, or of Pofri, and awaken us, thou who art the depositary and generator of riches.</p>
+<p>5. As at the sacrifice of the holy Manu, thou, a sage amongst sages, didst worship the Gods with - oblations, so also, Agni, veracious invoker of the Gods, do thou to-day (present the oblations), with an exhilarating ladle.</p>
+<p>SUKTA IV. (LXXVII.)</p>
+<p>' Rishi, etc., as before. Waar. (oblations) may we offer to. Agni ? .what . praise is addressed’ to the luminous (Agni) that is ‘agreeable to the Gods? that Agni who is immortal ‘and -observant of truth, who’ is the invoker of the “Gods, thé pegformer of sacrifices, and who, (present) amongst men, conveys oblations to the Deities.</p>
+<p>2. Bring hither, with praises, him: who is most constant ‘in sacrifices, observant of truth, and the invoker’ (of the Gods), for Agni, when he. repairs to.<sup id="fnref:p189-1"><a class="footnote-ref" href="#fn:p189-1">72</a></sup> the Gods on the part of man, knows those (who are to be worshipped), and worships them with reverence.?</p>
+<p>3. For he is the performer of rites, he is the destroyer and reviver (of all things),* and, like a friend, he is the donor of unattained wealth; all men reverencing the Gods, and approaching the well-looking Agni, repeat his name first in holy rites.</p>
+<p>4. May Agni, whois the chief director of sacrifices, and the destroyer of enemies, accept our praise and worship with oblations, and may those who are affluent with great wealth, who are endowed with strength, and by whom the sacrificial food has beem prepared, be desirous to offer adoration.</p>
+<p>5. Thus has Agni, the celebrator of sacrifices, and by whom all things are known, been hymned by the pious descendants of Gotama; to them has ‘he given the bright Soma-Juice to drink, along with the sacrificial food, and, gratified by our devotion, he obtains nutriment (for himself).<sup id="fnref:p190-1"><a class="footnote-ref" href="#fn:p190-1">73</a></sup><sup id="fnref:p190-2"><a class="footnote-ref" href="#fn:p190-2">74</a></sup></p>
+<p>“we Riski and Deity are the same; the metre is Gdyatrt K.NCWER and beholder of all that exists, Gotama? celebrates thee, Agni, with praise: we praise thee repeatedly with commendatory (hymns).* a. To thee, that {Agni) whom Gotama, desirous ot riches, worships with praise, we offer adoration wit commendatory (hymns)..</p>
+<p>5. We invoke thee, such as thou art, the giver of abundant food, in like manner as did Angiras : we praise chee repeatedly which commendatory (hymns).</p>
+<p>4. We praise thee repeatedly with commenda-. tory (hymns), who art the destroyer of Vritra, and. who puttest the Dasyus to flight.</p>
+<p>5. The descendants of Rahigana have recited sweet speeches to Agni: we praise him repeatedly with commendatory (hymns).</p>
+<p>SUKTA VI. (LXAUXY ‘Sign Rishi is the same, Gotama; the hyma “consists of four Trichas, or triads; the Deity of the first ie the Agni of the middle region, the ethereal or electric fre or lightning; the Deity of the other triads is Agni in his general character; the, metre of the first of them is Trisktubs, of the second, Ushnih, and of the last two, Gdyatrf., THe golden-haired Agni is the agitator of the clouds when the rain is poured forth, and, moving with the<sup id="fnref:p191-1"><a class="footnote-ref" href="#fn:p191-1">75</a></sup><sup id="fnref:p191-2"><a class="footnote-ref" href="#fn:p191-2">76</a></sup> swiftness of the wind, shines with a bright radiance. The mornings know not (of the showers),? like honest*® (people), who, provided with food, are intent upon their own labours. _2, Thy falling (rays), accompanied by the moving (Maruts), strike against (the cloud); the black shedder of rain has roared; when this is done, (the shower) comes with delightful and smiling (drops), the rain descends, the clouds thunder.</p>
+<p>3» When this, {the lightning, Agni), nourishes the world with the milk of the rain, and conducts it by the most direct ways* to (the enjcyment of) ‘water, then Mitra, Aryaman, Varuna, and the circumambient (troops of Marts) pierce through the (investing) membrane into the womb of the cloud.</p>
+<p>4. Agni, son of strength, lord of food and of cattle, give us abundant sustenance, thou who_ knowest all that exists.</p>
+<p>5. He, the blazing Agni, who is wise, and the granter of dwellings, isto be praised by our hymns: Oh! thou whose mouth (glows) with many (flames),<sup id="fnref:p192-1"><a class="footnote-ref" href="#fn:p192-1">77</a></sup><sup id="fnref:p192-2"><a class="footnote-ref" href="#fn:p192-2">78</a></sup><sup id="fnref:p192-3"><a class="footnote-ref" href="#fn:p192-3">79</a></sup> shine (propitiously, so) that food-providing wealth may be ours. - 6 Shining Agni, drive off (all. disturbers of the rite), either by thyself or (thy servants), whether by day or by night; sharp-visaged Agni, destroy the Rakshasds, entirely.</p>
+<p>7. Agni, who in all rites art to be praised, guard us. with thy protection, (propitiated) by the recitation of the metrical hymn.*</p>
+<p>8.. Grant us, Agni, riches that dispel poverty, that are desirable (to all), and cannot be taken (from us) in all encounters (with our foes).</p>
+<p>9. Grant us, Agni, for our livelihood, wealth, with sound understanding, conferring happiness, and sustaining (usi through life).</p>
+<p>10. Gotama, desirous of wealth, offers to the sharp- “flaming Agni pure prayers and praises. “a1. May he, Agni, who annoys us, whether nigh . ‘or afar, perish ; and do thou be to us (propitious) for our advancement.;</p>
+<p>12. The thousand-eyed.? all-beholding Agni, drives away the Rakshasds, and, (praised by us) with holy hymns, he, (the invoker of the Gods), celebrates their<sup id="fnref:p193-1"><a class="footnote-ref" href="#fn:p193-1">80</a></sup><sup id="fnref:p193-2"><a class="footnote-ref" href="#fn:p193-2">81</a></sup></p>
+<p>SUKTA VIL (LXXX,) Yue Rishi is Gotama, as) before, but the Deity is Indra, ; the metre is Pankéi. MIGHTY wielder of the thunderbolt, when the priest* had thus exalted thee (by praise), and the exhilarating Soma-Juice (had been drunk), thou didst expel, by thy vigour, Ahi from the earth, manifesting thine own sovereignty.* z. That exceedingly exhilarating Soma-Juice, which was brought by the hawk’ (from heaven), when poured forth, has exhilarated thee, so that in thy viguur, thunderer, thou hast struck Vritra from the sky, manifesting thine own sovereignty.</p>
+<p>3.. Hasten, assail, subdue ; thy thunderbolt cannot fail: thy vigour, Indra, destroys men; slay Vritra, win the waters, manifesting thine own sovereignty.</p>
+<p>4. Thou hast struck Vritra from off the earth &gt; and from heaven; (now) let loose the wind-bound, life-sustaining rain, manifesting thine own _ sovereignty.</p>
+<p>5. Indignant Indra, encountering him, has struck with his bolt the jaw of the trembling Vritra, setting the waters free to flow, and manifesting his own sovereignty.<sup id="fnref:p194-1"><a class="footnote-ref" href="#fn:p194-1">82</a></sup><sup id="fnref:p194-2"><a class="footnote-ref" href="#fn:p194-2">83</a></sup><sup id="fnref:p194-3"><a class="footnote-ref" href="#fn:p194-3">84</a></sup></p>
+<p>6. Indra has struck him on the temple with his hundred-edged thunderbolt, and, exulting, wishes: te provide means of sustenance for his friends, manifesiing his own sovereignty.</p>
+<p>7, Cloud-borne Indra, wielder of the thunder. bolt, verily thy prowess is undisputed, since thou, with (superior) craft, hast slain that deceptive deer,&gt;— manifesting thine own sovereignty. ..</p>
+<p>8. Thy thunderbolts were scattered widély over. ninety-and-nine rivers ;* great is thy prowess; strength is deposited in thy arms, manifesting thine own sovereignty.</p>
+<p>9. Athousand* mortzis worshipped him together ;- twenty’ have hymned (his praise) ; a hundred (sages) repeatedly glorify him; so, Indra, is the oblation lifted up, manifesting thine own sovereignty. ' 40. Indra overcame by his strength the strength. of Vritra : great is his manhood, wherewith, having: slain Vritra, he let loose the waters, manifesting his. awn sovereignty.</p>
+<p>11. This heaven and earth trembled, thunderer, at thy wrath, when, attended by the MMaruts, thou: slewest Vritra by thy prowess, manifesting thine own sovereignty.</p>
+<p>12. Vyitra deterred not Indra by his trembling or. his clamour ; the many-edged iron thunderbolt fell upon. him : (Indra) manifesting his own. sovereignty.<sup id="fnref:p195-1"><a class="footnote-ref" href="#fn:p195-1">85</a></sup><sup id="fnref:p195-2"><a class="footnote-ref" href="#fn:p195-2">86</a></sup></p>
+<p>13. When thou, (indra}, didst encounte</p>
+<p>&lt; , ceh oat o ego ee a COURCEr When by bolt Vritra, and the thunderbole {which he hur? then, Indra, the strength of thee determined t- slay Ahi was displayed in the heavens, manifesting thine own sovereignty.</p>
+<p>14. Atthy shout, wielder of the thunderbolt, all things, moveable or immoveable, trembled; even Twashtri shook with fear, Indra, at thy wrath, manifesting thine own sovereignty.</p>
+<p>15. We know not of a certainty the all-pervading Indra: who (dees know him, abiding) afar off* in his strength ? for in him have the Gods concentrated riches, and worship, and power, manifesting his own sovereignty.</p>
+<p>16. In like manner as of old, so in whatever act of worship Atharvan, or father Manu, or Dadhyafich® engaged, their oblations and their hymns were all<sup id="fnref:p196-1"><a class="footnote-ref" href="#fn:p196-1">87</a></sup></p>
+<p><em>Scan pages 160–196 of the <a href="https://archive.org/details/in.ernet.dli.2015.264385">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p160-1">
+<p>The expression is dngushyam Sdma, a Sdéma fit to be recited aloud,—dghoshya-yogyam ; such as the Ratkantaras, and Other prayers, which are usually considered portions of the Séma Véda; but the Commentator understands Sdma in this place to mean, singing or chanting of the Richas :—Rikshu yad gdnam tasya sdmetyékhya.—Wilsen,&#160;<a class="footnote-backref" href="#fnref:p160-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-2">
+<p>When Indra desired the bitch Sarama to go in search of the stolen cattle, she consented to 40 so only on condition that the milk of the cows should be given to her young ones, which Indra promised.— Wilson,&#160;<a class="footnote-backref" href="#fnref:p160-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-3">
+<p>Vribdspati is here used as a synonym of Indra, the protector or master (pati) of the great ones (brikatém), the gods.—Walson,&#160;<a class="footnote-backref" href="#fnref:p160-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-1">
+<p>Sdyana identifies the priests (zifras) with the Angirasas, who, he says, are of two orders; those who conduct sacrifices for nine months, and those who conduct them for'ten. He cites the Nirszkta for the con. firmation of this (xi, 19}; but the meaning of Ya’ska’s interpretation of the word Navagwé is doubtful, as Navagati may mean, ‘that one whose course or condition is new,’ better than ‘for nine.’ Another explanation which he suggests,—Navanitagati-—is still less intelligible, for Navanita — usually means fresh butter. The seven priests are said te be Medhd-: tithi and other Rishis of the race of Aszviras.— Wilson.&#160;<a class="footnote-backref" href="#fnref:p161-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-2">
+<p>Advim phaligam valam ; the last is here explained, cloud; the [Skt.] first, that which is to be divided by the thunderbolt ; and the second, that which yields fruit, or causes grain to grow by its rain; orthe three words ray be considered as substantives, Adri implying, as usual, a mountain; phkaliga, a cloud, and vale, an Asura; all of whom were terrified by Indra’s voice or thunder.— Wilson.&#160;<a class="footnote-backref" href="#fnref:p161-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-3">
+<p>No specification of these four is given beyond their being the Ganges and others. — Wilson.&#160;<a class="footnote-backref" href="#fnref:p161-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-4">
+<p>The term Aydsya has perplexed the Scholiast: it may be derived from Yédsa, effort, that which is not attainable by effort; that is, according to one interpretation, not to be overcome in battle; whence Rosen has rendered it by invictus, it is contrasted apparently with what follows, and which requires the insertion of Susddhya,—easily to befeached, or influenced by praises, and the like. Other stymologies aie suggested, but they are still less satisfactory. == Wilsor.&#160;<a class="footnote-backref" href="#fnref:p161-4" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-1">
+<p>This seems to intimate that the fingers were employed in the performance of what is at present termed mudrd, certain intertwinings and gesticulations accompanying prayer; the Commentary understands it as merely their employment in acts of worship or homage. That the practice is not altogether modern appears from the paintings of the Ajanta caves, several of the persons of which are evidently performing the finger gesticulations.— Waison.&#160;<a class="footnote-backref" href="#fnref:p162-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-2">
+<p>Patnih swasdrah may mean only the protecting or propitistory and moving epithets of avanik, fagers; Fanayo na is the expressign for. ‘like wives;' ic, says Sayana, devandm,—vof the gods,—lilses..&#160;<a class="footnote-backref" href="#fnref:p162-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-1">
+<p>Aviharyatakratu; Rosen has desideratas res faciens,, but the Scholiast has afressita karman ; that is, he does actions undesired by his foes.— Wilson&#160;<a class="footnote-backref" href="#fnref:p164-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-2">
+<p>So the Scholiast explains Ribkukshd,—Ribhindm ‘adhipatt ; or it may mean, he who abides in the Ridhkus,—téshku kritanivdsa; but he un- . derstands Ribhu here to mean a wise man, a sage [Skt.]&#160;<a class="footnote-backref" href="#fnref:p164-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-3">
+<p>These names have occurred before in the same relation. Wilsoss.&#160;<a class="footnote-backref" href="#fnref:p164-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-4">
+<p>The Dasyus are described as the enemies of Kutsa,—Kuésasyopakshayatarak. Agreeably to the apparent sense of Dasyu, barbarian, or one not Hindu, Kutsa would bea prince who bore an active part in the subjugation of the original tribes of India.— Wilson, [Skt.] Even although hostile to him; that is, Indra is in himself indifferent to those who are opposed to him, and if he undertakes their destruction, it is not on his own behalf, but in defence of his friends j and noeieeltain as in the case of Kutsa, alluded to in the preceding stanza.—Wilsen,&#160;<a class="footnote-backref" href="#fnref:p164-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-1">
+<p>Parukutsa is ‘called a Rishi; Suddés, a king; and. Amhas,: am Asura; y but no further information is given in the [Skt.] tigen:&#160;<a class="footnote-backref" href="#fnref:p165-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-1">
+<p>Rudrasya. maryah; literally, the mortals or men of Rudra; but the Scholiast observes, the Mfaruts are immortal, and the term must therefore imply sons, agreeably to another Text, @, te Pitar Marutém summnam etu,—may he obtain thy favour, father. of the Maris; or as in stanza 12, where the Maruts are called, collectively, Rudrasya Sdnuh,—the son of Rudra.— Wilson.&#160;<a class="footnote-backref" href="#fnref:p166-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-2">
+<p>Satwino na; Satwdnah is explained, Parames’warasya-dhuitta yvana,—the troops of demons attendant on Paramds'wara or S'iva. we Wilson.&#160;<a class="footnote-backref" href="#fnref:p166-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-1">
+<p>Prishatibhis, with the spotted deer, which are the Vdhanas, of steeds of the Maruis— Wilson. -&#160;<a class="footnote-backref" href="#fnref:p167-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-2">
+<p>Apathyo na; literally, “like that which is produced or occurs on the road,” leaving a wide range for explanation. Séyana therefore proposes ‘another meaning ; “like a chariot which drives over apd crushes stic’s and straws on the way."—Wilson. .&#160;<a class="footnote-backref" href="#fnref:p167-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p168-1">
+<p>Rijiskinam, which Rosen renders hostes vincentem, and M. Langlois, victorieuse ; but the Commentary offers no such signification, The Maruts, it is said, are worshipped at the third or evening ceremonial, according to the Text, Riziskam abhishunwanti,——"they (the priests} pour the Soma-Juice into the vessel.” Rijisham, in its ordinary sense, is a frying-pan; but here it may mean any sacrificial vessel —Wilson.&#160;<a class="footnote-backref" href="#fnref:p168-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p168-2">
+<p>Putra, son, is supplied by the Comment; the comcluding phrases - authorize the addition, -— Wilson.&#160;<a class="footnote-backref" href="#fnref:p168-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p169-1">
+<p>The Text has Guid chatanfiam; the word Guhd, us explained by the Scholiast, means either the depth cf the waters, or the hollow of the 4s watha tree, iaboth of whien Agni hid himself for a season.&#160;<a class="footnote-backref" href="#fnref:p169-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p169-2">
+<p>A Bah revealed to the Gods where Agni had hidden, as, according to the Tatttiriyas, “ ne, concealing himself, entered into the waters; the Gods wished for a messenger to him; a fish discovered him.” Védarthayatna, however, gives a difle rent interpretation of this Rie »—‘ Of the truthful (Agni) the Gods obey the ordinances ; (to him} the earth like heaven, became the heme. Him the waters aourish, who is well-born ia the womb, the altar of the sacrifice, (and) well-nourished with prayers,” (spread) afar, coment, ome oy ‘a The epithets are in the Tex: attached tothe objects of comparison, although equally applicable to Agni; thus he is ‘prsidinta roncidemelilee: grateful nourishment; Ashitirna prithwi—like the vast earth; eta Several of the comparisons admit of various interpretations; ss the first may signify the increase of desired fruits or rewards, as tee. conse. quence of sacrifices with fire; in no case does it import the frags maturitas of Rasen.-- IF ilvan, @ Fruits, flowers, grasses, shrubs, ete, are described as the hairs of the earth.&#160;<a class="footnote-backref" href="#fnref:p169-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-1">
+<p>Somo na védhah; in like manner as Soma creates or [Skt.] useful plants to grow, so Agni creates or extracts from them their quisitive faculty. The Agni here alluded to is the fire of digestian, tha heat af the stomach: Ayair annado annuapatis'cha-—Agei iy tae enter and sovereign of food; and in the Vajgasandyd Fajsush we have, chivad va ‘idam annam annadas'cha Sama eva anian Agnir anrnadah, mina cinch as there is food and feeder, so Som is the food, and the feeder ig Agui.</p>
+<p>Vilwon. x The Text has ranve: Sayama explains it as vamantyah : literally, beautiful. Wilson translates it as secure.&#160;<a class="footnote-backref" href="#fnref:p170-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-1">
+<p>The. Text has Vdjeena pritah ; literally, “ delighted like a steed,’* Sayaza supplements the ellipsis, and Wilson translates this explanatory passage as,—‘‘as a spirited horse (goes to battle), [so] he (Agni) repaizs delighted to the hall of sacrifice,”,&#160;<a class="footnote-backref" href="#fnref:p171-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-2">
+<p>The Text has Kraturna niiyas: Sdyana explains it as—“as the performer of a sacrifice takes care that nothing vitiates the rite, so Agni defends it from interruption by Rékshasds.— Wilson.&#160;<a class="footnote-backref" href="#fnref:p171-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-3">
+<p>The Text iselliptical: its meaning is,—“ he is an ornament fo all in the sacrificial champgr like a woman in a dwellingg.&#160;<a class="footnote-backref" href="#fnref:p171-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-1">
+<p>Because they cease to be maidens when the offering to Fir 2, the essential part cf the nuptial ceremony, is completed.— IVilsor.&#160;<a class="footnote-backref" href="#fnref:p172-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-2">
+<p>The wife bearing a chief part in oblations to Fire; ora legend is alluded to, of Soma, having obtained, it does not appear how, a maiden, gave her to the Gandharba, Vis’wavasu; he transferred her to Agni, who gave her toa mortal husband, and bestowed upon her wealth and offspring. The whole of this stanza is similarly commented upon in the Nivukia, 10, 21.—Wilson,&#160;<a class="footnote-backref" href="#fnref:p172-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-3">
+<p>So the Commentator explains the terms charéthé and vasatyd, invocations prompted by minds purified by offerings of moveable things, that is, animals; or of immoveable things, as rice, and the like: tat prabhavaih hridayadibhih sddhydhutik ; ot, pas'u gardhava itidayadisddhaneydhuty.—Whson, i Aavpareh, here used generally, is, properly, the bearer of ob. jations to the Gods; the Pitia recognizing besides the usual fires, three Agnis.: Haopaedh or Hovyavdhana, that which conveys a! rir.s te the Gads j Keuperdh, which conveys them to the Piiris or Mayes; and Saharakshas that which receives those offered to the Rdkskasas.-— Wilson. afrourdjg to the Tatdévives, the Gods. alarmed at the obliquity of the region of the Sun, and fearing that it might fall, propped it up with whe metres, of the Péda, an act here attributed to Agni — Wilson,&#160;<a class="footnote-backref" href="#fnref:p172-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-1">
+<p>Guad guham gdh; Rosen has, de specu in specum: procedas ; but Sukd here oreans, apparently. ony arid or rugged tract unfit for pasture, pras the Cowmantary says, sanchardvegyam sthdnam,—'a place unfit fer grazing.” and which Agni may, therefore, scorch up with impunity.&#160;<a class="footnote-backref" href="#fnref:p173-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-2">
+<p>The Test ‘has Rigasya, which Sdyana explains either as trath or sactifier.&#160;<a class="footnote-backref" href="#fnref:p173-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-1">
+<p>iw building a house, worship is first offered to the edifice, and it is then put to use. So Agniis tobe first adored, and then employed in any sacrificial rites. —H’isen.&#160;<a class="footnote-backref" href="#fnref:p174-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-2">
+<p>ae., the entire universe.&#160;<a class="footnote-backref" href="#fnref:p174-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-3">
+<p>Or it may be rendered, *' he alone surpasses the glories (mahited) of all these Gods ;” as-Rosen has it, excellit deus, deorum magnitudine. Wilson,&#160;<a class="footnote-backref" href="#fnref:p174-3" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-4">
+<p>The Text has Yeevan: literally, “living: but SAyazza explains it as prajvatan, ‘burning ;” for the living condition of the Fire is nothing but burning. [Skt.] The Text has Diiti: The Scholiast explains it as,—“ that in which the Sezu-Juice is quafied” i.e... sacrifice.&#160;<a class="footnote-backref" href="#fnref:p174-4" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-1">
+<p>The Text has Apdngsi: Sayana explains it as, Dars’apurna masddint kar mani, 7.é., “ religious rites held half-monthly and at the Full. Moon in honour of the departed Manes when oblations are offered to the Sacred Fire.”&#160;<a class="footnote-backref" href="#fnref:p175-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-2">
+<p>With mankind.&#160;<a class="footnote-backref" href="#fnref:p175-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-3">
+<p>[Skt.] “through thy favour they obtained sons,” as explained by the Scholiast i in the next line of the Commentary.&#160;<a class="footnote-backref" href="#fnref:p175-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-4">
+<p>The Text has samsdnata swat dakshais amaras : The Scholias gives two interpretations of the Text,’ One we have given in the:tran. slation. The word dakshalmeans fring, vital air. So the passage means —‘‘associated with their own vital airs, they know all thirgs.” Thi word samjdnata: may mean either “ live for ever” or “ contemplate.”&#160;<a class="footnote-backref" href="#fnref:p175-4" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-1">
+<p>Devandm pitd putrah san. The passage is also explained, the protector, either of the Gods or of the priests (ritwifdmj, and thar messenger, that is, at their command, like a son; but the expressions are, probably, to be used in their literal sense, with a metaphorical application. Agni, as the hearer of oblations, may be said to give paternal suport to the Geds, whiist he is their son as the presenter to them of sacrificial offerings. — Wilson.&#160;<a class="footnote-backref" href="#fnref:p176-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-2">
+<p>Tad devatiripo bhavati,—he becomes of the form or nature of that Deity; asin the Text, Twam Agni Varuno jdyase tmam Mitra&#160;<a class="footnote-backref" href="#fnref:p176-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-3">
+<p>éhavasi, etc..—Thou art bora as Varura, thou becomest Mitra. — Wilson.&#160;<a class="footnote-backref" href="#fnref:p176-3" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-4">
+<p>The Text has Nakih minanti: Sayana explains it as,“ Rakshasis do not obstruct them.”&#160;<a class="footnote-backref" href="#fnref:p176-4" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-5">
+<p>Samdnair nribkth,—with equal leaders, or men; that is, with the .Maruts. explains it as, sardyitri, which Wilson translates as ‘the extinguisher.” He writes :-—'This phrase is here, aswell asin the first verse, usho na. jdrah; the latter being explained by fardyitri—the causer of decay. The sun obliterates the dawn by his superior radiance.”&#160;<a class="footnote-backref" href="#fnref:p176-5" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-1">
+<p>He is the garbka, the embryo, the internal germ of heat and life, in the waters, etc., all which depend for existence upon natural or artifcial warmth.— Wilson.&#160;<a class="footnote-backref" href="#fnref:p177-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-2">
+<p>Kshapd-vat, having or possessing the night, as then especially bright and illuminating; as the Text, dgnédyi vai rdtrih,—night is cha- [Skt.] pacterized by Agni: so also in one of the Mantras of the (Agnyddheya ceremony, we have, Agnir-jyotth, Fyotiragnih-swakd (Vajasaneyi Samkita, p. 64); or the term may be rendered also, Fapabie: of destroying _ (the Rakshasas), —Wilsen.,&#160;<a class="footnote-backref" href="#fnref:p177-2" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-1">
+<p>Kétu, the indicator, or caurer of day being known; that is, accord. ing to the Scholiast, A’dityu, the Sun. — Wilson.&#160;<a class="footnote-backref" href="#fnref:p179-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-2">
+<p>Arygh, explained dhanasya swadminah ; it does not appear why Rosen renders it matrons.— Wilson,&#160;<a class="footnote-backref" href="#fnref:p179-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-3">
+<p>This and the preceding stanza are corroborative of the share borne by the Angirasas in the organization, if not in the origination, of the worship of Fire — Wilson.&#160;<a class="footnote-backref" href="#fnref:p179-3" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-4">
+<p>Médtaris'wan is a common name of. Vayu, or wind: but it is here said to mean, the principal vital ait (mukhya-prana). divided (vibhrita) into the five airs so denominated, as in a dialogue between them, cited by the Sctcliast : “To them said th Arishta breath, ‘Be not astonished; for I, having made myself five-fold, and having arrested the arrow, sustain life)? ’— Wilson.&#160;<a class="footnote-backref" href="#fnref:p179-4" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-5">
+<p>Fenya, from jana, to be born; or it may be derived from 77, to conquer, and be rendered ‘ victorious;</p>
+<p>as, according to the Taithiriyas, the ‘“ Gods and Asuras were once 2ngaged in combat; the former, being alarmed, entered into fire, therefore they call Agni all the Gods, who having made him their shield, avercame the Asuras.’” So in the Aitaréya Brdhmana, “ the Gods having awoke Agni and placed him before them at the morning sacrifice, repulsed, vith him in their van, the Asuras and Rakshasas at the morning rite.”— Wilson,&#160;<a class="footnote-backref" href="#fnref:p179-5" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-1">
+<p>This expresses a notion still current amongst the nations of the East, that the mission of an envoy to a foreign prince, is an acknowledgment of the latter’s superiority.&#160;<a class="footnote-backref" href="#fnref:p180-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-2">
+<p>That is, we have not any to spare for others.&#160;<a class="footnote-backref" href="#fnref:p180-2" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-3">
+<p>Thatis, the vigour derived from the digestive Agni; or, refas may be rendered, ‘ water; when the passage will mean, “may fire and water, or heat and moisture, be spread through the earth forthe generation of corn,’&#160;<a class="footnote-backref" href="#fnref:p180-3" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-1">
+<p>Which is tantamount to asking Agni te grant immortality,— Amrifatwam prayachchhéti ydvat — Wilson,&#160;<a class="footnote-backref" href="#fnref:p181-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-2">
+<p>Swéimdthimukham karoti,—he makes them present r applicable to himself; the Creator is named Védhas, usually a name of Brakmd, and is here associated with s’ds'wata, the eternal; this looks as if a First Cause were recognized, distinct from Agni and the elemental Deities, although, in a figurative sense, they are identified with it.—- Wilson,&#160;<a class="footnote-backref" href="#fnref:p181-2" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-1">
+<p>The Text has only Suchayah, ‘the pure ;’ the Scholiast supplies Maruts, for whom. it is said, seven platters are placed at the Agni. chayana ceremony, and they are severally invoked by the appellations, i dvis', Anyddris', Tédris’, Pratidris, Mitak, Samitak, and others. In consequence of this participation with Agni of sacrificial offerings, they exchanged their perishable, for immortal, bodies, and obtained heaven. The Maruts are, therefore, like the Ribhus, deified [Skt.] Wilson.&#160;<a class="footnote-backref" href="#fnref:p182-1" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-2">
+<p>The allusion to Agni’s hiding himself. occurring previously, also in verse 2, has already been explained, but we have here some further carious identifications, from which it appears that Rudra is Agni; the hymns of the Gods are uddressed to Agni, and are therefore termed Rudviyd, for Rudra is Agni Rudra-agnik.; the legend which is cited in explanation, from the 7aittir{ya banch of the Yajfusk, relates, that during a battle between the Guds and Asuras, Agni carried off the wealth which the former had concealed ; detecting the theft, the Gods pursued the thief, and forcibly reccvcerdtheir traasare ; Agni wept (arodit) at the loss, and was thence called Rudra —Hdson,&#160;<a class="footnote-backref" href="#fnref:p182-2" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-3">
+<p>The Text has only martte, ‘tha mortal ;’ the Scholiast sep plies Marudgana.— Wilson.&#160;<a class="footnote-backref" href="#fnref:p182-3" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-4">
+<p>Here also we have only the epithet xemadhita, ‘the half-sharer,’ from nema, a half; to which, according to the Yaittiriya school, Indra is entitled at all sacrifices; the other half goes to all the [Skt.] adévdh éko arddhak, Indra éka éodpare arddhah.— Wilson.&#160;<a class="footnote-backref" href="#fnref:p182-4" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-5">
+<p>Abhijnu ; or it may be applied to Agnikneeling before them, -—Wiison.&#160;<a class="footnote-backref" href="#fnref:p182-5" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-1">
+<p>So the Text, Dévah yayfam atanwata, ‘The Gods verily constituted the sacrifice ;”’ but the expression is still vbscure, and refers to some legend, probably which has not been preserved [Skt.]&#160;<a class="footnote-backref" href="#fnref:p183-1" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-2">
+<p>Grihydni padd(ni),—secret or mysterious steps by which heaven is to be obtained ; meaning the ceremonies of the Vedas. These are arranged in three classes, each consisting of seven, or the Pdka yaziias, those in which food of some kind is offered, as in the Aupadsana, Homa, Vais'wadeva, &amp;c.; the Havir-yajfias, those in which clarified butter is presented, as at the Agnydédkeys, Dars’a, Purnamdsa, and others; and the Soma.yajias, the principal part of which is the libation of the Joma- Juice, as the dgnishioma, Atyagniskioma, etc. Aljl these are comprised in Agni, because they cannot be celebrated without fire — Wilson,&#160;<a class="footnote-backref" href="#fnref:p183-2" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-3">
+<p>These circumstances are stated in the ‘l'ext absolutely, without any reference to the instrument, or agent. The Scholiast supplies&#160;<a class="footnote-backref" href="#fnref:p183-3" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-4">
+<p>Agni, by thee, etc. ;” but the completion of the ellipse is consistent with mrevailine notions: the sun. nonrished bv burnt offerings. is enabied to send down the rain which supplies the rivers; the Angirasas recovered their cattle when carried of by Vala through the knowledge obtained by holy sacrifices; and Indra sent Saramé om the [Skt.] when propitiated by oblations with fire. Hence, Agni may be consider. ed as the prime mover in the incidents.— Wilson. # It may be doubted if either of the former translators has given s correct version of this passage: Rosen has, Diu cunctas luce destttutas per noctes stant ; M. Langlois has, Qui s’élévent assurant ia marche de (Pastre) voyageur. The Text has, ye vis’wd swafatydei, interpreted by Sayana, sobhandni apatana-hétu-bhutd:i,—those which were the prose pereus causes of not falling; that is to say, certain sacred acts, which secured to the A’dityas their station in heaven; or, that immortality, the way to which they had made or devised. This interpretation is based upon a Taittiriya Text :— The A’dityas, desirous of heaven {su-varge, or swarga), said, ‘ Let us go down to the earth;’ they beheid there that (Shat.trins'adrdira) rite of thirty-six nights; they secured it, and sacrificed with it.” It is to this, and a similar rite of fourteer nights, connected: with the Ayanas, or ‘comings’ of the A’ Gityas, that alin. sion is made. Some reference to solar revolutions may be intended, although it is not obvious what can be meant, as no such movement is effected by thirty-six nights or days, and the Scholiast terms them, Karman, ‘acts or ceremonies.’ A'tastha is also explained, they made or instituted : A’tasthuh swapatydné means, according to him, [Skt.] ratra shat-ivithsadrGirdditydnam ayanadini karméni kritavantak,—they made the rites or acts which werelthe Ayanas and others of the A’ ‘dityas,. {and which were for) thirty-six or fourteen nights, — ison:&#160;<a class="footnote-backref" href="#fnref:p183-4" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-1">
+<p>Aa expression found alse im another Text; oc there are, [Skt.] were, two eyes of a sacrifice, whick are the te partyat af the [Skt.] glarified batter i808.&#160;<a class="footnote-backref" href="#fnref:p184-1" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-1">
+<p>Amati, the term of the Text, is exvlained Riga or Swaripa,— peculiar form ‘or nature; as this is essentially the same ‘in all the modifications of earth, or any other element, so Agniis one and the same in all the sacrifices performed with fire.— Wilson.</p>
+<p>.2 As soul is the seat and-source of all happiness, so Agni, as th chief. agent of- sacrifice, is the’ main cause of felicity both here a id ereafter.—Wilson, their share of the (sacrificial) food to the Gods.&#160;<a class="footnote-backref" href="#fnref:p185-1" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-1">
+<p>As anythi 1g affording shade keeps off the heat of the sun, so Agni guards the world against affliction 1) ‘71,&#160;<a class="footnote-backref" href="#fnref:p186-1" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-1">
+<p>Vritve mav be here understood, an: pebtes oe aenan &gt; DE, agai may be identified mit: [adres [Skt.]— Wilson&#160;<a class="footnote-backref" href="#fnref:p187-1" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-1">
+<p>That is, it is not possible to offer sacrifice, praise, or prayer that shall be worthy of Agni.—- Wilson.&#160;<a class="footnote-backref" href="#fnref:p188-1" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-2">
+<p>Inthe chamber where burnt offerings are presented.&#160;<a class="footnote-backref" href="#fnref:p188-2" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-1">
+<p>Somapati, which is.a rather unusual appéllative of Indra. The. latter name is not in the Text, but the Deity is indicated by. Haribigtim, his two steeds.— Wilson,&#160;<a class="footnote-backref" href="#fnref:p189-1" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-1">
+<p>The expression of the Text is manasd, ‘with the mind ;’ but the Scholiast reads xamasé, ‘with reverence,’ asserting that the letters n and m are transposed.— Wilson.&#160;<a class="footnote-backref" href="#fnref:p190-1" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-2">
+<p>The words are marya and sédhu ; the Commentator explains the first, the killer or extirpator of all, and the latter, the pro. ducer.— Wilson,&#160;<a class="footnote-backref" href="#fnref:p190-2" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-1">
+<p>The word is Getamdk, in the pleral, whence Rosen renders &amp; Gotamide ; the Scholiast limits it to the sense of the singules, _ asserting that the plural is used honorifically only.—Welson..&#160;<a class="footnote-backref" href="#fnref:p191-1" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-2">
+<p>Mantras is supplied by the Commentator; the Text has galy. aa ‘ with ‘bright, * or those manifesting Agni's worth co Wilson,&#160;<a class="footnote-backref" href="#fnref:p191-2" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-1">
+<p>Agni, in his manifestation of lightning, takes part in the pros duction of rain by piercing the clouds; the dawn is not . concerned in the operation ; but this is said, not to depreciate the excellence of Ushas, but to enhance that of Agni.—- Wilson.&#160;<a class="footnote-backref" href="#fnref:p192-1" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-2">
+<p>Saiydh, true, sincere ; there is no substantive; but Prajch, people, or progeny, is supplied by the Commentary; Rosen substitutes mulieres, satydh being feminine, but so also is Prajd — Willen, q Or uses; as drinking, washing, bathing, and the [Skt.]&#160;<a class="footnote-backref" href="#fnref:p192-2" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-3">
+<p>Purvantha ; from puru, many, and antka, face or mouth ; flamed are understood, agreeably to a common name of Agni, Fwdid-sthea, flame-tongued. Rosen has evidently read the mukha of the Commen-+_ tary, swhha, and explains fervent, multis sau Fruens, a Wilson,&#160;<a class="footnote-backref" href="#fnref:p192-3" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-1">
+<p>ptaise.&#160;<a class="footnote-backref" href="#fnref:p193-1" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-2">
+<p>G4yatra ; either a portion of the Sdma so termed, or the Gayatré metre,‘according to the Schofiast.— Wilson. - iq The diteral rendering of the epithet of the ‘Tex’ , Sahasrakska, _ which identifies Agni with Iadra; but Sayana interprets it, having “countless. flames.—asanthyats;wilak,—Wilson,&#160;<a class="footnote-backref" href="#fnref:p193-2" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-1">
+<p>The Brakmad, which the Scholiast interprets Brakmanc.—lWilson,&#160;<a class="footnote-backref" href="#fnref:p194-1" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-2">
+<p>The burthen of this and of all the other stanzas of this hymn is archannanu swardjyam ; the’ first term usually implies wor-) shipping, honouring, but the Commentator gives as its equivalent, praketayan : swasya swdmitwam prakatayan,—making manifest his ‘own mastership or supremacy.— Wilson.&#160;<a class="footnote-backref" href="#fnref:p194-2" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-3">
+<p>Syenabkrita, AS Rosen translates it, acctpifri delatus; the Seholiast ‘says it was brought: ‘from heaven by the Gayatri, bed the wings of a hawk.— Wilson,&#160;<a class="footnote-backref" href="#fnref:p194-3" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-1">
+<p>The Commentary «ys Vritra had assumed the form of a deer,. but fothing further relating to this incident occurs,— Wilson, a Pat for atiy indefinite number.—Wilson,.&#160;<a class="footnote-backref" href="#fnref:p195-1" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-2">
+<p>The sixteen priests employed at a sacrifice, the. Vajaméun -and his wife, and two functionaries entitled the Sadasya and: Samitri, directors, probably, of the ceremonies of, the assembly, not _ @f the worship.— Wilson. nye congregated in that Indra, manifesting his own sovereignty. zt The expression is very elliptical ; ko-viryd.parak, being, literally, who—with vigour—afar: the Scholiast completes the sentence, as in the Text.— Wilson,&#160;<a class="footnote-backref" href="#fnref:p195-2" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p196-1">
+<p>Manush-pité, Manu, being the progenitor of all mankind, Dadhyatich, or Dadhichi, is a well-known Rishi, the son of Athaz. van, of whom mention subsequently more than once recurs. —-Wilsoss,&#160;<a class="footnote-backref" href="#fnref:p196-1" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="fourth-adhya-ya.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. FOURTH ADHYA&#39;YA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. FOURTH ADHYA'YA
+</div>
+</div>
+</a>
+<a href="sixth-adhya-ya.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. SIXTH ADHYA&#39;YA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. SIXTH ADHYA'YA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
